@@ -70,6 +70,7 @@ h1 b{color:var(--hot)}
     <button role="tab" data-v="seen">Seen<span class="n num" id="nSeen"></span></button>
     <button role="tab" data-v="starred">Starred<span class="n num" id="nStar"></span></button>
     <button role="tab" data-v="board">Board<span class="n num" id="nBoard"></span></button>
+    <button role="tab" data-v="stats">Stats</button>
   </nav>
 </header>
 
@@ -78,7 +79,7 @@ main{max-width:1240px;margin:0 auto;padding:16px max(4vw,16px) 48px}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
 .f{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;min-height:40px;font-size:14px}
 .f[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.feed{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr))}
+.feed{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));align-items:start}
 .job{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px}
 .age{grid-column:2;grid-row:1/span 2;text-align:right}
 .age .v{font-size:30px;line-height:1;font-weight:500;display:block}
@@ -194,6 +195,34 @@ details.add summary{font-weight:600;cursor:pointer;min-height:28px}
 .sw:checked{background:var(--hot)}.sw:checked::after{transform:translateX(20px)}
 .more textarea{width:100%;min-height:160px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:10px;font:13px/1.4 "Geist Mono",monospace}
 </style>
+<style>
+.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-bottom:12px}
+@media(max-width:900px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:520px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi b{font-size:28px}}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font:500 34px/1.1 "Geist Mono",monospace}.kpi span{color:var(--mute);font-size:14px}
+.kpi.hl{border-color:color-mix(in srgb,var(--hot) 50%,var(--line))}.kpi.hl b{color:var(--hotink)}
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px 20px}
+.panel h3{margin:0 0 2px;font-size:16px}.panel .sub{color:var(--mute);font-size:13px;margin:0 0 12px}
+.hbar{display:grid;grid-template-columns:7.5em minmax(40px,1fr) 6.8em;gap:12px;align-items:center;font-size:14px;margin:8px 0}
+.hbar .tr{height:12px;background:var(--chip);border-radius:6px;overflow:hidden}.hbar .tr i{display:block;height:100%;border-radius:6px}
+.hbar .v{text-align:right;font-family:"Geist Mono",monospace;font-size:13px;white-space:nowrap}
+.days{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px;margin-top:10px}
+.days .dcol{display:grid;grid-template-rows:16px 110px 18px;justify-items:center;font-size:11px;color:var(--mute)}
+.days .dcol em{font-style:normal;color:var(--ink);font-family:"Geist Mono",monospace;align-self:end}
+.days .bar{width:100%;display:flex;align-items:flex-end;justify-content:center;border-bottom:1px solid var(--line)}
+.days .bar i{display:block;width:70%;max-width:24px;background:var(--hot);border-radius:4px 4px 0 0}
+.days .dcol span{align-self:end;line-height:1}.days .dcol.today span{color:var(--ink);font-weight:600}
+.heat{display:grid;grid-template-rows:repeat(7,1fr);grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;margin-top:8px}
+.heat i{aspect-ratio:1;border-radius:2px;background:var(--chip)}
+.heat i.l1{background:color-mix(in srgb,var(--hot) 35%,var(--chip))}.heat i.l2{background:color-mix(in srgb,var(--hot) 65%,var(--chip))}.heat i.l3{background:var(--hot)}
+.hmonths{display:flex;justify-content:space-between;font-size:11px;color:var(--mute);margin-top:6px}
+.note{font-size:13px;color:var(--mute);margin:10px 0 0}
+</style>
+  <section id="vStats" hidden>
+    <div class="kpis" id="kpis"></div>
+    <div class="panels" id="panels"></div>
+  </section>
   <section id="vMore" class="more" hidden>
     <button class="b back" id="backBoard"><svg class="ic" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5L5.5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Back</button>
     <h2 class="hh">Settings</h2>
@@ -203,7 +232,7 @@ details.add summary{font-weight:600;cursor:pointer;min-height:28px}
     <textarea id="bk" aria-label="Backup data"></textarea>
     <div class="acts">
       <button class="b" id="bkCopy">Copy backup</button>
-      <button class="b" id="bkLoad">Load pasted backup</button>
+      <button class="b" id="bkLoad">Load pasted backup or import</button>
       <button class="lnk" id="seeHidden">See hidden jobs and companies</button>
     </div>
     <p id="bkMsg" role="status"></p>
@@ -318,12 +347,65 @@ function age(iso){const s=(Date.now()-new Date(iso))/1e3;
  if(s<86400)return[Math.floor(s/3600),'hr ago'];return[Math.floor(s/86400),'days ago']}
 const facts=j=>`<div class="facts"><span>${j.setup?.summary?esc(j.setup.summary):'<span class="miss">Setup not stated</span>'}</span><span>${j.pay?.summary?esc(j.pay.summary):'<span class="miss">Pay not listed</span>'}</span></div>`;
 
+// ---------- Stats ----------
+function renderStats(){
+ const all=Object.values(st.tracked),n=all.length,DAY=864e5,now=Date.now();
+ const pct=(a,b)=>b?Math.round(a/b*100)+'%':'–';
+ const wkStart=(()=>{const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7));return +d})();
+ const moStart=+new Date(new Date().getFullYear(),new Date().getMonth(),1);
+ const interviewed=all.filter(t=>t.interviewed||t.status==='Interviewing');
+ const responded=all.filter(t=>t.interviewed||['Interviewing','Rejected'].includes(t.status));
+ const fast=all.filter(t=>t.job.firstSeen&&!t.job.baseline&&!/^m/.test(t.job.key));
+ const hrs=fast.map(t=>(t.added-new Date(t.job.firstSeen))/36e5).filter(h=>h>=0).sort((a,b)=>a-b);
+ const med=hrs.length?hrs[Math.floor(hrs.length/2)]:null;
+ const fmtH=h=>h==null?'–':h<1?`${Math.max(1,Math.round(h*60))}m`:h<48?`${Math.round(h)}h`:`${Math.round(h/24)}d`;
+ $('kpis').innerHTML=[
+  [n,'Applications'],[all.filter(t=>t.added>=wkStart).length,'This week'],[all.filter(t=>t.added>=moStart).length,'This month'],
+  [pct(interviewed.length,n),'Interview rate'],
+  [fmtH(med),'Median time, posted to applied','hl'],[pct(hrs.filter(h=>h<=24).length,hrs.length),'Applied within 24 hours','hl']
+ ].map(([v,l,c])=>`<div class="kpi ${c||''}"><b>${esc(v)}</b><span>${l}</span></div>`).join('');
+ if(!n){$('panels').innerHTML='<p class="empty">Stats fill in as you apply.</p>';return}
+ const bars=(rows,total)=>rows.map(([l,v,col,extra])=>`<div class="hbar"><span>${esc(l)}</span><span class="tr"><i style="width:${total?v/total*100:0}%;background:${col||'var(--hot)'}"></i></span><span class="v">${esc(extra??v)}</span></div>`).join('');
+ // pipeline
+ const pipe=bars(COLS.map(([c,col])=>{const v=all.filter(t=>t.status===c).length;return [c,v,col,`${v} · ${pct(v,n)}`]}),n);
+ // last 14 days
+ const days=[...Array(14)].map((_,i)=>{const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-13+i);return d});
+ const cnt=days.map(d=>all.filter(t=>t.added>=+d&&t.added<+d+DAY).length),mx=Math.max(1,...cnt);
+ const dayBars=days.map((d,i)=>`<div class="dcol${i===13?' today':''}" title="${d.toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'})}: ${cnt[i]}"><em>${cnt[i]||''}</em><div class="bar">${cnt[i]?`<i style="height:${cnt[i]/mx*100}%"></i>`:''}</div><span>${d.getDate()}</span></div>`).join('');
+ // heatmap: last 26 weeks
+ const start=new Date();start.setHours(0,0,0,0);start.setDate(start.getDate()-((start.getDay()+6)%7)-25*7);
+ const byDay={};for(const t of all){const d=new Date(t.added);d.setHours(0,0,0,0);byDay[+d]=(byDay[+d]||0)+1}
+ let cells='',months=[];for(let i=0;i<26*7;i++){const d=new Date(start);d.setDate(d.getDate()+i);const v=+d>now?-1:byDay[+d]||0;
+  cells+=`<i class="${v>=4?'l3':v>=2?'l2':v>=1?'l1':''}" ${v<0?'style="visibility:hidden"':''} title="${d.toLocaleDateString()}: ${Math.max(0,v)}"></i>`;
+  if(d.getDate()===1)months.push(d.toLocaleDateString(undefined,{month:'short'}))}
+ // sources
+ const src={};for(const t of all){const s=/^m/.test(t.job.key)?'Added by you':t.job.ats||'Other';src[s]=(src[s]||0)+1}
+ const srcRows=Object.entries(src).sort((a,b)=>b[1]-a[1]).map(([k,v])=>[k,v]);
+ // by verdict and outreach: do they lead to interviews?
+ const rate=l=>[l.length,interviewed.filter(t=>l.includes(t)).length];
+ const vd=['Apply','Worth a call','Skip'].map(v=>{const l=all.filter(t=>t.job.grade?.verdict===v);const[a,b]=rate(l);return [v,b,'var(--hot)',`${b}/${a} · ${pct(b,a)}`]});
+ const vdMax=Math.max(1,...vd.map(r=>{const m=r[3].match(/\/(\d+)/);return +m[1]}));
+ const outY=all.filter(t=>t.outreach),outN=all.filter(t=>!t.outreach);
+ const [oy,oyi]=rate(outY),[on_,oni]=rate(outN);
+ $('panels').innerHTML=`
+  <div class="panel"><h3>Pipeline</h3><p class="sub">Where every application stands · ${pct(responded.length,n)} heard back</p>${pipe}</div>
+  <div class="panel"><h3>Last 14 days</h3><p class="sub">Applications per day, ${days[0].toLocaleDateString(undefined,{month:'short',day:'numeric'})} to today</p><div class="days">${dayBars}</div></div>
+  <div class="panel"><h3>Apply frequency</h3><p class="sub">Last 6 months, darker means more applications</p><div class="heat">${cells}</div><div class="hmonths">${months.map(m=>`<span>${m}</span>`).join('')}</div></div>
+  <div class="panel"><h3>Where you apply from</h3><p class="sub">The job system or feed each application came from</p>${bars(srcRows,n)}</div>
+  <div class="panel"><h3>Do the grades hold up?</h3><p class="sub">Interviews by First 50's verdict</p>${bars(vd.map(r=>[r[0],r[1],r[2],r[3]]),vdMax)}<p class="note">If Skip jobs interview as often as Apply jobs, the grading needs tuning.</p></div>
+  <div class="panel"><h3>Does outreach help?</h3><p class="sub">Interview rate with and without LinkedIn outreach</p>${bars([['With outreach',oyi,'var(--go)',`${oyi}/${oy} · ${pct(oyi,oy)}`],['Without',oni,'var(--line)',`${oni}/${on_} · ${pct(oni,on_)}`]],Math.max(1,oy,on_))}</div>`;
+}
+function shortLoc(loc){if(!loc)return 'Location not listed';
+ const segs=loc.split(' · '),last=segs.pop(),list=last.split(/,\s*(?![A-Z]{2}\b)/);
+ if(list.length<=3)return loc;
+ const keep=list.find(x=>/^united states$/i.test(x.trim()))||list[0];
+ return [...segs,`${keep.trim()} + ${list.length-1} more`].join(' · ')}
 function card(j){const[a,u]=age(j.firstSeen);const hot=Date.now()-new Date(j.firstSeen)<36e5&&!j.baseline&&!j.repostOf;const on=!!st.starred[j.key];
  const g=j.grade;
  return `<article class="job${hot?' hot':''}" data-k="${esc(j.key)}" data-a="details" tabindex="0" aria-label="${esc(j.title)} at ${esc(j.company)}, open details">
   <h3>${esc(j.title)}</h3>
   <div class="age"><span class="v num">${a}</span><span class="u">${u}</span></div>
-  <div class="meta">${esc(j.company)} · ${esc(j.location||'Location not listed')}</div>
+  <div class="meta">${esc(j.company)} · ${esc(shortLoc(j.location))}</div>
   ${facts(j)}
   <div class="chips">${g?`<span class="c v-${g.verdict.split(' ')[0]}">${g.verdict} · <span class="num">${g.overall}</span></span>`:''}${j.track?`<span class="c t">${TR[j.track]}</span>`:''}${j.repostOf?`<span class="c rp">Reposted · first seen ${esc(new Date(j.repostOf).toLocaleDateString(undefined,{month:'short',day:'numeric'}))}</span>`:''}${(j.reasons||[]).map(r=>`<span class="c">${esc(r)}</span>`).join('')}</div>
   <div class="acts"><button class="b p" data-a="details">Details</button><button class="star" data-a="star" aria-pressed="${on}" aria-label="${on?'Unstar':'Star'} this job">${STAR}</button>
@@ -366,7 +448,8 @@ function render(){
  $('nFeed').textContent=fresh.length;$('nSeen').textContent=seenL.length||'';$('nStar').textContent=stars.length||'';$('nBoard').textContent=due.length?`${due.length} due`:(items.filter(t=>['Applied','Interviewing','Follow up'].includes(t.status)).length||'');$('nBoard').style.color=due.length?'var(--hotink)':'';
  const d=new Date(data.updated);$('status').innerHTML=isNaN(d)?'':`Checked <span class="num">${esc(d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'}))}</span> · ${esc(data.boards||0)} boards`;
  for(const b of document.querySelectorAll('.tabs button'))b.setAttribute('aria-selected',b.dataset.v===(view==='more'?moreFrom:view==='hidden'?backTo==='more'?moreFrom:backTo:view));
- $('vFeed').hidden=!['feed','seen'].includes(view);$('vHidden').hidden=view!=='hidden';
+ $('vFeed').hidden=!['feed','seen'].includes(view);$('vStats').hidden=view!=='stats';if(view==='stats')renderStats();
+ for(const t of Object.values(st.tracked))if(t.status==='Interviewing'&&!t.interviewed){t.interviewed=1;save()}$('vHidden').hidden=view!=='hidden';
  const hc=Object.keys(st.muted),hj=Object.keys(st.hidden);
  $('goHidden').hidden=!(hc.length||hj.length);$('goHidden').textContent=`Hidden: ${hc.length} compan${hc.length===1?'y':'ies'}, ${hj.length} job${hj.length===1?'':'s'}`;
  if(view==='hidden'){
@@ -458,7 +541,7 @@ function lock(on){const b=document.body,h=document.documentElement;
 $('sheet').addEventListener('close',()=>{openKey=null;lock(false);render()});
 document.addEventListener('keydown',e=>{const a=e.target.closest?.('article.job');if(a&&e.target===a&&(e.key==='Enter'||e.key===' ')){e.preventDefault();act('details',a.dataset.k)}});
 let moreFrom='board';
-const openMore=()=>{if(view==='more'){view=moreFrom;render();return}moreFrom=['feed','seen','starred','board'].includes(view)?view:'feed';view='more';render();scrollTo(0,0)};
+const openMore=()=>{if(view==='more'){view=moreFrom;render();return}moreFrom=['feed','seen','starred','board','stats'].includes(view)?view:'feed';view='more';render();scrollTo(0,0)};
 $('goMore').addEventListener('click',openMore);$('gear').addEventListener('click',openMore);
 $('backBoard').addEventListener('click',()=>{view=moreFrom;render()});
 $('swReposts').addEventListener('change',e=>{st.showReposts=e.target.checked;save();render();toast(st.showReposts?'Reposted jobs will show':'Reposted jobs are hidden')});
@@ -501,13 +584,24 @@ $('addForm').addEventListener('submit',e=>{e.preventDefault();const k='m'+Date.n
  const j=enrich({key:k,company:v('aCo'),title:v('aTitle'),location:v('aLoc'),url:v('aUrl'),description:v('aDesc')});
  st.tracked[k]={job:snap(j),status:'Applied',added:Date.now(),updated:Date.now(),note:''};e.target.reset();save();render();sheet(k)});
 $('bkCopy').addEventListener('click',async()=>{$('bk').select();try{await navigator.clipboard.writeText($('bk').value);$('bkMsg').textContent='Backup copied.'}catch{$('bkMsg').textContent='Select the text above and copy it.'}});
-$('bkLoad').addEventListener('click',()=>{try{const s=JSON.parse($('bk').value);if(!s.tracked)throw 0;st={tracked:{},starred:{},hidden:{},muted:{},...s};save();render();$('bkMsg').textContent='Backup loaded.'}catch{$('bkMsg').textContent='That doesn’t look like a First 50 backup.'}});
+$('bkLoad').addEventListener('click',()=>{try{const s=JSON.parse($('bk').value);if(!s.tracked)throw 0;
+ if(s.first50Import){const before=Object.keys(st.tracked).length;let added=0;for(const[k,t]of Object.entries(s.tracked))if(!st.tracked[k]){st.tracked[k]=t;added++}
+  save();render();$('bkMsg').textContent=`Imported ${added} job${added===1?'':'s'}${Object.keys(s.tracked).length-added?`, skipped ${Object.keys(s.tracked).length-added} already on your board`:''}.`;toast(`Imported ${added} jobs`,()=>{for(const k of Object.keys(s.tracked))if(st.tracked[k]?.imported&&before>=0)delete st.tracked[k]});return}st={tracked:{},starred:{},hidden:{},muted:{},...s};save();render();$('bkMsg').textContent='Backup loaded.'}catch{$('bkMsg').textContent='That doesn’t look like a First 50 backup.'}});
 
 
 render();
 fetch('data/jobs.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{d.jobs.forEach(enrich);data=d;render()})
  .catch(()=>{SAMPLE.jobs.forEach(enrich);data=SAMPLE;$('sampleNote').hidden=false;seedDemo();render()});
-function seedDemo(){if(Object.keys(st.tracked).length||st.demoDone)return;st.demoDone=1;
+function seedStats(){if(st.demo2||Object.values(st.tracked).some(t=>!t.demo))return;st.demo2=1;
+ const cos=['Fernway','Kettlebrook','Orchard Pay','Lumen Health','Harbor Lane','Pinecrest','Northwind','Tidepool','Brightcart','Copperline','Fieldnote','Parcel Lane'];
+ const ats=['Greenhouse','Ashby','Lever','Workday','Himalayas','Rippling'],vds=['Apply','Apply','Worth a call','Worth a call','Skip'];
+ let seed=7;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
+ for(let i=0;i<46;i++){const ago=Math.floor(rnd()*170),at=Date.now()-ago*864e5-rnd()*6e7,v=vds[Math.floor(rnd()*5)];
+  const r=rnd(),status=ago<12?(r<.7?'Applied':'Follow up'):r<(v==='Apply'?.2:.07)?'Interviewing':r<.55?'Rejected':'Ghosted';
+  const k='dx'+i;st.tracked[k]={job:{key:k,company:cos[i%cos.length],title:['Product Designer','UX Designer','Senior Web Designer','Product Designer II'][i%4],ats:ats[Math.floor(rnd()*6)],firstSeen:new Date(at-rnd()*40*36e5).toISOString(),grade:{verdict:v}},
+   status,added:at,updated:at,note:'',followUp:'',outreach:rnd()<.35,log:[],demo:1,interviewed:status==='Interviewing'?1:rnd()<.06?1:0}}
+ save()}
+function seedDemo(){seedStats();if(Object.keys(st.tracked).some(t=>!/^dx/.test(t))||st.demoDone)return;st.demoDone=1;
  const D=(k,co,ti,daysAgo,status,extra={})=>{const at=Date.now()-daysAgo*864e5;const j=enrich({key:k,company:co,title:ti,location:'Remote (US)',url:'https://example.com/jobs',description:'Remote role. 4+ years. Figma, design systems, A/B testing on our checkout funnel. $125,000 - $150,000'});
   st.tracked[k]={job:snap(j),status,added:at,updated:at,note:'',followUp:'',outreach:false,log:[],demo:1,...extra}};
  D('d1','Fernway','Product Designer',18,'Applied');D('d2','Kettlebrook','UX Designer',17,'Applied');D('d3','Orchard Pay','Product Designer',16,'Applied');
