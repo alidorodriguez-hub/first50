@@ -43,7 +43,10 @@
     "baublebar",
     "hillhousehome",
     "paperlesspost",
-    "bubbleskincare"
+    "bubbleskincare",
+    "blinkhealth",
+    "pelago",
+    "flamingo"
   ],
   "lever": [
     "spotify",
@@ -51,7 +54,9 @@
     "findigs",
     "matchgroup",
     "analyticpartners",
-    "ladders"
+    "ladders",
+    "myollie",
+    "mars-men"
   ],
   "ashby": [
     "ramp",
@@ -70,7 +75,16 @@
     "st-labs",
     "canals",
     "cloaked",
-    "manifest-os"
+    "manifest-os",
+    "quo",
+    "reacher",
+    "lunar-solar-group",
+    "scribdinc",
+    "super.com",
+    "granted",
+    "fizz",
+    "greenlitecareers",
+    "hex"
   ],
   "workday": [
     "capitalone|wd12|Capital_One|Capital One",
@@ -82,7 +96,10 @@
     "autonation|wd5|careers|AutoNation",
     "empower|wd12|empower|Empower",
     "cvshealth|wd1|cvs_health_careers|CVS Health",
-    "uslbm|wd1|uslbm|US LBM"
+    "uslbm|wd1|uslbm|US LBM",
+    "independencepetgroup|wd12|Pumpkin|Pumpkin",
+    "verizon|wd12|verizon-careers|Verizon",
+    "stord|wd503|Stord_External_Career|Stord"
   ],
   "smartrecruiters": [
     "JSHeldLLC"
@@ -93,7 +110,10 @@
   "rippling": [
     "pathos",
     "w00w00-inc",
-    "rippling"
+    "rippling",
+    "skipify-jobs",
+    "multiplayer-studio",
+    "ninety"
   ],
   "recruitee": [],
   "blocked": []
