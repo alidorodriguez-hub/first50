@@ -1,5 +1,5 @@
 // Scoring rules for First 50. Edit the word lists here to tune what gets through.
-import { westernHours } from './docs/extract.js';
+import { westernHours, clearance } from './docs/extract.js';
 
 // Never show: crypto and similar.
 const CRYPTO = /\b(crypto\w*|blockchain|web3|defi|nfts?|stablecoins?|on-?chain|bitcoin|ethereum|solana|digital assets?)\b/i;
@@ -67,6 +67,7 @@ export function scoreJob(job) {
     const top = p.hourly ? p.max * 2080 : p.max;
     if (top < 90000) { score -= 30; reasons.push('Pay under your floor'); }
   }
+  if (clearance(job.text) === 'active') return null;   // needs a clearance you don't hold
   if (setup.type !== 'On-site' && westernHours(job.text)) { score -= 70; reasons.push('Central or Pacific hours'); }
   if (/\bpart[- ]time\b/i.test(job.title + ' ' + (job.text || '').slice(0, 400))) { score -= 25; reasons.push('Part-time'); }
 
