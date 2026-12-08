@@ -296,15 +296,15 @@ const COLS=[['Applied','#7448f5'],['Interviewing','#2a8a2a'],['Rejected','#e5484
 const KEY='first50.v1';
 const ago=x=>new Date(Date.now()-x*6e4).toISOString();
 const SAMPLE={updated:ago(4),boards:45,jobs:[
- {key:'s1',ats:'Greenhouse',company:'Brightcart',title:'Product Designer, Checkout',location:'New York, NY',url:'https://example.com/jobs',firstSeen:ago(9),track:'product',score:90,reasons:['NYC area','E-commerce','Growth / CRO','4+ yrs'],
+ {key:'s1',ats:'Greenhouse',company:'Brightcart',title:'Product Designer, Checkout',location:'New York, NY',url:'https://example.com/jobs/1001',firstSeen:ago(9),track:'product',score:90,reasons:['NYC area','E-commerce','Growth / CRO','4+ yrs'],
   description:"Brightcart builds the checkout used by thousands of independent shops.\n\nWhat you'll do\n• Own the checkout and cart experience end to end\n• Run A/B tests with our growth team and turn results into shipped work\n• Contribute to our Figma design system\n\nWhat you bring\n• 4+ years designing consumer or e-commerce products\n• Strong prototyping skills\n\nHow we work\nWe're hybrid, with team days in our Flatiron office on Tuesday and Thursday.\n\nCompensation\nOur pay is set by location.\nZone 1 (NYC, SF): $140,000 - $180,000\nZone 2: $126,000 - $162,000\nZone 3: $119,000 - $153,000"},
- {key:'s2',ats:'Ashby',company:'Tidepool Travel',title:'Senior Digital Designer',location:'New York, NY',workplace:'Hybrid',url:'https://example.com/jobs',firstSeen:ago(27),track:'digital',score:72,reasons:['NYC area','E-commerce','Design systems'],
+ {key:'s2',ats:'Ashby',company:'Tidepool Travel',title:'Senior Digital Designer',location:'New York, NY',workplace:'Hybrid',url:'https://example.com/jobs/1002',firstSeen:ago(27),track:'digital',score:72,reasons:['NYC area','E-commerce','Design systems'],
   description:"Tidepool Travel helps families book trips without the stress.\n\nYou'll lead design for our booking site and lifecycle emails, working with marketing and product.\n\n• 6+ years in digital, web or e-commerce design\n• A portfolio of shipped landing pages and booking flows\n\nThis role is hybrid and requires 3 days per week in our SoHo office.\n\nThe salary range for New York City is $135,000 to $160,000. For all other US locations the range is $118,000 to $140,000."},
- {key:'s3',ats:'Lever',company:'Northwind Goods',title:'Product Designer II',location:'Remote, US',workplace:'remote',url:'https://example.com/jobs',firstSeen:ago(52),track:'product',score:79,reasons:['Remote','E-commerce','Prototyping'],
+ {key:'s3',ats:'Lever',company:'Northwind Goods',title:'Product Designer II',location:'Remote, US',workplace:'remote',url:'https://example.com/jobs/1003',firstSeen:ago(52),track:'product',score:79,reasons:['Remote','E-commerce','Prototyping'],
   description:"Northwind Goods is a fully remote, direct-to-consumer home goods brand.\n\n• Design product discovery and PDP experiences on our Shopify store\n• Prototype quickly and test with customers\n• 3+ years of product design experience\n\nBase pay: $120K–$145K plus bonus."},
- {key:'s4',ats:'Greenhouse',company:'Lumen Health',title:'Senior UX Designer',location:'Remote (US)',url:'https://example.com/jobs',firstSeen:ago(140),track:'stretch',score:63,reasons:['Remote','Design systems','5+ yrs'],
+ {key:'s4',ats:'Greenhouse',company:'Lumen Health',title:'Senior UX Designer',location:'Remote (US)',url:'https://example.com/jobs/1004',firstSeen:ago(140),track:'stretch',score:63,reasons:['Remote','Design systems','5+ yrs'],
   description:"Lumen Health is remote-first.\n\nYou'll improve how patients book care across web and mobile.\n\n• 5+ years of UX experience\n• Comfortable with design systems and accessibility\n\nThe salary for this role is $150-170K depending on experience."},
- {key:'s5',ats:'Greenhouse',company:'Copperline',title:'UX Designer',location:'Brooklyn, NY',url:'https://example.com/jobs',firstSeen:ago(1500),repostOf:ago(43200),track:'product',score:46,reasons:['NYC area','3+ yrs'],
+ {key:'s5',ats:'Greenhouse',company:'Copperline',title:'UX Designer',location:'Brooklyn, NY',url:'https://example.com/jobs/1005',firstSeen:ago(1500),repostOf:ago(43200),track:'product',score:46,reasons:['NYC area','3+ yrs'],
   description:"Copperline makes tools for local restaurants.\n\nOur team works in person at HQ in Brooklyn four days a week, with Fridays remote.\n\n• 3+ years designing web apps\n\nPay range: $105,000 - $125,000"}]};
 
 let st={tracked:{},starred:{},hidden:{},muted:{},seen:{}};
@@ -416,8 +416,31 @@ function card(j){const[a,u]=age(j.firstSeen);const hot=Date.now()-new Date(j.fir
    <span class="small">${st.seen[j.key]&&!st.starred[j.key]?'<button class="lnk" data-a="unsee">Move to New</button>':''}<button class="lnk" data-a="hide">Hide job</button><button class="lnk" data-a="mute">Hide company</button></span></div>
  </article>`}
 
-const visible=j=>!st.hidden[j.key]&&!st.muted[j.company]&&!st.tracked[j.key]&&(st.showReposts||!j.repostOf);
+// Board jobs that also appear in the feed: link them so the feed copy fills in the board card's details
+const normUrl=u=>String(u||'').toLowerCase().replace(/^https?:\/\/(www\.)?/,'').replace(/[?#].*$/,'').replace(/\/(apply|application)\/?$/,'').replace(/\/+$/,'');
+const normT=t=>String(t||'').toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,' ').trim();
+const coMatch=(a,b)=>{a=normT(a).replace(/\b(inc|llc|ltd|co|corp|the)\b/g,'').trim();b=normT(b).replace(/\b(inc|llc|ltd|co|corp|the)\b/g,'').trim();return a&&b&&(a===b||a.startsWith(b+' ')||b.startsWith(a+' ')||a.split(' ')[0]===b.split(' ')[0]&&a.split(' ')[0].length>3)};
+let linked=new Map(); // feed key -> board key
+function linkBoard(){
+ linked=new Map();let filled=[];
+ const board=Object.entries(st.tracked);
+ for(const j of data.jobs){
+  if(st.tracked[j.key])continue;
+  const idUrl=u=>/\d{4,}|[0-9a-f]{8}-[0-9a-f]{4}|\/j\/[a-z0-9]{6,}/i.test(normUrl(u));   // a link only counts if it names one specific job
+  const hit=board.find(([,t])=>(t.job.url&&idUrl(j.url)&&normUrl(t.job.url)===normUrl(j.url))||(normT(t.job.title)===normT(j.title)&&coMatch(t.job.company,j.company)));
+  if(!hit)continue;
+  const[k,t]=hit;linked.set(j.key,k);
+  if(!t.job.description&&j.description){
+   const keepUrl=t.job.url&&!/linkedin\.com/.test(t.job.url)?t.job.url:j.url;
+   t.job={...snap(j),key:t.job.key,company:t.job.company||j.company,url:keepUrl,applyUrl:j.applyUrl};
+   t.filledFrom=j.key;filled.push(t.job.company);
+  }
+ }
+ if(filled.length){save();toast(`Filled in details for ${filled.length} board job${filled.length>1?'s':''} from your feed: ${filled.slice(0,3).join(', ')}${filled.length>3?'…':''}`)}
+}
+const visible=j=>!st.hidden[j.key]&&!st.muted[j.company]&&!st.tracked[j.key]&&!linked.has(j.key)&&(st.showReposts||!j.repostOf);
 function render(){
+ linkBoard();
  const live=data.jobs.filter(visible),fresh=live.filter(j=>!st.seen[j.key]),seenL=live.filter(j=>st.seen[j.key]);
  const pool=view==='seen'?seenL:fresh, js=pool.filter(j=>flt==='all'||j.track===flt);
  $('filters').innerHTML=[['all','All'],['product','Product'],['digital','Digital'],['stretch','Stretch']].map(([k,l])=>`<button class="f" data-f="${k}" aria-pressed="${flt===k}">${l} <span class="num">${k==='all'?pool.length:pool.filter(j=>j.track===k).length}</span></button>`).join('');
