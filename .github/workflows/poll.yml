@@ -1,0 +1,29 @@
+name: Check job boards
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: poll
+  cancel-in-progress: false
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node poll.mjs
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          REMOTE_ROCKETSHIP_KEY: ${{ secrets.REMOTE_ROCKETSHIP_KEY }}
+      - name: Save results
+        run: |
+          git config user.name "first50-bot"
+          git config user.email "first50-bot@users.noreply.github.com"
+          git add data docs/data
+          git diff --cached --quiet || (git commit -m "Job check $(date -u +%FT%TZ)" && git push)
