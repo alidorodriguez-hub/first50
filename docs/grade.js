@@ -2,6 +2,7 @@
 // It reads what a posting REQUIRES (not which words appear), scores five weighted pillars,
 // then applies caps for real gaps. The letter is capped by the weakest real requirement.
 // Every result says it's an automated read: check the posting before deciding.
+import { westernHours } from './extract.js';
 
 const RANK = ['F', 'D', 'D+', 'C-', 'C', 'C+', 'B-', 'B', 'B+', 'A-', 'A'];
 const toLetter = s => s >= 9.2 ? 'A' : s >= 8.5 ? 'A-' : s >= 8 ? 'B+' : s >= 7.5 ? 'B' : s >= 6.5 ? 'B-' : s >= 5.3 ? 'C+' : s >= 4.5 ? 'C' : s >= 4 ? 'C-' : s >= 3.5 ? 'D+' : s >= 2.5 ? 'D' : 'F';
@@ -65,6 +66,7 @@ export function gradeJob(job) {
   // Hard blockers (Skip)
   const loc = job.location || '';
   const setup = job.setup || {};
+  const tzLine = setup.type !== 'On-site' ? westernHours(text) : '';
   const excludesNY = /\b(not (open|available) to|exclud\w+|cannot (hire|employ)|except)\b[^.]{0,60}\b(new york|\bny\b)/i.test(text);
   const heavyOnsite = setup.type === 'On-site' || setup.days >= 4;
   const thirdParty = /himalayas|we work remotely|remote rocketship/i.test(job.ats || '') && job.url && !/(greenhouse|lever|ashby|workday|smartrecruiters|workable|rippling|recruitee|applytojob|bamboohr|jobvite)/i.test(job.url);
@@ -120,9 +122,16 @@ export function gradeJob(job) {
     const lo = yr(p.min), hi = yr(p.max), gapsLower = 0.35;
     landing = Math.round((lo + (hi - lo) * gapsLower) / 1000) * 1000;
     if (hi / lo > 1.4) flags.push('Wide pay band');
-    const [floor, ideal] = hybridish ? [115000, 125000] : [105000, 115000];
-    pay = landing >= ideal + 15000 ? 9 : landing >= ideal ? 8 : landing >= floor ? 6.5 : landing >= floor - 10000 ? 4.5 : 2.5;
-    paynote = `Likely landing near $${Math.round(landing / 1000)}K (${job.pay.summary}); your ${hybridish ? 'hybrid target is $125K' : 'remote ideal is $115K'}`;
+    if (p.hourly) {   // hourly pay usually means contract: judge it against your $60 to $70/hr contract range
+      const rate = p.min + (p.max - p.min) * gapsLower;
+      pay = rate >= 70 ? 8 : rate >= 60 ? 6.5 : rate >= 50 ? 4 : 2;
+      paynote = `$${Math.round(rate)}/hr, likely contract or no benefits; your contract range is $60 to $70/hr`;
+      flags.push('Hourly pay, likely contract');
+    } else {
+      const [floor, ideal] = hybridish ? [115000, 125000] : [105000, 115000];
+      pay = landing >= ideal + 15000 ? 9 : landing >= ideal ? 8 : landing >= floor ? 6.5 : landing >= floor - 10000 ? 4.5 : 2.5;
+      paynote = `Likely landing near $${Math.round(landing / 1000)}K (${job.pay.summary}); your ${hybridish ? 'hybrid target is $125K' : 'remote ideal is $115K'}`;
+    }
   } else flags.push('No pay listed');
 
   // Schedule
@@ -130,6 +139,7 @@ export function gradeJob(job) {
   const intensity = /\b(high[- ]intensity|whatever it takes|fast[- ]paced and demanding|hustle|grind|long hours|work hard,? play hard)\b/i.test(text);
   let sch = setup.type === 'Remote' ? 9 : setup.type === 'Hybrid' ? (setup.days == null ? 6.5 : setup.days <= 2 ? 8.5 : setup.days === 3 ? 7 : 3) : setup.type === 'On-site' ? 2.5 : 6;
   let schnote = setup.summary || 'Not stated';
+  if (tzLine) { sch = Math.min(sch, 3); schnote += `, ${tzLine.length > 90 ? 'asks for Central or Pacific hours' : tzLine}`; }
   if (travel) { sch -= 1.5; schnote += ', travel required'; flags.push('Required travel'); }
   if (intensity) { sch -= 0.5; flags.push('High-intensity culture language'); }
 
@@ -156,6 +166,7 @@ export function gradeJob(job) {
   // Hard blockers
   let blocker = '';
   if (excludesNY) blocker = 'Excludes New York hires';
+  else if (tzLine) blocker = 'Wants Central or Pacific hours, not Eastern';
   else if (heavyOnsite && !(p && (p.hourly ? p.max * 2080 : p.max) >= 160000)) blocker = `${setup.days ? setup.days + ' days' : 'Fully'} onsite without exceptional pay`;
   else if (thirdParty) flags.push('Third-party listing, check the company\'s own careers page');
   if (blocker) letter = lower(letter, 'D');

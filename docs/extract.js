@@ -78,6 +78,12 @@ export function extractPay(text, atsPay = '') {
     if (ranges.some(r => r.min === a && r.max === b)) continue;
     ranges.push({ min: a, max: b, label, hourly, text: `${money(a)}–${money(b)}${hourly ? '/hr' : ''}` });
   }
+  if (!ranges.length) {   // a single rate: "$65/hr", "$65 an hour", "$120,000 per year"
+    const h = src.match(/\$\s?(\d{2,3}(?:\.\d{1,2})?)\s*(?:\/\s*|per\s+|an?\s+)(?:hour|hr)\b/i);
+    const y = src.match(/\$\s?(\d{2,3}(?:,\d{3})|\d{2,3}\s?[kK])\s*(?:\/\s*|per\s+|a\s+)(?:year|yr|annum)\b/i);
+    if (h) { const v = +h[1]; ranges.push({ min: v, max: v, label: '', hourly: true, text: `$${v}/hr` }); }
+    else if (y) { const v = val(y[1]); if (v >= 20000) ranges.push({ min: v, max: v, label: '', hourly: false, text: money(v) }); }
+  }
   const picked = ranges.find(r => MINE.test(r.label)) || ranges[0] || null;
   const summary = picked ? picked.text + (picked.label && ranges.length > 1 ? ` (${picked.label})` : '') : '';
   return { summary, ranges, picked };
@@ -99,4 +105,17 @@ export function applyLink(ats, url) {
   if (ats === 'Lever') return url.replace(/\/?$/, '/apply');
   if (ats === 'Ashby') return url.replace(/\/?$/, '/application');
   return url;
+}
+
+// Remote roles that want Central, Mountain or Pacific hours (and don't mention Eastern).
+export function westernHours(text) {
+  const t = String(text || '');
+  const west = /\b(PST|PDT|PT|Pacific(?: Standard)?(?: Time)?|CST|CDT|CT|Central(?: Standard)?(?: Time)?|MST|MDT|MT|Mountain(?: Standard)?(?: Time)?)\b/;
+  const ctx = /(time ?zones?|hours|overlap|working|located|based|business hours|core hours)/i;
+  const east = /\b(EST|EDT|ET|Eastern(?: Standard)?(?: Time)?|any (US )?time ?zone|all US time ?zones)\b/;
+  for (const line of t.split(/(?<=[.!?\n])\s+/)) {
+    const m = line.match(west);
+    if (m && ctx.test(line) && !east.test(line)) return line.trim().slice(0, 140);
+  }
+  return '';
 }
