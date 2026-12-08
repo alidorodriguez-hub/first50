@@ -1,32 +1,13 @@
 {
- "updated": "2026-12-08T17:35:56.025Z",
- "boards": 95,
+ "updated": "2026-12-08T17:41:35.400Z",
+ "boards": 81,
  "failures": [
-  "greenhouse/warbyparker: 404",
-  "greenhouse/allbirds: 404",
-  "greenhouse/away: 404",
-  "greenhouse/hims: 404",
-  "greenhouse/nerdwallet: 404",
-  "greenhouse/grammarly: 404",
-  "greenhouse/headspace: 404",
-  "greenhouse/automatticcareers: 404",
-  "greenhouse/brooklinen: 404",
-  "greenhouse/havenly: 404",
-  "lever/secureframe: 404",
-  "lever/kickstarter: 404",
-  "lever/eventbrite: 404",
-  "lever/plaid: 404",
   "workday/tiaa|wd1|Search|TIAA: 429",
-  "workday/horizonmedia|wd1|CareerOpportunities|Horizon Media: 429",
-  "workday/iheartmedia|wd5|External_iHM|iHeartMedia: 429",
-  "workday/autonation|wd5|careers|AutoNation: 429",
-  "workday/cvshealth|wd1|cvs_health_careers|CVS Health: 429",
   "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
+  "workday/iheartmedia|wd5|External_iHM|iHeartMedia: 429",
   "workday/td|wd3|TD_Bank_Careers|TD Bank: 429",
-  "Workday detail wd:uslbm:R15125: 429",
-  "Workday detail wd:uslbm:R13964: 429",
-  "Workday detail wd:uslbm:R15100: 429",
-  "Workday detail wd:uslbm:R14965: 429"
+  "workday/cvshealth|wd1|cvs_health_careers|CVS Health: 429",
+  "workday/uslbm|wd1|uslbm|US LBM: 429"
  ],
  "jobs": [
   {
@@ -599,36 +580,6 @@
     "Growth / CRO",
     "Design systems",
     "3+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "wd:uslbm:R13964",
-   "ats": "Workday",
-   "company": "US LBM",
-   "title": "Designer",
-   "location": "Remote-Georgia",
-   "url": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Remote-Georgia/Designer_R13964-1",
-   "postedAt": "2026-12-03T17:35:56.025Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote"
-   },
-   "description": "",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Remote-Georgia/Designer_R13964-1",
-   "firstSeen": "2026-12-03T17:35:56.025Z",
-   "track": "digital",
-   "score": 65,
-   "reasons": [
-    "Remote"
    ],
    "repostOf": null,
    "baseline": true
