@@ -14,6 +14,12 @@
    COLOUR and TYPE: portfolio palette, navy #0B1020, light #F5F6FA, brand blue #2F4BFF (tinted #788AFF on dark, WCAG AA) for fresh and Apply; Geist with Geist Mono numerals.
    LAYOUT: modest header, tabs, feed list, details sheet, horizontally snapping board. */
 :root{color-scheme:light dark;--bg:light-dark(#f5f6fa,#0b1020);--card:light-dark(#fff,#151b30);--ink:light-dark(#0b1020,#ececf2);--mute:light-dark(#555d70,#9aa3bd);--line:light-dark(#c9cdd8,#323b5c);--hot:light-dark(#2f4bff,#788aff);--onhot:light-dark(#fff,#0b1020);--hotink:light-dark(#2f4bff,#788aff);--chip:light-dark(#eef0f6,#1f2640);--star:light-dark(#b26b00,#ffc24a);--go:light-dark(#1f7a3a,#4cc47a);--ongo:light-dark(#fff,#0b1020);--warn:light-dark(#8f5600,#f0b04a)}
+@supports not selector(::-webkit-scrollbar){*{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--mute) 45%,transparent) transparent}
+*:hover{scrollbar-color:color-mix(in srgb,var(--hot) 70%,transparent) transparent}}
+::-webkit-scrollbar-button{display:none;width:0;height:0}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--mute) 45%,transparent);border-radius:99px;border:3px solid transparent;background-clip:padding-box}
+::-webkit-scrollbar-thumb:hover{background-color:var(--hot)}::-webkit-scrollbar-corner{background:transparent}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Geist,system-ui,sans-serif;overflow-x:clip}
@@ -126,8 +132,19 @@ main{max-width:1240px;margin:0 auto;padding:16px max(4vw,16px) 48px}
 
 <style>
 .board{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(270px,1fr);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
-.col{scroll-snap-align:start;background:color-mix(in srgb,var(--card) 50%,var(--bg));border:1px solid var(--line);border-radius:14px;padding:12px;min-height:240px}
-.col h2{font-size:15px;margin:0 0 10px;display:flex;align-items:center;gap:8px;font-weight:600}
+@media(min-width:900px){.board{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible}}
+.col{--colbg:color-mix(in srgb,var(--card) 50%,var(--bg));scroll-snap-align:start;background:var(--colbg);border:1px solid var(--line);border-radius:14px;padding:12px 4px 12px 12px;min-height:200px;max-height:calc(100dvh - 120px);display:flex;flex-direction:column}
+.col h2{font-size:15px;margin:0 8px 10px 0;display:flex;align-items:center;gap:8px;font-weight:600;flex:none}
+.col .cards{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding-right:6px}
+.col .cards::-webkit-scrollbar{width:8px}.col .cards::-webkit-scrollbar-thumb{border-width:2px}
+.iv{--sec:var(--go);background:color-mix(in srgb,var(--sec) 6%,var(--card));border:1.5px solid color-mix(in srgb,var(--sec) 70%,var(--line));border-radius:14px;padding:14px 16px;margin:0 0 14px}
+.iv.fu{--sec:#e8753d;margin:14px 0 0}
+.iv h2 i{width:10px;height:10px;border-radius:50%;background:var(--sec);display:inline-block;flex:none}
+.iv h2{font-size:16px;margin:0;display:flex;align-items:center;gap:10px;font-weight:600}
+.iv h2 .num{color:var(--mute);font-weight:400;font-size:14px}
+.iv .ivg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:10px;margin-top:10px}
+.iv .ivg .tk{margin:0}
+.iv .none{margin:4px 0 0;color:var(--mute);font-size:14px}
 .col h2 i{width:10px;height:10px;border-radius:50%;display:inline-block}
 .col h2 span{color:var(--mute);margin-left:auto}
 .tk{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px}
@@ -146,8 +163,8 @@ main{max-width:1240px;margin:0 auto;padding:16px max(4vw,16px) 48px}
 .tk.sel{outline:2px solid var(--hot);outline-offset:-1px}
 .tk .ck{display:none;width:22px;height:22px;accent-color:var(--hot);float:right;margin:2px 0 6px 8px}
 .selecting .tk .ck{display:block}.selecting .tk select{display:none}
-.col h2 .all{display:none;font-size:12px;font-weight:500;color:var(--hotink);background:none;border:0;padding:4px;margin-left:4px}
-.selecting .col h2 .all{display:inline}
+.col h2 .all,.iv h2 .all{display:none;font-size:12px;font-weight:500;color:var(--hotink);background:none;border:0;padding:4px;margin-left:4px}
+.selecting .col h2 .all,.selecting .iv h2 .all{display:inline}
 .batch{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));width:min(560px,calc(100% - 24px));background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 30px rgb(0 0 0/.25);padding:10px 12px;display:flex;gap:8px;align-items:center;z-index:5}
 .batch[hidden]{display:none}.batch select{flex:1;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:0 8px;font-size:16px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
@@ -180,7 +197,9 @@ details.add summary{font-weight:600;cursor:pointer;min-height:28px}
       </form>
     </details>
     <div class="bbar"><button class="b" id="selBtn">Select jobs</button><span class="meta" id="demoNote" hidden>Sample board · <button class="lnk" id="clearDemo">Clear it</button></span></div>
+    <section class="iv" id="interviews" aria-label="Interviewing"></section>
     <div class="board" id="board"></div>
+    <section class="iv fu" id="followups" aria-label="Follow up"></section>
     <div class="batch" id="batch" hidden><span id="bCount" class="num"></span><label class="sr" for="bTo">Move to</label><select id="bTo"></select><button class="b go" id="bMove">Move</button><button class="lnk" id="bCancel">Cancel</button></div>
     <button class="lnk" id="goMore">Settings and backup</button>
   </section>
@@ -292,7 +311,8 @@ dialog::backdrop{background:rgb(0 0 0/.45)}
 import { extractSetup, extractPay, applyLink } from './extract.js';
 import { gradeJob } from './grade.js';
 {
-const COLS=[['Applied','#7448f5'],['Interviewing','#2a8a2a'],['Rejected','#e5484d'],['Follow up','#e8753d'],['Ghosted','#9a9ea6']];
+const COLS=[['Interviewing','#2a8a2a'],['Applied','#7448f5'],['Rejected','#e5484d'],['Follow up','#e8753d'],['Ghosted','#9a9ea6']];
+const BOARD_COLS=['Applied','Rejected','Ghosted'].map(c=>COLS.find(x=>x[0]===c));   // Interviewing sits above the board, Follow up below it
 const KEY='first50.v1';
 const ago=x=>new Date(Date.now()-x*6e4).toISOString();
 const SAMPLE={updated:ago(4),boards:45,jobs:[
@@ -463,11 +483,16 @@ function render(){
   if(t.outreach)out.push(`<span class="tg out">Reached out${t.outreachWho?': '+esc(t.outreachWho):''}</span>`);
   if(idle(t)&&['Applied','Follow up'].includes(t.status))out.push('<span class="tg">No activity 2+ wks</span>');
   return out.length?`<div class="tags">${out.join('')}</div>`:''};
- $('board').innerHTML=COLS.map(([c,col])=>{const list=items.filter(t=>t.status===c).sort((a,b)=>c==='Follow up'?String(a.followUp).localeCompare(String(b.followUp)):b.updated-a.updated);
-  return `<div class="col"><h2><i style="background:${col}"></i>${c}${list.length?`<button class="all" data-col="${c}">Select all</button>`:''}<span class="num">${list.length}</span></h2>${list.map(t=>`<div class="tk${picked.has(t.job.key)?' sel':''}" data-k="${esc(t.job.key)}">
+ const tkCard=(t,c)=>`<div class="tk${picked.has(t.job.key)?' sel':''}" data-k="${esc(t.job.key)}">
    <input type="checkbox" class="ck" aria-label="Select ${esc(t.job.title)}"${picked.has(t.job.key)?' checked':''}>
    <button class="open" data-a="details"><h4>${esc(t.job.title)}</h4><div class="meta">${esc(t.job.company)} · applied ${new Date(t.added).toLocaleDateString(undefined,{month:'short',day:'numeric'})}</div>${facts(t.job)}${tags(t)}</button>
-   <div class="trow"><select aria-label="Status">${STATUS.map(o=>`<option${o===c?' selected':''}>${o}</option>`).join('')}</select><button class="trash" data-del="${esc(t.job.key)}" aria-label="Remove ${esc(t.job.title)} from board"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 5h11M7.5 5V3.5h3V5M5 5l.8 9.2c.05.7.6 1.3 1.3 1.3h3.8c.7 0 1.25-.6 1.3-1.3L13 5M7.6 8v4.5M10.4 8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>`).join('')||'<p class="meta">Empty</p>'}</div>`}).join('');
+   <div class="trow"><select aria-label="Status">${STATUS.map(o=>`<option${o===c?' selected':''}>${o}</option>`).join('')}</select><button class="trash" data-del="${esc(t.job.key)}" aria-label="Remove ${esc(t.job.title)} from board"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 5h11M7.5 5V3.5h3V5M5 5l.8 9.2c.05.7.6 1.3 1.3 1.3h3.8c.7 0 1.25-.6 1.3-1.3L13 5M7.6 8v4.5M10.4 8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>`;
+ const section=(id,c,sort,empty)=>{const list=items.filter(t=>t.status===c).sort(sort);
+  $(id).innerHTML=`<h2><i></i>${c} <span class="num">${list.length}</span>${list.length?`<button class="all" data-col="${c}">Select all</button>`:''}</h2>${list.length?`<div class="ivg">${list.map(t=>tkCard(t,c)).join('')}</div>`:`<p class="none">${empty}</p>`}`};
+ section('interviews','Interviewing',(a,b)=>b.updated-a.updated,'No interviews yet. Move a job here when you hear back, and it stays up top for thank-you notes and follow-ups.');
+ section('followups','Follow up',(a,b)=>String(a.followUp).localeCompare(String(b.followUp)),'No follow-ups yet. Jobs you set a follow-up date on after outreach land here, soonest first.');
+ $('board').innerHTML=BOARD_COLS.map(([c,col])=>{const list=items.filter(t=>t.status===c).sort((a,b)=>c==='Follow up'?String(a.followUp).localeCompare(String(b.followUp)):b.updated-a.updated);
+  return `<div class="col"><h2><i style="background:${col}"></i>${c}${list.length?`<button class="all" data-col="${c}">Select all</button>`:''}<span class="num">${list.length}</span></h2><div class="cards">${list.map(t=>tkCard(t,c)).join('')||'<p class="meta">Empty</p>'}</div></div>`}).join('');
  $('batch').hidden=!(selecting&&view==='board');
  $('bCount').textContent=`${picked.size} selected`;
  if(!$('bTo').options.length)$('bTo').innerHTML=STATUS.map(o=>`<option${o==='Ghosted'?' selected':''}>${o}</option>`).join('');
@@ -598,8 +623,20 @@ $('sh').addEventListener('change',e=>{const t=st.tracked[openKey];if(!t)return;
  if(e.target.id==='shFollow')setFollow(t,e.target.value);
  if(e.target.id==='shOut'){t.outreach=e.target.checked;if(t.outreach){(t.log=t.log||[]).push({d:today(),what:'Reached out'});if(!t.followUp)t.followUp=plus(FOLLOW_DAYS)}t.updated=Date.now();save();render()}});
 $('sh').addEventListener('input',e=>{const t=st.tracked[openKey];if(!t)return;if(e.target.id==='shNote'){t.note=e.target.value;t.updated=Date.now();save()}if(e.target.id==='shWho'){t.outreachWho=e.target.value;save()}});
+$('interviews').addEventListener('change',e=>{const s=e.target.closest('select');if(!s)return;const t=st.tracked[s.closest('.tk').dataset.k];t.status=s.value;t.updated=Date.now();save();render()});
 $('board').addEventListener('change',e=>{const s=e.target.closest('select');if(!s)return;const t=st.tracked[s.closest('.tk').dataset.k];t.status=s.value;t.updated=Date.now();save();render()});
 $('board').addEventListener('click',e=>{if(!selecting)return;const all=e.target.closest('.all');
+ if(all){const ks=Object.values(st.tracked).filter(t=>t.status===all.dataset.col).map(t=>t.job.key);const on=ks.every(k=>picked.has(k));ks.forEach(k=>on?picked.delete(k):picked.add(k));render();return}
+ const tk=e.target.closest('.tk');if(!tk)return;e.preventDefault();e.stopPropagation();const k=tk.dataset.k;picked.has(k)?picked.delete(k):picked.add(k);render()},true);
+$('interviews').addEventListener('click',e=>{if(!selecting)return;const all=e.target.closest('.all');
+ if(all){const ks=Object.values(st.tracked).filter(t=>t.status===all.dataset.col).map(t=>t.job.key);const on=ks.every(k=>picked.has(k));ks.forEach(k=>on?picked.delete(k):picked.add(k));render();return}
+ const tk=e.target.closest('.tk');if(!tk)return;e.preventDefault();e.stopPropagation();const k=tk.dataset.k;picked.has(k)?picked.delete(k):picked.add(k);render()},true);
+$('followups').addEventListener('change',e=>{const s=e.target.closest('select');if(!s)return;const t=st.tracked[s.closest('.tk').dataset.k];t.status=s.value;t.updated=Date.now();save();render()});
+$('board').addEventListener('change',e=>{const s=e.target.closest('select');if(!s)return;const t=st.tracked[s.closest('.tk').dataset.k];t.status=s.value;t.updated=Date.now();save();render()});
+$('board').addEventListener('click',e=>{if(!selecting)return;const all=e.target.closest('.all');
+ if(all){const ks=Object.values(st.tracked).filter(t=>t.status===all.dataset.col).map(t=>t.job.key);const on=ks.every(k=>picked.has(k));ks.forEach(k=>on?picked.delete(k):picked.add(k));render();return}
+ const tk=e.target.closest('.tk');if(!tk)return;e.preventDefault();e.stopPropagation();const k=tk.dataset.k;picked.has(k)?picked.delete(k):picked.add(k);render()},true);
+$('followups').addEventListener('click',e=>{if(!selecting)return;const all=e.target.closest('.all');
  if(all){const ks=Object.values(st.tracked).filter(t=>t.status===all.dataset.col).map(t=>t.job.key);const on=ks.every(k=>picked.has(k));ks.forEach(k=>on?picked.delete(k):picked.add(k));render();return}
  const tk=e.target.closest('.tk');if(!tk)return;e.preventDefault();e.stopPropagation();const k=tk.dataset.k;picked.has(k)?picked.delete(k):picked.add(k);render()},true);
 $('selBtn').addEventListener('click',()=>{selecting=!selecting;picked.clear();render()});
