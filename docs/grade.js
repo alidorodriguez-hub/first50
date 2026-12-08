@@ -29,6 +29,9 @@ function sections(text) {
   }
   // No headings found: treat everything as required (never inflate)
   if (!out.req.length && !out.duty.length) { out.req = out.other; out.other = []; }
+  // a line marked as a plus or not required is preferred, even under a Requirements heading
+  const soft = /\b(a plus|is a plus|plus\b|preferred|nice[- ]to[- ]have|bonus|not required|ideally)\b/i;
+  for (const k of ['req', 'duty']) { out.pref.push(...out[k].filter(l => soft.test(l))); out[k] = out[k].filter(l => !soft.test(l)); }
   return out;
 }
 const inAny = (re, ...parts) => parts.flat().some(l => re.test(l));
@@ -45,7 +48,7 @@ const CAPS = [
   { id: 'research', cap: s => countIn(/\b(user research|usability (testing|studies|sessions)|customer interviews|member research|moderat\w+|research (studies|plans|program)|beta (groups|program))\b/i, s.duty, s.req) >= 2 ? 'C+' : 'B-',
     test: s => inAny(/\b(user research|usability (testing|studies|sessions)|customer interviews|member research|moderat\w+ (sessions|studies|research)|research (studies|plans|program)|conduct\w* research)\b/i, s.req, s.duty),
     gap: 'Formal user research or usability moderation', bridge: 'GA4 and Microsoft Clarity behavior analysis, GA4 rebuild (concept)' },
-  { id: 'system', cap: 'B-', test: s => inAny(/\b((own|build|lead|maintain|architect|establish|scale)\w*[^.]{0,40}design system|design tokens|variables|multi[- ]file librar\w*)\b/i, s.req, s.duty),
+  { id: 'system', cap: 'B-', test: s => inAny(/\b((own|build|lead|architect|establish|create)\w*[^.,;]{0,30}design system|(build|create|own|architect)\w*[^.,;]{0,30}(design tokens|figma variables)|multi[- ]file librar\w*)\b/i, s.req, s.duty),   // use, maintain or contribute is not ownership
     gap: 'Owning or building a production design system', bridge: 'NBC Sports four-brand design system (concept)' },
   { id: 'claude', cap: 'C+', test: s => inAny(/\b(claude code|cursor|agentic (ai|tools|coding)|vibe[- ]cod\w*|ai[- ]native (design|workflows))\b/i, s.req) || inAny(/\b(demonstrat\w+|show)\b[^.]{0,50}\b(ai|claude|cursor)\b[^.]{0,30}\binterview/i, s.req, s.duty, s.other),
     gap: 'Daily agentic AI or Claude Code use, likely tested', bridge: 'JetTank and GA4 rebuild, built with Claude and Figma Make (still learning Claude Code)' },
@@ -64,6 +67,11 @@ const CAPS = [
       for (const m of [...s.duty, ...s.req].join('\n').matchAll(/\b(mentor\w*|role model|manag\w* (a team of |the )?designers|line manag\w*|direct reports?|careers?( plans?| development| growth| progression)|hiring|recruit\w* designers|resourcing|creative direction|performance reviews?)\b/gi)) c.add(m[1].toLowerCase().slice(0, 5));
       return c.size >= 2; },
     gap: 'Managing designers: careers, hiring, resourcing or creative direction', bridge: 'None formal; you have not managed a design team' },
+  { id: 'admin', cap: 'B-', test: s => {   // complex multi-user workflows and admin tools for power users
+      const c = new Set();
+      for (const m of [...s.duty, ...s.req, ...s.other].join('\n').matchAll(/\b(admin(istrative|istrator)? (tools?|consoles?|panels?|portals?|interfaces?|experiences?)|back[- ]office|power users?|multi[- ](user|role|tenant)|role[- ]based|permissions|complex workflows|enterprise workflows|internal tools?|staff[- ]facing)\b/gi)) c.add(m[1].toLowerCase().slice(0, 5));
+      return c.size >= 2; },
+    gap: 'Complex multi-user workflows and admin tools for power users', bridge: 'Customer-facing e-commerce flows, not back-office tools' },
   { id: 'citizen', cap: 'C', test: s => inAny(/\b(u\.?s\.? citizen(ship)?|must be a citizen)\b/i, s.req, s.other),
     gap: 'U.S. citizenship requirement', bridge: 'Check eligibility before applying' },
 ];
@@ -102,7 +110,9 @@ export function gradeJob(job) {
   var p1 = ecom ? 8 : 6; if (designedFlows) p1 -= ecom ? 1 : 1.5;
   var p1note = ecom ? (designedFlows ? 'Conversion work, plus designed flows beyond your templated funnels' : 'E-commerce or conversion work, your strongest area') : designedFlows ? 'Designed onboarding or activation flows, not your templated funnels' : 'Funnel work not central';
   }
-  if (!/\b(funnels?|conversion|checkout|onboarding|activation|user journeys?|user flows?|a\/b|experiment\w*|growth)\b/i.test(text)) { p1 = Math.min(p1, 2.5); p1note = 'No funnels, flows or conversion anywhere in the posting'; }
+  // marketplace, reservation or licensing workflows are designed product flows, not your conversion funnels
+  if (countIn(/\b(workflows?|reservations?|licens\w+|marketplaces?|bookings?|admin\w*)\b/i, s.duty, s.req) >= 2) { p1 = Math.min(p1, 5.8); p1note = 'Marketplace and transaction workflows, designed flows you have in part; not conversion funnels'; }
+  if (!/\b(funnels?|conversion|checkout|e-?commerce|marketplaces?|reservations?|bookings?|transactions?|workflows?|onboarding|activation|user journeys?|user flows?|a\/b|experiment\w*|growth)\b/i.test(text)) { p1 = Math.min(p1, 2.5); p1note = 'No funnels, flows or conversion anywhere in the posting'; }
 
   // Pillar 2: experimentation and CRO
   const tests = inAny(/\b(a\/b|experiment\w*|split test\w*|hypothes\w+|cro|conversion rate)\b/i, s.duty, s.req, [title]);
@@ -121,8 +131,9 @@ export function gradeJob(job) {
   const p3note = p3notes.join('; ') || 'Figma and visual craft at your level';
 
   // Level fit
-  const yrs = [...[...s.req, title].join('\n').matchAll(/\b(\d{1,2}|three|four|five|six|seven|eight)\+?\s*(?:or more\s*)?(?:years|yrs)\b([^.\n]{0,60})/gi)]
-    .map(m => ({ n: { three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8 }[m[1].toLowerCase()] ?? +m[1], ctx: m[2] }));
+  const NUM = { two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8 }, num = x => NUM[x.toLowerCase()] ?? +x;
+  const yrs = [...[...s.req, title].join('\n').matchAll(/\b(\d{1,2}|two|three|four|five|six|seven|eight)(?:\s*(?:-|–|to)\s*(\d{1,2}|three|four|five|six|seven|eight|ten))?\+?\s*(?:or more\s*)?(?:years|yrs)\b([^.\n]{0,60})/gi)]
+    .map(m => ({ n: num(m[1]), txt: m[2] ? `${num(m[1])} to ${num(m[2])} yrs` : `${num(m[1])}+ yrs`, ctx: m[3] }));
   const req = yrs.length ? yrs.reduce((a, b) => (b.n > a.n ? b : a)) : null;
   const aboveTitle = /\b(staff|lead|principal|senior ii|sr\.? ii|director|head of|manager)\b/i.test(title);
   const consultRank = /\b(senior|sr\.?) associate\b/i.test(title);   // a mid-level consulting rank, not a senior design title
@@ -132,8 +143,8 @@ export function gradeJob(job) {
   else if (aboveTitle) { lv = 4; lvnote = 'Title is above your real level'; }
   else if (seniorProduct) { lv = 5.5; lvnote = 'Senior Product Designer at a tech company is a long shot'; }
   // a broad list ("product design, UX/UI, digital...") counts your web and UX years
-  else if (req && /product design|tech|saas|b2b/i.test(req.ctx) && !/\b(ux|ui|digital|web|related)\b/i.test(req.ctx)) { lv = req.n >= 5 ? 5.5 : 7; lvnote = `${req.n}+ yrs of product design asked; your title history is web designer`; }
-  else if (req) { lv = req.n >= 8 ? 6.5 : 8; lvnote = `${req.n}+ yrs${req.ctx.trim() ? ' ' + req.ctx.trim().replace(/^of\s+/i, 'of ').slice(0, 45) : ''}, you're covered`; }
+  else if (req && /product design|tech|saas|b2b/i.test(req.ctx) && !/\b(ux|ui|digital|web|related)\b/i.test(req.ctx)) { lv = req.n >= 5 ? 5.5 : 7; lvnote = `${req.txt} of product design asked; your title history is web designer`; }
+  else if (req) { lv = req.n >= 8 ? 6.5 : 8; lvnote = `${req.txt}${req.ctx.trim() ? ' ' + req.ctx.trim().replace(/^of\s+/i, 'of ').slice(0, 45) : ''}, you're covered`; }
   else { lv = 6.5; lvnote = 'Level not stated; read the scope'; }
 
   // Team (explicit only)
@@ -180,7 +191,9 @@ export function gradeJob(job) {
   let sch = setup.type === 'Remote' ? 9 : setup.type === 'Hybrid' ? (setup.days == null ? 6.5 : setup.days <= 2 ? 8.5 : setup.days === 3 ? 7 : 3) : setup.type === 'On-site' ? (setup.guessed ? 5 : 2.5) : 6;
   let schnote = setup.summary || 'Not stated';
   if (tzLine) { sch = Math.min(sch, 3); schnote += `, ${tzLine.length > 90 ? 'asks for Central or Pacific hours' : tzLine}`; }
-  if (travel) { sch -= 1.5; schnote += ', travel required'; flags.push('Required travel'); }
+  const oftenTravel = travel && /\b(monthly|weekly|bi-?weekly|every (month|week|other week)|frequent travel|(\d{2,3})\s*% (of the time|travel)|up to (\d{2,3})%)\b/i.test(text);
+  if (oftenTravel) { sch -= 1.5; schnote += ', frequent travel'; flags.push('Frequent travel'); }
+  else if (travel) schnote += ', a few on-site gatherings';
   if (intensity) { sch -= 0.5; flags.push('High-intensity culture language'); }
 
   // Weighted score (section 4): funnels 20, experimentation 20, craft 15, scope and team 15, comp and location 30
@@ -199,7 +212,9 @@ export function gradeJob(job) {
     if (capsHit.length >= 2 && cap !== 'D') cap = step(cap);   // D is the floor: a capped role is a Skip, not an F
     letter = lower(letter, cap);
   }
-  if (req && /product design|tech/i.test(req.ctx) && !gaps.some(g => /title/.test(g.gap))) gaps.push({ gap: `${req.n}+ years of product design at a tech company`, bridge: 'Growth and conversion work across e-commerce, with results' });
+  if (req && /product design/i.test(req.ctx) && !/\b(ux|ui|digital|web|related)\b/i.test(req.ctx) && !gaps.some(g => /title/.test(g.gap)))
+    gaps.push({ gap: `${req.txt.replace('yrs', 'years')} of product design${/\b(tech|saas|software|b2b)\b/i.test(req.ctx) ? ' at a tech company' : ''}`, bridge: 'Growth and conversion work across e-commerce, with results' });
+  if (/\b(wcag|section 508|accessibility (standards|guidelines))\b/i.test([...s.req, ...s.duty].join('\n'))) gaps.push({ gap: 'Working knowledge of WCAG accessibility standards', bridge: 'WCAG-checked color palette in First 50 (Lab)' });
   if (designedFlows && !ecom) gaps.push({ gap: 'Designed onboarding, activation or journey flows', bridge: 'Magento to Shopify overhaul, +33.3% conversion (an agency led the UX)' });
   if (tests && scale) gaps.push({ gap: 'Experimentation at high volume', bridge: 'Growth+ funnel tests, 2.23% CVR (small sample, directional)' });
 
@@ -238,7 +253,10 @@ export function gradeJob(job) {
 
   const resume = /\b(product|ux|ui|growth|interaction)\b/i.test(title) ? 'Product Designer' : 'Senior Designer';
   const outreach = verdict === 'Apply + Humans' ? (r >= RANK.indexOf('B+') ? 'Apply, then message one recruiter and one design or product leader. Stagger notes by a day.' : 'Apply, then message one design or product leader, plus a recruiter if easy.')
-    : verdict === 'Worth a call' ? 'Apply, then one note to a design or product leader to ask about the open questions.' : 'Skip outreach.';
+    : verdict === 'Worth a call' ? 'Apply, then one note to a design or product leader to ask about the open questions.'
+    // a near miss on letter, but the level is right and the setup works: one short note is cheap
+    : verdict === 'Apply only' && r >= RANK.indexOf('C+') && lv >= 6.5 && setup.type === 'Remote' ? 'Apply, then one short note to the design leader. Level and setup fit, so it is worth one message.'
+    : 'Skip outreach.';
   const salary = landing && p && !p.hourly ? String(Math.max(p.min, Math.min(p.max, Math.max(landing, hybridish ? 125000 : 115000)))) : '';
 
   return {
