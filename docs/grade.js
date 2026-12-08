@@ -1,64 +1,198 @@
-// "How you stack up": a quick, rules-based grade of a job against Alido's pillars.
-// Role fit = the work itself. Life fit = pay, schedule and team. Verdict = Apply / Worth a call / Skip.
-// Tune the word lists and pay floors here.
+// First 50 grader, built from Alido's job grading rules.
+// It reads what a posting REQUIRES (not which words appear), scores five weighted pillars,
+// then applies caps for real gaps. The letter is capped by the weakest real requirement.
+// Every result says it's an automated read: check the posting before deciding.
 
-const PILLARS = [
-  ['Funnels and discovery', /\b(e-?commerce|checkout|cart|marketplace|search|discovery|onboarding|funnels?|pdp|product detail|subscription|landing pages?|acquisition|activation|retention|consumer|shopping|merchandising)\b/gi],
-  ['Experimentation and CRO', /\b(a\/b|experiment\w*|split test\w*|cro|conversion|optimi[sz]\w*|metrics|analytics|data[- ](driven|informed)|hypothes\w+|growth|kpis?)\b/gi],
-  ['Design systems and craft', /\b(design systems?|component librar\w*|components|figma|prototyp\w*|visual design|interaction design|ui craft|motion|accessibility|responsive)\b/gi],
+const RANK = ['F', 'D', 'D+', 'C-', 'C', 'C+', 'B-', 'B', 'B+', 'A-', 'A'];
+const toLetter = s => s >= 9.2 ? 'A' : s >= 8.5 ? 'A-' : s >= 8 ? 'B+' : s >= 7.5 ? 'B' : s >= 6.5 ? 'B-' : s >= 5.3 ? 'C+' : s >= 4.5 ? 'C' : s >= 4 ? 'C-' : s >= 3.5 ? 'D+' : s >= 2.5 ? 'D' : 'F';
+const lower = (a, b) => RANK.indexOf(a) <= RANK.indexOf(b) ? a : b;
+const step = (l, n = 1) => RANK[Math.max(0, RANK.indexOf(l) - n)];
+const pts = l => [1, 2.5, 3.5, 4, 4.5, 5.3, 6.5, 7.5, 8, 8.5, 9.2][RANK.indexOf(l)];
+
+// ---------- 1. Split the posting into required / preferred / duties ----------
+const HEAD = {
+  pref: /\b(nice[- ]to[- ]have|preferred|bonus|plus(es)?\b|extra credit|ideally|it'?s a plus)/i,
+  req: /\b(requirements?|required|qualifications|must[- ]haves?|what you('ll)? (need|bring)|you have|who you are|about you|what we'?re looking for|you should have|skills)\b/i,
+  duty: /\b(responsibilities|what you'?ll do|in this role|you will|the role|day[- ]to[- ]day|what you'?ll own|your impact)\b/i,
+};
+function sections(text) {
+  const out = { req: [], pref: [], duty: [], other: [] };
+  let cur = 'other';
+  for (const raw of String(text || '').split('\n')) {
+    const line = raw.trim(); if (!line) continue;
+    const isHead = line.length < 70 && !/[.!]$/.test(line) && !/^•/.test(line);
+    if (isHead) { const k = ['pref', 'req', 'duty'].find(k => HEAD[k].test(line)); if (k) { cur = k; continue; } }
+    // inline hints inside a line ("Preferred: ...", "Required: ...")
+    const inline = ['pref', 'req'].find(k => new RegExp('^(' + HEAD[k].source + ')\\s*[:\\-]', 'i').test(line));
+    out[inline || cur].push(line);
+  }
+  // No headings found: treat everything as required (never inflate)
+  if (!out.req.length && !out.duty.length) { out.req = out.other; out.other = []; }
+  return out;
+}
+const inAny = (re, ...parts) => parts.flat().some(l => re.test(l));
+const countIn = (re, ...parts) => parts.flat().filter(l => re.test(l)).length;
+
+// ---------- 2. Caps (section 6 of the rules) ----------
+const CAPS = [
+  { id: 'code', cap: 'D', test: s => countIn(/\b(react|typescript|pull requests?|merged prs?|\bgit\b|github|rest(ful)? apis?|deploy(ing|ment)? (to|code)|front[- ]end (engineering|development))\b/i, s.req, s.duty) >= 2,
+    gap: 'Production code: React, TypeScript, pull requests or deployment', bridge: 'None honest; this is a design engineer role' },
+  { id: 'game', cap: 'D', test: s => inAny(/\b(game design|live[- ]?ops|economy design|progression|reward systems?|shipped (a )?games?)\b/i, s.req, s.duty),
+    gap: 'Shipped game, progression or live-ops design', bridge: 'None honest' },
+  { id: 'mobile', cap: 'C', test: s => inAny(/\b(native (ios|android|mobile)|ios and android|ios\/android|shipped (mobile|ios|android)|mobile apps? portfolio)\b/i, s.req, s.duty),
+    gap: 'Shipped native iOS or Android work', bridge: 'LinkedIn mobile job search redesign (concept)' },
+  { id: 'research', cap: s => countIn(/\b(user research|usability (testing|studies|sessions)|customer interviews|member research|moderat\w+|research (studies|plans|program)|beta (groups|program))\b/i, s.duty, s.req) >= 2 ? 'C+' : 'B-',
+    test: s => inAny(/\b(user research|usability (testing|studies|sessions)|customer interviews|member research|moderat\w+ (sessions|studies|research)|research (studies|plans|program)|conduct\w* research)\b/i, s.req, s.duty),
+    gap: 'Formal user research or usability moderation', bridge: 'GA4 and Microsoft Clarity behavior analysis, GA4 rebuild (concept)' },
+  { id: 'system', cap: 'B-', test: s => inAny(/\b((own|build|lead|maintain|architect|establish|scale)\w*[^.]{0,40}design system|design tokens|variables|multi[- ]file librar\w*)\b/i, s.req, s.duty),
+    gap: 'Owning or building a production design system', bridge: 'NBC Sports four-brand design system (concept)' },
+  { id: 'claude', cap: 'C+', test: s => inAny(/\b(claude code|cursor|agentic (ai|tools|coding)|vibe[- ]cod\w*|ai[- ]native (design|workflows))\b/i, s.req) || inAny(/\b(demonstrat\w+|show)\b[^.]{0,50}\b(ai|claude|cursor)\b[^.]{0,30}\binterview/i, s.req, s.duty, s.other),
+    gap: 'Daily agentic AI or Claude Code use, likely tested', bridge: 'JetTank and GA4 rebuild, built with Claude and Figma Make (still learning Claude Code)' },
+  { id: 'motion', cap: 'C', test: s => inAny(/\b(after effects|rive|lottie|motion design|motion graphics|video (editing|production)|print|out[- ]of[- ]home|booths?|swag|illustration)\b/i, s.req, s.duty),
+    gap: 'Motion, video, brand or print craft as a core duty', bridge: 'Visual and web craft; no motion portfolio' },
+  { id: 'domain', cap: 'C+', test: s => inAny(/\b(experience (in|with)|background in|knowledge of)\b[^.]{0,60}\b(enterprise saas|regulated|hipaa|healthcare|health ?tech|legal|payments?|fintech|banking|insurance|benefits)\b/i, s.req),
+    gap: 'Domain depth (enterprise SaaS, health, legal, payments or fintech)', bridge: 'E-commerce subscription and checkout work' },
+  { id: 'clearance', cap: 'C', test: s => inAny(/\b(security clearance|public trust|u\.?s\.? citizen(ship)?|must be a citizen)\b/i, s.req, s.other),
+    gap: 'Clearance or citizenship requirement', bridge: 'Check eligibility before applying' },
 ];
-const PAY_FLOOR = { remote: [105000, 115000, 130000], hybrid: [120000, 125000, 140000] }; // ok, good, great
 
-const L = ['F', 'D', 'C', 'B', 'A'];
-const letter = v => L[Math.max(0, Math.min(4, Math.round(v)))];
-
+// ---------- 3. Grade ----------
 export function gradeJob(job) {
-  const text = `${job.title || ''}\n${job.description || ''}`;
-  const role = PILLARS.map(([name, re]) => {
-    const hits = [...new Set([...text.matchAll(re)].map(m => m[0].toLowerCase()))];
-    const v = hits.length >= 3 ? 4 : hits.length === 2 ? 3 : hits.length === 1 ? 2 : 1;
-    return { name, v, grade: letter(v), note: hits.length ? hits.slice(0, 4).join(', ') : 'Not mentioned' };
-  });
+  const title = job.title || '', text = job.description || '';
+  const s = sections(text), all = [title, ...s.req, ...s.pref, ...s.duty, ...s.other];
+  const flags = [], gaps = [], capsHit = [];
 
-  // Level: you have 10+ years, so most asks are covered; very junior roles may underpay.
-  const yrs = [...text.matchAll(/(\d{1,2})\+?\s*(?:or more\s*)?(?:years|yrs)/gi)].map(m => +m[1]).filter(n => n < 20);
-  const need = yrs.length ? Math.min(...yrs) : null;
-  const managing = /\b(manage|managing|mentor and manage|direct reports|people manager)\b/i.test(text);
-  let lv = need == null ? 3 : need <= 2 ? 2 : 4;
-  let lnote = need == null ? 'No years listed' : need <= 2 ? `${need}+ yrs asked, may be junior pay` : `${need}+ yrs asked, you're covered`;
-  if (managing) { lv = Math.min(lv, 3); lnote += '; includes managing people'; }
-  role.push({ name: 'Level fit', v: lv, grade: letter(lv), note: lnote });
+  // Hard blockers (Skip)
+  const loc = job.location || '';
+  const setup = job.setup || {};
+  const excludesNY = /\b(not (open|available) to|exclud\w+|cannot (hire|employ)|except)\b[^.]{0,60}\b(new york|\bny\b)/i.test(text);
+  const heavyOnsite = setup.type === 'On-site' || setup.days >= 4;
+  const thirdParty = /himalayas|we work remotely|remote rocketship/i.test(job.ats || '') && job.url && !/(greenhouse|lever|ashby|workday|smartrecruiters|workable|rippling|recruitee|applytojob|bamboohr|jobvite)/i.test(job.url);
 
-  const life = [];
-  const s = job.setup || {};
-  const hybridish = s.type === 'Hybrid' || s.type === 'On-site';
-  // Pay
+  // Pillar 1: funnels and discovery
+  const ecom = inAny(/\b(e-?commerce|dtc|direct[- ]to[- ]consumer|checkout|cart|subscription|conversion|retail|shopify|merchandis\w+)\b/i, s.duty, s.req, [title]);
+  const designedFlows = inAny(/\b(onboarding|activation|user journeys?|plg|product[- ]led|end[- ]to[- ]end flows?|complete flows|native (ios|android|mobile) flows?)\b/i, s.duty, s.req);
+  let p1 = ecom ? 8 : 6; if (designedFlows) p1 -= ecom ? 1 : 1.5;
+  const p1note = ecom ? (designedFlows ? 'Conversion work, plus designed flows beyond your templated funnels' : 'E-commerce or conversion work, your strongest area') : designedFlows ? 'Designed onboarding or activation flows, not your templated funnels' : 'Funnel work not central';
+
+  // Pillar 2: experimentation and CRO
+  const tests = inAny(/\b(a\/b|experiment\w*|split test\w*|hypothes\w+|cro|conversion rate)\b/i, s.duty, s.req, [title]);
+  const scale = inAny(/\b(statsig|eppo|high[- ](volume|velocity)|at scale|hundreds of (tests|experiments)|data scien\w+|causal)\b/i, s.duty, s.req);
+  const data = inAny(/\b(analytics|amplitude|mixpanel|ga4|google analytics|looker|metrics|data[- ](driven|informed))\b/i, s.duty, s.req);
+  let p2 = tests ? (scale ? 6 : 8) : data ? 5 : 3;
+  const p2note = tests ? (scale ? 'Experimentation at a larger scale than yours' : 'A/B testing and conversion, matches your record') : data ? 'Analytics comfort, little testing' : 'Barely mentioned';
+
+  // Pillar 3: design systems and craft
+  const capOn = id => CAPS.find(c => c.id === id).test(s);
+  let p3 = 7; const p3notes = [];
+  if (capOn('system')) { p3 = 5; p3notes.push('Asks you to own or build a system, tokens or libraries'); }
+  if (capOn('motion')) { p3 = Math.min(p3, 4.5); p3notes.push('Motion, video or brand craft required'); }
+  const p3note = p3notes.join('; ') || 'Figma and visual craft at your level';
+
+  // Level fit
+  const yrs = [...[...s.req, title].join('\n').matchAll(/\b(\d{1,2}|three|four|five|six|seven|eight)\+?\s*(?:or more\s*)?(?:years|yrs)\b([^.\n]{0,60})/gi)]
+    .map(m => ({ n: { three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8 }[m[1].toLowerCase()] ?? +m[1], ctx: m[2] }));
+  const req = yrs.length ? yrs.reduce((a, b) => (b.n > a.n ? b : a)) : null;
+  const aboveTitle = /\b(staff|lead|principal|senior ii|sr\.? ii|director|head of|manager)\b/i.test(title);
+  const seniorProduct = /\b(senior|sr\.?)\b/i.test(title) && /\bproduct\b/i.test(title);
+  let lv = 8, lvnote;
+  if (aboveTitle) { lv = 4; lvnote = 'Title is above your real level'; }
+  else if (seniorProduct) { lv = 5.5; lvnote = 'Senior Product Designer at a tech company is a long shot'; }
+  else if (req && /product design|tech|saas|b2b/i.test(req.ctx)) { lv = req.n >= 5 ? 5.5 : 7; lvnote = `${req.n}+ yrs of product design asked; your title history is web designer`; }
+  else if (req) { lv = req.n >= 8 ? 6.5 : 8; lvnote = `${req.n}+ yrs${req.ctx.trim() ? ' ' + req.ctx.trim().replace(/^of\s+/i, 'of ').slice(0, 45) : ''}, you're covered`; }
+  else { lv = 6.5; lvnote = 'Level not stated; read the scope'; }
+
+  // Team (explicit only)
+  const solo = /\b(first|founding|only|sole|solo)\s+(product\s+)?designer\b/i.test(text);
+  const team = /\b(design team|team of designers|other designers|design org|design (lead|manager|director)|head of design|vp,? design)\b/i.test(text);
+  const nonDesign = /\breport(s|ing)? (to|into) (the )?(co-?ceos?|ceo|cto|head of product|vp,? product|founders?)\b/i.test(text) && !team;
+  const tm = solo ? 3 : team ? 8 : nonDesign ? 5 : null;
+  const tmnote = solo ? 'Looks like the only designer' : team ? 'Names a design team or design leader' : nonDesign ? 'Reports into product or leadership; no design team named' : 'Not stated';
+  if (solo) flags.push('Solo designer');
+  if (nonDesign) flags.push('No design leader named');
+
+  // Pay: expected landing point, lower to middle of the band
   const p = job.pay?.picked;
+  const hybridish = setup.type === 'Hybrid' || setup.type === 'On-site';
+  let pay = null, paynote = 'Not listed, check the original posting', landing = null;
   if (p) {
-    const yearly = r => r.hourly ? r * 2080 : r;
-    const lo = yearly(p.min), hi = yearly(p.max), [ok, good, great] = PAY_FLOOR[hybridish ? 'hybrid' : 'remote'];
-    const v = lo >= great ? 4 : lo >= good || hi >= great ? 4 : hi >= good ? 3 : hi >= ok ? 2 : 1;
-    life.push({ name: 'Pay', v, grade: letter(v), note: `${job.pay.summary} vs your ${hybridish ? 'hybrid' : 'remote'} floor of $${ok / 1000}K` });
-  } else life.push({ name: 'Pay', v: null, grade: '?', note: 'Not listed, ask early' });
-  // Schedule
-  let sv = null, snote = s.summary || 'Not stated';
-  if (s.type === 'Remote') sv = 4;
-  else if (s.type === 'Hybrid') sv = s.days == null ? 3 : s.days <= 2 ? 4 : s.days === 3 ? 3 : 1;
-  else if (s.type === 'On-site') sv = /new york|nyc|brooklyn|manhattan|long island/i.test(job.location || '') ? 1 : 0;
-  if (s.type === 'Hybrid' && s.days == null) snote += ', confirm with recruiter';
-  life.push({ name: 'Schedule', v: sv, grade: sv == null ? '?' : letter(sv), note: snote });
-  // Team
-  if (/\b(first|founding|only|sole|solo)\s+(product\s+)?designer\b/i.test(text)) life.push({ name: 'Team', v: 2, grade: 'C', note: 'Looks like the only designer' });
-  else if (/\b(design team|team of designers|other designers|design org)\b/i.test(text)) life.push({ name: 'Team', v: 4, grade: 'A', note: 'Joins an existing design team' });
+    const yr = v => p.hourly ? v * 2080 : v;
+    const lo = yr(p.min), hi = yr(p.max), gapsLower = 0.35;
+    landing = Math.round((lo + (hi - lo) * gapsLower) / 1000) * 1000;
+    if (hi / lo > 1.4) flags.push('Wide pay band');
+    const [floor, ideal] = hybridish ? [115000, 125000] : [105000, 115000];
+    pay = landing >= ideal + 15000 ? 9 : landing >= ideal ? 8 : landing >= floor ? 6.5 : landing >= floor - 10000 ? 4.5 : 2.5;
+    paynote = `Likely landing near $${Math.round(landing / 1000)}K (${job.pay.summary}); your ${hybridish ? 'hybrid target is $125K' : 'remote ideal is $115K'}`;
+  } else flags.push('No pay listed');
 
-  const avg = xs => { const v = xs.map(x => x.v).filter(v => v != null); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
-  const r = avg(role), l = avg(life);
-  const all = l == null ? r : r * 0.6 + l * 0.4;
-  const dealbreaker = life.some(x => x.name === 'Schedule' && x.v != null && x.v <= 1);
-  const verdict = dealbreaker ? 'Skip' : all >= 3.2 ? 'Apply' : all >= 2.3 ? 'Worth a call' : 'Skip';
-  const why = dealbreaker ? 'Office days are a dealbreaker'
-    : verdict === 'Apply' ? 'Strong on the work and the life side'
-    : verdict === 'Worth a call' ? (l != null && l < r ? 'Good work, check pay or schedule' : 'Life side works, partial match on the work')
-    : 'Thin match on the work';
-  return { verdict, why, overall: letter(all), roleGrade: letter(r), lifeGrade: l == null ? '?' : letter(l), role, life };
+  // Schedule
+  const travel = /\b(travel|on[- ]?site (weeks|visits)|offsites?|team weeks|quarterly (planning|trips))\b/i.test(text) && !/no travel/i.test(text);
+  const intensity = /\b(high[- ]intensity|whatever it takes|fast[- ]paced and demanding|hustle|grind|long hours|work hard,? play hard)\b/i.test(text);
+  let sch = setup.type === 'Remote' ? 9 : setup.type === 'Hybrid' ? (setup.days == null ? 6.5 : setup.days <= 2 ? 8.5 : setup.days === 3 ? 7 : 3) : setup.type === 'On-site' ? 2.5 : 6;
+  let schnote = setup.summary || 'Not stated';
+  if (travel) { sch -= 1.5; schnote += ', travel required'; flags.push('Required travel'); }
+  if (intensity) { sch -= 0.5; flags.push('High-intensity culture language'); }
+
+  // Weighted score (section 4): funnels 20, experimentation 20, craft 15, scope and team 15, comp and location 30
+  const scope = tm == null ? lv : (lv + tm) / 2;
+  const comp = pay == null ? (sch + 5) / 2 : (pay * 2 + sch) / 3;
+  const weighted = p1 * .2 + p2 * .2 + p3 * .15 + scope * .15 + comp * .3;
+  let letter = toLetter(weighted);
+  // An A needs preferred items met too, which an automated read can't confirm
+  letter = lower(letter, 'B+');
+
+  // Caps
+  for (const c of CAPS) if (c.test(s)) { const cap = typeof c.cap === 'function' ? c.cap(s) : c.cap; capsHit.push({ cap, why: c.gap }); gaps.push({ gap: c.gap, bridge: c.bridge }); }
+  if (aboveTitle || seniorProduct) capsHit.push({ cap: 'B-', why: 'Level above your real level' });
+  if (capsHit.length) {
+    let cap = capsHit.reduce((a, c) => lower(a, c.cap), 'A');
+    if (capsHit.length >= 2) cap = step(cap);
+    letter = lower(letter, cap);
+  }
+  if (req && /product design|tech/i.test(req.ctx) && !gaps.some(g => /title/.test(g.gap))) gaps.push({ gap: `${req.n}+ years of product design at a tech company`, bridge: 'Growth and conversion work across e-commerce, with results' });
+  if (designedFlows && !ecom) gaps.push({ gap: 'Designed onboarding, activation or journey flows', bridge: 'Magento to Shopify overhaul, +33.3% conversion (an agency led the UX)' });
+  if (tests && scale) gaps.push({ gap: 'Experimentation at high volume', bridge: 'Growth+ funnel tests, 2.23% CVR (small sample, directional)' });
+
+  // Hard blockers
+  let blocker = '';
+  if (excludesNY) blocker = 'Excludes New York hires';
+  else if (heavyOnsite && !(p && (p.hourly ? p.max * 2080 : p.max) >= 160000)) blocker = `${setup.days ? setup.days + ' days' : 'Fully'} onsite without exceptional pay`;
+  else if (thirdParty) flags.push('Third-party listing, check the company\'s own careers page');
+  if (blocker) letter = lower(letter, 'D');
+
+  const roleCrit = [
+    { name: 'Funnels and discovery', v: p1, note: p1note },
+    { name: 'Experimentation and CRO', v: p2, note: p2note },
+    { name: 'Design systems and craft', v: p3, note: p3note },
+    { name: 'Level fit', v: lv, note: lvnote },
+  ].map(x => ({ ...x, grade: toLetter(x.v) }));
+  const lifeCrit = [
+    { name: 'Pay', v: pay, note: paynote },
+    { name: 'Schedule', v: sch, note: schnote },
+    { name: 'Team', v: tm, note: tmnote },
+  ].map(x => ({ ...x, grade: x.v == null ? '?' : toLetter(x.v) }));
+  const avg = l => { const v = l.map(x => x.v).filter(v => v != null); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
+  const lifeAvg = avg(lifeCrit);
+
+  const r = RANK.indexOf(letter);
+  const verdict = blocker || r <= RANK.indexOf('D+') ? 'Skip'
+    : r >= RANK.indexOf('B-') && (lifeAvg ?? 0) >= 7 && pay != null ? 'Apply + Humans'
+    : r >= RANK.indexOf('B-') ? 'Worth a call'
+    : 'Apply only';
+  const capLine = capsHit.length ? `Capped at ${capsHit.reduce((a, c) => lower(a, c.cap), 'A')}${capsHit.length >= 2 ? ', one more step for several gaps' : ''}` : '';
+  const why = blocker || (verdict === 'Apply + Humans' ? 'Real fit and the life side works'
+    : verdict === 'Worth a call' ? (pay == null ? 'Promising, but pay or setup needs a conversation' : 'Promising, with a gap worth talking through')
+    : verdict === 'Apply only' ? 'Long shot, low-effort application' : 'Not a fit');
+
+  const resume = /\b(product|ux|ui|growth|interaction)\b/i.test(title) ? 'Product Designer' : 'Senior Designer';
+  const outreach = verdict === 'Apply + Humans' ? (r >= RANK.indexOf('B+') ? 'Apply, then message one recruiter and one design or product leader. Stagger notes by a day.' : 'Apply, then message one design or product leader, plus a recruiter if easy.')
+    : verdict === 'Worth a call' ? 'Apply, then one note to a design or product leader to ask about the open questions.' : 'Skip outreach.';
+  const salary = landing && p && !p.hourly ? String(Math.max(p.min, Math.min(p.max, Math.max(landing, hybridish ? 125000 : 115000)))) : '';
+
+  return {
+    overall: letter, verdict, why, capLine,
+    roleGrade: toLetter(avg(roleCrit)), lifeGrade: lifeAvg == null ? '?' : toLetter(lifeAvg),
+    role: roleCrit, life: lifeCrit, gaps, flags: [...new Set(flags)], resume, outreach, salary,
+    weighted: Math.round(weighted * 10) / 10,
+  };
 }
