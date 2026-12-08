@@ -35,7 +35,7 @@ export function extractSetup(text, location = '', atsType = '') {
   if (days == null && fixed.length) days = fixed.length;
 
   const ats = String(atsType).toLowerCase();
-  let type = '';
+  let type = '', guessed = false;
   if (/hybrid/.test(ats)) type = 'Hybrid';
   else if (/onsite|on-site|office/.test(ats)) type = 'On-site';
   else if (/remote/.test(ats)) type = 'Remote';
@@ -43,13 +43,14 @@ export function extractSetup(text, location = '', atsType = '') {
   if (!type) {
     if (/\bhybrid\b/i.test(location) || /\bhybrid\b/i.test(text)) type = 'Hybrid';
     else if (/\bremote\b/i.test(location) || /\b(fully remote|100% remote|remote[- ]first)\b/i.test(text)) type = 'Remote';
-    else if (location) type = 'On-site';
+    else if (location) { type = 'On-site'; guessed = true; }
   }
 
   let summary = type;
+  if (guessed) summary = 'Setup not stated, likely office-based';
   if (type === 'Hybrid') summary += days ? ` · ${days} day${days > 1 ? 's' : ''} in office` : ' · days not stated';
   if (fixed.length && type !== 'Remote') summary += ` (${fixed.join(', ')})`;
-  return { type, days, fixedDays: fixed, summary };
+  return { type, days, fixedDays: fixed, summary, guessed };
 }
 
 // Salary ranges, with zone or city labels, and the one that applies to you.
@@ -57,7 +58,7 @@ const AMT = '\\$\\s?(\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?\\s?[kK]?)
 const AMT2 = AMT.replace('\\$\\s?', '\\$?\\s?');
 const RANGE = new RegExp(AMT + '\\s*(?:USD)?\\s*(?:-|–|—|to)\\s*(?:USD\\s*)?' + AMT2, 'g');
 const LABEL = /(zone|tier|geo|region|band)\s*([0-9]+|[a-d]|one|two|three)\b|new york( city)?|\bnyc\b|san francisco|bay area|seattle|los angeles|boston|chicago|austin|denver|remote|all other (?:us |u\.s\. )?locations|other (?:us )?locations/gi;
-const MINE = /new york|\bnyc\b|(zone|tier|geo|region)\s*(1|a|one)\b/i;
+const MINE = /new york|\bnyc\b|long island|melville|(zone|tier|geo|region)\s*(1|a|one)\b/i;
 
 const val = s => { const k = /k/i.test(s); const v = parseFloat(s.replace(/[,\s$kK]/g, '')); return k ? v * 1000 : v; };
 const money = v => v >= 1000 ? `$${Math.round(v / 1000)}K` : `$${v}`;
@@ -77,6 +78,20 @@ export function extractPay(text, atsPay = '') {
     const label = labels.length ? labels[labels.length - 1].trim().replace(/\b\w/g, c => c.toUpperCase()) : '';
     if (ranges.some(r => r.min === a && r.max === b)) continue;
     ranges.push({ min: a, max: b, label, hourly, text: `${money(a)}–${money(b)}${hourly ? '/hr' : ''}` });
+  }
+  if (!ranges.length) {   // a pay table: a "Low  High" header row, then rows like "Long Island/Melville  $90,400  $132,700"
+    const lines = src.split('\n');
+    const h = lines.findIndex(l => /\b(low|min(imum)?)\b[\s\S]*\b(high|max(imum)?)\b/i.test(l) && !/\$\d/.test(l));
+    if (h >= 0) for (const l of lines.slice(h + 1, h + 40)) {
+      const amts = [...l.matchAll(/\$\s?(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?\s?[kK]?)/g)].map(x => val(x[1]));
+      if (amts.length < 2) { if (ranges.length && l.trim()) break; continue; }
+      const [a, b] = amts;
+      const hourly = b < 500;
+      if (!hourly && !(a >= 20000 && b >= a && b <= 1e6)) continue;
+      const label = l.slice(0, l.indexOf('$')).split(/\t|\s{2,}/)[0].replace(/["“”]/g, '').trim().slice(0, 40);
+      if (!ranges.some(r => r.min === a && r.max === b && r.label === label))
+        ranges.push({ min: a, max: b, label, hourly, text: `${money(a)}–${money(b)}${hourly ? '/hr' : ''}` });
+    }
   }
   if (!ranges.length) {   // a single rate: "$65/hr", "$65 an hour", "$120,000 per year"
     const h = src.match(/\$\s?(\d{2,3}(?:\.\d{1,2})?)\s*(?:\/\s*|per\s+|an?\s+)(?:hour|hr)\b/i);

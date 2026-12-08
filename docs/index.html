@@ -356,12 +356,15 @@ const TR={product:'Product',digital:'Digital',stretch:'Stretch'};
 const STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>';
 
 function enrich(j){ // fill in anything the checker did not
-  if(!j.setup)j.setup=extractSetup(j.description||'',j.location||'',j.workplace||'');
-  if(!j.pay||typeof j.pay==='string')j.pay=extractPay(j.description||'',typeof j.pay==='string'?j.pay:'');
+  if(!j.setup||!('guessed' in j.setup))j.setup=extractSetup(j.description||'',j.location||'',j.workplace||'');   // re-read older saves with the newer reader
+  if(!j.pay||typeof j.pay==='string'||(!j.pay.picked&&j.description))j.pay=extractPay(j.description||'',typeof j.pay==='string'?j.pay:'');
   if(!j.applyUrl)j.applyUrl=applyLink(j.ats,j.url);
   j.grade=j.description?gradeJob(j):null;
   return j;
 }
+// saved jobs get re-read and regraded with the current rules on each visit
+for(const t of Object.values(st.tracked))if(t.job?.description)enrich(t.job);
+for(const j of Object.values(st.starred))if(j?.description)enrich(j);
 const snap=j=>({grade:j.grade,key:j.key,ats:j.ats,company:j.company,title:j.title,location:j.location,url:j.url,applyUrl:j.applyUrl,setup:j.setup,pay:j.pay,description:j.description,firstSeen:j.firstSeen,postedAt:j.postedAt,track:j.track,score:j.score,reasons:j.reasons});
 const find=k=>{const j=data.jobs.find(x=>x.key===k)||st.tracked[k]?.job||st.starred[k]||(typeof st.hidden[k]==='object'?st.hidden[k]:null);if(j&&j.description&&!j.grade?.weighted)j.grade=gradeJob(j);return j};
 

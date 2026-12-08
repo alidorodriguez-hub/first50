@@ -70,7 +70,7 @@ export function gradeJob(job) {
   const clear = clearance(text);
   if (clear === 'obtain') flags.push('Clearance needed later (must be able to obtain one)');
   const excludesNY = /\b(not (open|available) to|exclud\w+|cannot (hire|employ)|except)\b[^.]{0,60}\b(new york|\bny\b)/i.test(text);
-  const heavyOnsite = setup.type === 'On-site' || setup.days >= 4;
+  const heavyOnsite = (setup.type === 'On-site' && !setup.guessed) || setup.days >= 4;
   const thirdParty = /himalayas|we work remotely|remote rocketship/i.test(job.ats || '') && job.url && !/(greenhouse|lever|ashby|workday|smartrecruiters|workable|rippling|recruitee|applytojob|bamboohr|jobvite)/i.test(job.url);
 
   // Pillar 1: funnels and discovery
@@ -98,11 +98,13 @@ export function gradeJob(job) {
     .map(m => ({ n: { three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8 }[m[1].toLowerCase()] ?? +m[1], ctx: m[2] }));
   const req = yrs.length ? yrs.reduce((a, b) => (b.n > a.n ? b : a)) : null;
   const aboveTitle = /\b(staff|lead|principal|senior ii|sr\.? ii|director|head of|manager)\b/i.test(title);
-  const seniorProduct = /\b(senior|sr\.?)\b/i.test(title) && /\bproduct\b/i.test(title);
+  const consultRank = /\b(senior|sr\.?) associate\b/i.test(title);   // a mid-level consulting rank, not a senior design title
+  const seniorProduct = !consultRank && /\b(senior|sr\.?)\b/i.test(title) && /\bproduct\b/i.test(title);
   let lv = 8, lvnote;
   if (aboveTitle) { lv = 4; lvnote = 'Title is above your real level'; }
   else if (seniorProduct) { lv = 5.5; lvnote = 'Senior Product Designer at a tech company is a long shot'; }
-  else if (req && /product design|tech|saas|b2b/i.test(req.ctx)) { lv = req.n >= 5 ? 5.5 : 7; lvnote = `${req.n}+ yrs of product design asked; your title history is web designer`; }
+  // a broad list ("product design, UX/UI, digital...") counts your web and UX years
+  else if (req && /product design|tech|saas|b2b/i.test(req.ctx) && !/\b(ux|ui|digital|web|related)\b/i.test(req.ctx)) { lv = req.n >= 5 ? 5.5 : 7; lvnote = `${req.n}+ yrs of product design asked; your title history is web designer`; }
   else if (req) { lv = req.n >= 8 ? 6.5 : 8; lvnote = `${req.n}+ yrs${req.ctx.trim() ? ' ' + req.ctx.trim().replace(/^of\s+/i, 'of ').slice(0, 45) : ''}, you're covered`; }
   else { lv = 6.5; lvnote = 'Level not stated; read the scope'; }
 
@@ -110,8 +112,13 @@ export function gradeJob(job) {
   const solo = /\b(first|founding|only|sole|solo)\s+(product\s+)?designer\b/i.test(text);
   const team = /\b(design team|team of designers|other designers|design org|design (lead|manager|director)|head of design|vp,? design)\b/i.test(text);
   const nonDesign = /\breport(s|ing)? (to|into) (the )?(co-?ceos?|ceo|cto|head of product|vp,? product|founders?)\b/i.test(text) && !team;
-  const tm = solo ? 3 : team ? 8 : nonDesign ? 5 : null;
-  const tmnote = solo ? 'Looks like the only designer' : team ? 'Names a design team or design leader' : nonDesign ? 'Reports into product or leadership; no design team named' : 'Not stated';
+  // a named cross-functional team: designers work with developers, architects, PMs or data people
+  const ROLES = [['developers', /\b(developers?|engineers?|engineering)\b/i], ['architects', /\barchitects?\b/i], ['product managers', /\bproduct (managers?|owners?)\b/i], ['data people', /\bdata (scientists?|resources|analysts?|engineers?)\b/i]];
+  const xfnRoles = /\b(partner|collaborat|work(s|ing)? (closely )?with|alongside)\w*/i.test(text) ? ROLES.filter(([, r]) => r.test(text)).map(([n]) => n) : [];
+  const xfn = !solo && !team && xfnRoles.length >= 2;
+  const list = xfnRoles.length > 2 ? xfnRoles.slice(0, -1).join(', ') + ' and ' + xfnRoles.at(-1) : xfnRoles.join(' and ');
+  const tm = solo ? 3 : team ? 8 : xfn ? 6 : nonDesign ? 5 : null;
+  const tmnote = solo ? 'Looks like the only designer' : team ? 'Names a design team or design leader' : xfn ? `Cross-functional team with ${list}; no other designers named` : nonDesign ? 'Reports into product or leadership; no design team named' : 'Not stated';
   if (solo) flags.push('Solo designer');
   if (nonDesign) flags.push('No design leader named');
 
@@ -139,7 +146,7 @@ export function gradeJob(job) {
   // Schedule
   const travel = /\b(travel|on[- ]?site (weeks|visits)|offsites?|team weeks|quarterly (planning|trips))\b/i.test(text) && !/no travel/i.test(text);
   const intensity = /\b(high[- ]intensity|whatever it takes|fast[- ]paced and demanding|hustle|grind|long hours|work hard,? play hard)\b/i.test(text);
-  let sch = setup.type === 'Remote' ? 9 : setup.type === 'Hybrid' ? (setup.days == null ? 6.5 : setup.days <= 2 ? 8.5 : setup.days === 3 ? 7 : 3) : setup.type === 'On-site' ? 2.5 : 6;
+  let sch = setup.type === 'Remote' ? 9 : setup.type === 'Hybrid' ? (setup.days == null ? 6.5 : setup.days <= 2 ? 8.5 : setup.days === 3 ? 7 : 3) : setup.type === 'On-site' ? (setup.guessed ? 5 : 2.5) : 6;
   let schnote = setup.summary || 'Not stated';
   if (tzLine) { sch = Math.min(sch, 3); schnote += `, ${tzLine.length > 90 ? 'asks for Central or Pacific hours' : tzLine}`; }
   if (travel) { sch -= 1.5; schnote += ', travel required'; flags.push('Required travel'); }
