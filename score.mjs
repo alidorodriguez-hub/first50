@@ -1,10 +1,11 @@
 // Scoring rules for First 50. Edit the word lists here to tune what gets through.
+import { westernHours } from './docs/extract.js';
 
 // Never show: crypto and similar.
 const CRYPTO = /\b(crypto\w*|blockchain|web3|defi|nfts?|stablecoins?|on-?chain|bitcoin|ethereum|solana|digital assets?)\b/i;
 
 // Titles that are never a fit, whatever else they say.
-const NOPE_TITLE = /\b(intern(ship)?|industrial|interior|fashion|apparel|textile|packaging|print|motion|game|level|sound|instructional|hardware|mechanical|architect|engineer|researcher|content designer|service designer)\b/i;
+const NOPE_TITLE = /\b(junior|jr\.?|entry[- ]level|associate designer|apprentice|part[- ]time|freelance|intern(ship)?|industrial|interior|fashion|apparel|textile|packaging|print|motion|game|level|sound|instructional|hardware|mechanical|architect|engineer|researcher|content designer|service designer)\b/i;
 
 // Too far up the ladder for either track.
 const TOO_HIGH = /\b(staff|principal|head|director|manager|vp|vice president)\b/i;
@@ -59,6 +60,15 @@ export function scoreJob(job) {
   else if (setup.days && setup.days <= 2) score += 5;
 
   for (const [re, pts, label] of BONUS) if (re.test(job.text)) { score += pts; reasons.push(label); }
+
+  // Pay well under your floors sinks the job (remote $105K, hybrid $120K; hourly counted as full-time yearly).
+  const p = job.payInfo?.picked;
+  if (p) {
+    const top = p.hourly ? p.max * 2080 : p.max;
+    if (top < 90000) { score -= 30; reasons.push('Pay under your floor'); }
+  }
+  if (setup.type !== 'On-site' && westernHours(job.text)) { score -= 70; reasons.push('Central or Pacific hours'); }
+  if (/\bpart[- ]time\b/i.test(job.title + ' ' + (job.text || '').slice(0, 400))) { score -= 25; reasons.push('Part-time'); }
 
   const yrs = [...job.text.matchAll(/(\d{1,2})\+?\s*(?:or more\s*)?years/gi)].map(m => +m[1]).filter(n => n < 20);
   if (yrs.length) {
