@@ -1,0 +1,102 @@
+// Pulls the facts out of a job description, whatever ATS it came from.
+// Used by the checker (poll.mjs) and by the board for jobs you paste in yourself.
+
+const WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5 };
+const n = s => WORDS[String(s).toLowerCase()] ?? +s;
+const DAYS = [
+  ['Mon', /\bmon(day)?s?\b/i], ['Tue', /\btues?(day)?s?\b/i], ['Wed', /\bwed(nesday)?s?\b/i],
+  ['Thu', /\bthu(rs?)?(day)?s?\b/i], ['Fri', /\bfri(day)?s?\b/i],
+];
+const OFFICE = /\b(office|on-?site|in[- ]person|hybrid|studio|hq|headquarters)\b/i;
+
+const sentences = t => String(t || '').split(/(?<=[.!?;\n])\s+/);
+
+// Remote, Hybrid or On-site, plus how many days in office and which days.
+export function extractSetup(text, location = '', atsType = '') {
+  let days = null, fixed = [];
+  for (const s of sentences(text)) {
+    if (!fixed.length) {
+      const hit = DAYS.filter(([, re]) => { const m = s.match(re); return m && !/^\W*(are |is )?(remote|from home|wfh|off)/i.test(s.slice(m.index + m[0].length, m.index + m[0].length + 20)); }).map(([d]) => d);
+      const span = s.match(/\b(mon|tue|wed|thu|fri)\w*\s*(?:-|–|through|thru|to)\s*(mon|tue|wed|thu|fri)\w*/i);
+      if (span) { const ks = DAYS.map(d => d[0].toLowerCase()); const a = ks.indexOf(span[1].toLowerCase()), b = ks.indexOf(span[2].toLowerCase());
+        if (a >= 0 && b > a) for (let i = a; i <= b; i++) if (!hit.includes(DAYS[i][0])) hit.push(DAYS[i][0]);
+        hit.sort((x, y) => ks.indexOf(x.toLowerCase()) - ks.indexOf(y.toLowerCase())); }
+      if (hit.length && hit.length < 5 && /(office|on-?site|in[- ]person|anchor|required|mandatory|expected|\bhq\b)/i.test(s)) fixed = hit;
+    }
+    if (!OFFICE.test(s)) continue;
+    if (days == null) {
+      const m = s.match(/\b(\d|one|two|three|four|five)\s*(?:\(\d\)\s*)?(?:\+|or more)?\s*(?:days?|x)\b([^.]{0,30})/i);
+      if (m && /week|wk|hybrid|office|on-?site|in[- ]person/i.test(s)) {
+        const k = n(m[1]);
+        if (k >= 1 && k <= 5) days = /^\s*(?:(?:a|per|each)\s+week\s+)?(remote|from home|wfh)/i.test(m[2]) ? 5 - k : k;
+      }
+    }
+  }
+  if (days == null && fixed.length) days = fixed.length;
+
+  const ats = String(atsType).toLowerCase();
+  let type = '';
+  if (/hybrid/.test(ats)) type = 'Hybrid';
+  else if (/onsite|on-site|office/.test(ats)) type = 'On-site';
+  else if (/remote/.test(ats)) type = 'Remote';
+  if (days != null) type = days >= 5 ? 'On-site' : 'Hybrid';
+  if (!type) {
+    if (/\bhybrid\b/i.test(location) || /\bhybrid\b/i.test(text)) type = 'Hybrid';
+    else if (/\bremote\b/i.test(location) || /\b(fully remote|100% remote|remote[- ]first)\b/i.test(text)) type = 'Remote';
+    else if (location) type = 'On-site';
+  }
+
+  let summary = type;
+  if (type === 'Hybrid') summary += days ? ` · ${days} day${days > 1 ? 's' : ''} in office` : ' · days not stated';
+  if (fixed.length && type !== 'Remote') summary += ` (${fixed.join(', ')})`;
+  return { type, days, fixedDays: fixed, summary };
+}
+
+// Salary ranges, with zone or city labels, and the one that applies to you.
+const AMT = '\\$\\s?(\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?\\s?[kK]?)';
+const AMT2 = AMT.replace('\\$\\s?', '\\$?\\s?');
+const RANGE = new RegExp(AMT + '\\s*(?:USD)?\\s*(?:-|–|—|to)\\s*(?:USD\\s*)?' + AMT2, 'g');
+const LABEL = /(zone|tier|geo|region|band)\s*([0-9]+|[a-d]|one|two|three)\b|new york( city)?|\bnyc\b|san francisco|bay area|seattle|los angeles|boston|chicago|austin|denver|remote|all other (?:us |u\.s\. )?locations|other (?:us )?locations/gi;
+const MINE = /new york|\bnyc\b|(zone|tier|geo|region)\s*(1|a|one)\b/i;
+
+const val = s => { const k = /k/i.test(s); const v = parseFloat(s.replace(/[,\s$kK]/g, '')); return k ? v * 1000 : v; };
+const money = v => v >= 1000 ? `$${Math.round(v / 1000)}K` : `$${v}`;
+
+export function extractPay(text, atsPay = '') {
+  const src = `${atsPay}\n${text || ''}`;
+  const ranges = [];
+  for (const m of src.matchAll(RANGE)) {
+    let a = val(m[1]), b = val(m[2]);
+    if (a < 1000 && b >= 1000) a *= 1000;
+    const after = src.slice(m.index + m[0].length, m.index + m[0].length + 40);
+    const hourly = b < 500 && /^\s*(\/|per|an?)\s*(hour|hr)/i.test(after);
+    if (!hourly && !(a >= 20000 && b >= a && b <= 1e6)) continue;
+    const before = src.slice(Math.max(0, m.index - 90), m.index).split('\n').pop();
+    const near = (after.match(/^\s*\(([^)]{2,40})\)/) || [])[1] || '';
+    const labels = [...`${before} ${near}`.matchAll(LABEL)].map(x => x[0]);
+    const label = labels.length ? labels[labels.length - 1].trim().replace(/\b\w/g, c => c.toUpperCase()) : '';
+    if (ranges.some(r => r.min === a && r.max === b)) continue;
+    ranges.push({ min: a, max: b, label, hourly, text: `${money(a)}–${money(b)}${hourly ? '/hr' : ''}` });
+  }
+  const picked = ranges.find(r => MINE.test(r.label)) || ranges[0] || null;
+  const summary = picked ? picked.text + (picked.label && ranges.length > 1 ? ` (${picked.label})` : '') : '';
+  return { summary, ranges, picked };
+}
+
+// HTML job description to readable text with paragraphs and bullets kept.
+export function htmlToText(html) {
+  const dec = s => String(s || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'").replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&');
+  return dec(dec(html)
+    .replace(/<li[^>]*>/gi, '\n• ').replace(/<\/(p|div|h\d|ul|ol|tr)>|<br\s*\/?>/gi, '\n')
+    .replace(/<[^>]+>/g, ''))
+    .replace(/[ \t]+/g, ' ').replace(/ *\n */g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+}
+
+// Where to apply: the application form when the ATS has one.
+export function applyLink(ats, url) {
+  if (!/^https:\/\//.test(url || '')) return '';
+  if (ats === 'Lever') return url.replace(/\/?$/, '/apply');
+  if (ats === 'Ashby') return url.replace(/\/?$/, '/application');
+  return url;
+}
