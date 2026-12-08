@@ -29,21 +29,27 @@ const state = await readJSON(STATE, {});
 const prev = await readJSON(OUT, { jobs: [] });
 const firstRun = Object.keys(seen).length === 0;
 const now = new Date();
+const runId = now.toISOString();
 
 const strip = htmlToText;
 const nice = slug => slug.replace(/[-_]/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
 const UA = { 'User-Agent': 'first50-job-radar (personal use)', Accept: 'application/json' };
 
-async function get(url) {
-  const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(20000) });
-  if (!r.ok) throw new Error(`${r.status}`);
-  return r.json();
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+// Retries "too many requests" (429) and "busy" (503) up to 3 times, waiting longer each time.
+async function req(url, opt = {}) {
+  for (let tryN = 0; ; tryN++) {
+    const r = await fetch(url, { ...opt, signal: AbortSignal.timeout(20000) });
+    if ((r.status === 429 || r.status === 503) && tryN < 3) {
+      const wait = Math.min(30, +r.headers?.get?.('retry-after') || 0) * 1000 || 4000 * 2 ** tryN;
+      await sleep(wait); continue;
+    }
+    if (!r.ok) throw new Error(`${r.status}`);
+    return r;
+  }
 }
-async function getText(url) {
-  const r = await fetch(url, { headers: { ...UA, Accept: 'text/html' }, signal: AbortSignal.timeout(20000) });
-  if (!r.ok) throw new Error(`${r.status}`);
-  return r.text();
-}
+async function get(url) { return (await req(url, { headers: UA })).json(); }
+async function getText(url) { return (await req(url, { headers: { ...UA, Accept: 'text/html' } })).text(); }
 // Reads the JobPosting data most careers pages embed for Google (JSON-LD).
 function jobPostingLD(html) {
   for (const m of html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
@@ -52,9 +58,7 @@ function jobPostingLD(html) {
   return null;
 }
 async function post(url, body, headers = {}) {
-  const r = await fetch(url, { method: 'POST', headers: { ...UA, 'Content-Type': 'application/json', ...headers }, body: JSON.stringify(body), signal: AbortSignal.timeout(20000) });
-  if (!r.ok) throw new Error(`${r.status}`);
-  return r.json();
+  return (await req(url, { method: 'POST', headers: { ...UA, 'Content-Type': 'application/json', ...headers }, body: JSON.stringify(body) })).json();
 }
 // "Posted 3 Days Ago" / "Posted Today" / "Posted 30+ Days Ago" to a date
 const fromAgo = s => { const d = new Date(now); const m = String(s || '').match(/(\d+)\+?\s*day/i); if (m) d.setDate(d.getDate() - +m[1]); else if (/yesterday/i.test(s)) d.setDate(d.getDate() - 1); return d.toISOString(); };
@@ -95,6 +99,7 @@ const FETCHERS = {
     const base = `https://${tenant}.${wd}.myworkdayjobs.com`;
     const out = [];
     for (let offset = 0; offset < 60; offset += 20) {
+      if (offset) await sleep(1200);
       const d = await post(`${base}/wday/cxs/${tenant}/${site}/jobs`, { appliedFacets: {}, limit: 20, offset, searchText: 'designer' });
       for (const j of d.jobPostings || []) {
         out.push({
@@ -102,6 +107,7 @@ const FETCHERS = {
           title: j.title, location: j.locationsText || '', url: `${base}/en-US/${site}${j.externalPath}`,
           postedAt: fromAgo(j.postedOn), text: '',
           detail: async () => {
+            await sleep(800);
             const x = (await get(`${base}/wday/cxs/${tenant}/${site}${j.externalPath}`)).jobPostingInfo || {};
             return { text: strip(x.jobDescription), location: [x.location, ...(x.additionalLocations || [])].filter(Boolean).join(' / ') || j.locationsText, workplace: x.remoteType || '' };
           },
@@ -208,14 +214,15 @@ async function rocketship(key) {
 // 1. Check every board, 8 at a time.
 const tasks = Object.keys(FETCHERS).flatMap(ats => (companies[ats] || []).map(slug => ({ ats, slug })));
 const failures = [], found = [];
+const runBoard = async ({ ats, slug }) => {
+  try { found.push(...await FETCHERS[ats](slug)); }
+  catch (e) { failures.push(`${ats}/${slug}: ${e.message}`); }
+};
+// Workday companies share servers and rate-limit hard, so they go one at a time with a pause.
+const workdayQueue = (async () => { for (const t of tasks.filter(t => t.ats === 'workday')) { await runBoard(t); await sleep(1500); } })();
+const rest = tasks.filter(t => t.ats !== 'workday');
 let i = 0;
-await Promise.all(Array.from({ length: 8 }, async () => {
-  while (i < tasks.length) {
-    const { ats, slug } = tasks[i++];
-    try { found.push(...await FETCHERS[ats](slug)); }
-    catch (e) { failures.push(`${ats}/${slug}: ${e.message}`); }
-  }
-}));
+await Promise.all([workdayQueue, ...Array.from({ length: 8 }, async () => { while (i < rest.length) await runBoard(rest[i++]); })]);
 const rrKey = process.env.REMOTE_ROCKETSHIP_KEY;
 if (rrKey) {
   try {
@@ -301,8 +308,8 @@ for (const job of found) {
   if (isNew) {
     seen[job.key] = firstRun ? (job.postedAt || now.toISOString()) : now.toISOString();
     const old = sigs[sig(job)];
-    if (old && old.key !== job.key && now - new Date(old.at) < REPOST_DAYS * 864e5) repostOf = old.at;
-    sigs[sig(job)] = { key: job.key, at: old?.at || seen[job.key] };
+    if (!firstRun && old && old.key !== job.key && !old.run?.startsWith(runId) && now - new Date(old.at) < REPOST_DAYS * 864e5) repostOf = old.at;
+    sigs[sig(job)] = { key: job.key, at: old?.at || seen[job.key], run: old && !old.run?.startsWith(runId) ? old.run : runId };
   }
   const s = scoreJob(job);
   if (!s || s.score < MIN_SCORE) continue;
@@ -311,7 +318,7 @@ for (const job of found) {
   const { text, pay, payInfo, workplace, region, ...rest } = job;
   const out = {
     ...rest, description: text, pay: payInfo, applyUrl: applyLink(job.ats, job.url), firstSeen, ...s,
-    repostOf: repostOf || prevByKey.get(job.key)?.repostOf || null,
+    repostOf: repostOf || (prevByKey.get(job.key)?.baseline ? null : prevByKey.get(job.key)?.repostOf) || null,   // first-run flags were same-day duplicates, not reposts
     baseline: firstRun || prevByKey.get(job.key)?.baseline || false,
   };
   jobs.push(out);
