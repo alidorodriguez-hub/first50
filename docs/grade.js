@@ -71,13 +71,26 @@ export function gradeJob(job) {
   if (clear === 'obtain') flags.push('Clearance needed later (must be able to obtain one)');
   const excludesNY = /\b(not (open|available) to|exclud\w+|cannot (hire|employ)|except)\b[^.]{0,60}\b(new york|\bny\b)/i.test(text);
   const heavyOnsite = (setup.type === 'On-site' && !setup.guessed) || setup.days >= 4;
-  const thirdParty = /himalayas|we work remotely|remote rocketship/i.test(job.ats || '') && job.url && !/(greenhouse|lever|ashby|workday|smartrecruiters|workable|rippling|recruitee|applytojob|bamboohr|jobvite)/i.test(job.url);
+  const host = (() => { try { return new URL(job.url).hostname.toLowerCase(); } catch { return ''; } })();
+  const AGG = /himalayas|weworkremotely|remoterocketship|linkedin|indeed|ziprecruiter|glassdoor|builtin|wellfound|dice\.com|jooble|talent\.com|hiring\.cafe/;
+  const ATS_HOST = /greenhouse|lever\.co|ashbyhq|myworkdayjobs|smartrecruiters|workable|rippling|recruitee|applytojob|bamboohr|jobvite|icims|teamtailor|breezy|jazzhr/;
+  const coWords = (job.company || '').toLowerCase().split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !/^(inc|corp|company|group|labs|llc|technologies|the)$/.test(w));
+  const named = coWords.some(w => host.replace(/[^a-z0-9]/g, '').includes(w) || (job.url || '').toLowerCase().includes(w));
+  const thirdParty = !!host && (AGG.test(host) || (/himalayas|we work remotely|remote rocketship/i.test(job.ats || '') && !ATS_HOST.test(host) && !named));
 
   // Pillar 1: funnels and discovery
   const ecom = inAny(/\b(e-?commerce|dtc|direct[- ]to[- ]consumer|checkout|cart|subscription|conversion|retail|shopify|merchandis\w+)\b/i, s.duty, s.req, [title]);
   const designedFlows = inAny(/\b(onboarding|activation|user journeys?|plg|product[- ]led|end[- ]to[- ]end flows?|complete flows|native (ios|android|mobile) flows?)\b/i, s.duty, s.req);
-  let p1 = ecom ? 8 : 6; if (designedFlows) p1 -= ecom ? 1 : 1.5;
-  const p1note = ecom ? (designedFlows ? 'Conversion work, plus designed flows beyond your templated funnels' : 'E-commerce or conversion work, your strongest area') : designedFlows ? 'Designed onboarding or activation flows, not your templated funnels' : 'Funnel work not central';
+  // "conversion" or "subscription" alone in an app (onboarding, matching, messaging) is product funnel work, not your ad-to-landing-page CRO
+  const shop = inAny(/\b(e-?commerce|dtc|direct[- ]to[- ]consumer|checkout|cart|retail|shopify|merchandis\w+|landing pages?|paid (media|ads|traffic))\b/i, s.duty, s.req, [title]);
+  const appFunnel = inAny(/\b(onboarding|matching|messaging|in-app|native|ios|android|retention|engagement)\b/i, s.duty, s.req, [title, text]);
+  if (ecom && !shop && appFunnel) {
+    var p1 = designedFlows ? 5.3 : 5.8;
+    var p1note = 'App funnels (onboarding, discovery, messaging), not your ad-to-landing-page and templated funnels';
+  } else {
+  var p1 = ecom ? 8 : 6; if (designedFlows) p1 -= ecom ? 1 : 1.5;
+  var p1note = ecom ? (designedFlows ? 'Conversion work, plus designed flows beyond your templated funnels' : 'E-commerce or conversion work, your strongest area') : designedFlows ? 'Designed onboarding or activation flows, not your templated funnels' : 'Funnel work not central';
+  }
 
   // Pillar 2: experimentation and CRO
   const tests = inAny(/\b(a\/b|experiment\w*|split test\w*|hypothes\w+|cro|conversion rate)\b/i, s.duty, s.req, [title]);
@@ -110,15 +123,17 @@ export function gradeJob(job) {
 
   // Team (explicit only)
   const solo = /\b(first|founding|only|sole|solo)\s+(product\s+)?designer\b/i.test(text);
-  const team = /\b(design team|team of designers|other designers|design org|design (lead|manager|director)|head of design|vp,? design)\b/i.test(text);
+  const designers = /\b(design team|team of designers|other designers|fellow designers|designers? on (the|our) team|(two|three|four|five|several|\d+) (other )?(product )?designers|design org(anization)?)\b/i.test(text);
+  const leader = /\b(design (lead|leader|manager|director)|head of design|vp,? (of )?design)\b/i.test(text);
+  const team = designers || leader;
   const nonDesign = /\breport(s|ing)? (to|into) (the )?(co-?ceos?|ceo|cto|head of product|vp,? product|founders?)\b/i.test(text) && !team;
   // a named cross-functional team: designers work with developers, architects, PMs or data people
   const ROLES = [['developers', /\b(developers?|engineers?|engineering)\b/i], ['architects', /\barchitects?\b/i], ['product managers', /\bproduct (managers?|owners?)\b/i], ['data people', /\bdata (scientists?|resources|analysts?|engineers?)\b/i]];
   const xfnRoles = /\b(partner|collaborat|work(s|ing)? (closely )?with|alongside)\w*/i.test(text) ? ROLES.filter(([, r]) => r.test(text)).map(([n]) => n) : [];
-  const xfn = !solo && !team && xfnRoles.length >= 2;
   const list = xfnRoles.length > 2 ? xfnRoles.slice(0, -1).join(', ') + ' and ' + xfnRoles.at(-1) : xfnRoles.join(' and ');
-  const tm = solo ? 3 : team ? 8 : xfn ? 6 : nonDesign ? 5 : null;
-  const tmnote = solo ? 'Looks like the only designer' : team ? 'Names a design team or design leader' : xfn ? `Cross-functional team with ${list}; no other designers named` : nonDesign ? 'Reports into product or leadership; no design team named' : 'Not stated';
+  const xfn = !solo && !team && xfnRoles.length >= 2, pod = xfnRoles.length >= 2;
+  const tm = solo ? 3 : designers ? 8 : leader ? (pod ? 7.5 : 7) : xfn ? 6 : nonDesign ? 5 : null;
+  const tmnote = solo ? 'Looks like the only designer' : designers ? 'Names a team of designers' : leader ? `Design leader named${pod ? `, cross-functional pod with ${list}` : ''}; no other designers named` : xfn ? `Cross-functional team with ${list}; no other designers named` : nonDesign ? 'Reports into product or leadership; no design team named' : 'Not stated';
   if (solo) flags.push('Solo designer');
   if (nonDesign) flags.push('No design leader named');
 
