@@ -53,6 +53,17 @@ const CAPS = [
     gap: 'Motion, video, brand or print craft as a core duty', bridge: 'Visual and web craft; no motion portfolio' },
   { id: 'domain', cap: 'C+', test: s => inAny(/\b(experience (in|with)|background in|knowledge of)\b[^.]{0,60}\b(enterprise saas|regulated|hipaa|healthcare|health ?tech|legal|payments?|fintech|banking|insurance|benefits)\b/i, s.req),
     gap: 'Domain depth (enterprise SaaS, health, legal, payments or fintech)', bridge: 'E-commerce subscription and checkout work' },
+  { id: 'creative', cap: 'D', test: s => {   // the core of the role is creative or brand craft, not product and web
+      const c = new Set(), all = [...s.duty, ...s.req].join('\n');
+      for (const m of all.matchAll(/\b(art direct\w*|brand (identity|identities|strategy|creative|campaigns?)|conceptual|concepts?\b|campaigns?|print|photography|3d\b|motion|typography|packaging|illustration|editorial|cultural)/gi)) c.add(m[1].toLowerCase().slice(0, 6));
+      const p = (all.match(/\b(funnels?|conversion|figma|ux|user experience|product design|prototyp\w*|design systems?|a\/b|usability|web app)/gi) || []).length;
+      return c.size >= 3 && p <= 1; },
+    gap: 'Art direction, brand or conceptual creative as the core of the role', bridge: 'None honest; your portfolio is conversion-focused product and web work' },
+  { id: 'lead', cap: 'C-', test: s => {   // people and creative leadership
+      const c = new Set();
+      for (const m of [...s.duty, ...s.req].join('\n').matchAll(/\b(mentor\w*|role model|manag\w* (a team of |the )?designers|line manag\w*|direct reports?|careers?( plans?| development| growth| progression)|hiring|recruit\w* designers|resourcing|creative direction|performance reviews?)\b/gi)) c.add(m[1].toLowerCase().slice(0, 5));
+      return c.size >= 2; },
+    gap: 'Managing designers: careers, hiring, resourcing or creative direction', bridge: 'None formal; you have not managed a design team' },
   { id: 'citizen', cap: 'C', test: s => inAny(/\b(u\.?s\.? citizen(ship)?|must be a citizen)\b/i, s.req, s.other),
     gap: 'U.S. citizenship requirement', bridge: 'Check eligibility before applying' },
 ];
@@ -91,6 +102,7 @@ export function gradeJob(job) {
   var p1 = ecom ? 8 : 6; if (designedFlows) p1 -= ecom ? 1 : 1.5;
   var p1note = ecom ? (designedFlows ? 'Conversion work, plus designed flows beyond your templated funnels' : 'E-commerce or conversion work, your strongest area') : designedFlows ? 'Designed onboarding or activation flows, not your templated funnels' : 'Funnel work not central';
   }
+  if (!/\b(funnels?|conversion|checkout|onboarding|activation|user journeys?|user flows?|a\/b|experiment\w*|growth)\b/i.test(text)) { p1 = Math.min(p1, 2.5); p1note = 'No funnels, flows or conversion anywhere in the posting'; }
 
   // Pillar 2: experimentation and CRO
   const tests = inAny(/\b(a\/b|experiment\w*|split test\w*|hypothes\w+|cro|conversion rate)\b/i, s.duty, s.req, [title]);
@@ -104,6 +116,8 @@ export function gradeJob(job) {
   let p3 = 7; const p3notes = [];
   if (capOn('system')) { p3 = 5; p3notes.push('Asks you to own or build a system, tokens or libraries'); }
   if (capOn('motion')) { p3 = Math.min(p3, 4.5); p3notes.push('Motion, video or brand craft required'); }
+  if (capOn('creative')) { p3 = Math.min(p3, 2.5); p3notes.push('Art direction and brand craft, not product UI'); }
+  else if (!/\b(figma|design systems?|component librar\w+|ui kits?|sketch)\b/i.test(text)) { p3 = Math.min(p3, 3); p3notes.push('Figma and design systems never mentioned'); }
   const p3note = p3notes.join('; ') || 'Figma and visual craft at your level';
 
   // Level fit
@@ -114,7 +128,8 @@ export function gradeJob(job) {
   const consultRank = /\b(senior|sr\.?) associate\b/i.test(title);   // a mid-level consulting rank, not a senior design title
   const seniorProduct = !consultRank && /\b(senior|sr\.?)\b/i.test(title) && /\bproduct\b/i.test(title);
   let lv = 8, lvnote;
-  if (aboveTitle) { lv = 4; lvnote = 'Title is above your real level'; }
+  if (capOn('lead')) { lv = 4; lvnote = 'Manages designers, resourcing or creative direction; you have not led a design team'; }
+  else if (aboveTitle) { lv = 4; lvnote = 'Title is above your real level'; }
   else if (seniorProduct) { lv = 5.5; lvnote = 'Senior Product Designer at a tech company is a long shot'; }
   // a broad list ("product design, UX/UI, digital...") counts your web and UX years
   else if (req && /product design|tech|saas|b2b/i.test(req.ctx) && !/\b(ux|ui|digital|web|related)\b/i.test(req.ctx)) { lv = req.n >= 5 ? 5.5 : 7; lvnote = `${req.n}+ yrs of product design asked; your title history is web designer`; }
@@ -123,12 +138,12 @@ export function gradeJob(job) {
 
   // Team (explicit only)
   const solo = /\b(first|founding|only|sole|solo)\s+(product\s+)?designer\b/i.test(text);
-  const designers = /\b(design team|team of designers|other designers|fellow designers|designers? on (the|our) team|(two|three|four|five|several|\d+) (other )?(product )?designers|design org(anization)?)\b/i.test(text);
-  const leader = /\b(design (lead|leader|manager|director)|head of design|vp,? (of )?design)\b/i.test(text);
+  const designers = /\b(design directors|junior designers|design team|team of designers|other designers|fellow designers|designers? on (the|our) team|(two|three|four|five|several|\d+) (other )?(product )?designers|design org(anization)?)\b/i.test(text);
+  const leader = /\b(design (lead|leader|manager|director)s?|head of design|vp,? (of )?design)\b/i.test(text);
   const team = designers || leader;
   const nonDesign = /\breport(s|ing)? (to|into) (the )?(co-?ceos?|ceo|cto|head of product|vp,? product|founders?)\b/i.test(text) && !team;
   // a named cross-functional team: designers work with developers, architects, PMs or data people
-  const ROLES = [['developers', /\b(developers?|engineers?|engineering)\b/i], ['architects', /\barchitects?\b/i], ['product managers', /\bproduct (managers?|owners?)\b/i], ['data people', /\bdata (scientists?|resources|analysts?|engineers?)\b/i]];
+  const ROLES = [['developers', /\b(developers?|engineers?|engineering)\b/i], ['architects', /\barchitects?\b/i], ['product managers', /\bproduct (managers?|owners?)\b/i], ['data people', /\bdata (scientists?|resources|analysts?|engineers?)\b/i], ['project managers', /\bproject managers?\b/i], ['resource managers', /\bresource managers?\b/i]];
   const xfnRoles = /\b(partner|collaborat|work(s|ing)? (closely )?with|alongside)\w*/i.test(text) ? ROLES.filter(([, r]) => r.test(text)).map(([n]) => n) : [];
   const list = xfnRoles.length > 2 ? xfnRoles.slice(0, -1).join(', ') + ' and ' + xfnRoles.at(-1) : xfnRoles.join(' and ');
   const xfn = !solo && !team && xfnRoles.length >= 2, pod = xfnRoles.length >= 2;
@@ -145,7 +160,8 @@ export function gradeJob(job) {
     const yr = v => p.hourly ? v * 2080 : v;
     const lo = yr(p.min), hi = yr(p.max), gapsLower = 0.35;
     landing = Math.round((lo + (hi - lo) * gapsLower) / 1000) * 1000;
-    if (hi / lo > 1.4) flags.push('Wide pay band');
+    if (hi / lo > 2) flags.push(`Pay band over 2x wide (${job.pay.summary}), a sign the level is undefined`);
+    else if (hi / lo > 1.4) flags.push('Wide pay band');
     if (p.hourly) {   // hourly pay usually means contract: judge it against your $60 to $70/hr contract range
       const rate = p.min + (p.max - p.min) * gapsLower;
       pay = rate >= 70 ? 8 : rate >= 60 ? 6.5 : rate >= 50 ? 4 : 2;
@@ -180,7 +196,7 @@ export function gradeJob(job) {
   if (aboveTitle || seniorProduct) capsHit.push({ cap: 'B-', why: 'Level above your real level' });
   if (capsHit.length) {
     let cap = capsHit.reduce((a, c) => lower(a, c.cap), 'A');
-    if (capsHit.length >= 2) cap = step(cap);
+    if (capsHit.length >= 2 && cap !== 'D') cap = step(cap);   // D is the floor: a capped role is a Skip, not an F
     letter = lower(letter, cap);
   }
   if (req && /product design|tech/i.test(req.ctx) && !gaps.some(g => /title/.test(g.gap))) gaps.push({ gap: `${req.n}+ years of product design at a tech company`, bridge: 'Growth and conversion work across e-commerce, with results' });
@@ -215,7 +231,7 @@ export function gradeJob(job) {
     : r >= RANK.indexOf('B-') && (lifeAvg ?? 0) >= 7 && pay != null ? 'Apply + Humans'
     : r >= RANK.indexOf('B-') ? 'Worth a call'
     : 'Apply only';
-  const capLine = capsHit.length ? `Capped at ${capsHit.reduce((a, c) => lower(a, c.cap), 'A')}${capsHit.length >= 2 ? ', one more step for several gaps' : ''}` : '';
+  const capLine = capsHit.length ? `Capped at ${capsHit.reduce((a, c) => lower(a, c.cap), 'A')}${capsHit.length >= 2 && capsHit.reduce((a, c) => lower(a, c.cap), 'A') !== 'D' ? ', one more step for several gaps' : ''}` : '';
   const why = blocker || (verdict === 'Apply + Humans' ? 'Real fit and the life side works'
     : verdict === 'Worth a call' ? (pay == null ? 'Promising, but pay or setup needs a conversation' : 'Promising, with a gap worth talking through')
     : verdict === 'Apply only' ? 'Long shot, low-effort application' : 'Not a fit');

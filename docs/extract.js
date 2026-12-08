@@ -64,7 +64,8 @@ const val = s => { const k = /k/i.test(s); const v = parseFloat(s.replace(/[,\s$
 const money = v => v >= 1000 ? `$${Math.round(v / 1000)}K` : `$${v}`;
 
 export function extractPay(text, atsPay = '') {
-  const src = `${atsPay}\n${text || ''}`;
+  // older saves may still hold entities, and Greenhouse puts the dash between pay spans: "$60,000&mdash;$140,000"
+  const src = `${atsPay}\n${text || ''}`.replace(/&mdash;|&#8212;/g, '—').replace(/&ndash;|&#8211;/g, '–').replace(/&nbsp;/g, ' ');
   const ranges = [];
   for (const m of src.matchAll(RANGE)) {
     let a = val(m[1]), b = val(m[2]);
@@ -107,7 +108,8 @@ export function extractPay(text, atsPay = '') {
 // HTML job description to readable text with paragraphs and bullets kept.
 export function htmlToText(html) {
   const dec = s => String(s || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
-    .replace(/&#39;|&apos;/g, "'").replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&');
+    .replace(/&#39;|&apos;/g, "'").replace(/&nbsp;/g, ' ').replace(/&mdash;/g, '—').replace(/&ndash;/g, '–')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&amp;/g, '&');
   return dec(dec(html)
     .replace(/<li[^>]*>/gi, '\n• ').replace(/<\/(p|div|h\d|ul|ol|tr)>|<br\s*\/?>/gi, '\n')
     .replace(/<[^>]+>/g, ''))
