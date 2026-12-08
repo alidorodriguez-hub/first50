@@ -2,7 +2,7 @@
 // It reads what a posting REQUIRES (not which words appear), scores five weighted pillars,
 // then applies caps for real gaps. The letter is capped by the weakest real requirement.
 // Every result says it's an automated read: check the posting before deciding.
-import { westernHours } from './extract.js';
+import { westernHours, clearance } from './extract.js';
 
 const RANK = ['F', 'D', 'D+', 'C-', 'C', 'C+', 'B-', 'B', 'B+', 'A-', 'A'];
 const toLetter = s => s >= 9.2 ? 'A' : s >= 8.5 ? 'A-' : s >= 8 ? 'B+' : s >= 7.5 ? 'B' : s >= 6.5 ? 'B-' : s >= 5.3 ? 'C+' : s >= 4.5 ? 'C' : s >= 4 ? 'C-' : s >= 3.5 ? 'D+' : s >= 2.5 ? 'D' : 'F';
@@ -53,8 +53,8 @@ const CAPS = [
     gap: 'Motion, video, brand or print craft as a core duty', bridge: 'Visual and web craft; no motion portfolio' },
   { id: 'domain', cap: 'C+', test: s => inAny(/\b(experience (in|with)|background in|knowledge of)\b[^.]{0,60}\b(enterprise saas|regulated|hipaa|healthcare|health ?tech|legal|payments?|fintech|banking|insurance|benefits)\b/i, s.req),
     gap: 'Domain depth (enterprise SaaS, health, legal, payments or fintech)', bridge: 'E-commerce subscription and checkout work' },
-  { id: 'clearance', cap: 'C', test: s => inAny(/\b(security clearance|public trust|u\.?s\.? citizen(ship)?|must be a citizen)\b/i, s.req, s.other),
-    gap: 'Clearance or citizenship requirement', bridge: 'Check eligibility before applying' },
+  { id: 'citizen', cap: 'C', test: s => inAny(/\b(u\.?s\.? citizen(ship)?|must be a citizen)\b/i, s.req, s.other),
+    gap: 'U.S. citizenship requirement', bridge: 'Check eligibility before applying' },
 ];
 
 // ---------- 3. Grade ----------
@@ -67,6 +67,8 @@ export function gradeJob(job) {
   const loc = job.location || '';
   const setup = job.setup || {};
   const tzLine = setup.type !== 'On-site' ? westernHours(text) : '';
+  const clear = clearance(text);
+  if (clear === 'obtain') flags.push('Clearance needed later (must be able to obtain one)');
   const excludesNY = /\b(not (open|available) to|exclud\w+|cannot (hire|employ)|except)\b[^.]{0,60}\b(new york|\bny\b)/i.test(text);
   const heavyOnsite = setup.type === 'On-site' || setup.days >= 4;
   const thirdParty = /himalayas|we work remotely|remote rocketship/i.test(job.ats || '') && job.url && !/(greenhouse|lever|ashby|workday|smartrecruiters|workable|rippling|recruitee|applytojob|bamboohr|jobvite)/i.test(job.url);
@@ -165,7 +167,8 @@ export function gradeJob(job) {
 
   // Hard blockers
   let blocker = '';
-  if (excludesNY) blocker = 'Excludes New York hires';
+  if (clear === 'active') blocker = 'Requires an active security clearance';
+  else if (excludesNY) blocker = 'Excludes New York hires';
   else if (tzLine) blocker = 'Wants Central or Pacific hours, not Eastern';
   else if (heavyOnsite && !(p && (p.hourly ? p.max * 2080 : p.max) >= 160000)) blocker = `${setup.days ? setup.days + ' days' : 'Fully'} onsite without exceptional pay`;
   else if (thirdParty) flags.push('Third-party listing, check the company\'s own careers page');

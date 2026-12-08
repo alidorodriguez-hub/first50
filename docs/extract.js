@@ -119,3 +119,14 @@ export function westernHours(text) {
   }
   return '';
 }
+
+// Clearance: 'active' means the job needs one you already hold (a skip). 'obtain' means
+// you'd need to be able to get one later, which is fine. '' means not mentioned.
+export function clearance(text) {
+  const lines = String(text || '').split(/(?<=[.!?\n])\s+/).filter(l => /\b(clearance|ts\/sci|top secret|secret level|polygraph|public trust)\b/i.test(l));
+  if (!lines.length) return '';
+  const obtain = /\b(obtain|eligib\w*|able to (get|be granted)|willing\w* to|sponsor\w*|apply for|be granted)\b/i;
+  const active = /\b(active|current(ly)?|existing|hold|holds|holding|possess\w*|must have|already|in place|will not be considered)\b/i;
+  for (const l of lines) if (active.test(l) && !obtain.test(l)) return 'active';
+  return 'obtain';
+}
