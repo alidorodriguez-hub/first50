@@ -1,20 +1,76 @@
 {
- "updated": "2026-12-09T15:57:58.113Z",
+ "updated": "2026-12-10T06:11:19.145Z",
  "boards": 101,
  "failures": [
-  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
-  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429"
+  "workday/tiaa|wd1|Search|TIAA: 429",
+  "workday/horizonmedia|wd1|CareerOpportunities|Horizon Media: 429",
+  "workday/iheartmedia|wd5|External_iHM|iHeartMedia: 429",
+  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429",
+  "workday/autonation|wd5|careers|AutoNation: 429",
+  "workday/uslbm|wd1|uslbm|US LBM: 429",
+  "Workday detail wd:dentsuaegis:R1138196: 429",
+  "Workday detail wd:dentsuaegis:R1107197: 429",
+  "Workday detail wd:dentsuaegis:R1123096: 429",
+  "Workday detail wd:dentsuaegis:R1136814: 429",
+  "Workday detail wd:cvshealth:R1109186: 429"
  ],
  "jobs": [
   {
-   "key": "hm:https://himalayas.app/companies/elsa-speak/jobs/ui-ux-designer-learning-team-853775575",
+   "key": "wd:dentsuaegis:R1128045",
+   "ats": "Workday",
+   "company": "Dentsu",
+   "title": "Senior Designer, Growth",
+   "location": "New York",
+   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
+   "postedAt": "2026-12-04T06:11:19.145Z",
+   "setup": {
+    "type": "Hybrid",
+    "days": 3,
+    "fixedDays": [],
+    "summary": "Hybrid · 3 days in office",
+    "guessed": false
+   },
+   "description": "Job Description:\nSenior Designer/Design Manager, Growth\nHands-on Presentation Design & Visual Storytelling\n \nRole Overview\nThe Growth/New Business team is seeking a highly skilled Senior Designer/Design Manager to help bring our new business efforts to life through exceptional visual storytelling, presentation design, and creative problem-solving. This is a hands-on design role focused on creating high-impact pitch decks, RFP responses, capabilities materials, and business development communications.\n \nWhat You'll Do\n·                Support the design and development of high-impact pitch decks, RFP responses, and business development presentations.\n·                Transform complex business, strategy, and data-driven content into compelling visual narratives.\n·                Partner closely with Growth, Pursuit, Marketing, Strategy, and subject matter experts.\n·                Create presentation systems, visual frameworks, templates, infographics, and data visualizations.\n·                Design capabilities materials, thought leadership assets, case studies, microsites, and digital communications.\n·                Work with the senior design leads and support on pitch deliverables\n·                Present work internally and incorporate stakeholder feedback.\nQualifications\n·                4-6+ years of experience in presentation design, visual design, information design, or brand design.\n·                Expert proficiency in PowerPoint, Keynote, Figma, and Adobe Creative Suite.\n·                Strong portfolio showcasing pitch decks, presentation design, and visual storytelling.\n·                Expertise in typography, layout, information hierarchy, and data visualization.\n·                Experience developing visual systems and adapting to multiple brands.\n·                Agency and business development experience preferred.\n·                Experience with motion design, AI design tools, and multimedia content is a plus.\nWhat Makes You Successful\n·                Exceptional attention to detail and design craft.\n·                Comfortable working under tight deadlines and changing priorities.\n·                Strong collaboration and communication skills.\n·                Ability to balance strategic thinking with hands-on execution.\n·                Passion for visual storytelling and helping teams win new business.\n \nAdditional Information \nAt dentsu, we believe great work happens when we’re connected. Our hybrid way of working combines remote flexibility with regular in-person collaboration to spark ideas and strengthen our teams. Many of our employees who live within commuting distance (90 minutes) from one of our Headquarter or Hub Offices (New York, Chicago, Detroit, Los Angeles) are required to work in the office 2-3 days per week including one Team Day. The minimum number of days may vary by office and role. Dentsu may designate other HQ or Hub offices at any time. Those who do not live near an office may be designated as a remote employee, depending on the role and business needs. Regardless of your work location, we expect you to be flexible to meet the needs of our Company and clients, which may include attendance in an office from time to time.\nThe anticipated base salary range for this position is $82,800 – $100,000. Placement within the salary range is based on a variety of factors, including relevant experience, knowledge, skills, and other factors permitted by law. \nBenefits available with this position include: \n·       Medical, vision, and dental insurance, \n·       Life insurance, \n·       Short-term and long-term disability insurance, \n·       401k, \n·       Flexible paid time off, \n·       At least 15 paid holidays per year, \n·       Paid sick and safe leave, and \n·       Paid parental leave. \nDentsu also complies with applicable state and local laws regarding employee leave benefits, including, but not limited to providing time off pursuant to the Colorado Healthy Families and Workplaces Act, in accordance with its plans and policies. For further details regarding Dentsu benefits, please visit www.dentsubenefitsplus.com. \nTo begin the application process, please click on the “Apply” button at the top of this job posting. Applications will be reviewed on an ongoing basis, and qualified candidates will be contacted for next steps.  #LI-RB1 #LI-Hybrid\n\nLocation:\nNew York\nBrand:\nDentsu Solutions\nTime Type:\nFull time\nContract Type:\nPermanent\nDentsu is committed to providing equal employment opportunities to all applicants and employees. We do this without regard to race, color, national origin, sex , sexual orientation, gender identity, age, pregnancy, childbirth or related medical conditions, ancestry, physical or mental disability, marital status, political affiliation, religious practices and observances, citizenship status, genetic information, veteran status, or any other basis protected under applicable federal, state, or local law. \n\n  \n\nDentsu is committed to providing reasonable accommodation to, among others, individuals with disabilities and disabled veterans. If you need an accommodation because of a disability to search and apply for a career opportunity with us, please send an e-mail to ApplicantAccommodations@dentsu.com by clicking on the link to let us  know the nature of your accommodation request and your contact information. We are here to support you.",
+   "pay": {
+    "summary": "$83K–$100K",
+    "ranges": [
+     {
+      "min": 82800,
+      "max": 100000,
+      "label": "",
+      "hourly": false,
+      "text": "$83K–$100K"
+     }
+    ],
+    "picked": {
+     "min": 82800,
+     "max": 100000,
+     "label": "",
+     "hourly": false,
+     "text": "$83K–$100K"
+    }
+   },
+   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
+   "firstSeen": "2026-12-10T06:11:19.145Z",
+   "track": "digital",
+   "score": 65,
+   "reasons": [
+    "NYC area",
+    "Growth / CRO",
+    "6+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "hm:https://himalayas.app/companies/noctyra/jobs/web-designer",
    "ats": "Himalayas",
-   "company": "ELSA Speak",
-   "title": "UI/UX Designer, Learning Team",
-   "location": "Remote · American Samoa, Australia, Bangladesh, Bhutan, Brazil, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, India, Indonesia, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Micronesia, Federated States of, Mongolia, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Russian Federation, Samoa, Singapore, Solomon Islands, South Korea, Sri Lanka, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, United States, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna",
-   "url": "https://himalayas.app/companies/elsa-speak/jobs/ui-ux-designer-learning-team-853775575?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/elsa-speak/jobs/ui-ux-designer-learning-team-853775575",
-   "postedAt": "2026-12-07T16:49:11.000Z",
+   "company": "Noctyra",
+   "title": "Web Designer",
+   "location": "Remote · Canada, United States",
+   "url": "https://himalayas.app/companies/noctyra/jobs/web-designer?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/noctyra/jobs/web-designer",
+   "postedAt": "2026-12-09T22:41:07.000Z",
    "setup": {
     "type": "Remote",
     "days": null,
@@ -22,21 +78,18 @@
     "summary": "Remote",
     "guessed": false
    },
-   "description": "Location preferred: APAC, Brazil, or US\nAbout ELSA\nELSA is a leading innovator in English communication assessment technology, dedicated to transforming how people improve their English skills. Our flagship product, ELSA Speak, acts as a personal mobile coach, helping users enhance their communication abilities by providing real-time feedback on what they say (grammar and vocabulary) and how they say it (pronunciation and intonation). By leveraging advanced signal processing and generative AI, ELSA Speak identifies user errors and delivers precise, consistent and actionable guidance for improvement.\nAt ELSA, our vision is to be the global leader in teaching real-time, conversational English, with the aim of helping over 1.5 billion language learners worldwide. We are here to celebrate and empower every individual on the global stage to build confidence, be understood, and help share their story. Come join our very talented team of people working to make a difference using the power of AI, with our proprietary speech recognition technology!\nAbout the Role\nWe are seeking a UI/UX Designer to join the Learn Team within ELSAs AI Department a cross-functional team shaping the future of learning experiences across ELSA product ecosystem.\nYoull design intuitive, motivating, and data-informed learning interfaces, working closely with Learning Experience Designers, AI engineers, and Product Managers. The ideal candidate combines strong UX design skills with an understanding of learning design and pedagogy, creating user journeys that are not only beautiful but also educationally effective.\nKey Responsibilities\n1. Learning-Focused UX & Product Design\n\n• Design and prototype learner journeys and interfaces that make complex language learning goals feel simple, rewarding, and intuitive.\n\n• Apply learning experience principles to enhance engagement, flow, and comprehension.\n\n• Conduct user research, usability testing, and data analysis to inform design decisions and improve learning outcomes.\n\n2. Collaboration Across AI, Product, and Learning\n\n• Work closely with Learning Experience Designers to translate pedagogical goals into user-centered product features.\n\n• Partner with AI and Product teams to design experiences that integrate real-time feedback, personalization, and adaptive learning.\n\n• Create design systems and guidelines to ensure consistent, high-quality learner experiences across platforms.\n\n3. Data-Driven Design & Iteration\n\n• Use quantitative and qualitative data (engagement metrics, completion rates, UX tests) to measure and improve design effectiveness.\n\n• Collaborate with the analytics and AI teams to visualize learner progress and feedback in meaningful ways.\n\n• Iterate rapidly using tools like Figma, Figjam, Looker or Amplitude to validate design hypotheses.\n\nQualifications\n\nRequired\n\n• Bachelors degree in UI/UX Design, HCI, Interaction Design, Educational Technology, or a related field.\n\n• 46 years of experience in UI/UX, product design, or learning design, ideally in EdTech, SaaS, or mobile-first environments.\n\n• Proven ability to prototype, test, and iterate learning-focused interfaces in tools such as Figma, Sketch, or Adobe XD.\n\n• Experience designing data-informed and user-centered workflows.\n\n• Familiarity with learning psychology, instructional design principles, or digital education environments.\n\n• Excellent visual design, communication, and storytelling skills.\n\nPreferred\n\n• Experience designing AI-powered or adaptive learning systems.\n\n• Familiarity with language learning products or communication training.\n\n• Understanding of localization and accessibility in global markets.\n\n• Basic skills in motion design or micro-interaction prototyping.\n\nWhy Join ELSA\n\n• Shape the future of AI-driven English learning, reaching billions of users globally.\n\n• Collaborate with a world-class team at the intersection of AI, product, and pedagogy.\n\n• Contribute to a mission that helps people build confidence and communicate freely.\n\n• Competitive compensation and benefits package.\n\n• Flexible remote-first environment with opportunities for impact and growth.\n\nOriginally posted on Himalayas",
+   "description": "This role designs the public website and, when the engagement includes it, the product interface as one system. The client should not look like two companies. Pages are designed for the content the organization has and the engineering constraints that already exist, and they are prepared so they can be published.\nYou apply the brand's mark, type, and color, and you design the structure, the grid, and the responsive behavior. The sentences on the page are part of the layout.\nResponsibilities\n\n• Design the marketing site: structure, typography, grid, and the pages the organization will publish.\n\n• Design the signed-in product surface so it belongs to the same system, when that surface is in scope.\n\n• Apply the brand system, and flag the places the system does not yet cover.\n\n• Design for the real content, including pages that are sparse and pages that are long.\n\n• Specify responsive behavior, including navigation and type at the widths the site will be read.\n\n• Prepare the pages so engineering can implement them without a second design pass to discover the layout.\n\n• Review the implementation against the design before the client publishes.\n\nQualifications\n\n• A marketing site you designed that shipped, available to show.\n\n• A public site and a product designed to read as one organization.\n\n• Specifications for type, grid, and responsive behavior, not only a desktop composition.\n\n• Layouts in which the writing was designed, not pasted into a frame.\n\n• A review of an implementation, and the corrections that were then made.\n\nOriginally posted on Himalayas",
    "pay": {
     "summary": "",
     "ranges": [],
     "picked": null
    },
-   "applyUrl": "https://himalayas.app/companies/elsa-speak/jobs/ui-ux-designer-learning-team-853775575?utm_source=api",
-   "firstSeen": "2026-12-09T15:57:58.113Z",
-   "track": "product",
-   "score": 85,
+   "applyUrl": "https://himalayas.app/companies/noctyra/jobs/web-designer?utm_source=api",
+   "firstSeen": "2026-12-10T06:11:19.145Z",
+   "track": "digital",
+   "score": 65,
    "reasons": [
-    "Remote",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping"
+    "Remote"
    ],
    "repostOf": null,
    "baseline": false
@@ -112,6 +165,57 @@
    "baseline": false
   },
   {
+   "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
+   "ats": "Ashby",
+   "company": "Lunar Solar Group",
+   "title": "Senior UX/UI Designer (CRO)",
+   "location": "United States",
+   "url": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31",
+   "postedAt": "2026-10-12T21:30:38.384+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "About Lunar Solar Group:\nLunar Solar Group is a high-impact advertising agency that collaborates with consumer-focused brands to identify growth opportunities and implement disruptive marketing strategies. We combine digital marketing expertise and a suite of creative services to help brands scale. As a globally recognized growth consultancy, technology studio, and full-service digital marketing agency, we solve complex growth challenges and build brands through proprietary technology, innovative strategy, channel expertise, and flawless execution. Lunar has built a track record of excellence across various verticals, including durable goods, consumer packaged goods, and SaaS. While highlighting potential growth opportunities for clients, Lunar itself continues to expand rapidly.\n\nOur Culture\nWe’re a fast-moving, highly collaborative team of senior strategists, creatives, and technologists who push the boundaries of what performance creative can achieve. We value ownership, rigor, curiosity, and the confidence to challenge assumptions—with data.\nWorking at Lunar means operating at a high bar. We celebrate wins, learn quickly from failures, and invest deeply in our people. Whether remote or hybrid, our team shows up as thoughtful partners to one another and trusted advisors to our clients.\n\nAbout the role\nLunar is hiring a Senior UX/UI Designer to help lead website and landing page design across our Shopify client roster. You'll own projects end to end: strategy, wireframes, high-fidelity UI, interactive prototypes and dev handoff.\nDesign at Lunar sits at the center of three areas of work:\n\n• Onsite design: full-site redesigns, homepages, PDPs, PLPs and carts for DTC brands on Shopify.\n\n• Landing pages: paid media landing pages and post-click funnels built in our no-code page builder.\n\n• CRO test design: A/B test variants and experiments, built from hypotheses with our CRO lead and shipped on a steady testing cadence.\n\nThis is a hands-on senior role with a strong CRO lens. You'll work closely with our CRO lead, turning test hypotheses into designs and test results into better-converting experiences.\nYou'll partner with strategy, paid media, creative, development and project management to tie every design decision to client growth goals.\n\nWhat you'll own.\n\n• Site design: Lead UX/UI for full-site redesigns, homepages, PDPs, PLPs and carts, from discovery and IA through final UI.\n\n• Landing pages: Design landing pages and post-click funnels for paid traffic, from ad click to checkout.\n\n• CRO partnership: Partner with the CRO lead on site audits, hypotheses and test roadmaps. Design A/B test variants and help analyze results.\n\n• Prototyping and handoff: Build interactive prototypes in Figma or HTML/CSS that double as client presentations and developer handoff.\n\n• Shopify execution: Design responsive, mobile-first experiences that hold up in real builds, including sections, blocks, apps and theme constraints.\n\n• Design systems: Contribute to component libraries and page-builder section systems used across clients.\n\n• Content hierarchy: Shape page narrative and provide general copy direction for headlines, offers and buy box messaging.\n\n• Client presentation: Present concepts, share rationale behind design decisions, and fold in feedback without losing the lens of best practices.\n\n• Dev collaboration: Work with developers on feasibility, handoff, and QA.\n\n• Process: Improve design SOPs, file organization and workflows, including AI-assisted design and prototyping.\n\nRequirements\n\n• 5+ years of UX/UI design experience, focused on ecommerce websites and landing pages\n\n• Hands-on CRO experience: you've designed tests, read the results and can point to conversion impact\n\n• Shopify knowledge, including themes, sections, metafields/objects, common apps and how designs get built\n\n• Advanced Figma skills: auto layout, variants, components, tokens and prototyping\n\n• Agency or multi-client experience\n\n• A portfolio showing process and shipped ecommerce work, ideally with results\n\n• DTC or CPG brand experience (supplements, beverage, beauty, wellness) preferred\n\n• Working knowledge of HTML, CSS and JavaScript preferred\n\n• Familiarity with GA4, heatmaps, session recordings and A/B testing tools such as Intelligems, Hotjar or Microsoft Clarity\n\n• Experience with landing page builders and direct-response page structure\n\n• AI proficiency a plus: experience using AI tools for design, prototyping or front-end code (e.g. Claude, Codex, Figma AI)\n\nWho you are\n\n• A designer who measures good design by how it performs\n\n• Opinionated, and able to defend a point of view with rationale and data\n\n• Comfortable presenting to clients and senior stakeholders\n\n• Fast, organized and able to run several projects at once\n\n• Detail-obsessed through QA and launch\n\n• A clear communicator with developers, strategists and copywriters\n\n• Generous with feedback and interested in mentoring other designers\n\n• Curious about new tools and quick to put them to work\n\nTop Reasons You’ll Love It Here:\n\n• Accelerated career growth and leadership opportunities.\n\n• Direct mentorship and collaboration with senior leaders across departments.\n\n• A talented, supportive, and passionate team that loves what we do.\n\n• Competitive benefits including 100% paid Medical, Dental, Vision, STD, LTD, and Life insurance.\n\n• 401K with company match.\n\n• Generous PTO and holidays, plus a day off during your birthday week!",
+   "pay": {
+    "summary": "$90K–$110K",
+    "ranges": [
+     {
+      "min": 90000,
+      "max": 110000,
+      "label": "",
+      "hourly": false,
+      "text": "$90K–$110K"
+     }
+    ],
+    "picked": {
+     "min": 90000,
+     "max": 110000,
+     "label": "",
+     "hourly": false,
+     "text": "$90K–$110K"
+    }
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "stretch",
+   "score": 83,
+   "reasons": [
+    "Remote",
+    "E-commerce",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "ab:quo:53c8fc5d-e301-435a-a760-fbe431e17e62",
    "ats": "Ashby",
    "company": "Quo",
@@ -170,57 +274,6 @@
     "Design systems",
     "Prototyping",
     "4+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
-   "ats": "Ashby",
-   "company": "Lunar Solar Group",
-   "title": "Senior UX/UI Designer (CRO)",
-   "location": "United States",
-   "url": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31",
-   "postedAt": "2026-10-12T21:30:38.384+00:00",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "About Lunar Solar Group:\nLunar Solar Group is a high-impact advertising agency that collaborates with consumer-focused brands to identify growth opportunities and implement disruptive marketing strategies. We combine digital marketing expertise and a suite of creative services to help brands scale. As a globally recognized growth consultancy, technology studio, and full-service digital marketing agency, we solve complex growth challenges and build brands through proprietary technology, innovative strategy, channel expertise, and flawless execution. Lunar has built a track record of excellence across various verticals, including durable goods, consumer packaged goods, and SaaS. While highlighting potential growth opportunities for clients, Lunar itself continues to expand rapidly.\n\nOur Culture\nWe’re a fast-moving, highly collaborative team of senior strategists, creatives, and technologists who push the boundaries of what performance creative can achieve. We value ownership, rigor, curiosity, and the confidence to challenge assumptions—with data.\nWorking at Lunar means operating at a high bar. We celebrate wins, learn quickly from failures, and invest deeply in our people. Whether remote or hybrid, our team shows up as thoughtful partners to one another and trusted advisors to our clients.\n\nAbout the role\nLunar is hiring a Senior UX/UI Designer to help lead website and landing page design across our Shopify client roster. You'll own projects end to end: strategy, wireframes, high-fidelity UI, interactive prototypes and dev handoff.\nDesign at Lunar sits at the center of three areas of work:\n\n• Onsite design: full-site redesigns, homepages, PDPs, PLPs and carts for DTC brands on Shopify.\n\n• Landing pages: paid media landing pages and post-click funnels built in our no-code page builder.\n\n• CRO test design: A/B test variants and experiments, built from hypotheses with our CRO lead and shipped on a steady testing cadence.\n\nThis is a hands-on senior role with a strong CRO lens. You'll work closely with our CRO lead, turning test hypotheses into designs and test results into better-converting experiences.\nYou'll partner with strategy, paid media, creative, development and project management to tie every design decision to client growth goals.\n\nWhat you'll own.\n\n• Site design: Lead UX/UI for full-site redesigns, homepages, PDPs, PLPs and carts, from discovery and IA through final UI.\n\n• Landing pages: Design landing pages and post-click funnels for paid traffic, from ad click to checkout.\n\n• CRO partnership: Partner with the CRO lead on site audits, hypotheses and test roadmaps. Design A/B test variants and help analyze results.\n\n• Prototyping and handoff: Build interactive prototypes in Figma or HTML/CSS that double as client presentations and developer handoff.\n\n• Shopify execution: Design responsive, mobile-first experiences that hold up in real builds, including sections, blocks, apps and theme constraints.\n\n• Design systems: Contribute to component libraries and page-builder section systems used across clients.\n\n• Content hierarchy: Shape page narrative and provide general copy direction for headlines, offers and buy box messaging.\n\n• Client presentation: Present concepts, share rationale behind design decisions, and fold in feedback without losing the lens of best practices.\n\n• Dev collaboration: Work with developers on feasibility, handoff, and QA.\n\n• Process: Improve design SOPs, file organization and workflows, including AI-assisted design and prototyping.\n\nRequirements\n\n• 5+ years of UX/UI design experience, focused on ecommerce websites and landing pages\n\n• Hands-on CRO experience: you've designed tests, read the results and can point to conversion impact\n\n• Shopify knowledge, including themes, sections, metafields/objects, common apps and how designs get built\n\n• Advanced Figma skills: auto layout, variants, components, tokens and prototyping\n\n• Agency or multi-client experience\n\n• A portfolio showing process and shipped ecommerce work, ideally with results\n\n• DTC or CPG brand experience (supplements, beverage, beauty, wellness) preferred\n\n• Working knowledge of HTML, CSS and JavaScript preferred\n\n• Familiarity with GA4, heatmaps, session recordings and A/B testing tools such as Intelligems, Hotjar or Microsoft Clarity\n\n• Experience with landing page builders and direct-response page structure\n\n• AI proficiency a plus: experience using AI tools for design, prototyping or front-end code (e.g. Claude, Codex, Figma AI)\n\nWho you are\n\n• A designer who measures good design by how it performs\n\n• Opinionated, and able to defend a point of view with rationale and data\n\n• Comfortable presenting to clients and senior stakeholders\n\n• Fast, organized and able to run several projects at once\n\n• Detail-obsessed through QA and launch\n\n• A clear communicator with developers, strategists and copywriters\n\n• Generous with feedback and interested in mentoring other designers\n\n• Curious about new tools and quick to put them to work\n\nTop Reasons You’ll Love It Here:\n\n• Accelerated career growth and leadership opportunities.\n\n• Direct mentorship and collaboration with senior leaders across departments.\n\n• A talented, supportive, and passionate team that loves what we do.\n\n• Competitive benefits including 100% paid Medical, Dental, Vision, STD, LTD, and Life insurance.\n\n• 401K with company match.\n\n• Generous PTO and holidays, plus a day off during your birthday week!",
-   "pay": {
-    "summary": "$90K–$110K",
-    "ranges": [
-     {
-      "min": 90000,
-      "max": 110000,
-      "label": "",
-      "hourly": false,
-      "text": "$90K–$110K"
-     }
-    ],
-    "picked": {
-     "min": 90000,
-     "max": 110000,
-     "label": "",
-     "hourly": false,
-     "text": "$90K–$110K"
-    }
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31/application",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "stretch",
-   "score": 83,
-   "reasons": [
-    "Remote",
-    "E-commerce",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "Consumer",
-    "5+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -416,6 +469,41 @@
    "baseline": false
   },
   {
+   "key": "wd:stord:JR103385",
+   "ats": "Workday",
+   "company": "Stord",
+   "title": "Lead Brand Designer",
+   "location": "Remote, United States / Remote - Canada",
+   "url": "https://stord.wd503.myworkdayjobs.com/en-US/Stord_External_Career/job/Remote-United-States/Lead-Brand-Designer_JR103385",
+   "postedAt": "2026-11-10T06:11:19.145Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "ABOUT STORD\n\nStord is The Consumer Experience Company, powering seamless checkout through delivery for today's leading brands. Stord is rapidly growing and strategically scaling teams across the entire company, and seeking energetic experts to help us achieve our mission.\n\nBy combining comprehensive commerce-enablement technology with high-volume fulfillment services, Stord provides brands a platform to compete with retail giants. Stord manages over $10 billion of commerce annually through its fulfillment, warehousing, transportation, and operator-built software suite including OMS, Pre- and Post-Purchase, and WMS platforms. Stord is leveling the playing field for all brands to deliver the best consumer experience at scale.\n\nWith Stord, brands can increase cart conversion, improve unit economics, and drive sustained customer loyalty. Stord’s end-to-end commerce solutions combine best-in-class omnichannel fulfillment and shipping with leading technology to ensure fast shipping, reliable delivery promises, easy access to more channels, and improved margins on every order.\n\nHundreds of leading DTC and B2B companies like True Classic, Native, Seed Health, goodr, Sundays for Dogs, and more trust Stord to deliver industry-leading consumer experiences on every order. Stord is headquartered in Atlanta with facilities across the United States, Canada, and Europe. Stord is backed by top-tier investors including Kleiner Perkins, Franklin Templeton, Founders Fund, Strike Capital, Baillie Gifford, and Salesforce Ventures.\n\nStord is hiring a remote Lead Brand Designer to own and evolve its visual identity across the website, product marketing, events, sales collateral, and social. It's a hands-on player-coach role. You'll set creative direction, build scalable brand guidelines and templates, guide a small team of designers and freelancers, and still design high-impact work yourself. You'll partner closely with Product Marketing, Demand Gen, Content, Sales, Product Design, and leadership. We're looking for 8+ years of brand design experience (2+ leading), advanced Figma and Adobe skills, a strong portfolio, and someone organized and comfortable with ambiguity in a fast-paced environment.\n\nABOUT THE ROLE\nAre you a seasoned Swiss Army knife brand designer with the appetite to both lead and execute world-class designs, ranging from website redesigns and experiential activations to OOH, print, and more, with equal parts speed and precision? If so, read on! We're on the hunt for a Lead Brand Designer who can help us bring the brand to life and ensure the world knows Stord as the leader in commerce.\n\nIn this role, you will focus on defining, evolving, and protecting Stord's visual identity across every place customers, brands, and prospects meet us, from the website and product marketing to events, sales collateral, and social. You will translate Stord's positioning as The Consumer Experience Company into a distinctive, cohesive brand system that builds trust, sharpens differentiation, and supports pipeline growth and brand awareness. This role is a hands-on player-coach: a creative leader with strong craft who sets the design direction, raises the bar for the team's work, and still opens the files and ships.\nYou will have the opportunity to guide a small team of designers and freelance partners, and you will partner closely with Product Marketing, Demand Generation, Content, Sales, Product Design, and Executive leadership. Expect a fast-moving, collaborative environment where brand decisions connect directly to business outcomes. This is a remote opportunity.\n\nWhat You'll Do\n\n• Own the brand system: Maintain and evolve Stord's visual identity, including logo, color, typography, illustration, iconography, photography, motion, and layout, and keep it documented in clear, usable guidelines and templates.\n• Set creative direction: Define the design vision for campaigns, launches, the website, events, and sales enablement, and ensure every asset looks and feels unmistakably Stord.\n• Design high-impact work: Create standout assets across digital and print, such as landing pages, ads, decks, one-pagers, social content, trade show environments, and swag, from concept through final production.\n• Lead and coach the team: Guide designers and freelancers, give clear and constructive feedback, set quality standards, manage priorities and workflow, and help team members grow their craft.\n• Partner across the business: Work with Product Marketing, Demand Gen, Content, Sales, and Product Design to turn briefs and business goals into compelling creative, and balance speed with quality as priorities shift.\n• Scale brand consistency: Build reusable templates, design components, and self-serve resources so teams across Stord can produce on-brand work quickly, and review high-visibility work for brand alignment.\n• Connect design to results: Use performance data, feedback, and testing to inform creative decisions, and show how brand work contributes to awareness, engagement, and pipeline.\n• Manage agencies and vendors: Brief, direct, and review work from external creative partners, printers, and production vendors, and manage creative budgets where applicable.\n\nWhat You'll Need\n\n• Bachelor's degree in Graphic Design, Visual Communication, Fine Arts, or a related field, or equivalent practical experience.\n• 7+ years of brand or graphic design experience, including 2+ years leading projects, designers, or creative direction. B2B technology, SaaS, or supply chain and logistics experience is a plus.\n• Brand systems expertise: A track record of building or evolving a brand identity and scalable guidelines that teams actually use.\n• Visual craft: Exceptional typography, layout, color, and composition skills across digital, print, and presentation formats, backed by a strong portfolio.\n• Design tools fluency: Advanced proficiency in Figma and the Adobe Creative Suite (Illustrator, Photoshop, InDesign), plus experience with Google Slides or PowerPoint for sales and executive decks.\n• Leadership and feedback: Proven ability to coach designers, give actionable critique, and manage creative workflow, intake, and deadlines.\n• Cross-functional communication: Ability to present and defend design decisions to stakeholders, translate business goals into creative, and collaborate with Marketing, Sales, and Product.\n• Project management: Exceptional organization and the ability to develop systems that allow both the team and yourself to do your best work.\n• Fast-paced adaptability: Experience and comfort working in a fast-paced environment with ambiguity.\n\nBonus Points\n\n• Motion design and video skills (After Effects, Premiere, or similar), and familiarity with Webflow, HubSpot, or other web and marketing platforms.\n• Experience using AI-assisted design tools responsibly to speed up concepting and production while protecting brand quality.\n• Bachelor's or Master's degree in Graphic Design or Visual Communication from a program with a strong branding focus.\n• Experience at a high-growth B2B SaaS, e-commerce, logistics, or supply chain technology company, or at a brand-focused design agency.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://stord.wd503.myworkdayjobs.com/en-US/Stord_External_Career/job/Remote-United-States/Lead-Brand-Designer_JR103385",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "digital",
+   "score": 76,
+   "reasons": [
+    "Remote",
+    "E-commerce",
+    "Growth / CRO",
+    "Consumer",
+    "2+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "hm:https://himalayas.app/companies/dfbooking-recruitment-services/jobs/senior-ux-designer-ecommerce-experience",
    "ats": "Himalayas",
    "company": "Dfbooking Recruitment Services",
@@ -464,37 +552,6 @@
    ],
    "repostOf": null,
    "baseline": true
-  },
-  {
-   "key": "wd:uslbm:R15125",
-   "ats": "Workday",
-   "company": "US LBM",
-   "title": "Designer",
-   "location": "Jacksonville, FL",
-   "url": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Jacksonville-FL/Designer_R15125-1",
-   "postedAt": "2026-12-07T15:57:58.113Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Since 1979, Manning Building Supplies has been in the business of supplying Florida’s builders with the materials and support they need to get the job done. Now based in Jacksonville, we’ve grown from a single shop in Ocala to become the leading provider of high-quality building supplies and expert job support services throughout Eastern and Central Florida. With locations in Jacksonville, Ocala, Orlando, St. Augustine, Ft. Pierce, Lakeland, and Palm Beach, Manning Building Supplies has the staff and facilities to provide our customers with the best products and the highest level of service available.\n.\n\nA Brief Overview\n\nThe Designer Hourly uses computer or technical tools to prepare detailed presentation of building material requirements and or systems for assigned project or related segment. This position may design and complete layouts of residential roof and floor systems for pricing and manufacturing.\n\nWhat you will do\n\n• Designs residential roof and floor systems and produces layouts.\n• Discusses changes and corrections with engineers, architects and contractors prior to and during construction.\n• Presents, sells and follows-up on new jobs.\n• Prepares roof truss and truss joist floor layouts.\n• Performs job site inspections.\n• Produces materials list.\n• Determines special notes to append contracts.\n• Resolves architectural and design discrepancies.\n• Assists in the shipping department.\n• Read and understand blueprints and detailed technical drawings.\n• Use computer or other technical equipment to provide a technically accurate layout (takeoff) of customer order.\n• Adhere to local building codes and material constraints when developing material list and design layout.\n• Produce final copies for contractor use for bathrooms, kitchens, decks, patios and others as assigned.\n• Assist customers as required, providing accurate, timely and thorough customer service.\n• Measure and scale projects on-site.\n• Invoice project, schedule installation and delivery of products and materials.\n\nRequired For All Jobs\n\n• Perform other duties as assigned.\n• Comply with all policies and standards.\n• Adhere to Company’s commitment to workplace safety.\n• Participate in and complete assigned trainings.\n\nEducation Qualifications\n\n• High School or GED required.\n• Associate's Degree in civil, architectural or design related field may be required.\n• Bachelor's Degree preferred.\n• Applicable work experience may be substituted for education requirement.\n\nExperience Qualifications\n\n• 1 year of drafting experience in a construction or building materials-related industry required.\n\nSkills and Abilities\n\n• Special skills required—Proficient technical writing skills. Excellent salesmanship and communication skills. Proprietary software, AUTOCAD, computer literate, ability to read technical drawings.\n• Special knowledge required—Reading and interpreting blueprints in an architectural related industry.\n• Other—PC Literate with Microsoft Office products, AUTO CAD, and other design programs that facilitate learning in-house program with ease.\n\n.\n\nClick Here for Information Regarding Our Benefits\n\nManning Building Supplies, a Division of US LBM Holdings, LLC is an equal opportunity employer. We do not discriminate on the basis of race, color, religion, creed, national origin or ancestry, sex, age, physical or mental disability, veteran or military status, genetic information, sexual orientation, gender identity, marital status, military status, order of protection status, or any other legally recognized protected basis under federal, state, or local law.",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Jacksonville-FL/Designer_R15125-1",
-   "firstSeen": "2026-12-07T17:35:56.025Z",
-   "track": "digital",
-   "score": 65,
-   "reasons": [
-    "Remote"
-   ],
-   "repostOf": null,
-   "baseline": false
   },
   {
    "key": "hm:https://himalayas.app/companies/reflex-media-inc/jobs/ui-ux-designer",
@@ -961,40 +1018,6 @@
     "E-commerce",
     "Growth / CRO",
     "Design systems",
-    "3+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "ab:alterra-labs:39a591ae-4f8f-4c81-a4fb-2608b80f1098",
-   "ats": "Ashby",
-   "company": "Alterra Labs",
-   "title": "Founding Product Designer",
-   "location": "New York City",
-   "url": "https://jobs.ashbyhq.com/Alterra-Labs/39a591ae-4f8f-4c81-a4fb-2608b80f1098",
-   "postedAt": "2026-12-02T22:39:26.624+00:00",
-   "setup": {
-    "type": "On-site",
-    "days": null,
-    "fixedDays": [],
-    "summary": "On-site",
-    "guessed": false
-   },
-   "description": "About Alterra Labs\nAlterra Labs is building the infrastructure for safe, reliable, and aligned AI in healthcare and life sciences. We partner with leading AI research labs, healthcare institutions, and domain experts to build high-fidelity simulation environments, evaluations, and post-training infrastructure that advance the capabilities and reliability of frontier AI models.\nBacked by Oak HC/FT, Flare Capital Partners, Company Ventures, and Tau Ventures, our team brings together clinicians, scientists, ML researchers, engineers, and operators to tackle some of the most important challenges at the intersection of AI and healthcare.\n\nAbout the Role\nWe're looking for a Founding Product Designer to own the design and user experience of our AI evaluation and post-training platform, as well as our emerging customer-facing products.\nYou will work closely with our engineering, research, and domain expert teams to translate complex technical workflows into intuitive, elegant, and high-quality product experiences. You'll be responsible for shaping how users interact with our platform, from researchers and engineers to clinicians and external customers.\nAs our first dedicated product design hire, you'll have significant autonomy in establishing our design systems, shaping our product experience, and defining how we approach design as a company. For someone with strong product intuition and an interest in broader ownership, this role also offers the opportunity to increasingly influence product strategy and direction as we scale.\n\nWhat You'll Do\n\n• Own end-to-end product design, from initial discovery and wireframes to high-fidelity prototypes and production-ready interfaces.\n\n• Design intuitive, polished user experiences across our internal platform and customer-facing products.\n\n• Translate complex AI workflows, technical infrastructure, and data-intensive interfaces into intuitive and accessible product experiences.\n\n• Work closely with engineers, researchers, clinicians, and other stakeholders to understand user needs and translate them into effective design solutions.\n\n• Establish and maintain a scalable, cohesive design system across our products.\n\n• Conduct user research and usability testing to identify pain points and opportunities for improvement.\n\n• Rapidly prototype, test, and iterate on new features and product concepts.\n\n• Partner with engineering to ensure high-quality implementation and consistency between design and production.\n\n• Help shape our product direction by identifying unmet user needs and opportunities to improve the platform.\n\nWhat We're Looking For\n\n• 3+ years of experience in product design, UI/UX design, or a related field.\n\n• A strong portfolio demonstrating exceptional visual craft, interaction design, and user-centered problem-solving.\n\n• Experience designing complex, technical, or data-intensive products.\n\n• Experience owning the design process from concept through launch.\n\n• Proficiency in Figma and modern design and prototyping tools.\n\n• Strong product intuition and the ability to balance user needs, technical constraints, and business objectives.\n\n• Technical curiosity and a willingness to develop a deep understanding of AI systems and infrastructure.\n\n• Ability to operate independently, navigate ambiguity, and move quickly in a fast-paced startup environment.\n\n• High agency, intellectual curiosity, and an uncompromising commitment to quality.\n\n• Strong communication and cross-functional collaboration skills.\n\nBonus Points\n\n• Experience designing AI/ML platforms, developer tools, enterprise software, or evaluation infrastructure.\n\n• Experience as an early or founding designer at a startup.\n\n• Experience building design systems from the ground up.\n\n• Familiarity with frontend development or code-based prototyping.\n\n• Interest in growing into broader product ownership and strategy.\n\n• Experience or interest in healthcare and life sciences.\n\nWhy Join Us?\n\n• Shape the product and design direction of an early-stage, venture-backed AI company.\n\n• Work on technically challenging problems at the intersection of frontier AI, healthcare, and life sciences.\n\n• Collaborate with an interdisciplinary team of engineers, researchers, clinicians, and scientists.\n\n• Have meaningful ownership over products from inception through launch.\n\n• Help establish the foundations of our design and product functions as the company scales.\n\nCompensation & Benefits\n\n• Competitive base salary and equity.\n\n• Health, dental, and vision insurance.\n\n• 401(k) with employer match.\n\n• Equinox gym membership.\n\n• Complimentary lunch in the office and dinner when working past 7:30 PM.\n\nHow to Apply\nPlease submit your resume and a link to your design portfolio. We're particularly interested in examples of complex products you've designed, your approach to solving ambiguous problems, and the impact your work has had on users.",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/Alterra-Labs/39a591ae-4f8f-4c81-a4fb-2608b80f1098/application",
-   "firstSeen": "2026-12-02T22:39:26.624+00:00",
-   "track": "product",
-   "score": 69,
-   "reasons": [
-    "NYC area",
-    "Design systems",
-    "Prototyping",
     "3+ yrs"
    ],
    "repostOf": null,
@@ -2211,41 +2234,6 @@
    "baseline": true
   },
   {
-   "key": "hm:https://himalayas.app/companies/virtualitics/jobs/product-designer",
-   "ats": "Himalayas",
-   "company": "Virtualitics",
-   "title": "Product Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/virtualitics/jobs/product-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/virtualitics/jobs/product-designer",
-   "postedAt": "2026-11-19T18:13:33.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "About Virtualitics\n\nVirtualitics is the category leader in AI-native readiness applications for defense, government, and critical infrastructure. Founded on a decade of Caltech research in partnership with NASA/JPL, we are led by scientists, strategists, and servicemembers united by a single mission: to solve the world’s most complex, mission-critical challenges with AI.\n\nOur Readiness AI solutions deliver operational certainty — giving leaders and operators a clear picture of what’s ready, what’s at risk, and what to do next. By identifying risks early, diagnosing root causes, and recommending prioritized actions with transparent, explainable AI, we help organizations move from data complexity to decision advantage.\n\nBehind that impact is relentless innovation. Inventors at heart, we hold 15+ U.S. patents and are leading the shift toward agent-driven readiness. But what truly sets us apart is our culture — relentless about results, grounded in transparency, and driven by compassion for the mission and the people it serves.\n\nIf you’re motivated by impact, inspired by technical depth, and ready to build AI that performs where it matters most — you’ll find your mission here.\n\nWhat you will be doing\n\n• Design chat-first, agent-driven experiences within established patterns, including how a given insight is presented conversationally and how a user moves from a question to a decision.\n\n• Build with our design system and component library and flag gaps and inconsistencies as you hit them.\n\n• Partner with Product Managers to turn well-scoped problems into clear flows, states, and high-quality interfaces.\n\n• Build prototypes in Figma or AI tools to test design rationale, producing the screens, states, and complex components that support it.\n\n• Participate in UX reviews of features, agent responses, generated UI, and layouts before they ship.\n\n• Present your work and your reasoning to designers, PMs, and engineers, and iterate quickly on what comes back.\n\nWhat we are looking for\n\n• 1-4 years of product design experience.\n\n• Proficiency in Figma, creating well-documented designs and prototypes.\n\n• Viewable portfolio showing 1-3 case studies or completed projects highlighting your contributions.\n\n• Strong eye for visual design, interaction, and user experience highlighting thoughtful hierarchy, spacing, states, and the details most people skip.\n\n• Solid UX, UI, and accessibility fundamentals.\n\n• Fluency operating within design standards and design systems.\n\n• Ability to clearly communicate, explain, and defend design decisions.\n\n• Willingness to reflect on past projects and identify how you would improve them.\n\n• Receptiveness to feedback and new ideas.\n\nWhat are our preferred requirements\n\n• Experience designing data-dense, analytical, or enterprise software interfaces.\n\n• Exposure to AI or LLM-powered products, conversational UI, or agentic workflows.\n\n• Comfort using AI tools such as Claude and Figma Make as part of your everyday design and prototyping practice.\n\n• Working knowledge of front-end concepts such as components, tokens, states, and responsive behavior, sufficient to collaborate credibly with engineers.\n\n• Interest in working on defense and government-related projects.\n\n• Eligibility to obtain and maintain a U.S. security clearance.\n\nWhat are some valued skills\n\n• Design system contribution and documentation.\n\n• Understanding of interaction and motion design for conversational interfaces.\n\n• Comprehension of information architecture and user flow mapping.\n\n• Knowledge of accessibility (WCAG) fundamentals.\n\n• Prototyping in code or with AI tooling.\n\n• Clear written communication and design documentation.\n\nWhat we offer you\n\nAt Virtualitics, you’ll join a high-performance team of scientists, strategists, and servicemembers building AI that operates in the world’s most demanding environments. The problems we solve matter — and so does the opportunity to grow while solving them.\n\nYou’ll have meaningful ownership from day one, with the ability to accelerate your career alongside a company scaling rapidly in national security and critical infrastructure.\n\nWe offer highly competitive compensation, meaningful equity participation, and fully paid medical, dental, and vision coverage for you and your dependents. Our benefits also include unlimited PTO and flexible work arrangements, with remote flexibility and hybrid options for team members based in the Los Angeles or Washington, DC areas.\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/virtualitics/jobs/product-designer?utm_source=api",
-   "firstSeen": "2026-11-19T18:13:33.000Z",
-   "track": "product",
-   "score": 77,
-   "reasons": [
-    "Remote",
-    "Design systems",
-    "Prototyping",
-    "4+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
    "key": "hm:https://himalayas.app/companies/progroupx/jobs/web-designer",
    "ats": "Himalayas",
    "company": "proGroupX",
@@ -2515,6 +2503,56 @@
    ],
    "repostOf": null,
    "baseline": true
+  },
+  {
+   "key": "hm:https://himalayas.app/companies/acumenian-now-consertus/jobs/senior-ui-ux-designer",
+   "ats": "Himalayas",
+   "company": "Acumenian (now Consertus)",
+   "title": "Senior UI/UX Designer",
+   "location": "Remote · United States",
+   "url": "https://himalayas.app/companies/acumenian-now-consertus/jobs/senior-ui-ux-designer?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/acumenian-now-consertus/jobs/senior-ui-ux-designer",
+   "postedAt": "2026-12-09T16:54:07.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "About Us:\nConsertus is a global capital program management and advisory firm that combines deep human expertise with advanced digital tools to deliver smarter, faster, and more sustainable outcomes. Headquartered in Miami, Florida, and supported by a team of more than 1,000 professionals worldwide, we help clients plan, execute, and optimize large-scale capital programs.\nOur integrated services span digital, advisory, and delivery, empowering organizations to navigate complexity, manage risk, and achieve strategic goals in sectors including aviation, transportation, transit, water, healthcare, energy, education, government, commercial, life sciences, and technology.\nAt Consertus, we celebrate individual strengths, foster strong relationships, and promote flexibility in how and where we work. Join us to grow your career, develop your skills, and make a lasting impact as we transform how the world is built.\nDiscover how Consertus is driving transformative change for our clients, our people, and the communities we serve at www.consertus.com\nAbout this Role:\nWe are seeking a Senior UI/UX Designer to own the experience layer across our digital product suite, this position is fully remote and can be based anywhere in the U.S.\nThis isn’t a role where you’ll be handed wireframes to polish. Consertus is a capital program management and advisory firm that leverages digital innovation to redefine how the world gets built. We’ve managed over $300B in capital programs across 10+ industries, and we’re now building a suite of AI-agent-powered products, that are fundamentally changing how owners manage construction projects, costs, and compliance.\nOur engineering team moves fast—they build with AI. Cursor, Claude, and other generative coding tools are part of how we ship. We need a designer who doesn’t just understand that world but thrives in it: someone who can co-create at the speed of AI-assisted development and translate design intent into something our team can build without losing a step.\nThe question we’re obsessed with: when AI can do 90% of the routine work, what does the remaining experience need to be to make our products the ones people want to use? That’s what you’ll help us figure out.\nKey Responsibilities:\n\n• Own end-to-end design for Consertus’ digital products, from early research and concept exploration through high-fidelity UI, prototyping, and engineering handoff\n\n• Design the interaction layer for AI-agent-powered features, including conversational interfaces, exception-based workflows, confidence indicators, and trust-building patterns\n\n• Collaborate with a vibe-coding engineering team—our devs build with Claude, Cursor, and other AI-assisted tools, and you’ll need to match their pace, speak their language, and design in a way that translates cleanly into their workflow\n\n• Bring AI-native instincts to your own process—leveraging generative tools, AI-assisted prototyping, and emerging design workflows to move faster and think bigger\n\n• Set and defend the quality bar across multiple product surfaces, ensuring consistency and delight even as we ship fast\n\n• Apply deep product thinking to complex business systems\n\n• Conduct user research to deeply understand the needs, pain points, and workflows of capital program managers, owners’ representatives, and project controls professionals\n\n• Champion the user’s perspective in every conversation—from sprint planning to architectural decisions—and push back when something isn’t good enough\n\n• Collaborate daily with engineering, product, and advisory teams across time zones\n\n• Build and evolve a design system that scales across the product suite while allowing for the flexibility each product surface demands\n\n• 80–85% hands-on design work; the remaining time spent on research, design system stewardship, and cross-functional collaboration\n\nQualifications/Requirements:\n\n• 7–10+ years of product design experience, with a portfolio that demonstrates strong taste and end-to-end ownership\n\n• AI-native design fluency — you use AI tools as a core part of your workflow (generative prototyping, AI-assisted research synthesis, LLM-powered design exploration) and can articulate where they help and where human judgment is irreplaceable\n\n• Ability to work alongside AI-assisted developers — our engineering team uses tools like Cursor and Claude to build; you’ll need to understand their workflow, communicate design intent with precision, and keep up with their pace without sacrificing quality\n\n• Proven ability to take complex, data-heavy workflows and make them feel simple—and even enjoyable\n\n• Deep product understanding of complex business systems — you can internalize multi-step approval chains, audit trails, cost control hierarchies, and compliance frameworks, and translate that understanding into designs that are smart without being overwhelming\n\n• Experience shipping production software (not just concepts or case studies)\n\n• Strong product thinking: you rethink what an experience should be, not just how it looks\n\n• Track record of defining and defending a quality bar, especially when there’s pressure to cut corners\n\n• Proficiency in Figma and modern design tooling\n\n• Experience collaborating closely with engineering teams through implementation\n\n• Bachelor's in design (Interaction Design, HCI, Visual/Communication Design) or equivalent practical experience\n\nNice to Have:\n\n• Experience designing AI-powered, AI-agent-driven, or conversational interfaces\n\n• Background in AEC, construction tech, or similar complex B2B domains (financial services, logistics, legal tech, or any domain with multi-step approval workflows and dense data)\n\n• Experience building or scaling design systems\n\n• Motion design and micro-interaction skills\n\n• Front-end fluency—enough to prototype in code, read a pull request, or communicate directly in the language of the codebase\n\n• Startup or early-stage experience where you wore multiple hats and shipped under constraints\n\n• Familiarity with AI-assisted development environments (Cursor, GitHub Copilot, Claude Code)—not as a developer, but as a collaborator who understands how they shape the build process\n\nWhat It Means to Be AI-Native Here:\nThis isn’t a buzzword. Our engineering team builds AI tools every day—using Claude, Cursor, and similar platforms to dramatically accelerate development. That changes the designer’s role in a real way:\n\n• Speed: Features that used to take weeks to scaffold now take days. Your design process needs to be moved accordingly.\n\n• Communication: When a developer is prompting their way through an implementation, precision in your specs and design intent matters more than ever. Ambiguous designs create expensive detours.\n\n• Collaboration: You’ll be expected to participate in the feedback loop of AI-assisted builds—reviewing outputs, flagging drift from design intent, and helping the team course-correct in real time.\n\n• Your own tools: We expect you to bring AI into your own design workflow—whether that’s using LLMs to synthesize research, generate explorations, or accelerate documentation. If you’re still doing everything by hand, you’re leaving speed on the table.\n\nWorking Hours:\n\n• Fully remote\n\n• Report directly to the CTO\n\nCompensation Range:\n\n• $140,000–$180,000 annually, with flexibility based on experience and location.\n\nWhat’s In It For You:\n\n• Comprehensive health coverage (medical, dental, and vision)\n\n• Company-paid life and disability insurance\n\n• Optional benefits like pet insurance, legal, and supplemental health plans\n\n• 401(k) with day-one eligibility, 3% safe harbor, plus up to 2.5% company match\n\n• Generous time off: 10 paid holidays and PTO starting at 15 days, growing up to 25\n\n• Access to Consertus Academy for continuous learning and development\n\nWhy Consertus:\n\n• Shape the UX vision for an AI-powered product suite at the intersection of construction, technology, and capital program management—a $13T global industry that’s ripe for transformation\n\n• Direct line to the CTO—your work will have immediate strategic impact, not get lost in a design org\n\n• Work on products powered by Consertus Labs, our innovation engine where AI agents, intelligent adapters, and machine-learning forecasting are being built and shipped\n\n• Join a company with deep domain credibility ($300B+ in programs managed, 90% repeat client engagement, 850+ employees, projects in 40 states and 5 countries) that’s investing aggressively in its digital future\n\n• Work at the frontier of AI-assisted design and development — this is a rare opportunity to define what it looks like when a design practice and an AI-native engineering team operate in true lockstep\n\n• Be part of a culture that puts the employee experience at its core—exceptional benefits, career growth, and flexibility\n\nHow to Apply:\nIf you’re passionate about digital innovation we’d love to hear from you. Apply today!\nEqual Employment Opportunity Statement:\nConsertus is proud to be an Equal Opportunity Employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. We welcome applicants from all backgrounds and identities, and we do not discriminate on the basis of race, color, religion, sex, sexual orientation, gender identity or expression, national origin, disability, age, veteran status, or any other protected status.\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "$140K–$180K",
+    "ranges": [
+     {
+      "min": 140000,
+      "max": 180000,
+      "label": "",
+      "hourly": false,
+      "text": "$140K–$180K"
+     }
+    ],
+    "picked": {
+     "min": 140000,
+     "max": 180000,
+     "label": "",
+     "hourly": false,
+     "text": "$140K–$180K"
+    }
+   },
+   "applyUrl": "https://himalayas.app/companies/acumenian-now-consertus/jobs/senior-ui-ux-designer?utm_source=api",
+   "firstSeen": "2026-11-19T17:34:28.000Z",
+   "track": "stretch",
+   "score": 70,
+   "reasons": [
+    "Remote",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "10+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
   },
   {
    "key": "hm:https://himalayas.app/companies/emetlab/jobs/ui-ux-designer",
@@ -3621,53 +3659,6 @@
    "reasons": [
     "Remote",
     "4+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "gh:squarespace:8356156",
-   "ats": "Greenhouse",
-   "company": "Squarespace",
-   "title": "Senior Brand Designer",
-   "location": "New York City",
-   "url": "http://www.squarespace.com/about/careers?gh_jid=8356156",
-   "postedAt": "2026-11-18T15:09:43-05:00",
-   "setup": {
-    "type": "On-site",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Setup not stated, likely office-based",
-    "guessed": true
-   },
-   "description": "Design has always been at the heart of Squarespace. From our award-winning Super Bowl campaigns to the digital experiences that bring our brand to life, our creative team has built a reputation for ambitious ideas, exceptional craft, and work that pushes beyond the expected.\n\nWe're looking for a Senior Brand Designer to help shape what's next. You'll work across brand campaigns, digital experiences, and content creation, bringing strong conceptual thinking and a refined design sensibility to everything you create.\n\nWe're actively embracing AI as part of how we think, design, and create. We see emerging technologies as an opportunity to expand creative possibilities and challenge traditional workflows. We're looking for someone who shares that mindset, is already fluent in generative AI tools, and brings the curiosity and initiative to continuously explore what's next, while maintaining the creative judgment and craft that define great design.\n\nYou’ll Get To…\n\n• Lead the design and execution of brand campaigns, digital experiences, social content, and marketing initiatives, maintaining Squarespace's high creative standards.\n\n• Develop compelling visual concepts and translate them into distinctive design solutions across multiple channels and formats.\n\n• Collaborate with designers, art directors, producers, and marketing partners to bring ambitious creative ideas to life.\n\n• Create and iterate on performance marketing creative, balancing creative quality with audience engagement and effectiveness.\n\n• Integrate generative AI into the creative process and explore new tools and workflows that expand creative possibilities and elevate the quality of our work.\n\n• Bring a strong point of view on typography, composition, color, imagery, and motion, ensuring a high level of craft and attention to detail.\n\nWho We’re Looking For\n\n• 6+ years of design experience at an agency, studio, or in-house creative team, with a portfolio demonstrating strong conceptual thinking and visual craft.\n\n• Strong expertise in brand design, digital design, typography, art direction, and visual storytelling, with experience taking projects from concept through execution.\n\n• Experience designing across brand campaigns, digital experiences, social media, and marketing channels.\n\n• Exceptional creative judgment, with the ability to evaluate, refine, and art direct both traditional and AI-generated work.\n\n• Proficiency in Figma and Adobe Creative Suite, including Photoshop, Illustrator, and InDesign.\n\n• Strong hands-on experience with generative AI tools such as Runway, Figma Weave, Midjourney, Google Gemini, Claude, ChatGPT, or similar platforms, and an understanding of how different models can enhance creative workflows.\n\n• A proactive approach to experimenting with emerging technologies, developing new creative processes, and sharing knowledge with the team.\n\n• Strong communication and presentation skills, with the ability to articulate creative decisions, navigate feedback, and collaborate effectively across teams.\n\nBenefits & Perks\n\n• A choice between medical plans with an option for 100% covered premiums\n\n• Fertility and adoption benefits\n\n• Access to supplemental insurance plans for additional coverage\n\n• Headspace mindfulness app subscription\n\n• Global Employee Assistance Program\n\n• Retirement benefits with employer match\n\n• Flexible paid time off\n\n• 12 weeks paid parental leave and family care leave\n\n• Pretax commuter benefit\n\n• Education reimbursement\n\n• Employee donation match to community organizations\n\n• 7 Global Employee Resource Groups (ERGs)\n\n• Dog-friendly workplace\n\n• Free lunch and snacks\n\n• Private rooftop\n\n• Hack week twice per year\n\nCash Compensation Range: $105,500 - $170,200 USD\n\nThe base salary for this position will vary based on job-related criteria including relevant skills, experience, and location, among other factors.\n\nIn addition to the cash compensation above (which includes base salary and, where applicable for eligible roles, may include overtime pay), Squarespace employees are eligible to be granted an option to purchase our common stock. Sales positions generally offer a competitive On Target Earnings (OTE) incentive structure in addition to base salary.\n\nAbout Squarespace\n\nSquarespace is a design-driven platform helping entrepreneurs build brands and businesses online. We empower millions of customers in more than 200 countries and territories with all the tools they need to create an online presence, build an audience, monetize, and scale their business. Our suite of products range from websites, domains, ecommerce, and marketing tools, as well as tools for scheduling with Acuity and creating and managing social media presence with Bio Sites and Unfold. Our team of more than 1,700 is headquartered in New York City, with offices in Dublin, Ireland, and Aveiro, Portugal. For more information about our company, visit https://www.squarespace.com/about/careers.\n\nOur Commitment\n\nToday, more than a million people around the globe use Squarespace to share different perspectives and experiences with the world. Not only do we embrace and celebrate the diversity of our customers, but we also work toward the same in our employees. At Squarespace, we are committed to equal employment opportunity regardless of race, color, ethnicity, ancestry, religion, national origin, gender, sex, gender identity or expression, sexual orientation, age, citizenship, marital or parental status, disability, veteran status, or other class protected by applicable law. We are proud to be an equal opportunity workplace.\nThank you in advance for providing the following details about your work history from your resume! This helps us ensure that your candidate information is accurate and consistent during the hiring process.\n\nSquarespace will never solicit your personal banking information or ask you to transfer money in connection with a job offer or interview. We also will not reach out to you via phone or SMS without your permission or knowledge.\n\nIf you plan to use AI in any capacity during your candidate journey, please review our Candidate AI Policy.",
-   "pay": {
-    "summary": "$106K–$170K",
-    "ranges": [
-     {
-      "min": 105500,
-      "max": 170200,
-      "label": "",
-      "hourly": false,
-      "text": "$106K–$170K"
-     }
-    ],
-    "picked": {
-     "min": 105500,
-     "max": 170200,
-     "label": "",
-     "hourly": false,
-     "text": "$106K–$170K"
-    }
-   },
-   "applyUrl": "",
-   "firstSeen": "2026-11-18T15:09:43-05:00",
-   "track": "digital",
-   "score": 67,
-   "reasons": [
-    "NYC area",
-    "E-commerce",
-    "6+ yrs"
    ],
    "repostOf": null,
    "baseline": true
