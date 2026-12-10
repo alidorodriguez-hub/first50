@@ -209,6 +209,12 @@ details.add summary{font-weight:600;cursor:pointer;min-height:28px}
 .more p{color:var(--mute)}
 .set{display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;cursor:pointer}
 .set small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+.sync{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.sync p{margin:0 0 10px}.sync ol{margin:0 0 12px;padding-left:20px;line-height:1.5}.sync ol li{margin-bottom:6px}
+.sync .state{font-weight:600}.sync .state.bad{color:#e5484d}
+.sync .acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sync input{flex:1 1 220px;min-width:0;font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+#gear.syncerr{position:relative}#gear.syncerr::after{content:'';position:absolute;top:4px;right:4px;width:8px;height:8px;border-radius:50%;background:#e5484d}
 .sw{appearance:none;-webkit-appearance:none;flex:none;width:52px;height:32px;border-radius:16px;background:light-dark(#767c8c,#6b7390);position:relative;cursor:pointer;margin:0;transition:background .15s}
 .sw::after{content:"";position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgb(0 0 0/.3);transition:transform .15s}
 .sw:checked{background:var(--hot)}.sw:checked::after{transform:translateX(20px)}
@@ -246,8 +252,18 @@ details.add summary{font-weight:600;cursor:pointer;min-height:28px}
     <button class="b back" id="backBoard"><svg class="ic" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5L5.5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Back</button>
     <h2 class="hh">Settings</h2>
     <label class="set"><span><b>Show reposted jobs</b><small>Jobs a company posted again under a new listing within 60 days. When off, they never appear in New or Seen. <span id="rpCount"></span></small></span><input type="checkbox" role="switch" class="sw" id="swReposts"></label>
+    <h2 class="hh">Sync across devices</h2>
+    <div class="sync">
+      <p class="state" id="syncState" role="status"></p>
+      <div id="syncOff">
+        <p>Your board saves to a private gist in your own GitHub account, so your phone and computer show the same board. Nothing goes in the public repo.</p>
+        <ol><li><a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=First%2050%20sync" target="_blank" rel="noopener">Make a GitHub token</a> with only the <b>gist</b> box checked. Pick No expiration or 1 year.</li><li>Paste it here on each device. Use the same token everywhere.</li></ol>
+        <div class="acts"><input id="syncTok" type="password" autocomplete="off" spellcheck="false" placeholder="ghp_…" aria-label="GitHub token"><button class="b go" id="syncGo">Turn on sync</button></div>
+      </div>
+      <div id="syncOn" hidden><div class="acts"><button class="b" id="syncNow">Sync now</button><button class="lnk" id="syncOff2">Turn off sync on this device</button></div></div>
+    </div>
     <h2 class="hh">Backup</h2>
-    <p>Your board lives in this browser only, so nothing about your applications is public. Copy a backup now and then, or paste one here to move it to another device.</p>
+    <p>A copy you can keep, or paste here to restore. With sync on you rarely need this.</p>
     <textarea id="bk" aria-label="Backup data"></textarea>
     <div class="acts">
       <button class="b" id="bkCopy">Copy backup</button>
@@ -334,7 +350,74 @@ for(const[k,t]of Object.entries(st.tracked)){ // older preview versions had Save
   if(t.status==='Saved'){st.starred[k]=t.job;delete st.tracked[k]}
   else if(!STATUS.includes(t.status))t.status=t.status==='Offer'?'Interviewing':t.status==='Closed'?'Rejected':'Applied';
 }
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
+const saveLocal=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
+const save=()=>{saveLocal();Sync.soon()};
+
+/* ---------- Sync: the board lives in a private GitHub gist, so every device sees the same board ----------
+   Each device keeps the last synced copy (base). Every sync does a three-way merge per job:
+   a side that changed since base wins; if both changed, the newer 'updated' wins. Deletions carry over too. */
+const SYNC_KEY='first50.sync',BASE_KEY='first50.base',FILE='first50-board.json';
+const Sync=(()=>{
+ let cfg={};try{cfg=JSON.parse(localStorage.getItem(SYNC_KEY))||{}}catch{}
+ let base=null;try{base=JSON.parse(localStorage.getItem(BASE_KEY))}catch{}
+ let timer=null,busy=false,again=false,last=0,err='';
+ const MAPS=['tracked','starred','hidden','muted','seen'],SCAL=['showReposts','ghostSnooze'];
+ // what gets synced: no demo jobs, no grades (each device regrades with the same rules)
+ const pack=x=>{const o={};for(const m of MAPS){o[m]={};for(const[k,v]of Object.entries(x[m]||{})){if(v&&v.demo)continue;
+   let c=v;if(v&&typeof v==='object'){c={...v};if(c.job){c.job={...c.job};delete c.job.grade}delete c.grade}o[m][k]=c}}
+   for(const k of SCAL)if(x[k]!==undefined)o[k]=x[k];return o};
+ // compare by content, not key order (each device may build the same job with keys in a different order)
+ const canon=v=>v&&typeof v==='object'?(Array.isArray(v)?'['+v.map(canon).join(',')+']':'{'+Object.keys(v).filter(k=>v[k]!==undefined).sort().map(k=>JSON.stringify(k)+':'+canon(v[k])).join(',')+'}'):JSON.stringify(v);
+ const eq=(a,b)=>canon(a)===canon(b);
+ function merge(l,r,b){b=b||{};const o={};
+  for(const m of MAPS){o[m]={};const L=l[m]||{},Rm=r[m]||{},B=b[m]||{};
+   for(const k of new Set([...Object.keys(L),...Object.keys(Rm)])){const lv=L[k],rv=Rm[k],bv=B[k];let v;
+    if(eq(lv,bv))v=rv;else if(eq(rv,bv))v=lv;
+    else if(lv&&rv&&typeof lv==='object')v=(rv.updated||0)>(lv.updated||0)?rv:lv;   // both edited: newer wins
+    else v=lv!==undefined?lv:rv;                                                       // edited on one side, deleted on the other: keep it
+    if(v!==undefined)o[m][k]=v}}
+  for(const k of SCAL){const v=eq(l[k],b[k])?r[k]:l[k];if(v!==undefined)o[k]=v}
+  return o}
+ const api=(path,opt={})=>fetch('https://api.github.com'+path,{...opt,headers:{Authorization:'Bearer '+cfg.token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(opt.body?{'Content-Type':'application/json'}:{})},cache:'no-store'})
+  .then(async r=>{if(r.status===401)throw new Error('GitHub rejected the token. Make a new one with gist access.');if(!r.ok)throw new Error('GitHub said '+r.status);return r.json()});
+ async function readGist(){const g=await api('/gists/'+cfg.gistId);const f=g.files[FILE];if(!f)return {};
+  const txt=f.truncated?await fetch(f.raw_url,{cache:'no-store'}).then(r=>r.text()):f.content;return JSON.parse(txt||'{}')}
+ const writeGist=doc=>api('/gists/'+cfg.gistId,{method:'PATCH',body:JSON.stringify({files:{[FILE]:{content:JSON.stringify(doc)}}})});
+ function apply(doc){   // put merged data into the live board, keeping grades and demo jobs
+  const before=canon(pack(st));
+  for(const m of MAPS){const keep=Object.fromEntries(Object.entries(st[m]||{}).filter(([,v])=>v&&v.demo));st[m]={...JSON.parse(JSON.stringify(doc[m]||{})),...keep}}   // a copy, so regrading here never leaks into the synced copy
+  for(const k of SCAL){if(doc[k]===undefined)delete st[k];else st[k]=doc[k]}
+  for(const t of Object.values(st.tracked))if(t.job?.description&&!t.job.grade)enrich(t.job);
+  for(const j of Object.values(st.starred))if(j?.description&&!j.grade)enrich(j);
+  saveLocal();if(canon(pack(st))!==before)render()}
+ async function run(){
+  if(!cfg.token||!cfg.gistId)return;if(busy){again=true;return}busy=true;
+  try{const remote=await readGist(),local=pack(st),merged=merge(local,remote,base);
+   apply(merged);if(!eq(merged,remote))await writeGist(merged);
+   base=merged;localStorage.setItem(BASE_KEY,JSON.stringify(base));last=Date.now();err=''}
+  catch(e){err=e.message||'Could not reach GitHub. Changes stay on this device and sync when you are back online.'}
+  busy=false;show();if(again){again=false;run()}}
+ async function connect(token){
+  cfg={token:token.trim()};err='';show('Connecting…');
+  try{let page=1,found=null;
+   while(!found&&page<=5){const list=await api('/gists?per_page=100&page='+page);found=list.find(g=>g.files&&g.files[FILE]);if(list.length<100)break;page++}
+   if(found)cfg.gistId=found.id;
+   else{const g=await api('/gists',{method:'POST',body:JSON.stringify({description:'First 50 board (private, synced by the app)',public:false,files:{[FILE]:{content:JSON.stringify(pack(st))}}})});cfg.gistId=g.id}
+   localStorage.setItem(SYNC_KEY,JSON.stringify(cfg));base=null;localStorage.removeItem(BASE_KEY);
+   await run();toast(found?'Synced with your board from your other devices':'Sync is on. Connect your other devices with the same token.')}
+  catch(e){cfg={};err=e.message;show()}}
+ function off(){cfg={};base=null;localStorage.removeItem(SYNC_KEY);localStorage.removeItem(BASE_KEY);show();toast('Sync is off on this device. Your board stays here.')}
+ function ago(){const s=Math.round((Date.now()-last)/1e3);return s<10?'just now':s<60?s+' seconds ago':s<3600?Math.round(s/60)+' min ago':'over an hour ago'}
+ function show(msg){const on=!!cfg.gistId,el=document.getElementById('syncState');if(!el)return;
+  document.getElementById('syncOn').hidden=!on;document.getElementById('syncOff').hidden=on;
+  el.textContent=msg||(err?err:on?(last?'Synced '+ago():'Syncing…'):'Off. This board lives in this browser only.');
+  el.classList.toggle('bad',!!err);document.getElementById('gear').classList.toggle('syncerr',!!err&&on)}
+ const soon=()=>{if(!cfg.gistId)return;clearTimeout(timer);timer=setTimeout(run,1500)};
+ // keep every device current: on open, when the app comes back to the front, when back online, and every 30 seconds while open
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)run()});
+ addEventListener('online',run);addEventListener('focus',()=>run());
+ setInterval(()=>{if(!document.hidden)run()},30000);setInterval(()=>show(),15000);
+ return {run,soon,connect,off,show,get on(){return !!cfg.gistId}}})();
 const FOLLOW_DAYS=2, GHOST_DAYS=14;
 let toastT=null,undoFn=null;
 function toast(msg,undo){const t=$('toast');(($('sheet').open)?$('sheet'):document.body).appendChild(t);
@@ -662,6 +745,11 @@ $('bkLoad').addEventListener('click',()=>{try{const s=JSON.parse($('bk').value);
 
 
 render();
+$('syncGo').addEventListener('click',()=>{const t=$('syncTok').value;if(t.trim().length<20){Sync.show('Paste the whole token first.');return}$('syncTok').value='';Sync.connect(t)});
+$('syncNow').addEventListener('click',()=>Sync.run());$('syncOff2').addEventListener('click',()=>Sync.off());
+Sync.show();Sync.run();
+// pick up new jobs from the checker while the app stays open
+setInterval(()=>{if(document.hidden||data===SAMPLE)return;fetch('data/jobs.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.updated!==data.updated){d.jobs.forEach(enrich);data=d;render()}}).catch(()=>{})},5*60*1000);
 fetch('data/jobs.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{d.jobs.forEach(enrich);data=d;render()})
  .catch(()=>{SAMPLE.jobs.forEach(enrich);data=SAMPLE;$('sampleNote').hidden=false;seedDemo();render()});
 function seedStats(){if(st.demo2||Object.values(st.tracked).some(t=>!t.demo))return;st.demo2=1;
