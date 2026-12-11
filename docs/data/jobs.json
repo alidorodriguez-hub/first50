@@ -1,12 +1,44 @@
 {
- "updated": "2026-12-10T22:47:34.889Z",
+ "updated": "2026-12-11T11:55:04.121Z",
  "boards": 101,
  "failures": [
   "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
-  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429",
-  "Workday detail wd:cvshealth:R1097137: 429"
+  "workday/iheartmedia|wd5|External_iHM|iHeartMedia: 429",
+  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429"
  ],
  "jobs": [
+  {
+   "key": "hm:https://himalayas.app/companies/noctyra/jobs/brand-designer",
+   "ats": "Himalayas",
+   "company": "Noctyra",
+   "title": "Brand Designer",
+   "location": "Remote · Canada, United States",
+   "url": "https://himalayas.app/companies/noctyra/jobs/brand-designer?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/noctyra/jobs/brand-designer",
+   "postedAt": "2026-12-10T17:41:02.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "This role designs the visual system that carries a client's name, voice, and product. The work covers the mark, the typography, the color, and the rules for using them. The system has to hold on a website, in a commercial document, and inside a product interface, so the organization does not look like a different company on each surface.\nThe system is finished when people who were not in the room can apply it. You work with the writer and with product and web design so the name, the words, and the visual system describe one company.\nResponsibilities\n\n• Design the mark, or revise one the client will keep, and write the rules for clear space, scale, color, and misuse.\n\n• Set the typography and the color, including how they behave in a long document and on a small screen.\n\n• Specify the system for a marketing site, a commercial document, and a product interface.\n\n• Produce the files and the written rules the client's team will keep.\n\n• Review applications of the system during the engagement and correct the ones that break it.\n\n• Coordinate with the writer and the product and web designers so the verbal and visual systems agree.\n\n• Hand over a system that survives after the engagement, without a standing dependency on the firm.\n\nQualifications\n\n• A visual identity an organization kept using across more than one surface, with the system and the rules available to show.\n\n• A mark, typography, and color specified together, not a single campaign image.\n\n• Usage rules that someone else applied correctly.\n\n• Work designed for a product interface as well as for print and for the web.\n\n• The judgment to cut a treatment that looks strong and cannot be used at the sizes the client needs.\n\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://himalayas.app/companies/noctyra/jobs/brand-designer?utm_source=api",
+   "firstSeen": "2026-12-11T11:55:04.121Z",
+   "track": "digital",
+   "score": 65,
+   "reasons": [
+    "Remote"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
   {
    "key": "gh:figma:6282422004",
    "ats": "Greenhouse",
@@ -61,58 +93,41 @@
    "title": "Senior Designer, Enterprise Brand",
    "location": "",
    "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/job/Senior-Designer--Enterprise-Brand_R1097137-1",
-   "postedAt": "2026-12-10T22:47:34.889Z",
+   "postedAt": "2026-12-10T11:55:04.121Z",
    "setup": {
-    "type": "",
+    "type": "Hybrid",
     "days": null,
     "fixedDays": [],
-    "summary": "",
+    "summary": "Hybrid · days not stated",
     "guessed": false
    },
-   "description": "",
+   "description": "We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one person, one family and one community at a time.\n\nPosition Summary\nReporting to the Enterprise Brand Creative Director, the Senior Designer plays a key role in shaping and executing creative initiatives across brand and marketing communications. This individual combines exceptional design expertise with strategic thinking to develop impactful, on-brand creative solutions that drive business results.\nThe ideal candidate is a highly skilled visual storyteller with strong experience across print and digital channels, a passion for innovation, and the ability to influence creative direction through collaboration, presentation, and mentorship.\nKey Responsibilities\n\n• Develop innovative, high-impact creative concepts and executions that strengthen and evolve the brand while maintaining consistency across all touchpoints.\n• Translate marketing and business objectives into compelling visual solutions across paid, owned, and earned channels.\n• Present and defend creative concepts to senior leaders and stakeholders, incorporating feedback while advocating for strong design solutions.\n• Collaborate with cross-functional teams, agency partners, and production teams to ensure successful project execution from concept through delivery.\n• Design and deliver a broad range of assets, including: Brand identity and brand expression Print and direct mail Email marketing Social media Digital advertising and marketing communications Environmental and signage applications\n• Provide creative guidance, feedback, and mentorship to designers as needed.\n• Contribute to the ongoing evolution of brand standards, design systems, and creative best practices.\n• Ensure all work meets the highest standards of quality, craftsmanship, and brand integrity.\nRequired Qualifications\n\n• 7+ years of professional design experience, including senior-level experience within a brand design firm, advertising agency, or corporate brand environment.\n• Strong portfolio demonstrating breakthrough creative work across multiple channels and mediums.\n• Deep expertise in: Typography Composition and layout Color theory Visual storytelling Brand systems and design thinking\n• Advanced proficiency in digital and print design, with working knowledge of motion design principles.\n• Experience working within complex corporate brand architectures and identity systems.\n• Ability to develop original creative solutions while balancing business objectives, brand standards, and audience needs.\n• Strong presentation and communication skills with the ability to influence stakeholders and sell creative ideas.\n• Proven ability to collaborate effectively across creative, marketing, production, and cross-functional teams.\n• Strong strategic and creative problem-solving skills.\n• Exceptional attention to detail and commitment to quality.\n• Ability to manage multiple priorities and perform in a fast-paced, deadline-driven environment.\n• Knowledge of print production, implementation, and execution processes.\n• Expert proficiency with Adobe Creative Cloud, Mac platform, and Microsoft Office applications.\n• Comfortable leveraging emerging technologies and AI-powered creative tools to enhance creative development and workflow efficiency.\nPreferred Qualifications\n\n• Experience mentoring or leading other designers.\n• Familiarity with AI-enabled creative platforms and evolving design technologies.\n• Experience working within highly regulated or complex enterprise brand environments.\nEducation:\nBachelor's degree required\n\nAnticipated Weekly Hours\n40\n\nTime Type\nFull time\n\nPay Range\nThe typical pay range for this role is:\n\n$66,330.00 - $145,860.00\nThis pay range represents the base hourly rate or base annual full-time salary for all positions in the job grade within which this position falls.  The actual base salary offer will depend on a variety of factors including experience, education, geography and other relevant factors.  This position is eligible for a CVS Health bonus, commission or short-term incentive program in addition to the base pay range listed above. \n \nOur people fuel our future. Our teams reflect the customers, patients, members and communities we serve and we are committed to fostering a workplace where every colleague feels valued and that they belong.\n\nGreat benefits for great people\n\nWe take pride in offering a comprehensive and competitive mix of pay and benefits that reflects our commitment to our colleagues and their families.\n\nThis full‑time position is eligible for a comprehensive benefits package designed to support the physical, emotional, and financial well‑being of colleagues and their families. The benefits for this position include medical, dental, and vision coverage, paid time off, retirement savings options, wellness programs, and other resources, based on eligibility.\nAdditional details about available benefits are provided during the application process and on Benefits Moments.\n\nWe anticipate the application window for this opening will close on: 01/18/2027\n\nQualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state and local laws.",
    "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
+    "summary": "$66K–$146K",
+    "ranges": [
+     {
+      "min": 66330,
+      "max": 145860,
+      "label": "",
+      "hourly": false,
+      "text": "$66K–$146K"
+     }
+    ],
+    "picked": {
+     "min": 66330,
+     "max": 145860,
+     "label": "",
+     "hourly": false,
+     "text": "$66K–$146K"
+    }
    },
    "applyUrl": "https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/job/Senior-Designer--Enterprise-Brand_R1097137-1",
    "firstSeen": "2026-12-10T22:47:34.889Z",
    "track": "digital",
-   "score": 45,
-   "reasons": [],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/caesars-entertainment/jobs/ux-designer-ii",
-   "ats": "Himalayas",
-   "company": "Caesars Entertainment",
-   "title": "UX Designer II",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/caesars-entertainment/jobs/ux-designer-ii?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/caesars-entertainment/jobs/ux-designer-ii",
-   "postedAt": "2026-11-19T17:04:40.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "About Us:\nCome collaborate with us in creating the digital experience for the most iconic gaming resorts in Las Vegas and around the world!\nExperienced by millions of guests each year, the Caesars Entertainment Digital Products team cultivates customer experiences that fuel the imaginations of our guests on the Strip in Las Vegas and across the globe. Our iconic global brands include Caesars Palace, The Flamingo, The Row, Horseshoe, Harrah’s, Paris, Nobu Hotel, and more.\nJob Summary:\nBased in Las Vegas or Remote, and reporting to the Manager of UX, this role is responsible for the design and creation of the user experience and user interface of Caesars Entertainment digital hospitality experiences that enable guests to: 1) discover all Caesars property amenities 2) book their stay and manage their reservation 3) streamline their arrival & departure experience, and 4) create, manage, and earn more with their Caesars Rewards membership. As a leader within the Experience Design team this role partners with our digital product teams to create intuitive, innovative, and stunning digital products via React web and native applications on desktop, mobile, kiosk, and tv devices.\nThe ideal candidate will have a portfolio of 1) personas, 2) journey flows and maps, 3) wireframes, 4) comps & interactive prototypes, and ultimately 5) in-market products that have solved complex problems in an elegant, efficient, and contextual way. Hands-on experience with crafting fast, engaging, and rich experiences that leverage video, motion, animations, and modern scrolling and loading techniques is a must. The UX designer needs to understand JavaScript libraries, CSS, HTML and front-end coding principles, how the DOM functions, and know when to design within technical constraints and when to push beyond.\nThis leader will have a proven track record and understanding of Agile delivery frameworks (Scrum, Kanban, SAFe, etc.), Lean Product Management, and User Experience Design principles; and possess a deep passion for the development of amazing guest-facing experiences. The UX Designer is responsible for collaborating in our Lean Product Management community of practice – including bi-weekly discussions, reading/actively listening to associated books, podcasts, articles, etc.\nKey Job Functions:\n\n•\nDesigning Day-to-Day: will include consuming story maps and design contextual user flows, interaction concepts, Figma wireframes, prototypes, and the final design specifications for product teams to concept and build the UX and UI of new product features\n\n•\nEmerging Techniques: Keep informed of and share emerging UX and UI trends and challenge the status quo of the design system\n\n•\nResearch & Share: Facilitate user experience activities including ideation workshops, competitor analysis, journey design, sorting exercises, and accessibility audits to bring stakeholders along\n\n•\nCustomer Centricity: Possess deep passion and empathy for the customer experience and participate in user research activities such as user testing, persona development, and user journeys\n\n•\nSystem Standards: Maintain the Design Management System and evolve digital product design standards, user experience design patterns, and information architecture schemas\n\n•\nPerformance: Work closely with architects, engineering, and content leads to design for speed and resiliency within infrastructure and business constraints\n\n•\nFeedback as a gift: Receive, give, and synthesize feedback in order to design and create the best possible product at the highest standards\n\n•\nDesign Delivery: Responsible for the timely delivery of digital experiences across a variety of channels\n\n•\nLeadership/Stakeholder Communication: Provides frequent communication to leadership and stakeholders, elevating issues that impact the product vision and experience\n\n•\nProduct Quality: Responsible for the delivery of a defect-free prototypes and design specifications\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/caesars-entertainment/jobs/ux-designer-ii?utm_source=api",
-   "firstSeen": "2026-12-10T22:47:34.889Z",
-   "track": "product",
-   "score": 77,
+   "score": 49,
    "reasons": [
-    "Remote",
     "Design systems",
-    "Prototyping"
+    "7+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -163,55 +178,6 @@
     "Design systems",
     "Prototyping",
     "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/lumin-digital/jobs/product-designer",
-   "ats": "Himalayas",
-   "company": "Lumin Digital",
-   "title": "Product Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/lumin-digital/jobs/product-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/lumin-digital/jobs/product-designer",
-   "postedAt": "2026-11-19T23:03:57.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Lumin Digital is looking for a Product Designer to join our cross-functional team. In this role, you’ll collaborate across a range of product areas, contributing to important initiatives alongside senior and lead designers while taking ownership of more targeted design projects.We’re building a digital banking platform that helps people and their financial institutions thrive together. At Lumin, we value trust, respect, and boldness and we support each other in delivering thoughtful, detail-oriented experiences that drive real outcomes.This is a great opportunity for a designer who enjoys refining the details, partnering with others, and growing their craft within a supportive, collaborative environment.\n\n﻿\n\"}\" data-trix-content-type=\"undefined\" data-trix-id=\"329\" class=\"attachment attachment--content\"﻿Essential Functions and Responsibilities:\n\nContribute to a variety of product areas, supporting senior and lead designers on strategic initiatives. Take ownership of smaller, scoped design projects from exploration through final executionWork closely with Product Managers, Engineers, and Researchers to translate ideas into wireframes, prototypes, and polished designsParticipate in user research efforts and incorporate insights into your work\n\nPresent your designs and clearly explain your thinking, responding thoughtfully to feedbackApply and extend our design system, contributing to consistent, high-quality experiences across the platformPerform other duties as assigned.\n\n﻿﻿\n\nPhysical Demands:\n\nWhile performing the duties of this Job, the employee is regularly required to sit; use hands to type, handle, or feel and talk or hear\n\nSpecific vision abilities required by this job include close vision\n\nAbility to occasionally lift/move up to 25 pounds\n\nIndividuals with a disability who are otherwise able to perform the essential functions of the job may request reasonable accommodation through the Human Resources department.\n\nPosition Specifications\n\nEducation:\n\nBachelor’s degree in Design, Human-Computer Interaction, or a related field preferred (or equivalent practical experience)\n\nExperience:\n\n2–4 years of relevant product design experience (in-house product company or agency environment)\n\nExperience designing digital product experiences\n\nExperience contributing to or evolving a design system (experience building one from scratch is a strong plus)\n\nExperience designing UI components, patterns, and page-level templates\n\nExperience applying user research insights and incorporating feedback into design decisions\n\nPortfolio required, showcasing real-world, shipped product work (design system contributions strongly preferred)\n\nKnowledge, Skills, Abilities:\n\nStrong systems thinking and ability to create cohesive, connected experiences across products\n\nAbility to define and refine components, patterns, and structural foundations within a design system\n\nExcellent visual design craft and attention to detail\n\nProficiency in Figma (required)\n\nProficiency in Adobe Creative Suite (required)\n\nStrong collaboration and communication skills\n\nAbility to participate in research synthesis and translate insights into thoughtful design solutions\n\nComfort working remotely and collaborating across time zones\n\nIllustration skills are a plus, particularly when applied in professional product environments\n\nFintech experience is a plus, but not required\n\nCuriosity about leveraging AI to enhance design workflows and user experiences\n\nTravel:\n\nMinimal, generally 12 days or less per year, ~2X team get togethers a year\n\n$130,000 - $145,000 a year\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "$130K–$145K",
-    "ranges": [
-     {
-      "min": 130000,
-      "max": 145000,
-      "label": "",
-      "hourly": false,
-      "text": "$130K–$145K"
-     }
-    ],
-    "picked": {
-     "min": 130000,
-     "max": 145000,
-     "label": "",
-     "hourly": false,
-     "text": "$130K–$145K"
-    }
-   },
-   "applyUrl": "https://himalayas.app/companies/lumin-digital/jobs/product-designer?utm_source=api",
-   "firstSeen": "2026-12-10T22:47:34.889Z",
-   "track": "product",
-   "score": 77,
-   "reasons": [
-    "Remote",
-    "Design systems",
-    "Prototyping",
-    "4+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -319,6 +285,92 @@
    "baseline": false
   },
   {
+   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "ats": "Ashby",
+   "company": "Reacher",
+   "title": "Product Designer",
+   "location": "Los Angeles / Remote",
+   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "postedAt": "2026-12-03T06:35:00.077+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Location: Los Angeles, or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. Reacher Plus is our AI-native managed service, and the Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles, Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "product",
+   "score": 86,
+   "reasons": [
+    "Remote",
+    "E-commerce",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
+   "ats": "Ashby",
+   "company": "Lunar Solar Group",
+   "title": "Senior UX/UI Designer (CRO)",
+   "location": "United States",
+   "url": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31",
+   "postedAt": "2026-10-12T21:30:38.384+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "About Lunar Solar Group:\nLunar Solar Group is a high-impact advertising agency that collaborates with consumer-focused brands to identify growth opportunities and implement disruptive marketing strategies. We combine digital marketing expertise and a suite of creative services to help brands scale. As a globally recognized growth consultancy, technology studio, and full-service digital marketing agency, we solve complex growth challenges and build brands through proprietary technology, innovative strategy, channel expertise, and flawless execution. Lunar has built a track record of excellence across various verticals, including durable goods, consumer packaged goods, and SaaS. While highlighting potential growth opportunities for clients, Lunar itself continues to expand rapidly.\n\nOur Culture\nWe’re a fast-moving, highly collaborative team of senior strategists, creatives, and technologists who push the boundaries of what performance creative can achieve. We value ownership, rigor, curiosity, and the confidence to challenge assumptions—with data.\nWorking at Lunar means operating at a high bar. We celebrate wins, learn quickly from failures, and invest deeply in our people. Whether remote or hybrid, our team shows up as thoughtful partners to one another and trusted advisors to our clients.\n\nAbout the role\nLunar is hiring a Senior UX/UI Designer to help lead website and landing page design across our Shopify client roster. You'll own projects end to end: strategy, wireframes, high-fidelity UI, interactive prototypes and dev handoff.\nDesign at Lunar sits at the center of three areas of work:\n\n• Onsite design: full-site redesigns, homepages, PDPs, PLPs and carts for DTC brands on Shopify.\n\n• Landing pages: paid media landing pages and post-click funnels built in our no-code page builder.\n\n• CRO test design: A/B test variants and experiments, built from hypotheses with our CRO lead and shipped on a steady testing cadence.\n\nThis is a hands-on senior role with a strong CRO lens. You'll work closely with our CRO lead, turning test hypotheses into designs and test results into better-converting experiences.\nYou'll partner with strategy, paid media, creative, development and project management to tie every design decision to client growth goals.\n\nWhat you'll own.\n\n• Site design: Lead UX/UI for full-site redesigns, homepages, PDPs, PLPs and carts, from discovery and IA through final UI.\n\n• Landing pages: Design landing pages and post-click funnels for paid traffic, from ad click to checkout.\n\n• CRO partnership: Partner with the CRO lead on site audits, hypotheses and test roadmaps. Design A/B test variants and help analyze results.\n\n• Prototyping and handoff: Build interactive prototypes in Figma or HTML/CSS that double as client presentations and developer handoff.\n\n• Shopify execution: Design responsive, mobile-first experiences that hold up in real builds, including sections, blocks, apps and theme constraints.\n\n• Design systems: Contribute to component libraries and page-builder section systems used across clients.\n\n• Content hierarchy: Shape page narrative and provide general copy direction for headlines, offers and buy box messaging.\n\n• Client presentation: Present concepts, share rationale behind design decisions, and fold in feedback without losing the lens of best practices.\n\n• Dev collaboration: Work with developers on feasibility, handoff, and QA.\n\n• Process: Improve design SOPs, file organization and workflows, including AI-assisted design and prototyping.\n\nRequirements\n\n• 5+ years of UX/UI design experience, focused on ecommerce websites and landing pages\n\n• Hands-on CRO experience: you've designed tests, read the results and can point to conversion impact\n\n• Shopify knowledge, including themes, sections, metafields/objects, common apps and how designs get built\n\n• Advanced Figma skills: auto layout, variants, components, tokens and prototyping\n\n• Agency or multi-client experience\n\n• A portfolio showing process and shipped ecommerce work, ideally with results\n\n• DTC or CPG brand experience (supplements, beverage, beauty, wellness) preferred\n\n• Working knowledge of HTML, CSS and JavaScript preferred\n\n• Familiarity with GA4, heatmaps, session recordings and A/B testing tools such as Intelligems, Hotjar or Microsoft Clarity\n\n• Experience with landing page builders and direct-response page structure\n\n• AI proficiency a plus: experience using AI tools for design, prototyping or front-end code (e.g. Claude, Codex, Figma AI)\n\nWho you are\n\n• A designer who measures good design by how it performs\n\n• Opinionated, and able to defend a point of view with rationale and data\n\n• Comfortable presenting to clients and senior stakeholders\n\n• Fast, organized and able to run several projects at once\n\n• Detail-obsessed through QA and launch\n\n• A clear communicator with developers, strategists and copywriters\n\n• Generous with feedback and interested in mentoring other designers\n\n• Curious about new tools and quick to put them to work\n\nTop Reasons You’ll Love It Here:\n\n• Accelerated career growth and leadership opportunities.\n\n• Direct mentorship and collaboration with senior leaders across departments.\n\n• A talented, supportive, and passionate team that loves what we do.\n\n• Competitive benefits including 100% paid Medical, Dental, Vision, STD, LTD, and Life insurance.\n\n• 401K with company match.\n\n• Generous PTO and holidays, plus a day off during your birthday week!",
+   "pay": {
+    "summary": "$90K–$110K",
+    "ranges": [
+     {
+      "min": 90000,
+      "max": 110000,
+      "label": "",
+      "hourly": false,
+      "text": "$90K–$110K"
+     }
+    ],
+    "picked": {
+     "min": 90000,
+     "max": 110000,
+     "label": "",
+     "hourly": false,
+     "text": "$90K–$110K"
+    }
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "stretch",
+   "score": 83,
+   "reasons": [
+    "Remote",
+    "E-commerce",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "ab:quo:53c8fc5d-e301-435a-a760-fbe431e17e62",
    "ats": "Ashby",
    "company": "Quo",
@@ -377,92 +429,6 @@
     "Design systems",
     "Prototyping",
     "4+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
-   "ats": "Ashby",
-   "company": "Lunar Solar Group",
-   "title": "Senior UX/UI Designer (CRO)",
-   "location": "United States",
-   "url": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31",
-   "postedAt": "2026-10-12T21:30:38.384+00:00",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "About Lunar Solar Group:\nLunar Solar Group is a high-impact advertising agency that collaborates with consumer-focused brands to identify growth opportunities and implement disruptive marketing strategies. We combine digital marketing expertise and a suite of creative services to help brands scale. As a globally recognized growth consultancy, technology studio, and full-service digital marketing agency, we solve complex growth challenges and build brands through proprietary technology, innovative strategy, channel expertise, and flawless execution. Lunar has built a track record of excellence across various verticals, including durable goods, consumer packaged goods, and SaaS. While highlighting potential growth opportunities for clients, Lunar itself continues to expand rapidly.\n\nOur Culture\nWe’re a fast-moving, highly collaborative team of senior strategists, creatives, and technologists who push the boundaries of what performance creative can achieve. We value ownership, rigor, curiosity, and the confidence to challenge assumptions—with data.\nWorking at Lunar means operating at a high bar. We celebrate wins, learn quickly from failures, and invest deeply in our people. Whether remote or hybrid, our team shows up as thoughtful partners to one another and trusted advisors to our clients.\n\nAbout the role\nLunar is hiring a Senior UX/UI Designer to help lead website and landing page design across our Shopify client roster. You'll own projects end to end: strategy, wireframes, high-fidelity UI, interactive prototypes and dev handoff.\nDesign at Lunar sits at the center of three areas of work:\n\n• Onsite design: full-site redesigns, homepages, PDPs, PLPs and carts for DTC brands on Shopify.\n\n• Landing pages: paid media landing pages and post-click funnels built in our no-code page builder.\n\n• CRO test design: A/B test variants and experiments, built from hypotheses with our CRO lead and shipped on a steady testing cadence.\n\nThis is a hands-on senior role with a strong CRO lens. You'll work closely with our CRO lead, turning test hypotheses into designs and test results into better-converting experiences.\nYou'll partner with strategy, paid media, creative, development and project management to tie every design decision to client growth goals.\n\nWhat you'll own.\n\n• Site design: Lead UX/UI for full-site redesigns, homepages, PDPs, PLPs and carts, from discovery and IA through final UI.\n\n• Landing pages: Design landing pages and post-click funnels for paid traffic, from ad click to checkout.\n\n• CRO partnership: Partner with the CRO lead on site audits, hypotheses and test roadmaps. Design A/B test variants and help analyze results.\n\n• Prototyping and handoff: Build interactive prototypes in Figma or HTML/CSS that double as client presentations and developer handoff.\n\n• Shopify execution: Design responsive, mobile-first experiences that hold up in real builds, including sections, blocks, apps and theme constraints.\n\n• Design systems: Contribute to component libraries and page-builder section systems used across clients.\n\n• Content hierarchy: Shape page narrative and provide general copy direction for headlines, offers and buy box messaging.\n\n• Client presentation: Present concepts, share rationale behind design decisions, and fold in feedback without losing the lens of best practices.\n\n• Dev collaboration: Work with developers on feasibility, handoff, and QA.\n\n• Process: Improve design SOPs, file organization and workflows, including AI-assisted design and prototyping.\n\nRequirements\n\n• 5+ years of UX/UI design experience, focused on ecommerce websites and landing pages\n\n• Hands-on CRO experience: you've designed tests, read the results and can point to conversion impact\n\n• Shopify knowledge, including themes, sections, metafields/objects, common apps and how designs get built\n\n• Advanced Figma skills: auto layout, variants, components, tokens and prototyping\n\n• Agency or multi-client experience\n\n• A portfolio showing process and shipped ecommerce work, ideally with results\n\n• DTC or CPG brand experience (supplements, beverage, beauty, wellness) preferred\n\n• Working knowledge of HTML, CSS and JavaScript preferred\n\n• Familiarity with GA4, heatmaps, session recordings and A/B testing tools such as Intelligems, Hotjar or Microsoft Clarity\n\n• Experience with landing page builders and direct-response page structure\n\n• AI proficiency a plus: experience using AI tools for design, prototyping or front-end code (e.g. Claude, Codex, Figma AI)\n\nWho you are\n\n• A designer who measures good design by how it performs\n\n• Opinionated, and able to defend a point of view with rationale and data\n\n• Comfortable presenting to clients and senior stakeholders\n\n• Fast, organized and able to run several projects at once\n\n• Detail-obsessed through QA and launch\n\n• A clear communicator with developers, strategists and copywriters\n\n• Generous with feedback and interested in mentoring other designers\n\n• Curious about new tools and quick to put them to work\n\nTop Reasons You’ll Love It Here:\n\n• Accelerated career growth and leadership opportunities.\n\n• Direct mentorship and collaboration with senior leaders across departments.\n\n• A talented, supportive, and passionate team that loves what we do.\n\n• Competitive benefits including 100% paid Medical, Dental, Vision, STD, LTD, and Life insurance.\n\n• 401K with company match.\n\n• Generous PTO and holidays, plus a day off during your birthday week!",
-   "pay": {
-    "summary": "$90K–$110K",
-    "ranges": [
-     {
-      "min": 90000,
-      "max": 110000,
-      "label": "",
-      "hourly": false,
-      "text": "$90K–$110K"
-     }
-    ],
-    "picked": {
-     "min": 90000,
-     "max": 110000,
-     "label": "",
-     "hourly": false,
-     "text": "$90K–$110K"
-    }
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31/application",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "stretch",
-   "score": 83,
-   "reasons": [
-    "Remote",
-    "E-commerce",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "Consumer",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "ats": "Ashby",
-   "company": "Reacher",
-   "title": "Product Designer",
-   "location": "Los Angeles / Remote",
-   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "postedAt": "2026-12-03T06:35:00.077+00:00",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Location: Los Angeles, or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. Reacher Plus is our AI-native managed service, and the Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles, Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "product",
-   "score": 86,
-   "reasons": [
-    "Remote",
-    "E-commerce",
-    "Prototyping",
-    "Consumer",
-    "5+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -658,6 +624,41 @@
    "baseline": false
   },
   {
+   "key": "wd:stord:JR103385",
+   "ats": "Workday",
+   "company": "Stord",
+   "title": "Lead Brand Designer",
+   "location": "Remote, United States / Remote - Canada",
+   "url": "https://stord.wd503.myworkdayjobs.com/en-US/Stord_External_Career/job/Remote-United-States/Lead-Brand-Designer_JR103385",
+   "postedAt": "2026-11-11T11:55:04.121Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "ABOUT STORD\n\nStord is The Consumer Experience Company, powering seamless checkout through delivery for today's leading brands. Stord is rapidly growing and strategically scaling teams across the entire company, and seeking energetic experts to help us achieve our mission.\n\nBy combining comprehensive commerce-enablement technology with high-volume fulfillment services, Stord provides brands a platform to compete with retail giants. Stord manages over $10 billion of commerce annually through its fulfillment, warehousing, transportation, and operator-built software suite including OMS, Pre- and Post-Purchase, and WMS platforms. Stord is leveling the playing field for all brands to deliver the best consumer experience at scale.\n\nWith Stord, brands can increase cart conversion, improve unit economics, and drive sustained customer loyalty. Stord’s end-to-end commerce solutions combine best-in-class omnichannel fulfillment and shipping with leading technology to ensure fast shipping, reliable delivery promises, easy access to more channels, and improved margins on every order.\n\nHundreds of leading DTC and B2B companies like True Classic, Native, Seed Health, goodr, Sundays for Dogs, and more trust Stord to deliver industry-leading consumer experiences on every order. Stord is headquartered in Atlanta with facilities across the United States, Canada, and Europe. Stord is backed by top-tier investors including Kleiner Perkins, Franklin Templeton, Founders Fund, Strike Capital, Baillie Gifford, and Salesforce Ventures.\n\nStord is hiring a remote Lead Brand Designer to own and evolve its visual identity across the website, product marketing, events, sales collateral, and social. It's a hands-on player-coach role. You'll set creative direction, build scalable brand guidelines and templates, guide a small team of designers and freelancers, and still design high-impact work yourself. You'll partner closely with Product Marketing, Demand Gen, Content, Sales, Product Design, and leadership. We're looking for 8+ years of brand design experience (2+ leading), advanced Figma and Adobe skills, a strong portfolio, and someone organized and comfortable with ambiguity in a fast-paced environment.\n\nABOUT THE ROLE\nAre you a seasoned Swiss Army knife brand designer with the appetite to both lead and execute world-class designs, ranging from website redesigns and experiential activations to OOH, print, and more, with equal parts speed and precision? If so, read on! We're on the hunt for a Lead Brand Designer who can help us bring the brand to life and ensure the world knows Stord as the leader in commerce.\n\nIn this role, you will focus on defining, evolving, and protecting Stord's visual identity across every place customers, brands, and prospects meet us, from the website and product marketing to events, sales collateral, and social. You will translate Stord's positioning as The Consumer Experience Company into a distinctive, cohesive brand system that builds trust, sharpens differentiation, and supports pipeline growth and brand awareness. This role is a hands-on player-coach: a creative leader with strong craft who sets the design direction, raises the bar for the team's work, and still opens the files and ships.\nYou will have the opportunity to guide a small team of designers and freelance partners, and you will partner closely with Product Marketing, Demand Generation, Content, Sales, Product Design, and Executive leadership. Expect a fast-moving, collaborative environment where brand decisions connect directly to business outcomes. This is a remote opportunity.\n\nWhat You'll Do\n\n• Own the brand system: Maintain and evolve Stord's visual identity, including logo, color, typography, illustration, iconography, photography, motion, and layout, and keep it documented in clear, usable guidelines and templates.\n• Set creative direction: Define the design vision for campaigns, launches, the website, events, and sales enablement, and ensure every asset looks and feels unmistakably Stord.\n• Design high-impact work: Create standout assets across digital and print, such as landing pages, ads, decks, one-pagers, social content, trade show environments, and swag, from concept through final production.\n• Lead and coach the team: Guide designers and freelancers, give clear and constructive feedback, set quality standards, manage priorities and workflow, and help team members grow their craft.\n• Partner across the business: Work with Product Marketing, Demand Gen, Content, Sales, and Product Design to turn briefs and business goals into compelling creative, and balance speed with quality as priorities shift.\n• Scale brand consistency: Build reusable templates, design components, and self-serve resources so teams across Stord can produce on-brand work quickly, and review high-visibility work for brand alignment.\n• Connect design to results: Use performance data, feedback, and testing to inform creative decisions, and show how brand work contributes to awareness, engagement, and pipeline.\n• Manage agencies and vendors: Brief, direct, and review work from external creative partners, printers, and production vendors, and manage creative budgets where applicable.\n\nWhat You'll Need\n\n• Bachelor's degree in Graphic Design, Visual Communication, Fine Arts, or a related field, or equivalent practical experience.\n• 7+ years of brand or graphic design experience, including 2+ years leading projects, designers, or creative direction. B2B technology, SaaS, or supply chain and logistics experience is a plus.\n• Brand systems expertise: A track record of building or evolving a brand identity and scalable guidelines that teams actually use.\n• Visual craft: Exceptional typography, layout, color, and composition skills across digital, print, and presentation formats, backed by a strong portfolio.\n• Design tools fluency: Advanced proficiency in Figma and the Adobe Creative Suite (Illustrator, Photoshop, InDesign), plus experience with Google Slides or PowerPoint for sales and executive decks.\n• Leadership and feedback: Proven ability to coach designers, give actionable critique, and manage creative workflow, intake, and deadlines.\n• Cross-functional communication: Ability to present and defend design decisions to stakeholders, translate business goals into creative, and collaborate with Marketing, Sales, and Product.\n• Project management: Exceptional organization and the ability to develop systems that allow both the team and yourself to do your best work.\n• Fast-paced adaptability: Experience and comfort working in a fast-paced environment with ambiguity.\n\nBonus Points\n\n• Motion design and video skills (After Effects, Premiere, or similar), and familiarity with Webflow, HubSpot, or other web and marketing platforms.\n• Experience using AI-assisted design tools responsibly to speed up concepting and production while protecting brand quality.\n• Bachelor's or Master's degree in Graphic Design or Visual Communication from a program with a strong branding focus.\n• Experience at a high-growth B2B SaaS, e-commerce, logistics, or supply chain technology company, or at a brand-focused design agency.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://stord.wd503.myworkdayjobs.com/en-US/Stord_External_Career/job/Remote-United-States/Lead-Brand-Designer_JR103385",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "digital",
+   "score": 76,
+   "reasons": [
+    "Remote",
+    "E-commerce",
+    "Growth / CRO",
+    "Consumer",
+    "2+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "hm:https://himalayas.app/companies/dfbooking-recruitment-services/jobs/senior-ux-designer-ecommerce-experience",
    "ats": "Himalayas",
    "company": "Dfbooking Recruitment Services",
@@ -706,37 +707,6 @@
    ],
    "repostOf": null,
    "baseline": true
-  },
-  {
-   "key": "wd:uslbm:R15125",
-   "ats": "Workday",
-   "company": "US LBM",
-   "title": "Designer",
-   "location": "Jacksonville, FL",
-   "url": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Jacksonville-FL/Designer_R15125-1",
-   "postedAt": "2026-12-07T22:47:34.889Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Since 1979, Manning Building Supplies has been in the business of supplying Florida’s builders with the materials and support they need to get the job done. Now based in Jacksonville, we’ve grown from a single shop in Ocala to become the leading provider of high-quality building supplies and expert job support services throughout Eastern and Central Florida. With locations in Jacksonville, Ocala, Orlando, St. Augustine, Ft. Pierce, Lakeland, and Palm Beach, Manning Building Supplies has the staff and facilities to provide our customers with the best products and the highest level of service available.\n.\n\nA Brief Overview\n\nThe Designer Hourly uses computer or technical tools to prepare detailed presentation of building material requirements and or systems for assigned project or related segment. This position may design and complete layouts of residential roof and floor systems for pricing and manufacturing.\n\nWhat you will do\n\n• Designs residential roof and floor systems and produces layouts.\n• Discusses changes and corrections with engineers, architects and contractors prior to and during construction.\n• Presents, sells and follows-up on new jobs.\n• Prepares roof truss and truss joist floor layouts.\n• Performs job site inspections.\n• Produces materials list.\n• Determines special notes to append contracts.\n• Resolves architectural and design discrepancies.\n• Assists in the shipping department.\n• Read and understand blueprints and detailed technical drawings.\n• Use computer or other technical equipment to provide a technically accurate layout (takeoff) of customer order.\n• Adhere to local building codes and material constraints when developing material list and design layout.\n• Produce final copies for contractor use for bathrooms, kitchens, decks, patios and others as assigned.\n• Assist customers as required, providing accurate, timely and thorough customer service.\n• Measure and scale projects on-site.\n• Invoice project, schedule installation and delivery of products and materials.\n\nRequired For All Jobs\n\n• Perform other duties as assigned.\n• Comply with all policies and standards.\n• Adhere to Company’s commitment to workplace safety.\n• Participate in and complete assigned trainings.\n\nEducation Qualifications\n\n• High School or GED required.\n• Associate's Degree in civil, architectural or design related field may be required.\n• Bachelor's Degree preferred.\n• Applicable work experience may be substituted for education requirement.\n\nExperience Qualifications\n\n• 1 year of drafting experience in a construction or building materials-related industry required.\n\nSkills and Abilities\n\n• Special skills required—Proficient technical writing skills. Excellent salesmanship and communication skills. Proprietary software, AUTOCAD, computer literate, ability to read technical drawings.\n• Special knowledge required—Reading and interpreting blueprints in an architectural related industry.\n• Other—PC Literate with Microsoft Office products, AUTO CAD, and other design programs that facilitate learning in-house program with ease.\n\n.\n\nClick Here for Information Regarding Our Benefits\n\nManning Building Supplies, a Division of US LBM Holdings, LLC is an equal opportunity employer. We do not discriminate on the basis of race, color, religion, creed, national origin or ancestry, sex, age, physical or mental disability, veteran or military status, genetic information, sexual orientation, gender identity, marital status, military status, order of protection status, or any other legally recognized protected basis under federal, state, or local law.",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Jacksonville-FL/Designer_R15125-1",
-   "firstSeen": "2026-12-07T17:35:56.025Z",
-   "track": "digital",
-   "score": 65,
-   "reasons": [
-    "Remote"
-   ],
-   "repostOf": null,
-   "baseline": false
   },
   {
    "key": "hm:https://himalayas.app/companies/reflex-media-inc/jobs/ui-ux-designer",
