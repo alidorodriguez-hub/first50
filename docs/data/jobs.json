@@ -1,14 +1,112 @@
 {
- "updated": "2026-12-12T05:09:55.754Z",
+ "updated": "2026-12-12T20:44:01.033Z",
  "boards": 101,
  "failures": [
   "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
   "workday/horizonmedia|wd1|CareerOpportunities|Horizon Media: 429",
   "workday/autonation|wd5|careers|AutoNation: 429",
   "workday/cvshealth|wd1|cvs_health_careers|CVS Health: 429",
-  "workday/uslbm|wd1|uslbm|US LBM: 429"
+  "Workday detail wd:uslbm:R14965: 429"
  ],
  "jobs": [
+  {
+   "key": "hm:https://himalayas.app/companies/zoo-corporation/jobs/designer",
+   "ats": "Himalayas",
+   "company": "Zoo Corporation",
+   "title": "Designer",
+   "location": "Remote · United States",
+   "url": "https://himalayas.app/companies/zoo-corporation/jobs/designer?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/zoo-corporation/jobs/designer",
+   "postedAt": "2026-12-12T05:58:58.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "About Us\nZoo is building the AI-native foundation for hardware engineering, bringing together design software, developer infrastructure, and manufacturing to help engineers and designers turn ideas into physical products. Zoo Design Studio brings AI into the CAD workflow, while our APIs and MCP server let developers and AI agents build on the technology behind it. Our CNC machining beta extends that work into our own shop, where we manufacture customer parts. We’re building toward a more connected path from design to production, informed by the realities of making things.\nOur team works across software, AI, geometry, and manufacturing to make hardware development more programmable and accessible, shaping how the next generation of physical products is designed, developed, and made. Founded and incubated by Embedded Ventures in 2021, Zoo is headquartered in Los Angeles, California, with both a local and remote team.\nAbout You\nWe’re looking for curious, innovative, and ambitious self-starters to join our growing team to help us bring our mission to life. We think you’ll thrive on our team if you:\n\n•\nTake ownership. You turn open-ended problems into clear next steps, follow through, and are accountable to the quality of the result.\n•\nStay curious. You explore new approaches and tools, question their output, and apply your own judgment to the work.\n•\nThink beyond your discipline. You enjoy working with people across software, AI, and manufacturing, and welcome perspectives that challenge your assumptions.\n•\nAre customer-focused. You seek to understand what engineers and designers need, and use their feedback to guide your decisions.\n•\nFoster collaboration. You communicate clearly, document your thinking, and keep work moving independently and asynchronously across our local and remote team.\nAbout The Role\nAs a Designer at Zoo, you will help shape design across our product experiences, website, and marketing assets. This is a broad, high-impact role for a versatile designer who brings curiosity and initiative to work across design disciplines.\nYou will help shape how customers experience Zoo at every stage: discovering the company, learning the platform, using complex technical tools, and engaging with the brand over time. Our products include Zoo Design Studio- our 3D CAD modeling app, Zookeeper- our AI agent, and infrastructure tools, so we need a designer who can bring clarity, usability, and visual excellence to highly sophisticated technology and the brand around it. You will partner closely with engineering and leadership to maintain a world-class design standard across every touchpoint.\nWhat You’ll Do\n\n• Contribute to and level up design across Zoo’s full ecosystem, including product, website, tutorials, documentation, brand, and marketing surfaces\n• Design intuitive product experiences and workflows for complex technical tools\n• Support website design and optimization, improving storytelling, conversion, visual polish, and brand consistency\n• Create tutorials, onboarding flows, product education assets, and visual learning content that help users adopt the platform quickly\n• Maintain and evolve a scalable design system in Figma across product and web experiences\n• Design wireframes, prototypes, polished UI, graphics, presentations, and launch assets as needed\n• Partner closely with engineering to ensure designs are implemented with high quality and strong user experience standards\n• Collaborate with leadership on brand direction, creative strategy, and company-wide visual identity\n• Gather user feedback, run usability testing, and continuously improve experiences across customer touchpoints\n• Document systems, workflows, and design processes to create leverage as the company scales\n• Raise the quality bar across the company through strong taste, thoughtful execution, and user-centered thinking\nWhat You’ll Need\n\n• Bachelor’s degree in Design, Marketing, Engineering, or a related field, or equivalent professional experience\n• 4+ years of experience in a broad design role spanning graphic design, product design, web design, or brand design for a technical product\n• Strong portfolio demonstrating versatility across visual design systems, software products, and websites\n• Exceptional UI/UX instincts with the ability to simplify complex workflows into intuitive experiences\n• Professional expertise with Figma creating and maintaining design systems\n• Proficiency with the Adobe Suite, such as Photoshop, Illustrator, Indesign, or After Effects\n• Experience using AI tools to automate design workflows\n• Strong visual design skills including typography, layout, hierarchy, and brand consistency\n• Ability to communicate effectively with technical and non-technical stakeholders, including giving and receiving feedback\n• Comfort operating in a fast-moving startup environment with ambiguity and shifting priorities\n• Highly organized with the ability to manage multiple parallel design workstreams\nNice to Have\n\n• Interest in hardware, engineering, manufacturing, or computational design\n• Experience designing technical products such as developer tools, CAD software, 3D tools, or B2B SaaS platforms\n• Familiarity with front-end technologies such as React or TypeScript\n• Experience with motion design, illustration, or video content\n• Experience creating tutorials, onboarding systems, or educational product content\n• Experience working with open-source communities or technical users\nThe salary range for this role is provided below. The final offer will depend on multiple factors including candidate experience, skills, expertise, and market data. Compensation may vary by geography.\nIn addition to salary, we offer competitive equity as well as a full benefits package which may vary by geography as well.\nSalary Range\n$125,000—$165,000 USD\nZoo is an equal-opportunity employer committed to creating a diverse and inclusive workplace. The Zoo team is made up of incredibly talented and unique individuals from across the globe. All qualified applicants will receive equal consideration for employment without regard to race, color, religion, sex, gender identity, sexual orientation, national origin, disability, Veteran status, age, or any other trait that unfairly targets a group of people. We encourage everyone interested in our mission to apply!\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "$125K–$165K",
+    "ranges": [
+     {
+      "min": 125000,
+      "max": 165000,
+      "label": "",
+      "hourly": false,
+      "text": "$125K–$165K"
+     }
+    ],
+    "picked": {
+     "min": 125000,
+     "max": 165000,
+     "label": "",
+     "hourly": false,
+     "text": "$125K–$165K"
+    }
+   },
+   "applyUrl": "https://himalayas.app/companies/zoo-corporation/jobs/designer?utm_source=api",
+   "firstSeen": "2026-12-12T20:44:01.033Z",
+   "track": "digital",
+   "score": 80,
+   "reasons": [
+    "Remote",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "4+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "wwr:https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
+   "ats": "We Work Remotely",
+   "company": "Anthropic",
+   "title": "Product Designer, Growth",
+   "location": "Remote · Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
+   "sourceUrl": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
+   "postedAt": "2026-12-12T18:33:01.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Headquarters: New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA\n\nAbout Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nGrowth at Anthropic is about helping people discover what Claude can do and make it part of how they work, from someone's first session to an entire company rolling out Claude. We're a small design team working across all of Anthropic's products, on problems that often don't have established playbooks, because the products and the capabilities behind them change so quickly.\n\nWe drive growth by making the product itself better, favoring foundational changes and new product experiences over small optimizations. Our focus spans whatever most limits Anthropic's growth, and priorities can shift quickly.\n\nAs a senior Product Designer on Growth, you'll own how Claude grows with people who use it for their everyday work. You'll dig into why some people make Claude a habit and others don't, find the real bottlenecks, and lead the product changes that move them. You'll set the vision for this area, partner closely with product, engineering, and data science, and raise the quality bar for the designers around you.\n\nWe're looking for designers who thrive in ambiguity and pair sharp diagnostic judgment with exceptional craft. You form a clear point of view from messy signals, prototype quickly to test it, and drive alignment across teams to ship it. You use tools like Claude Code to explore ideas and push what's possible.\n\nKey responsibilities\n\n• Own growth for how people use Claude in their everyday work, end to end, as your full-time focus\n\n• Diagnose what drives deep, habitual use and what blocks it, combining data, research, and hands-on time in the product\n\n• Set an opinionated vision for the area and turn it into a roadmap with your PM, engineering, and data science partners\n\n• Redesign core parts of the product to drive growth, from onboarding and first-run experiences to the everyday workflows people rely on most\n\n• Shape hypotheses and experiments, and judge results with a nuanced view of how we win, not just the topline metric\n\n• Deliver exceptionally crafted interactions and set the quality bar for your area\n\n• Drive alignment with partner teams whose work touches your area, connecting individual use to team and company adoption\n\n• Mentor other designers, and frame problems clearly enough that others can own them\n\n• Prototype and test ideas quickly with Claude Code and other AI tools\n\nMinimum qualifications\n\n• A portfolio of shipped product design work that shows product vision and a high level of craft\n\n• Experience owning growth for a major product area end to end, including diagnosing problems and setting direction\n\n• Deep growth design experience in activation, onboarding, retention, engagement, or expansion, on a product at meaningful scale\n\n• Hands-on experience designing, launching, and interpreting experiments, and using them to make product decisions\n\n• Fluency with product analytics such as funnels, retention, and engagement\n\n• Proficiency with design, prototyping, and AI tools, such as Figma and Claude Code, and a habit of learning new tools to push what's possible\n\n• Strong collaboration and communication skills, with experience driving alignment across product, engineering, and data science\n\nPreferred qualifications\n\n• Experience leading growth strategy across multiple teams or product areas\n\n• Experience designing enterprise/B2B SaaS, productivity, or collaboration tools\n\n• Experience with product-led growth, from a single user to a team to a company-wide rollout\n\n• Experience mentoring designers or shaping a design practice\n\n• Comfort querying data yourself with SQL or a similar tool\n\n• Experience prototyping with front-end code (e.g., HTML/CSS/JS)\n\n• Experience defining AI-powered workflows for yourself or your team\n\n• A clear point of view on when a product should ask for attention, and when it should stay out of the way\n\n• Passion for building safe, beneficial AI that helps people do their best work\n\nRepresentative projects\n\n• Diagnose why some people make a product part of their daily work and others drift away, then lead the changes that close the gap\n\n• Redesign a core part of the product so people return to it more often and get more value each time\n\n• Set the vision for a product's first-run experience and lead it through experiments to a redesigned, permanent flow\n\n• Design the path from one person's daily use to their whole team adopting it\n\nThe annual compensation range for this role is listed below.\n\nFor sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.\n\nAnnual Salary:\n$305,000—$460,000 USD\n\nLogistics\n\nMinimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience\n\nRequired field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience\n\nMinimum years of experience: Years of experience required will correlate with the internal job level requirements for the position\n\nLocation-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.\n\nVisa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.\n\nFor roles performing work in California: We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.\n\nWe encourage you to apply even if you do not believe you meet every single qualification. Not all strong candidates will meet every single qualification as listed. Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.\n\nYour safety matters to us. To protect yourself from potential scams, remember that Anthropic recruiters only contact you from @anthropic.com email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit anthropic.com/careers directly for confirmed position openings.\n\nHow we're different\n\nWe believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.\n\nThe easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI & Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.\n\nCome work with us!\n\nAnthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. Guidance on Candidates' AI Usage: Learn about our policy for using AI in our application process.\n\nTo apply: https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "pay": {
+    "summary": "$305K–$460K",
+    "ranges": [
+     {
+      "min": 305000,
+      "max": 460000,
+      "label": "",
+      "hourly": false,
+      "text": "$305K–$460K"
+     }
+    ],
+    "picked": {
+     "min": 305000,
+     "max": 460000,
+     "label": "",
+     "hourly": false,
+     "text": "$305K–$460K"
+    }
+   },
+   "applyUrl": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
+   "firstSeen": "2026-12-12T20:44:01.033Z",
+   "track": "product",
+   "score": 81,
+   "reasons": [
+    "Remote",
+    "Growth / CRO",
+    "Prototyping"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
   {
    "key": "ab:granted:0f4a0416-37a8-4534-a931-0ea0e204f464",
    "ats": "Ashby",
@@ -343,41 +441,6 @@
    "baseline": false
   },
   {
-   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "ats": "Ashby",
-   "company": "Reacher",
-   "title": "Product Designer",
-   "location": "Los Angeles / Remote",
-   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "postedAt": "2026-12-03T06:35:00.077+00:00",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Location: Los Angeles, or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. Reacher Plus is our AI-native managed service, and the Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles, Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "product",
-   "score": 86,
-   "reasons": [
-    "Remote",
-    "E-commerce",
-    "Prototyping",
-    "Consumer",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
    "key": "ab:quo:53c8fc5d-e301-435a-a760-fbe431e17e62",
    "ats": "Ashby",
    "company": "Quo",
@@ -484,6 +547,41 @@
     "E-commerce",
     "Growth / CRO",
     "Design systems",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "ats": "Ashby",
+   "company": "Reacher",
+   "title": "Product Designer",
+   "location": "Los Angeles / Remote",
+   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "postedAt": "2026-12-03T06:35:00.077+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Location: Los Angeles, or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. Reacher Plus is our AI-native managed service, and the Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles, Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "product",
+   "score": 86,
+   "reasons": [
+    "Remote",
+    "E-commerce",
     "Prototyping",
     "Consumer",
     "5+ yrs"
@@ -682,6 +780,41 @@
    "baseline": false
   },
   {
+   "key": "wd:stord:JR103385",
+   "ats": "Workday",
+   "company": "Stord",
+   "title": "Lead Brand Designer",
+   "location": "Remote, United States / Remote - Canada",
+   "url": "https://stord.wd503.myworkdayjobs.com/en-US/Stord_External_Career/job/Remote-United-States/Lead-Brand-Designer_JR103385",
+   "postedAt": "2026-11-12T20:44:01.033Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "ABOUT STORD\n\nStord is The Consumer Experience Company, powering seamless checkout through delivery for today's leading brands. Stord is rapidly growing and strategically scaling teams across the entire company, and seeking energetic experts to help us achieve our mission.\n\nBy combining comprehensive commerce-enablement technology with high-volume fulfillment services, Stord provides brands a platform to compete with retail giants. Stord manages over $10 billion of commerce annually through its fulfillment, warehousing, transportation, and operator-built software suite including OMS, Pre- and Post-Purchase, and WMS platforms. Stord is leveling the playing field for all brands to deliver the best consumer experience at scale.\n\nWith Stord, brands can increase cart conversion, improve unit economics, and drive sustained customer loyalty. Stord’s end-to-end commerce solutions combine best-in-class omnichannel fulfillment and shipping with leading technology to ensure fast shipping, reliable delivery promises, easy access to more channels, and improved margins on every order.\n\nHundreds of leading DTC and B2B companies like True Classic, Native, Seed Health, goodr, Sundays for Dogs, and more trust Stord to deliver industry-leading consumer experiences on every order. Stord is headquartered in Atlanta with facilities across the United States, Canada, and Europe. Stord is backed by top-tier investors including Kleiner Perkins, Franklin Templeton, Founders Fund, Strike Capital, Baillie Gifford, and Salesforce Ventures.\n\nStord is hiring a remote Lead Brand Designer to own and evolve its visual identity across the website, product marketing, events, sales collateral, and social. It's a hands-on player-coach role. You'll set creative direction, build scalable brand guidelines and templates, guide a small team of designers and freelancers, and still design high-impact work yourself. You'll partner closely with Product Marketing, Demand Gen, Content, Sales, Product Design, and leadership. We're looking for 8+ years of brand design experience (2+ leading), advanced Figma and Adobe skills, a strong portfolio, and someone organized and comfortable with ambiguity in a fast-paced environment.\n\nABOUT THE ROLE\nAre you a seasoned Swiss Army knife brand designer with the appetite to both lead and execute world-class designs, ranging from website redesigns and experiential activations to OOH, print, and more, with equal parts speed and precision? If so, read on! We're on the hunt for a Lead Brand Designer who can help us bring the brand to life and ensure the world knows Stord as the leader in commerce.\n\nIn this role, you will focus on defining, evolving, and protecting Stord's visual identity across every place customers, brands, and prospects meet us, from the website and product marketing to events, sales collateral, and social. You will translate Stord's positioning as The Consumer Experience Company into a distinctive, cohesive brand system that builds trust, sharpens differentiation, and supports pipeline growth and brand awareness. This role is a hands-on player-coach: a creative leader with strong craft who sets the design direction, raises the bar for the team's work, and still opens the files and ships.\nYou will have the opportunity to guide a small team of designers and freelance partners, and you will partner closely with Product Marketing, Demand Generation, Content, Sales, Product Design, and Executive leadership. Expect a fast-moving, collaborative environment where brand decisions connect directly to business outcomes. This is a remote opportunity.\n\nWhat You'll Do\n\n• Own the brand system: Maintain and evolve Stord's visual identity, including logo, color, typography, illustration, iconography, photography, motion, and layout, and keep it documented in clear, usable guidelines and templates.\n• Set creative direction: Define the design vision for campaigns, launches, the website, events, and sales enablement, and ensure every asset looks and feels unmistakably Stord.\n• Design high-impact work: Create standout assets across digital and print, such as landing pages, ads, decks, one-pagers, social content, trade show environments, and swag, from concept through final production.\n• Lead and coach the team: Guide designers and freelancers, give clear and constructive feedback, set quality standards, manage priorities and workflow, and help team members grow their craft.\n• Partner across the business: Work with Product Marketing, Demand Gen, Content, Sales, and Product Design to turn briefs and business goals into compelling creative, and balance speed with quality as priorities shift.\n• Scale brand consistency: Build reusable templates, design components, and self-serve resources so teams across Stord can produce on-brand work quickly, and review high-visibility work for brand alignment.\n• Connect design to results: Use performance data, feedback, and testing to inform creative decisions, and show how brand work contributes to awareness, engagement, and pipeline.\n• Manage agencies and vendors: Brief, direct, and review work from external creative partners, printers, and production vendors, and manage creative budgets where applicable.\n\nWhat You'll Need\n\n• Bachelor's degree in Graphic Design, Visual Communication, Fine Arts, or a related field, or equivalent practical experience.\n• 7+ years of brand or graphic design experience, including 2+ years leading projects, designers, or creative direction. B2B technology, SaaS, or supply chain and logistics experience is a plus.\n• Brand systems expertise: A track record of building or evolving a brand identity and scalable guidelines that teams actually use.\n• Visual craft: Exceptional typography, layout, color, and composition skills across digital, print, and presentation formats, backed by a strong portfolio.\n• Design tools fluency: Advanced proficiency in Figma and the Adobe Creative Suite (Illustrator, Photoshop, InDesign), plus experience with Google Slides or PowerPoint for sales and executive decks.\n• Leadership and feedback: Proven ability to coach designers, give actionable critique, and manage creative workflow, intake, and deadlines.\n• Cross-functional communication: Ability to present and defend design decisions to stakeholders, translate business goals into creative, and collaborate with Marketing, Sales, and Product.\n• Project management: Exceptional organization and the ability to develop systems that allow both the team and yourself to do your best work.\n• Fast-paced adaptability: Experience and comfort working in a fast-paced environment with ambiguity.\n\nBonus Points\n\n• Motion design and video skills (After Effects, Premiere, or similar), and familiarity with Webflow, HubSpot, or other web and marketing platforms.\n• Experience using AI-assisted design tools responsibly to speed up concepting and production while protecting brand quality.\n• Bachelor's or Master's degree in Graphic Design or Visual Communication from a program with a strong branding focus.\n• Experience at a high-growth B2B SaaS, e-commerce, logistics, or supply chain technology company, or at a brand-focused design agency.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://stord.wd503.myworkdayjobs.com/en-US/Stord_External_Career/job/Remote-United-States/Lead-Brand-Designer_JR103385",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "digital",
+   "score": 76,
+   "reasons": [
+    "Remote",
+    "E-commerce",
+    "Growth / CRO",
+    "Consumer",
+    "2+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "hm:https://himalayas.app/companies/dfbooking-recruitment-services/jobs/senior-ux-designer-ecommerce-experience",
    "ats": "Himalayas",
    "company": "Dfbooking Recruitment Services",
@@ -730,6 +863,37 @@
    ],
    "repostOf": null,
    "baseline": true
+  },
+  {
+   "key": "wd:uslbm:R15125",
+   "ats": "Workday",
+   "company": "US LBM",
+   "title": "Designer",
+   "location": "Jacksonville, FL",
+   "url": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Jacksonville-FL/Designer_R15125-1",
+   "postedAt": "2026-12-07T20:44:01.033Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Since 1979, Manning Building Supplies has been in the business of supplying Florida’s builders with the materials and support they need to get the job done. Now based in Jacksonville, we’ve grown from a single shop in Ocala to become the leading provider of high-quality building supplies and expert job support services throughout Eastern and Central Florida. With locations in Jacksonville, Ocala, Orlando, St. Augustine, Ft. Pierce, Lakeland, and Palm Beach, Manning Building Supplies has the staff and facilities to provide our customers with the best products and the highest level of service available.\n.\n\nA Brief Overview\n\nThe Designer Hourly uses computer or technical tools to prepare detailed presentation of building material requirements and or systems for assigned project or related segment. This position may design and complete layouts of residential roof and floor systems for pricing and manufacturing.\n\nWhat you will do\n\n• Designs residential roof and floor systems and produces layouts.\n• Discusses changes and corrections with engineers, architects and contractors prior to and during construction.\n• Presents, sells and follows-up on new jobs.\n• Prepares roof truss and truss joist floor layouts.\n• Performs job site inspections.\n• Produces materials list.\n• Determines special notes to append contracts.\n• Resolves architectural and design discrepancies.\n• Assists in the shipping department.\n• Read and understand blueprints and detailed technical drawings.\n• Use computer or other technical equipment to provide a technically accurate layout (takeoff) of customer order.\n• Adhere to local building codes and material constraints when developing material list and design layout.\n• Produce final copies for contractor use for bathrooms, kitchens, decks, patios and others as assigned.\n• Assist customers as required, providing accurate, timely and thorough customer service.\n• Measure and scale projects on-site.\n• Invoice project, schedule installation and delivery of products and materials.\n\nRequired For All Jobs\n\n• Perform other duties as assigned.\n• Comply with all policies and standards.\n• Adhere to Company’s commitment to workplace safety.\n• Participate in and complete assigned trainings.\n\nEducation Qualifications\n\n• High School or GED required.\n• Associate's Degree in civil, architectural or design related field may be required.\n• Bachelor's Degree preferred.\n• Applicable work experience may be substituted for education requirement.\n\nExperience Qualifications\n\n• 1 year of drafting experience in a construction or building materials-related industry required.\n\nSkills and Abilities\n\n• Special skills required—Proficient technical writing skills. Excellent salesmanship and communication skills. Proprietary software, AUTOCAD, computer literate, ability to read technical drawings.\n• Special knowledge required—Reading and interpreting blueprints in an architectural related industry.\n• Other—PC Literate with Microsoft Office products, AUTO CAD, and other design programs that facilitate learning in-house program with ease.\n\n.\n\nClick Here for Information Regarding Our Benefits\n\nManning Building Supplies, a Division of US LBM Holdings, LLC is an equal opportunity employer. We do not discriminate on the basis of race, color, religion, creed, national origin or ancestry, sex, age, physical or mental disability, veteran or military status, genetic information, sexual orientation, gender identity, marital status, military status, order of protection status, or any other legally recognized protected basis under federal, state, or local law.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Jacksonville-FL/Designer_R15125-1",
+   "firstSeen": "2026-12-07T17:35:56.025Z",
+   "track": "digital",
+   "score": 65,
+   "reasons": [
+    "Remote"
+   ],
+   "repostOf": null,
+   "baseline": false
   },
   {
    "key": "hm:https://himalayas.app/companies/reflex-media-inc/jobs/ui-ux-designer",
