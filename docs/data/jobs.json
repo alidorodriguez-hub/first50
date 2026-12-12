@@ -1,12 +1,116 @@
 {
- "updated": "2026-12-11T11:55:04.121Z",
+ "updated": "2026-12-12T05:09:55.754Z",
  "boards": 101,
  "failures": [
   "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
-  "workday/iheartmedia|wd5|External_iHM|iHeartMedia: 429",
-  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429"
+  "workday/horizonmedia|wd1|CareerOpportunities|Horizon Media: 429",
+  "workday/autonation|wd5|careers|AutoNation: 429",
+  "workday/cvshealth|wd1|cvs_health_careers|CVS Health: 429",
+  "workday/uslbm|wd1|uslbm|US LBM: 429"
  ],
  "jobs": [
+  {
+   "key": "ab:granted:0f4a0416-37a8-4534-a931-0ea0e204f464",
+   "ats": "Ashby",
+   "company": "Granted",
+   "title": "Product Designer",
+   "location": "New York City",
+   "url": "https://jobs.ashbyhq.com/granted/0f4a0416-37a8-4534-a931-0ea0e204f464",
+   "postedAt": "2026-12-11T20:59:35.639+00:00",
+   "setup": {
+    "type": "Hybrid",
+    "days": 4,
+    "fixedDays": [
+     "Mon",
+     "Tue",
+     "Wed",
+     "Thu"
+    ],
+    "summary": "Hybrid · 4 days in office (Mon, Tue, Wed, Thu)",
+    "guessed": false
+   },
+   "description": "💡 About Granted\nGranted is building an AI healthcare concierge for families, starting with lowering medical bills and navigating insurance. Our AI agents proactively monitor bills, find savings and get bills lowered, with healthcare experts overseeing complex cases.\nAI is changing what's possible in healthcare, and we're building it from the ground floor. We're 30 people in New York, backed by $31M from Forerunner, RRE and SemperVirens plus founders from Hugging Face, Rocket Money and Oscar. Our founder and CEO, Julien Nakache, spent eight years as an engineering leader at Oscar Health, from pre-revenue through IPO. The team is hungry and high-trust, so your work gets seen, shipped and validated fast.\n\n🔎 The Role\nDealing with insurance is one of the most stressful things people go through, and almost nobody designs for how that feels. As our Product Designer, you'll shape the experience from the moment a confusing bill lands to the moment a family gets money back, across our mobile and web apps.\nYou'll work closely with our Head of Product, founding design engineer, product engineering and our CEO & Founder. Our design system is live, engineers ship daily, and AI keeps expanding what we can build, so good design ideas reach users fast.\n\nWhat You'll Do\n\n• Own the front end and UX for key parts of the product, from fuzzy problem to shipped and measured.\n\n• Make complex, AI-driven flows feel simple and trustworthy.\n\n• Get rough concepts, prototypes and tradeoffs in front of the team fast, and use them to drive decisions.\n\n• Hold a high bar for visual and UI craft on every surface you touch.\n\n👩‍💻 What We're Looking For\n\n• Exceptional visual and UI craft: clean hierarchy, strong typography and a real eye for polish.\n\n• Strong product thinking: you can walk us through an ambiguous problem, the options you weighed and why you chose one.\n\n• Deep user empathy: you design for how people feel, not just what they need to do.\n\n• AI-readiness: you prototype and ship fast and have a point of view on designing AI experiences.\n\n• A relentless desire to grow and learn. We care more about slope and hunger than years on a resume.\n\n✨ You'll Thrive Here If\n\n• You move with urgency and focus. You get a rough concept in front of the team in hours, and know which details matter now and which can wait.\n\n• You own the outcome, not just the mocks. You stay with a feature through build and launch, and care whether it actually worked for users.\n\n• You commit to your craft. You catch the spacing, copy or empty state nobody else flagged, and hold the bar when no one is checking.\n\n• You treat feedback as fuel. You share work early, take critique without ego, and update your view fast.\n\n• You play to win. You want to help build a category-defining company, and you care that winning means more families stop getting crushed by medical bills.\n\n🦸 Working With Us\nThis is a full-time role based in our New York office near Union Square, in office Monday to Thursday with Fridays from home.\n📩 To apply, include a link to your portfolio or recent work. Password-protected is fine, just share the password.\nYou don't need to check every box: if the work is strong and you're hungry to grow, we want to hear from you.",
+   "pay": {
+    "summary": "$160K–$210K",
+    "ranges": [
+     {
+      "min": 160000,
+      "max": 210000,
+      "label": "",
+      "hourly": false,
+      "text": "$160K–$210K"
+     }
+    ],
+    "picked": {
+     "min": 160000,
+     "max": 210000,
+     "label": "",
+     "hourly": false,
+     "text": "$160K–$210K"
+    }
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/granted/0f4a0416-37a8-4534-a931-0ea0e204f464/application",
+   "firstSeen": "2026-12-12T05:09:55.754Z",
+   "track": "product",
+   "score": 49,
+   "reasons": [
+    "NYC area",
+    "4 days in office",
+    "Design systems",
+    "Prototyping"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "hm:https://himalayas.app/companies/prelim/jobs/product-designer",
+   "ats": "Himalayas",
+   "company": "Prelim",
+   "title": "Product Designer",
+   "location": "Remote · United States",
+   "url": "https://himalayas.app/companies/prelim/jobs/product-designer?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/prelim/jobs/product-designer",
+   "postedAt": "2026-10-14T01:36:13.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Design and shape the product that powers better access to banking\n\nThe Prelim team is seeking a Product Designer to join our (small, but growing!) team. As a member of our team, you will have the opportunity to help increase access to banking for millions of people. If you're passionate about design and eager to be part of a fast-paced remote startup culture, we encourage you to apply to join our team today! As a Product Designer at Prelim, you will be responsible for creating user-centered designs that improve the usability, accessibility, and aesthetics of our platform. You will work closely with Prelim's customers, engineers, and product stakeholders to craft intuitive and engaging user experiences that solve complex banking needs.\nKey Responsibilities:\n\n• Craft pixel perfect designs that enhance and expand the platform.\n\n• See designs from start to finish, from the initial idea through to production, ensuring the highest quality in every deliverable.\n\n• Create and evolve design systems, prototypes, and other necessary assets to bring innovative ideas to life on our platform.\n\nQualifications:\n\n• An outstanding portfolio of consumer- and/or enterprise-facing work showcasing exceptional design quality.\n\n• Comfort with ambiguity and the ability to transform early-stage ideas into actionable outcomes.\n\n• A commitment to excellence and sensitivity to the finest design details.\n\n• Strong systems thinker with a proactive, self-starting approach that brings fresh ideas and strategies to the table.\n\n• Compelling presentation and communication skills with a habit of proactive collaboration.\n\nAbout Prelim\nPrelim is a San Francisco and New York City-based startup that operates with fully remote positions across the US, helping banks onboard their customers. Our platform is designed to streamline the account opening process for both consumers and businesses, accelerating speed-to-market and enhancing the customer experience for financial institutions. If you’re excited to help shape the future of the banking industry, we encourage you to apply and join our team at Prelim. We are seeking individuals who are driven, ambitious, and eager to make a real impact in a traditional industry ready for technological innovation.\nWe offer equity, a sponsored 401K, parental leave, and fully paid health, vision, and dental insurance. Additional benefits include unlimited PTO, a remote work stipend, a life-style stipend, and twice-yearly company retreats.\nPrelim values diversity and inclusion; people of all backgrounds are welcome to join our mission to transform banking.\nCompensation Range: $120K - $130K\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "$120K–$130K",
+    "ranges": [
+     {
+      "min": 120000,
+      "max": 130000,
+      "label": "",
+      "hourly": false,
+      "text": "$120K–$130K"
+     }
+    ],
+    "picked": {
+     "min": 120000,
+     "max": 130000,
+     "label": "",
+     "hourly": false,
+     "text": "$120K–$130K"
+    }
+   },
+   "applyUrl": "https://himalayas.app/companies/prelim/jobs/product-designer?utm_source=api",
+   "firstSeen": "2026-12-12T05:09:55.754Z",
+   "track": "product",
+   "score": 80,
+   "reasons": [
+    "Remote",
+    "Design systems",
+    "Prototyping",
+    "Consumer"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
   {
    "key": "hm:https://himalayas.app/companies/noctyra/jobs/brand-designer",
    "ats": "Himalayas",
@@ -82,52 +186,6 @@
     "NYC area",
     "Prototyping",
     "8+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "wd:cvshealth:R1097137",
-   "ats": "Workday",
-   "company": "CVS Health",
-   "title": "Senior Designer, Enterprise Brand",
-   "location": "",
-   "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/job/Senior-Designer--Enterprise-Brand_R1097137-1",
-   "postedAt": "2026-12-10T11:55:04.121Z",
-   "setup": {
-    "type": "Hybrid",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Hybrid · days not stated",
-    "guessed": false
-   },
-   "description": "We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one person, one family and one community at a time.\n\nPosition Summary\nReporting to the Enterprise Brand Creative Director, the Senior Designer plays a key role in shaping and executing creative initiatives across brand and marketing communications. This individual combines exceptional design expertise with strategic thinking to develop impactful, on-brand creative solutions that drive business results.\nThe ideal candidate is a highly skilled visual storyteller with strong experience across print and digital channels, a passion for innovation, and the ability to influence creative direction through collaboration, presentation, and mentorship.\nKey Responsibilities\n\n• Develop innovative, high-impact creative concepts and executions that strengthen and evolve the brand while maintaining consistency across all touchpoints.\n• Translate marketing and business objectives into compelling visual solutions across paid, owned, and earned channels.\n• Present and defend creative concepts to senior leaders and stakeholders, incorporating feedback while advocating for strong design solutions.\n• Collaborate with cross-functional teams, agency partners, and production teams to ensure successful project execution from concept through delivery.\n• Design and deliver a broad range of assets, including: Brand identity and brand expression Print and direct mail Email marketing Social media Digital advertising and marketing communications Environmental and signage applications\n• Provide creative guidance, feedback, and mentorship to designers as needed.\n• Contribute to the ongoing evolution of brand standards, design systems, and creative best practices.\n• Ensure all work meets the highest standards of quality, craftsmanship, and brand integrity.\nRequired Qualifications\n\n• 7+ years of professional design experience, including senior-level experience within a brand design firm, advertising agency, or corporate brand environment.\n• Strong portfolio demonstrating breakthrough creative work across multiple channels and mediums.\n• Deep expertise in: Typography Composition and layout Color theory Visual storytelling Brand systems and design thinking\n• Advanced proficiency in digital and print design, with working knowledge of motion design principles.\n• Experience working within complex corporate brand architectures and identity systems.\n• Ability to develop original creative solutions while balancing business objectives, brand standards, and audience needs.\n• Strong presentation and communication skills with the ability to influence stakeholders and sell creative ideas.\n• Proven ability to collaborate effectively across creative, marketing, production, and cross-functional teams.\n• Strong strategic and creative problem-solving skills.\n• Exceptional attention to detail and commitment to quality.\n• Ability to manage multiple priorities and perform in a fast-paced, deadline-driven environment.\n• Knowledge of print production, implementation, and execution processes.\n• Expert proficiency with Adobe Creative Cloud, Mac platform, and Microsoft Office applications.\n• Comfortable leveraging emerging technologies and AI-powered creative tools to enhance creative development and workflow efficiency.\nPreferred Qualifications\n\n• Experience mentoring or leading other designers.\n• Familiarity with AI-enabled creative platforms and evolving design technologies.\n• Experience working within highly regulated or complex enterprise brand environments.\nEducation:\nBachelor's degree required\n\nAnticipated Weekly Hours\n40\n\nTime Type\nFull time\n\nPay Range\nThe typical pay range for this role is:\n\n$66,330.00 - $145,860.00\nThis pay range represents the base hourly rate or base annual full-time salary for all positions in the job grade within which this position falls.  The actual base salary offer will depend on a variety of factors including experience, education, geography and other relevant factors.  This position is eligible for a CVS Health bonus, commission or short-term incentive program in addition to the base pay range listed above. \n \nOur people fuel our future. Our teams reflect the customers, patients, members and communities we serve and we are committed to fostering a workplace where every colleague feels valued and that they belong.\n\nGreat benefits for great people\n\nWe take pride in offering a comprehensive and competitive mix of pay and benefits that reflects our commitment to our colleagues and their families.\n\nThis full‑time position is eligible for a comprehensive benefits package designed to support the physical, emotional, and financial well‑being of colleagues and their families. The benefits for this position include medical, dental, and vision coverage, paid time off, retirement savings options, wellness programs, and other resources, based on eligibility.\nAdditional details about available benefits are provided during the application process and on Benefits Moments.\n\nWe anticipate the application window for this opening will close on: 01/18/2027\n\nQualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state and local laws.",
-   "pay": {
-    "summary": "$66K–$146K",
-    "ranges": [
-     {
-      "min": 66330,
-      "max": 145860,
-      "label": "",
-      "hourly": false,
-      "text": "$66K–$146K"
-     }
-    ],
-    "picked": {
-     "min": 66330,
-     "max": 145860,
-     "label": "",
-     "hourly": false,
-     "text": "$66K–$146K"
-    }
-   },
-   "applyUrl": "https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/job/Senior-Designer--Enterprise-Brand_R1097137-1",
-   "firstSeen": "2026-12-10T22:47:34.889Z",
-   "track": "digital",
-   "score": 49,
-   "reasons": [
-    "Design systems",
-    "7+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -320,57 +378,6 @@
    "baseline": false
   },
   {
-   "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
-   "ats": "Ashby",
-   "company": "Lunar Solar Group",
-   "title": "Senior UX/UI Designer (CRO)",
-   "location": "United States",
-   "url": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31",
-   "postedAt": "2026-10-12T21:30:38.384+00:00",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "About Lunar Solar Group:\nLunar Solar Group is a high-impact advertising agency that collaborates with consumer-focused brands to identify growth opportunities and implement disruptive marketing strategies. We combine digital marketing expertise and a suite of creative services to help brands scale. As a globally recognized growth consultancy, technology studio, and full-service digital marketing agency, we solve complex growth challenges and build brands through proprietary technology, innovative strategy, channel expertise, and flawless execution. Lunar has built a track record of excellence across various verticals, including durable goods, consumer packaged goods, and SaaS. While highlighting potential growth opportunities for clients, Lunar itself continues to expand rapidly.\n\nOur Culture\nWe’re a fast-moving, highly collaborative team of senior strategists, creatives, and technologists who push the boundaries of what performance creative can achieve. We value ownership, rigor, curiosity, and the confidence to challenge assumptions—with data.\nWorking at Lunar means operating at a high bar. We celebrate wins, learn quickly from failures, and invest deeply in our people. Whether remote or hybrid, our team shows up as thoughtful partners to one another and trusted advisors to our clients.\n\nAbout the role\nLunar is hiring a Senior UX/UI Designer to help lead website and landing page design across our Shopify client roster. You'll own projects end to end: strategy, wireframes, high-fidelity UI, interactive prototypes and dev handoff.\nDesign at Lunar sits at the center of three areas of work:\n\n• Onsite design: full-site redesigns, homepages, PDPs, PLPs and carts for DTC brands on Shopify.\n\n• Landing pages: paid media landing pages and post-click funnels built in our no-code page builder.\n\n• CRO test design: A/B test variants and experiments, built from hypotheses with our CRO lead and shipped on a steady testing cadence.\n\nThis is a hands-on senior role with a strong CRO lens. You'll work closely with our CRO lead, turning test hypotheses into designs and test results into better-converting experiences.\nYou'll partner with strategy, paid media, creative, development and project management to tie every design decision to client growth goals.\n\nWhat you'll own.\n\n• Site design: Lead UX/UI for full-site redesigns, homepages, PDPs, PLPs and carts, from discovery and IA through final UI.\n\n• Landing pages: Design landing pages and post-click funnels for paid traffic, from ad click to checkout.\n\n• CRO partnership: Partner with the CRO lead on site audits, hypotheses and test roadmaps. Design A/B test variants and help analyze results.\n\n• Prototyping and handoff: Build interactive prototypes in Figma or HTML/CSS that double as client presentations and developer handoff.\n\n• Shopify execution: Design responsive, mobile-first experiences that hold up in real builds, including sections, blocks, apps and theme constraints.\n\n• Design systems: Contribute to component libraries and page-builder section systems used across clients.\n\n• Content hierarchy: Shape page narrative and provide general copy direction for headlines, offers and buy box messaging.\n\n• Client presentation: Present concepts, share rationale behind design decisions, and fold in feedback without losing the lens of best practices.\n\n• Dev collaboration: Work with developers on feasibility, handoff, and QA.\n\n• Process: Improve design SOPs, file organization and workflows, including AI-assisted design and prototyping.\n\nRequirements\n\n• 5+ years of UX/UI design experience, focused on ecommerce websites and landing pages\n\n• Hands-on CRO experience: you've designed tests, read the results and can point to conversion impact\n\n• Shopify knowledge, including themes, sections, metafields/objects, common apps and how designs get built\n\n• Advanced Figma skills: auto layout, variants, components, tokens and prototyping\n\n• Agency or multi-client experience\n\n• A portfolio showing process and shipped ecommerce work, ideally with results\n\n• DTC or CPG brand experience (supplements, beverage, beauty, wellness) preferred\n\n• Working knowledge of HTML, CSS and JavaScript preferred\n\n• Familiarity with GA4, heatmaps, session recordings and A/B testing tools such as Intelligems, Hotjar or Microsoft Clarity\n\n• Experience with landing page builders and direct-response page structure\n\n• AI proficiency a plus: experience using AI tools for design, prototyping or front-end code (e.g. Claude, Codex, Figma AI)\n\nWho you are\n\n• A designer who measures good design by how it performs\n\n• Opinionated, and able to defend a point of view with rationale and data\n\n• Comfortable presenting to clients and senior stakeholders\n\n• Fast, organized and able to run several projects at once\n\n• Detail-obsessed through QA and launch\n\n• A clear communicator with developers, strategists and copywriters\n\n• Generous with feedback and interested in mentoring other designers\n\n• Curious about new tools and quick to put them to work\n\nTop Reasons You’ll Love It Here:\n\n• Accelerated career growth and leadership opportunities.\n\n• Direct mentorship and collaboration with senior leaders across departments.\n\n• A talented, supportive, and passionate team that loves what we do.\n\n• Competitive benefits including 100% paid Medical, Dental, Vision, STD, LTD, and Life insurance.\n\n• 401K with company match.\n\n• Generous PTO and holidays, plus a day off during your birthday week!",
-   "pay": {
-    "summary": "$90K–$110K",
-    "ranges": [
-     {
-      "min": 90000,
-      "max": 110000,
-      "label": "",
-      "hourly": false,
-      "text": "$90K–$110K"
-     }
-    ],
-    "picked": {
-     "min": 90000,
-     "max": 110000,
-     "label": "",
-     "hourly": false,
-     "text": "$90K–$110K"
-    }
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31/application",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "stretch",
-   "score": 83,
-   "reasons": [
-    "Remote",
-    "E-commerce",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "Consumer",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
    "key": "ab:quo:53c8fc5d-e301-435a-a760-fbe431e17e62",
    "ats": "Ashby",
    "company": "Quo",
@@ -429,6 +436,57 @@
     "Design systems",
     "Prototyping",
     "4+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
+   "ats": "Ashby",
+   "company": "Lunar Solar Group",
+   "title": "Senior UX/UI Designer (CRO)",
+   "location": "United States",
+   "url": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31",
+   "postedAt": "2026-10-12T21:30:38.384+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "About Lunar Solar Group:\nLunar Solar Group is a high-impact advertising agency that collaborates with consumer-focused brands to identify growth opportunities and implement disruptive marketing strategies. We combine digital marketing expertise and a suite of creative services to help brands scale. As a globally recognized growth consultancy, technology studio, and full-service digital marketing agency, we solve complex growth challenges and build brands through proprietary technology, innovative strategy, channel expertise, and flawless execution. Lunar has built a track record of excellence across various verticals, including durable goods, consumer packaged goods, and SaaS. While highlighting potential growth opportunities for clients, Lunar itself continues to expand rapidly.\n\nOur Culture\nWe’re a fast-moving, highly collaborative team of senior strategists, creatives, and technologists who push the boundaries of what performance creative can achieve. We value ownership, rigor, curiosity, and the confidence to challenge assumptions—with data.\nWorking at Lunar means operating at a high bar. We celebrate wins, learn quickly from failures, and invest deeply in our people. Whether remote or hybrid, our team shows up as thoughtful partners to one another and trusted advisors to our clients.\n\nAbout the role\nLunar is hiring a Senior UX/UI Designer to help lead website and landing page design across our Shopify client roster. You'll own projects end to end: strategy, wireframes, high-fidelity UI, interactive prototypes and dev handoff.\nDesign at Lunar sits at the center of three areas of work:\n\n• Onsite design: full-site redesigns, homepages, PDPs, PLPs and carts for DTC brands on Shopify.\n\n• Landing pages: paid media landing pages and post-click funnels built in our no-code page builder.\n\n• CRO test design: A/B test variants and experiments, built from hypotheses with our CRO lead and shipped on a steady testing cadence.\n\nThis is a hands-on senior role with a strong CRO lens. You'll work closely with our CRO lead, turning test hypotheses into designs and test results into better-converting experiences.\nYou'll partner with strategy, paid media, creative, development and project management to tie every design decision to client growth goals.\n\nWhat you'll own.\n\n• Site design: Lead UX/UI for full-site redesigns, homepages, PDPs, PLPs and carts, from discovery and IA through final UI.\n\n• Landing pages: Design landing pages and post-click funnels for paid traffic, from ad click to checkout.\n\n• CRO partnership: Partner with the CRO lead on site audits, hypotheses and test roadmaps. Design A/B test variants and help analyze results.\n\n• Prototyping and handoff: Build interactive prototypes in Figma or HTML/CSS that double as client presentations and developer handoff.\n\n• Shopify execution: Design responsive, mobile-first experiences that hold up in real builds, including sections, blocks, apps and theme constraints.\n\n• Design systems: Contribute to component libraries and page-builder section systems used across clients.\n\n• Content hierarchy: Shape page narrative and provide general copy direction for headlines, offers and buy box messaging.\n\n• Client presentation: Present concepts, share rationale behind design decisions, and fold in feedback without losing the lens of best practices.\n\n• Dev collaboration: Work with developers on feasibility, handoff, and QA.\n\n• Process: Improve design SOPs, file organization and workflows, including AI-assisted design and prototyping.\n\nRequirements\n\n• 5+ years of UX/UI design experience, focused on ecommerce websites and landing pages\n\n• Hands-on CRO experience: you've designed tests, read the results and can point to conversion impact\n\n• Shopify knowledge, including themes, sections, metafields/objects, common apps and how designs get built\n\n• Advanced Figma skills: auto layout, variants, components, tokens and prototyping\n\n• Agency or multi-client experience\n\n• A portfolio showing process and shipped ecommerce work, ideally with results\n\n• DTC or CPG brand experience (supplements, beverage, beauty, wellness) preferred\n\n• Working knowledge of HTML, CSS and JavaScript preferred\n\n• Familiarity with GA4, heatmaps, session recordings and A/B testing tools such as Intelligems, Hotjar or Microsoft Clarity\n\n• Experience with landing page builders and direct-response page structure\n\n• AI proficiency a plus: experience using AI tools for design, prototyping or front-end code (e.g. Claude, Codex, Figma AI)\n\nWho you are\n\n• A designer who measures good design by how it performs\n\n• Opinionated, and able to defend a point of view with rationale and data\n\n• Comfortable presenting to clients and senior stakeholders\n\n• Fast, organized and able to run several projects at once\n\n• Detail-obsessed through QA and launch\n\n• A clear communicator with developers, strategists and copywriters\n\n• Generous with feedback and interested in mentoring other designers\n\n• Curious about new tools and quick to put them to work\n\nTop Reasons You’ll Love It Here:\n\n• Accelerated career growth and leadership opportunities.\n\n• Direct mentorship and collaboration with senior leaders across departments.\n\n• A talented, supportive, and passionate team that loves what we do.\n\n• Competitive benefits including 100% paid Medical, Dental, Vision, STD, LTD, and Life insurance.\n\n• 401K with company match.\n\n• Generous PTO and holidays, plus a day off during your birthday week!",
+   "pay": {
+    "summary": "$90K–$110K",
+    "ranges": [
+     {
+      "min": 90000,
+      "max": 110000,
+      "label": "",
+      "hourly": false,
+      "text": "$90K–$110K"
+     }
+    ],
+    "picked": {
+     "min": 90000,
+     "max": 110000,
+     "label": "",
+     "hourly": false,
+     "text": "$90K–$110K"
+    }
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "stretch",
+   "score": 83,
+   "reasons": [
+    "Remote",
+    "E-commerce",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -621,41 +679,6 @@
     "5+ yrs"
    ],
    "repostOf": "2026-12-05T15:26:10.000Z",
-   "baseline": false
-  },
-  {
-   "key": "wd:stord:JR103385",
-   "ats": "Workday",
-   "company": "Stord",
-   "title": "Lead Brand Designer",
-   "location": "Remote, United States / Remote - Canada",
-   "url": "https://stord.wd503.myworkdayjobs.com/en-US/Stord_External_Career/job/Remote-United-States/Lead-Brand-Designer_JR103385",
-   "postedAt": "2026-11-11T11:55:04.121Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "ABOUT STORD\n\nStord is The Consumer Experience Company, powering seamless checkout through delivery for today's leading brands. Stord is rapidly growing and strategically scaling teams across the entire company, and seeking energetic experts to help us achieve our mission.\n\nBy combining comprehensive commerce-enablement technology with high-volume fulfillment services, Stord provides brands a platform to compete with retail giants. Stord manages over $10 billion of commerce annually through its fulfillment, warehousing, transportation, and operator-built software suite including OMS, Pre- and Post-Purchase, and WMS platforms. Stord is leveling the playing field for all brands to deliver the best consumer experience at scale.\n\nWith Stord, brands can increase cart conversion, improve unit economics, and drive sustained customer loyalty. Stord’s end-to-end commerce solutions combine best-in-class omnichannel fulfillment and shipping with leading technology to ensure fast shipping, reliable delivery promises, easy access to more channels, and improved margins on every order.\n\nHundreds of leading DTC and B2B companies like True Classic, Native, Seed Health, goodr, Sundays for Dogs, and more trust Stord to deliver industry-leading consumer experiences on every order. Stord is headquartered in Atlanta with facilities across the United States, Canada, and Europe. Stord is backed by top-tier investors including Kleiner Perkins, Franklin Templeton, Founders Fund, Strike Capital, Baillie Gifford, and Salesforce Ventures.\n\nStord is hiring a remote Lead Brand Designer to own and evolve its visual identity across the website, product marketing, events, sales collateral, and social. It's a hands-on player-coach role. You'll set creative direction, build scalable brand guidelines and templates, guide a small team of designers and freelancers, and still design high-impact work yourself. You'll partner closely with Product Marketing, Demand Gen, Content, Sales, Product Design, and leadership. We're looking for 8+ years of brand design experience (2+ leading), advanced Figma and Adobe skills, a strong portfolio, and someone organized and comfortable with ambiguity in a fast-paced environment.\n\nABOUT THE ROLE\nAre you a seasoned Swiss Army knife brand designer with the appetite to both lead and execute world-class designs, ranging from website redesigns and experiential activations to OOH, print, and more, with equal parts speed and precision? If so, read on! We're on the hunt for a Lead Brand Designer who can help us bring the brand to life and ensure the world knows Stord as the leader in commerce.\n\nIn this role, you will focus on defining, evolving, and protecting Stord's visual identity across every place customers, brands, and prospects meet us, from the website and product marketing to events, sales collateral, and social. You will translate Stord's positioning as The Consumer Experience Company into a distinctive, cohesive brand system that builds trust, sharpens differentiation, and supports pipeline growth and brand awareness. This role is a hands-on player-coach: a creative leader with strong craft who sets the design direction, raises the bar for the team's work, and still opens the files and ships.\nYou will have the opportunity to guide a small team of designers and freelance partners, and you will partner closely with Product Marketing, Demand Generation, Content, Sales, Product Design, and Executive leadership. Expect a fast-moving, collaborative environment where brand decisions connect directly to business outcomes. This is a remote opportunity.\n\nWhat You'll Do\n\n• Own the brand system: Maintain and evolve Stord's visual identity, including logo, color, typography, illustration, iconography, photography, motion, and layout, and keep it documented in clear, usable guidelines and templates.\n• Set creative direction: Define the design vision for campaigns, launches, the website, events, and sales enablement, and ensure every asset looks and feels unmistakably Stord.\n• Design high-impact work: Create standout assets across digital and print, such as landing pages, ads, decks, one-pagers, social content, trade show environments, and swag, from concept through final production.\n• Lead and coach the team: Guide designers and freelancers, give clear and constructive feedback, set quality standards, manage priorities and workflow, and help team members grow their craft.\n• Partner across the business: Work with Product Marketing, Demand Gen, Content, Sales, and Product Design to turn briefs and business goals into compelling creative, and balance speed with quality as priorities shift.\n• Scale brand consistency: Build reusable templates, design components, and self-serve resources so teams across Stord can produce on-brand work quickly, and review high-visibility work for brand alignment.\n• Connect design to results: Use performance data, feedback, and testing to inform creative decisions, and show how brand work contributes to awareness, engagement, and pipeline.\n• Manage agencies and vendors: Brief, direct, and review work from external creative partners, printers, and production vendors, and manage creative budgets where applicable.\n\nWhat You'll Need\n\n• Bachelor's degree in Graphic Design, Visual Communication, Fine Arts, or a related field, or equivalent practical experience.\n• 7+ years of brand or graphic design experience, including 2+ years leading projects, designers, or creative direction. B2B technology, SaaS, or supply chain and logistics experience is a plus.\n• Brand systems expertise: A track record of building or evolving a brand identity and scalable guidelines that teams actually use.\n• Visual craft: Exceptional typography, layout, color, and composition skills across digital, print, and presentation formats, backed by a strong portfolio.\n• Design tools fluency: Advanced proficiency in Figma and the Adobe Creative Suite (Illustrator, Photoshop, InDesign), plus experience with Google Slides or PowerPoint for sales and executive decks.\n• Leadership and feedback: Proven ability to coach designers, give actionable critique, and manage creative workflow, intake, and deadlines.\n• Cross-functional communication: Ability to present and defend design decisions to stakeholders, translate business goals into creative, and collaborate with Marketing, Sales, and Product.\n• Project management: Exceptional organization and the ability to develop systems that allow both the team and yourself to do your best work.\n• Fast-paced adaptability: Experience and comfort working in a fast-paced environment with ambiguity.\n\nBonus Points\n\n• Motion design and video skills (After Effects, Premiere, or similar), and familiarity with Webflow, HubSpot, or other web and marketing platforms.\n• Experience using AI-assisted design tools responsibly to speed up concepting and production while protecting brand quality.\n• Bachelor's or Master's degree in Graphic Design or Visual Communication from a program with a strong branding focus.\n• Experience at a high-growth B2B SaaS, e-commerce, logistics, or supply chain technology company, or at a brand-focused design agency.",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://stord.wd503.myworkdayjobs.com/en-US/Stord_External_Career/job/Remote-United-States/Lead-Brand-Designer_JR103385",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "digital",
-   "score": 76,
-   "reasons": [
-    "Remote",
-    "E-commerce",
-    "Growth / CRO",
-    "Consumer",
-    "2+ yrs"
-   ],
-   "repostOf": null,
    "baseline": false
   },
   {
@@ -2227,42 +2250,6 @@
    "score": 65,
    "reasons": [
     "Remote"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/cacheflow/jobs/ux-designer-8627220874",
-   "ats": "Himalayas",
-   "company": "Cacheflow",
-   "title": "UX Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/cacheflow/jobs/ux-designer-8627220874?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/cacheflow/jobs/ux-designer-8627220874",
-   "postedAt": "2026-11-20T16:52:02.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Top Reasons to Work with Us\n\n•\nPrimed for growth - we experienced impressive growth since publicly launching our product\n\n•\nWork with a passionate team - our growing team is stacked with talent and experience in B2B SaaS software\n\n• Support for professional and personal growth - we want you to be successful\n\n•\nFully remote - work with a team across North America\n\n• Competitive salary, equity and benefits package\n\nResponsibilities\n\n• Meet with customers and prospects to better understand their needs and opportunities to delight them\n\n• Create product design presentation material that can be evaluated with customers and prospects for input\n\n• Partner with Product Management and Engineering to define both a future vision for the product as well as delivering designs the team can use to build features today\n\n• Analyze and understand customer product usage and behavior Work closely with PM and Engineering to deliver high quality feature releases. Support the creation and documentation of our design system\n\n• 5-10 years experience working as a product designer in an early-stage startup\n\n• Bachelor’s degree in a design-related discipline\n\n• Proven experience creating reusable design patterns while building and designing for near-term deliverables\n\n• Good knowledge of web technologies and experience building solutions with them - front-end development experience a major plus\n\n• Ability to rapidly prototype ideas and solicit feedback on them. Good communication skills, including the ability to discuss technical solutions to design problems\n\n• Willingness to balance trade-offs between execution and the desired end-user experience. Experience in the B2B domain, including CRM, CPQ, Payments is a plus\n\nCacheflow is an Equal Opportunity Employer. Cacheflow does not discriminate based on race, religion, color, sex, gender identity, sexual orientation, age, non-disqualifying physical or mental disability, national origin, veteran status, or any other basis covered by appropriate law. We celebrate diversity and are committed to creating an inclusive environment for all employees.\nIn today's world, buyers look for easier, faster, and more flexible ways to buy the software. Cacheflow helps software sellers with a deal-closing solution that makes both selling (and buying) software simple and delightful.\nWe are looking for ambitious and motivated engineers to be part of the Founding team. You will work closely with the CEO and CTO and have ownership to architect and build core parts of the platform. As part of the founding engineering team you will have a significant impact on our technology, architecture, product, culture and company.\nWe are looking for a “full-stack designer” who is passionate about UX, design and web technologies. The ideal candidate can work across UX and UI and has been successful delivering end-to-end solutions that create a great experience for customers.. You will have the opportunity to work directly with the company’s founders and an extremely talented Engineering and Product team in a creative, collaborative, and highly-rewarding startup environment. The right candidate will make an impact on our strategy, culture, and growing company.\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/cacheflow/jobs/ux-designer-8627220874?utm_source=api",
-   "firstSeen": "2026-11-20T16:52:02.000Z",
-   "track": "product",
-   "score": 85,
-   "reasons": [
-    "Remote",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "10+ yrs"
    ],
    "repostOf": null,
    "baseline": true
