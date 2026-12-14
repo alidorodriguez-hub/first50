@@ -43,7 +43,7 @@ const CAPS = [
     gap: 'Production code: React, TypeScript, pull requests or deployment', bridge: 'None honest; this is a design engineer role' },
   { id: 'game', cap: 'D', test: s => inAny(/\b(game design|live[- ]?ops|economy design|progression|reward systems?|shipped (a )?games?)\b/i, s.req, s.duty),
     gap: 'Shipped game, progression or live-ops design', bridge: 'None honest' },
-  { id: 'mobile', cap: 'C', test: s => inAny(/\b(native (ios|android|mobile)|ios and android|ios\/android|shipped (mobile|ios|android)|mobile apps? portfolio)\b/i, s.req, s.duty),
+  { id: 'mobile', cap: 'C', test: s => inAny(/\b(native (ios|android|mobile|desktop|apps?)|ios and android|android and ios|ios\/android|(ios|android) apps?|desktop (apps?|applications?|software)|mobile and desktop (apps?|applications?)|shipped (mobile|ios|android)|mobile apps? portfolio)\b/i, s.req, s.duty),   // native iOS, Android or desktop apps as core work
     gap: 'Shipped native iOS or Android work', bridge: 'LinkedIn mobile job search redesign (concept)' },
   { id: 'research', cap: s => countIn(/\b(user research|usability (testing|studies|sessions)|customer interviews|member research|moderat\w+|research (studies|plans|program)|beta (groups|program))\b/i, s.duty, s.req) >= 2 ? 'C+' : 'B-',
     test: s => inAny(/\b(user research|usability (testing|studies|sessions)|customer interviews|member research|moderat\w+ (sessions|studies|research)|research (studies|plans|program)|conduct\w* research)\b/i, s.req, s.duty),
@@ -81,6 +81,10 @@ export function gradeJob(job) {
   const title = job.title || '', text = job.description || '';
   const s = sections(text), all = [title, ...s.req, ...s.pref, ...s.duty, ...s.other];
   const flags = [], gaps = [], capsHit = [];
+  // open over 6 months, or posted again under a new listing: may be a ghost job
+  const openDays = job.postedAt ? (Date.now() - new Date(job.postedAt)) / 864e5 : 0;
+  if (openDays > 182) flags.push(`Open over ${Math.floor(openDays / 30)} months, possibly a ghost job`);
+  else if (job.repostOf) flags.push('Reposted listing, possibly a ghost job');
 
   // Hard blockers (Skip)
   const loc = job.location || '';
@@ -149,7 +153,7 @@ export function gradeJob(job) {
 
   // Team (explicit only)
   const solo = /\b(first|founding|only|sole|solo)\s+(product\s+)?designer\b/i.test(text);
-  const designers = /\b(design directors|junior designers|design team|team of designers|other designers|fellow designers|designers? on (the|our) team|(two|three|four|five|several|\d+) (other )?(product )?designers|design org(anization)?)\b/i.test(text);
+  const designers = /\b(designers|ux team|ux\/ui team|ui\/ux team|user experience team|product design team|design directors|junior designers|design team|team of designers|other designers|fellow designers|designers? on (the|our) team|(two|three|four|five|several|\d+) (other )?(product )?designers|design org(anization)?)\b/i.test(text);
   const leader = /\b(design (lead|leader|manager|director)s?|head of design|vp,? (of )?design)\b/i.test(text);
   const team = designers || leader;
   const nonDesign = /\breport(s|ing)? (to|into) (the )?(co-?ceos?|ceo|cto|head of product|vp,? product|founders?)\b/i.test(text) && !team;
@@ -257,7 +261,12 @@ export function gradeJob(job) {
     // a near miss on letter, but the level is right and the setup works: one short note is cheap
     : verdict === 'Apply only' && r >= RANK.indexOf('C+') && lv >= 6.5 && setup.type === 'Remote' ? 'Apply, then one short note to the design leader. Level and setup fit, so it is worth one message.'
     : 'Skip outreach.';
-  const salary = landing && p && !p.hourly ? String(Math.max(p.min, Math.min(p.max, Math.max(landing, hybridish ? 125000 : 115000)))) : '';
+  const seniorUX = !consultRank && /\b(senior|sr\.?)\b/i.test(title) && /\b(ux|user experience)\b/i.test(title);
+  const aboveLevel = aboveTitle || seniorProduct || seniorUX;
+  let salary = landing && p && !p.hourly ? Math.max(p.min, Math.min(p.max, Math.max(landing, hybridish ? 125000 : 115000))) : '';
+  // a role above your level: stay in the lower half of the band, never the midpoint
+  if (salary && aboveLevel) salary = Math.min(salary, Math.round((p.min + (p.max - p.min) * 0.4) / 1000) * 1000);
+  salary = salary ? String(salary) : '';
 
   return {
     overall: letter, verdict, why, capLine,
