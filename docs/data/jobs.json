@@ -1,14 +1,106 @@
 {
- "updated": "2026-12-13T08:55:22.063Z",
+ "updated": "2026-12-14T00:33:57.001Z",
  "boards": 101,
  "failures": [
-  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
-  "workable/raydar: 429",
-  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429",
-  "workday/cvshealth|wd1|cvs_health_careers|CVS Health: 429",
-  "workday/uslbm|wd1|uslbm|US LBM: 429"
+  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429"
  ],
  "jobs": [
+  {
+   "key": "wk:raydar:FBFF43C1E6",
+   "ats": "Workable",
+   "company": "Raydar",
+   "title": "Senior Brand Designer",
+   "location": "United States (Remote)",
+   "url": "https://apply.workable.com/raydar/j/FBFF43C1E6/",
+   "postedAt": "2026-09-02T00:00:00.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "About the company\n\nOur client is a profitable, rapidly scaling voice AI company building intelligent agents for enterprise sales, support, and logistics calls. Its platform is used by thousands of businesses, including major global brands, and the company grew annual recurring revenue from roughly $5M to $80M in one year with a team of about 50 people. The business is backed by leading venture investors and is defining a new category in customer experience software.\n\nThe role and why it matters\n\nThis is the company's first senior brand design hire. Reporting directly to the Chief Product Officer, the Senior Brand Designer will define the visual language of voice AI and own how the company appears across every customer touchpoint. The work is highly visible, hands-on, and central to turning fast technical innovation into a clear and memorable category brand.\n\nWhat you'll do\n\n• Own the visual identity across the website, launch campaigns, social media, blog content, sales collateral, events, signage, one-pagers, and merchandise.\n• Translate complex voice AI concepts into diagrams, illustrations, and product marketing graphics that customers immediately understand.\n• Extend the brand system across typography, color, illustration, templates, and reusable standards.\n• Build assets from minimal briefs, move quickly, and maintain high craft across digital, print, and experiential work.\n• Partner closely with product, marketing, and executive leaders to keep every public touchpoint consistent and distinctive.\n• Create systems that help teams produce on-brand work without design support for every asset.\n\nWhat we're looking for\n\n• Three to twelve years of brand or marketing design experience, ideally four to eight years.\n• At least 1.5 years of experience at a venture-backed startup.\n• Strong brand or marketing design work at a scaling B2B SaaS company or another well-known technology brand.\n• A portfolio demonstrating range across web, social, print, events, and campaigns, with excellent typography, layout, color, and composition.\n• Fluency in Figma and Adobe Creative Suite.\n• A computer science, computer engineering, or electrical engineering degree from a top-tier university.\n• A hands-on individual contributor mindset, strong ownership, and comfort executing end to end with limited direction.\n\nBonus points\n\n• Motion design, illustration, 3D, or web implementation skills.\n• Experience building a brand system for an early or high-growth company.\n• Work that makes complex technical products feel accessible and compelling.\n\nCompensation and benefits\n\n• $190K-$240K base salary.\n• Significant equity with a four-year vesting schedule and one-year cliff.\n• Fully covered medical, dental, and vision insurance.\n• Daily meal credit plus wellness and commuter benefits.\n• Visa sponsorship and transfers may be available, including H-1B, TN, L-1, E-3, and F-1 OPT or CPT.\n\nLocation and work model\n\nThis is a full-time remote role for candidates based in the United States or Canada. Bay Area candidates or candidates open to relocating to Redwood City are preferred. The company operates on a demanding six-day schedule, Monday through Friday plus Sunday, with Sunday work generally lighter but still expected.",
+   "pay": {
+    "summary": "$190K–$240K",
+    "ranges": [
+     {
+      "min": 190000,
+      "max": 240000,
+      "label": "",
+      "hourly": false,
+      "text": "$190K–$240K"
+     }
+    ],
+    "picked": {
+     "min": 190000,
+     "max": 240000,
+     "label": "",
+     "hourly": false,
+     "text": "$190K–$240K"
+    }
+   },
+   "applyUrl": "https://apply.workable.com/raydar/j/FBFF43C1E6/",
+   "firstSeen": "2026-12-14T00:33:57.001Z",
+   "track": "digital",
+   "score": 73,
+   "reasons": [
+    "Remote",
+    "Growth / CRO",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "hm:https://himalayas.app/companies/agilent-technologies/jobs/ux-ui-designer-scientific-software",
+   "ats": "Himalayas",
+   "company": "Agilent Technologies",
+   "title": "UX/UI Designer – Scientific Software",
+   "location": "Remote · United States",
+   "url": "https://himalayas.app/companies/agilent-technologies/jobs/ux-ui-designer-scientific-software?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/agilent-technologies/jobs/ux-ui-designer-scientific-software",
+   "postedAt": "2026-12-13T18:27:34.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Job Description\nAt Agilent, you'll help transform the laboratories that are advancing life-changing therapies and expanding our understanding of biological systems. As a UX Designer on our global UX team, you'll create intuitive software and connected workflows that enable scientists to focus on discovery, not technology.\nThis unique role spans Cell Analysis and next-generation Laboratory Automation, offering the opportunity to shape the software experiences scientists use today while helping define the intelligent, automated laboratories of the future. Based in the Santa Clara area, you'll collaborate closely with scientists, product managers, software engineers, and automation experts across Agilent's global organization.\nKey Responsibilities\nCell Analysis\n\n• Design intuitive software experiences for Cell Analysis instruments, applications, and scientific workflows.\n\n• Develop a deep understanding of cellular analysis workflows and user needs to create scientifically grounded, user-centered solutions.\n\n• Translate scientific, technical, business, and user requirements into workflows, prototypes, and intuitive interfaces.\n\n• Help create a seamless experience across software, instruments, and user touchpoints.\n\n• Partner with UX researchers and stakeholders to evaluate concepts and improve usability.\n\nLaboratory Automation\n\n• Conduct UX research to understand how scientists and laboratory teams work today and how automation will shape future workflows.\n\n• Map end-to-end laboratory processes, identifying pain points, opportunities, dependencies, and automation needs.\n\n• Engage customers and internal experts through interviews, observations, and workshops to uncover insights.\n\n• Translate research findings into workflow models, recommendations, and opportunity areas that guide product strategy.\n\n• Collaborate with scientists, automation specialists, product managers, and development teams to ensure solutions are grounded in real-world needs.\n\n• Validate concepts with users and refine solutions before implementation.\n\nAcross Both Areas\n\n• Advocate for the user perspective in cross-functional discussions and decision-making.\n\n• Partner with Product Management, Engineering, and UX teams throughout discovery, design, development, and validation.\n\n• Apply and contribute to Agilent's design system to create consistent, scalable experiences.\n\n• Leverage modern AI-powered design and prototyping tools to accelerate innovation and communication.\n\n• Help shape the future of connected, intelligent laboratory software that empowers scientists worldwide.\n\nQualifications\nMinimum Qualifications\n\n• Bachelor's or Master's degree in UX Design, Interaction Design, Human-Computer Interaction, Human Factors, or a related field.\n\n• 3+ years of UX design experience in life sciences, laboratory software, medical technology, enterprise software, or other complex technical environments.\n\n• Experience conducting qualitative UX research and translating findings into actionable product insights.\n\n• Strong skills in workflow design, interaction design, information architecture, prototyping, and UI design.\n\n• Proficiency with Figma and modern design tools.\n\n• Excellent communication and collaboration skills with cross-functional teams.\n\nPreferred Qualifications\n\n• Experience supporting products from discovery through launch.\n\n• Experience with laboratory automation, instrument-connected software, workflow orchestration, or data-rich applications.\n\n• Familiarity with software design systems and agile product development.\n\n• Passion for designing solutions that connect people, software, instruments, and laboratory processes.\n\nAdditional Details\nThis job has a full time weekly schedule. It includes the option to work remotely. Applications for this job will be accepted until at least November 5, 2026 or until the job is no longer posted.The full-time equivalent pay range for this position is $140,160.00 - $219,000.00/yr plus eligibility for bonus, stock and benefits. Our pay ranges are determined by role, level, and location. Within the range, individual pay is determined by work location and additional factors, including job-related skills, experience, and relevant education or training. During the hiring process, a recruiter can share more about the specific pay range for a preferred location. Pay and benefit information by country are available at: Technologies, Inc. is an Equal Employment Opportunity and merit-based employer that values individuals of all backgrounds at all levels. All individuals, regardless of personal characteristics, are encouraged to apply. All qualified applicants will receive consideration for employment without regard to sex, pregnancy, race, religion or religious creed, color, gender, gender identity, gender expression, national origin, ancestry, physical or mental disability, medical condition, genetic information, marital status, registered domestic partner status, age, sexual orientation, military or veteran status, protected veteran status, or any other basis protected by federal, state, local law, ordinance, or regulation and will not be discriminated against on these bases. Agilent Technologies, Inc., is committed to creating and maintaining an inclusive in the workplace where everyone is welcome, and strives to support candidates with disabilities. If you have a disability and need assistance with any part of the application or interview process or have questions about workplace accessibility, please email or contact +1-262-754-5030. For more information about equal employment opportunity protections, please visit www.agilent.com/en/accessibility.Travel Required:\nOccasionalShift:\nDayDuration:\nNo End DateJob Function:\nR&DOriginally posted on Himalayas",
+   "pay": {
+    "summary": "$140K–$219K",
+    "ranges": [
+     {
+      "min": 140160,
+      "max": 219000,
+      "label": "",
+      "hourly": false,
+      "text": "$140K–$219K"
+     }
+    ],
+    "picked": {
+     "min": 140160,
+     "max": 219000,
+     "label": "",
+     "hourly": false,
+     "text": "$140K–$219K"
+    }
+   },
+   "applyUrl": "https://himalayas.app/companies/agilent-technologies/jobs/ux-ui-designer-scientific-software?utm_source=api",
+   "firstSeen": "2026-12-14T00:33:57.001Z",
+   "track": "product",
+   "score": 77,
+   "reasons": [
+    "Remote",
+    "Design systems",
+    "Prototyping",
+    "3+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
   {
    "key": "hm:https://himalayas.app/companies/livefront/jobs/product-designer",
    "ats": "Himalayas",
@@ -49,43 +141,6 @@
    "firstSeen": "2026-12-13T08:55:22.063Z",
    "track": "product",
    "score": 88,
-   "reasons": [
-    "Remote",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "Consumer",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/rezilient-health/jobs/senior-ux-designer",
-   "ats": "Himalayas",
-   "company": "Rezilient Health",
-   "title": "Senior UX Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/rezilient-health/jobs/senior-ux-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/rezilient-health/jobs/senior-ux-designer",
-   "postedAt": "2026-11-30T17:08:40.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "About the Company\nAt Rezilient, we're redefining what primary care looks like, making it more accessible, seamless, and patient-centered than ever before. Through our innovative CloudClinic model, we combine virtual provider visits with smart, tech-enabled infrastructure to deliver timely, personalized care. By removing traditional barriers to access and continuously expanding our specialty offerings, we're building a healthcare experience that's as convenient as it is comprehensive. We are a Series B company, which means the work is real, the pace is fast, and the design decisions you make now become the patterns we scale on.\nAbout the Role\nRezilient is seeking a Senior UX Designer to help build a member app people love coming back to. As we extend care beyond the clinic, you'll shape how members understand their health, connect with their care team, and take useful next steps between visits.\nThis is a hands-on individual-contributor role spanning research, interaction and visual design, prototyping, and iteration after launch. Your initial focus will be the member-facing mobile experience. You'll partner closely with Product, Engineering, Clinical Operations, and Growth to create a coherent experience across the app and the care it connects members to. Care-team workflow improvements will be prioritized alongside member-facing work, rather than treated as a separate, unlimited mandate.\nAI will be an important part of what you design, but not the answer to every problem. You'll help determine when AI makes an interaction more useful and when a simpler approach is better. Where AI is involved, you'll design for transparency, user control, appropriate human review, and recovery when something goes wrong.\nOur ideal candidate brings deep consumer mobile experience, strong interaction and visual design skills, and a record of improving products after launch. You care about the details of the shipped experience, learn directly from users, and can explain how your work helped people accomplish something that matters to them.\nWhat You'll Design\n\n• The member mobile experience: Onboarding, access to care, navigation, communication, and between-visit engagement that feel coherent, useful, and easy to return to.\n\n• Health and wearable data experiences: Clear ways for members to connect devices, understand relevant health information, and identify useful next steps without being overwhelmed by data.\n\n• Member-facing AI experiences: Assistance with intake, care navigation, education, and follow-up, with clear boundaries and a straightforward handoff to a person when needed.\n\n• Connections to the care team: Member-to-care-team handoffs and supporting workflows that keep the digital experience connected to how care is delivered.\n\n• Efficient clinical workflows: Intuitive experiences for medics, providers, and care navigators across visit preparation, encounters, documentation, orders, and referrals, designed to reduce repetitive work and context switching so care teams can focus on members.\n\n• Care-team coordination: Clear task queues, messaging, and handoffs that make ownership, priority, and next steps visible across virtual and CloudClinic care, helping teams move work forward without losing clinical context.\n\n• Innovative AI-assisted care delivery: New ways to summarize relevant information, draft documentation, and support follow-up, designed and tested with care teams, with appropriate clinician review, easy correction, and clear accountability.\n\n• Trust, control, and recovery: Consent and permission flows, review and correction, understandable explanations, and recovery when information is incomplete or a system is wrong, slow, or unavailable.\n\n• Reusable mobile patterns: Accessible components and interaction patterns, including loading, empty, error, and success states, that maintain a consistent quality bar as the product grows.\n\nKey Responsibilities\n\n• Own end-to-end member experience design: Take priority journeys from discovery and workflow mapping through prototypes, production-ready designs, implementation review, and post-launch iteration.\n\n• Partner in product discovery: Work closely with the Product Manager and mobile engineering lead to define problems, explore alternatives, and make informed tradeoffs before committing to a solution.\n\n• Deliver a high standard of craft: Create polished interaction and visual designs with clear information hierarchy, thoughtful content, and platform-appropriate mobile patterns. Partner with Engineering through design QA so the shipped experience meets the intended quality bar.\n\n• Learn directly from users: Run practical interviews, concept tests, and usability sessions with members and, where relevant, medics, providers, and care navigators. Combine those findings with product data to challenge assumptions and guide iteration.\n\n• Accelerate product and design cycles with AI: Rethink traditional research, synthesis, prototyping, and validation workflows using AI to test more ideas, reach evidence-backed decisions faster, and shorten the path from problem to shipped experience. Demonstrate measurable improvements in cycle time while preserving research integrity, privacy, and design quality.\n\n• Build realistic prototypes: Use Figma and approved prototyping tools to test interactions before implementation. For AI-powered flows, explore representative model outputs and failure cases rather than relying only on idealized mockups.\n\n• Develop reusable design foundations: Define and document components, patterns, and guidance with Engineering so quality and consistency scale beyond individual features.\n\n• Connect design to member outcomes: Partner with Product and Engineering to evaluate onboarding success, task completion, comprehension, satisfaction, and meaningful repeat engagement. Use AI acceptance, correction, and override behavior as additional diagnostic signals, not substitutes for a useful member experience.\n\n• Design responsibly: Work with Clinical Operations, Quality, and Compliance to translate agreed safety expectations into clear review, consent, escalation, and recovery flows. Use approved tools and appropriately protected or synthetic data for research and prototyping.\n\n• Support focused delivery: Participate in planning, backlog refinement, and delivery rituals, keeping design work well-scoped and aligned with product priorities. Establish practical design review and learning habits without adding unnecessary process.\n\nRequirements\nRequired Qualifications\n\n• Senior-level design experience: 5+ years in UX, product design, or interaction design in a high-growth, technology-enabled environment, with a record of taking work from an unclear problem through launch and iteration.\n\n• Deep consumer mobile experience: Experience designing and shipping a consumer health, wellness, or fitness app used by a substantial active user base. You can explain the audience, scale, your contribution, and what changed as the product grew.\n\n• Strong interaction and visual design: A portfolio showing excellent craft and shipped mobile experiences, with a clear account of the problem, research, tradeoffs, and results. Anonymized examples and directional results are welcome when work is confidential.\n\n• Research and evaluation skills: Experience learning directly from users and combining qualitative findings with product data to make and test design decisions.\n\n• Mobile and accessibility fundamentals: Familiarity with iOS and Android interaction patterns and the ability to design for people with different abilities, levels of health literacy, and comfort with technology.\n\n• Prototyping and systems skills: Strong proficiency in Figma, including component-based design, interactive prototyping, design systems, and clear communication of behavior and intent to engineers.\n\n• Sound AI design judgment: An understanding of uncertainty, disclosure, review and correction, permissions, and human handoff. You can reason about failure cases and avoid creating unwarranted trust in an automated response.\n\n• Thoughtful use of AI tools: Fluency with AI-enabled design, research, and productivity tools, and the judgment to know where they help and where direct human research and review remain necessary.\n\n• Cross-functional ownership: Proven ability to partner closely with Product and Engineering on a small team where priorities evolve and designers are expected to remain hands-on.\n\n• Systems thinking and communication: The ability to simplify complex journeys, explain design rationale, facilitate tradeoff discussions, and incorporate clinical, technical, and business feedback without losing sight of member needs.\n\nPreferred Qualifications\n\n• Shipped AI-powered features: Experience bringing AI interactions to real users, including evaluating quality, handling errors, and learning after release.\n\n• High-trust products: Experience in care delivery or another regulated environment where privacy, clarity, and safety influence design decisions.\n\n• Sustained engagement: Experience helping people build useful habits or follow through on health goals without relying on unnecessary notifications or manipulative patterns.\n\n• Connected health experiences: Work with wearable or device data, personalized health information, or experiences spanning an app and a human care team.\n\n• Clinical workflow familiarity: Experience with documentation, referrals, care-team tasks, or patient-provider messaging, and familiarity with clinical data standards such as FHIR or HL7.\n\n• Early-stage design practice: Experience establishing practical design foundations and research habits on a small team while continuing to deliver hands-on product work.\n\nBenefits\nAt Rezilient Health, we're on a mission to make humane healthcare truly abundant, and we invest in the people who make that possible. This is a high-impact role where your ideas directly shape how care is delivered, within a supportive, collaborative, and diverse team that believes healthcare is fundamentally a human experience. We back that commitment with a robust total rewards package:\n\n• Meaningful ownership through stock options, allowing you to share directly in the value you help create as we grow\n\n• Competitive base compensation\n\n• Comprehensive medical, dental, and vision coverage options, with Rezilient contributing toward your premiums\n\n• Complimentary access to Rezilient's clinical programs for you and your household members, the same connected care we deliver to our patients\n\n• 401(k) retirement plan to support your long-term financial well-being\n\n• Flexible Paid Time Off, so you can recharge without counting days\n\n• Dedicated Paid Sick Leave, separate from your FTO, for when health needs come first\n\n• 11 paid company holidays each year\n\n• Paid family leave to support you through life's biggest moments\n\n• Optional ancillary benefits, including life insurance, disability coverage, and a Health Savings Account (HSA)\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/rezilient-health/jobs/senior-ux-designer?utm_source=api",
-   "firstSeen": "2026-12-13T08:55:22.063Z",
-   "track": "stretch",
-   "score": 73,
    "reasons": [
     "Remote",
     "Growth / CRO",
@@ -328,6 +383,52 @@
    "baseline": false
   },
   {
+   "key": "wd:cvshealth:R1097137",
+   "ats": "Workday",
+   "company": "CVS Health",
+   "title": "Senior Designer, Enterprise Brand",
+   "location": "",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/job/Senior-Designer--Enterprise-Brand_R1097137-1",
+   "postedAt": "2026-12-11T00:33:57.001Z",
+   "setup": {
+    "type": "Hybrid",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Hybrid · days not stated",
+    "guessed": false
+   },
+   "description": "We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one person, one family and one community at a time.\n\nPosition Summary\nReporting to the Enterprise Brand Creative Director, the Senior Designer plays a key role in shaping and executing creative initiatives across brand and marketing communications. This individual combines exceptional design expertise with strategic thinking to develop impactful, on-brand creative solutions that drive business results.\nThe ideal candidate is a highly skilled visual storyteller with strong experience across print and digital channels, a passion for innovation, and the ability to influence creative direction through collaboration, presentation, and mentorship.\nKey Responsibilities\n\n• Develop innovative, high-impact creative concepts and executions that strengthen and evolve the brand while maintaining consistency across all touchpoints.\n• Translate marketing and business objectives into compelling visual solutions across paid, owned, and earned channels.\n• Present and defend creative concepts to senior leaders and stakeholders, incorporating feedback while advocating for strong design solutions.\n• Collaborate with cross-functional teams, agency partners, and production teams to ensure successful project execution from concept through delivery.\n• Design and deliver a broad range of assets, including: Brand identity and brand expression Print and direct mail Email marketing Social media Digital advertising and marketing communications Environmental and signage applications\n• Provide creative guidance, feedback, and mentorship to designers as needed.\n• Contribute to the ongoing evolution of brand standards, design systems, and creative best practices.\n• Ensure all work meets the highest standards of quality, craftsmanship, and brand integrity.\nRequired Qualifications\n\n• 7+ years of professional design experience, including senior-level experience within a brand design firm, advertising agency, or corporate brand environment.\n• Strong portfolio demonstrating breakthrough creative work across multiple channels and mediums.\n• Deep expertise in: Typography Composition and layout Color theory Visual storytelling Brand systems and design thinking\n• Advanced proficiency in digital and print design, with working knowledge of motion design principles.\n• Experience working within complex corporate brand architectures and identity systems.\n• Ability to develop original creative solutions while balancing business objectives, brand standards, and audience needs.\n• Strong presentation and communication skills with the ability to influence stakeholders and sell creative ideas.\n• Proven ability to collaborate effectively across creative, marketing, production, and cross-functional teams.\n• Strong strategic and creative problem-solving skills.\n• Exceptional attention to detail and commitment to quality.\n• Ability to manage multiple priorities and perform in a fast-paced, deadline-driven environment.\n• Knowledge of print production, implementation, and execution processes.\n• Expert proficiency with Adobe Creative Cloud, Mac platform, and Microsoft Office applications.\n• Comfortable leveraging emerging technologies and AI-powered creative tools to enhance creative development and workflow efficiency.\nPreferred Qualifications\n\n• Experience mentoring or leading other designers.\n• Familiarity with AI-enabled creative platforms and evolving design technologies.\n• Experience working within highly regulated or complex enterprise brand environments.\nEducation:\nBachelor's degree required\n\nAnticipated Weekly Hours\n40\n\nTime Type\nFull time\n\nPay Range\nThe typical pay range for this role is:\n\n$66,330.00 - $145,860.00\nThis pay range represents the base hourly rate or base annual full-time salary for all positions in the job grade within which this position falls.  The actual base salary offer will depend on a variety of factors including experience, education, geography and other relevant factors.  This position is eligible for a CVS Health bonus, commission or short-term incentive program in addition to the base pay range listed above. \n \nOur people fuel our future. Our teams reflect the customers, patients, members and communities we serve and we are committed to fostering a workplace where every colleague feels valued and that they belong.\n\nGreat benefits for great people\n\nWe take pride in offering a comprehensive and competitive mix of pay and benefits that reflects our commitment to our colleagues and their families.\n\nThis full‑time position is eligible for a comprehensive benefits package designed to support the physical, emotional, and financial well‑being of colleagues and their families. The benefits for this position include medical, dental, and vision coverage, paid time off, retirement savings options, wellness programs, and other resources, based on eligibility.\nAdditional details about available benefits are provided during the application process and on Benefits Moments.\n\nWe anticipate the application window for this opening will close on: 01/18/2027\n\nQualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state and local laws.",
+   "pay": {
+    "summary": "$66K–$146K",
+    "ranges": [
+     {
+      "min": 66330,
+      "max": 145860,
+      "label": "",
+      "hourly": false,
+      "text": "$66K–$146K"
+     }
+    ],
+    "picked": {
+     "min": 66330,
+     "max": 145860,
+     "label": "",
+     "hourly": false,
+     "text": "$66K–$146K"
+    }
+   },
+   "applyUrl": "https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/job/Senior-Designer--Enterprise-Brand_R1097137-1",
+   "firstSeen": "2026-12-10T22:47:34.889Z",
+   "track": "digital",
+   "score": 49,
+   "reasons": [
+    "Design systems",
+    "7+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "hm:https://himalayas.app/companies/zoominfo/jobs/web-designer-ai-native-mid-or-senior",
    "ats": "Himalayas",
    "company": "ZoomInfo",
@@ -410,41 +511,6 @@
    "baseline": false
   },
   {
-   "key": "hm:https://himalayas.app/companies/elsa-speak/jobs/ui-ux-designer-learning-team-853775575",
-   "ats": "Himalayas",
-   "company": "ELSA Speak",
-   "title": "UI/UX Designer, Learning Team",
-   "location": "Remote · American Samoa, Australia, Bangladesh, Bhutan, Brazil, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, India, Indonesia, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Micronesia, Federated States of, Mongolia, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Russian Federation, Samoa, Singapore, Solomon Islands, South Korea, Sri Lanka, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, United States, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna",
-   "url": "https://himalayas.app/companies/elsa-speak/jobs/ui-ux-designer-learning-team-853775575?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/elsa-speak/jobs/ui-ux-designer-learning-team-853775575",
-   "postedAt": "2026-12-07T16:49:11.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Location preferred: APAC, Brazil, or US\nAbout ELSA\nELSA is a leading innovator in English communication assessment technology, dedicated to transforming how people improve their English skills. Our flagship product, ELSA Speak, acts as a personal mobile coach, helping users enhance their communication abilities by providing real-time feedback on what they say (grammar and vocabulary) and how they say it (pronunciation and intonation). By leveraging advanced signal processing and generative AI, ELSA Speak identifies user errors and delivers precise, consistent and actionable guidance for improvement.\nAt ELSA, our vision is to be the global leader in teaching real-time, conversational English, with the aim of helping over 1.5 billion language learners worldwide. We are here to celebrate and empower every individual on the global stage to build confidence, be understood, and help share their story. Come join our very talented team of people working to make a difference using the power of AI, with our proprietary speech recognition technology!\nAbout the Role\nWe are seeking a UI/UX Designer to join the Learn Team within ELSAs AI Department a cross-functional team shaping the future of learning experiences across ELSA product ecosystem.\nYoull design intuitive, motivating, and data-informed learning interfaces, working closely with Learning Experience Designers, AI engineers, and Product Managers. The ideal candidate combines strong UX design skills with an understanding of learning design and pedagogy, creating user journeys that are not only beautiful but also educationally effective.\nKey Responsibilities\n1. Learning-Focused UX & Product Design\n\n• Design and prototype learner journeys and interfaces that make complex language learning goals feel simple, rewarding, and intuitive.\n\n• Apply learning experience principles to enhance engagement, flow, and comprehension.\n\n• Conduct user research, usability testing, and data analysis to inform design decisions and improve learning outcomes.\n\n2. Collaboration Across AI, Product, and Learning\n\n• Work closely with Learning Experience Designers to translate pedagogical goals into user-centered product features.\n\n• Partner with AI and Product teams to design experiences that integrate real-time feedback, personalization, and adaptive learning.\n\n• Create design systems and guidelines to ensure consistent, high-quality learner experiences across platforms.\n\n3. Data-Driven Design & Iteration\n\n• Use quantitative and qualitative data (engagement metrics, completion rates, UX tests) to measure and improve design effectiveness.\n\n• Collaborate with the analytics and AI teams to visualize learner progress and feedback in meaningful ways.\n\n• Iterate rapidly using tools like Figma, Figjam, Looker or Amplitude to validate design hypotheses.\n\nQualifications\n\nRequired\n\n• Bachelors degree in UI/UX Design, HCI, Interaction Design, Educational Technology, or a related field.\n\n• 46 years of experience in UI/UX, product design, or learning design, ideally in EdTech, SaaS, or mobile-first environments.\n\n• Proven ability to prototype, test, and iterate learning-focused interfaces in tools such as Figma, Sketch, or Adobe XD.\n\n• Experience designing data-informed and user-centered workflows.\n\n• Familiarity with learning psychology, instructional design principles, or digital education environments.\n\n• Excellent visual design, communication, and storytelling skills.\n\nPreferred\n\n• Experience designing AI-powered or adaptive learning systems.\n\n• Familiarity with language learning products or communication training.\n\n• Understanding of localization and accessibility in global markets.\n\n• Basic skills in motion design or micro-interaction prototyping.\n\nWhy Join ELSA\n\n• Shape the future of AI-driven English learning, reaching billions of users globally.\n\n• Collaborate with a world-class team at the intersection of AI, product, and pedagogy.\n\n• Contribute to a mission that helps people build confidence and communicate freely.\n\n• Competitive compensation and benefits package.\n\n• Flexible remote-first environment with opportunities for impact and growth.\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/elsa-speak/jobs/ui-ux-designer-learning-team-853775575?utm_source=api",
-   "firstSeen": "2026-12-09T15:57:58.113Z",
-   "track": "product",
-   "score": 85,
-   "reasons": [
-    "Remote",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
    "key": "gh:blinkhealth:8963030002",
    "ats": "Greenhouse",
    "company": "Blink Health",
@@ -475,69 +541,6 @@
     "Design systems",
     "Prototyping",
     "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "ab:quo:53c8fc5d-e301-435a-a760-fbe431e17e62",
-   "ats": "Ashby",
-   "company": "Quo",
-   "title": "Product Designer, Growth",
-   "location": "Remote - United States & Canada",
-   "url": "https://jobs.ashbyhq.com/quo/53c8fc5d-e301-435a-a760-fbe431e17e62",
-   "postedAt": "2026-11-19T17:21:41.717+00:00",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Small businesses represent 99.9% of all companies, yet they're still forced to choose between clunky, outdated enterprise phone systems or their personal phones. This multi-billion dollar market has been overlooked for decades, left to cobble together solutions that slow them down instead of helping them grow.\n \nQuo is changing that. We bring calls, texts, and customer information together into one easy-to-use, AI-powered platform. We're not just building a phone system. We're setting a new standard for how businesses connect with their customers.\n \nDriven by our values, we move fast, build with determination, and obsess over delivering value to the businesses that have been underserved for far too long.\n \nToday, Quo is trusted by more than 120,000 companies and rated #1 in customer satisfaction on G2. We're backed by Y Combinator, Tiger Global, Craft Ventures, Slow Ventures, and other top-tier investors. It's safe to say we're onto something big.\nAbout the role\n\nQuo is a product-led business, which means our product is the funnel. How someone signs up, what they do in their first ten minutes, and why they decide to upgrade are all design problems — and getting them right is one of the biggest levers we have.\nWe’re looking for a growth product designer to take this head on. Working in close partnership with our Growth PM, you’ll design across the entire funnel — the moments where a curious visitor becomes a paying customer, and a paying customer becomes a bigger one. This is a role for someone who thinks commercially as naturally as they think visually, who’s comfortable living in data and experiment results, and who shows up as a genuine thought partner on what to build, not just how it should look.\n\nSome of the things you’ll do:\n\n• Design Quo’s core growth surfaces end to end, from signup, onboarding, and activation to upgrade flows and in-product expansion moments\n\n• Partner closely with our Growth PM to help shape the roadmap, contributing your perspective on where the biggest opportunities sit and what’s worth testing next\n\n• Dig into funnel data and customer research to find friction, translating what you learn into impactful design solutions\n\n• Design and run experiments alongside Product and Engineering, treating each one as a way to learn rather than just a way to win\n\n• Balance commercial outcomes with customer experience, knowing that a short-term conversion lift that erodes the brand isn’t a win\n\n• Prototype concepts in code when it’s more effective than static mocks, using tools like Claude Code to validate ideas early and often\n\n• Contribute to the design system and help improve patterns that growth surfaces share with the rest of the product\n\n• Give and seek out feedback, participate in critiques, and help raise the quality and craft bar for the whole design team\n\nAbout you\n\n• 4+ years of product design experience, with a strong portfolio showing depth in growth, activation, and conversion work for PLG motions and self-serve products\n\n• Genuine commercial fluency, understanding funnels, activation metrics, retention, and pricing, and able to hold a real conversation about the business decision behind a design\n\n• Comfort working with quantitative data, from reading dashboards and analyzing funnel drop-off, to designing experiments and interpreting results honestly\n\n• Strong craft and attention to detail across user experience, interface, interaction, and visual design\n\n• Proven ability to partner closely with engineering, articulating the reasoning behind design decisions and navigating technical constraints early\n\n• Demonstrated understanding of the importance of keeping things simple, and ensuring that nothing gets in the way of the customer experience and value\n\nNice to have:\n\n• Familiarity with experimentation tooling and analytics/data platforms\n\n• UX copywriting instincts, especially for conversion-oriented microcopy\n\nCompensation\n\nThe annual base salary range for this position is as follow, plus equity and benefits:\n\n• SF Bay Area, Los Angeles, Seattle, Portland, Boston, New York, and Washington, DC Metro: $150,700 - $177,300 USD\n\n• All other US Locations: $135,700 - $159,600 USD\n\n• Canada: $140,700 - $165,500 CAD\n\nThe ranges displayed reflect the target for new hire salaries, and within each range, individual pay is determined by your skills and experience, as well as relevant education. Your recruiter can share more and answer questions about the specific salary range during the hiring process.\nSalary is just one component of Quo’s total compensation package. Your total rewards package will include equity, extensive medical coverage, a monthly lifestyle stipend, and a flexible PTO policy.\nWho we are\n \nWe're a remote-first company with a culture of trust, autonomy, and action. As we rapidly grow, we're intentionally building communities in a handful of hub cities while continuing to hire great talent wherever they happen to live. If you're looking for a place to do your best work, we'd love to hear from you.\n \nAnd remember, there's no such thing as a 'perfect' candidate. We're looking for optimists with grit and determination, who are excited to face the challenges of a growing startup. Quo is the type of company where you can grow, and we encourage you to apply for this role even if you don't think you meet all the requirements.\n \nWe are committed to creating an inclusive and diverse work environment. It is important that you are able to bring your authentic self to work every day. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status. #LI-Remote #PostLI",
-   "pay": {
-    "summary": "$151K–$177K (New York)",
-    "ranges": [
-     {
-      "min": 150700,
-      "max": 177300,
-      "label": "New York",
-      "hourly": false,
-      "text": "$151K–$177K"
-     },
-     {
-      "min": 135700,
-      "max": 159600,
-      "label": "All Other US Locations",
-      "hourly": false,
-      "text": "$136K–$160K"
-     },
-     {
-      "min": 140700,
-      "max": 165500,
-      "label": "",
-      "hourly": false,
-      "text": "$141K–$166K"
-     }
-    ],
-    "picked": {
-     "min": 150700,
-     "max": 177300,
-     "label": "New York",
-     "hourly": false,
-     "text": "$151K–$177K"
-    }
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/quo/53c8fc5d-e301-435a-a760-fbe431e17e62/application",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "product",
-   "score": 85,
-   "reasons": [
-    "Remote",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "4+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -629,6 +632,69 @@
    "baseline": false
   },
   {
+   "key": "ab:quo:53c8fc5d-e301-435a-a760-fbe431e17e62",
+   "ats": "Ashby",
+   "company": "Quo",
+   "title": "Product Designer, Growth",
+   "location": "Remote - United States & Canada",
+   "url": "https://jobs.ashbyhq.com/quo/53c8fc5d-e301-435a-a760-fbe431e17e62",
+   "postedAt": "2026-11-19T17:21:41.717+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Small businesses represent 99.9% of all companies, yet they're still forced to choose between clunky, outdated enterprise phone systems or their personal phones. This multi-billion dollar market has been overlooked for decades, left to cobble together solutions that slow them down instead of helping them grow.\n \nQuo is changing that. We bring calls, texts, and customer information together into one easy-to-use, AI-powered platform. We're not just building a phone system. We're setting a new standard for how businesses connect with their customers.\n \nDriven by our values, we move fast, build with determination, and obsess over delivering value to the businesses that have been underserved for far too long.\n \nToday, Quo is trusted by more than 120,000 companies and rated #1 in customer satisfaction on G2. We're backed by Y Combinator, Tiger Global, Craft Ventures, Slow Ventures, and other top-tier investors. It's safe to say we're onto something big.\nAbout the role\n\nQuo is a product-led business, which means our product is the funnel. How someone signs up, what they do in their first ten minutes, and why they decide to upgrade are all design problems — and getting them right is one of the biggest levers we have.\nWe’re looking for a growth product designer to take this head on. Working in close partnership with our Growth PM, you’ll design across the entire funnel — the moments where a curious visitor becomes a paying customer, and a paying customer becomes a bigger one. This is a role for someone who thinks commercially as naturally as they think visually, who’s comfortable living in data and experiment results, and who shows up as a genuine thought partner on what to build, not just how it should look.\n\nSome of the things you’ll do:\n\n• Design Quo’s core growth surfaces end to end, from signup, onboarding, and activation to upgrade flows and in-product expansion moments\n\n• Partner closely with our Growth PM to help shape the roadmap, contributing your perspective on where the biggest opportunities sit and what’s worth testing next\n\n• Dig into funnel data and customer research to find friction, translating what you learn into impactful design solutions\n\n• Design and run experiments alongside Product and Engineering, treating each one as a way to learn rather than just a way to win\n\n• Balance commercial outcomes with customer experience, knowing that a short-term conversion lift that erodes the brand isn’t a win\n\n• Prototype concepts in code when it’s more effective than static mocks, using tools like Claude Code to validate ideas early and often\n\n• Contribute to the design system and help improve patterns that growth surfaces share with the rest of the product\n\n• Give and seek out feedback, participate in critiques, and help raise the quality and craft bar for the whole design team\n\nAbout you\n\n• 4+ years of product design experience, with a strong portfolio showing depth in growth, activation, and conversion work for PLG motions and self-serve products\n\n• Genuine commercial fluency, understanding funnels, activation metrics, retention, and pricing, and able to hold a real conversation about the business decision behind a design\n\n• Comfort working with quantitative data, from reading dashboards and analyzing funnel drop-off, to designing experiments and interpreting results honestly\n\n• Strong craft and attention to detail across user experience, interface, interaction, and visual design\n\n• Proven ability to partner closely with engineering, articulating the reasoning behind design decisions and navigating technical constraints early\n\n• Demonstrated understanding of the importance of keeping things simple, and ensuring that nothing gets in the way of the customer experience and value\n\nNice to have:\n\n• Familiarity with experimentation tooling and analytics/data platforms\n\n• UX copywriting instincts, especially for conversion-oriented microcopy\n\nCompensation\n\nThe annual base salary range for this position is as follow, plus equity and benefits:\n\n• SF Bay Area, Los Angeles, Seattle, Portland, Boston, New York, and Washington, DC Metro: $150,700 - $177,300 USD\n\n• All other US Locations: $135,700 - $159,600 USD\n\n• Canada: $140,700 - $165,500 CAD\n\nThe ranges displayed reflect the target for new hire salaries, and within each range, individual pay is determined by your skills and experience, as well as relevant education. Your recruiter can share more and answer questions about the specific salary range during the hiring process.\nSalary is just one component of Quo’s total compensation package. Your total rewards package will include equity, extensive medical coverage, a monthly lifestyle stipend, and a flexible PTO policy.\nWho we are\n \nWe're a remote-first company with a culture of trust, autonomy, and action. As we rapidly grow, we're intentionally building communities in a handful of hub cities while continuing to hire great talent wherever they happen to live. If you're looking for a place to do your best work, we'd love to hear from you.\n \nAnd remember, there's no such thing as a 'perfect' candidate. We're looking for optimists with grit and determination, who are excited to face the challenges of a growing startup. Quo is the type of company where you can grow, and we encourage you to apply for this role even if you don't think you meet all the requirements.\n \nWe are committed to creating an inclusive and diverse work environment. It is important that you are able to bring your authentic self to work every day. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status. #LI-Remote #PostLI",
+   "pay": {
+    "summary": "$151K–$177K (New York)",
+    "ranges": [
+     {
+      "min": 150700,
+      "max": 177300,
+      "label": "New York",
+      "hourly": false,
+      "text": "$151K–$177K"
+     },
+     {
+      "min": 135700,
+      "max": 159600,
+      "label": "All Other US Locations",
+      "hourly": false,
+      "text": "$136K–$160K"
+     },
+     {
+      "min": 140700,
+      "max": 165500,
+      "label": "",
+      "hourly": false,
+      "text": "$141K–$166K"
+     }
+    ],
+    "picked": {
+     "min": 150700,
+     "max": 177300,
+     "label": "New York",
+     "hourly": false,
+     "text": "$151K–$177K"
+    }
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/quo/53c8fc5d-e301-435a-a760-fbe431e17e62/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "product",
+   "score": 85,
+   "reasons": [
+    "Remote",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "4+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "ab:hex:954a640c-47f8-4186-b6cc-79f1c6ebe255",
    "ats": "Ashby",
    "company": "Hex",
@@ -670,55 +736,6 @@
    "reasons": [
     "Remote",
     "Growth / CRO",
-    "Prototyping",
-    "8+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "rp:skipify-jobs:6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "ats": "Rippling",
-   "company": "Skipify Jobs",
-   "title": "Product Designer",
-   "location": "New York, NY",
-   "url": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "setup": {
-    "type": "Hybrid",
-    "days": 3,
-    "fixedDays": [],
-    "summary": "Hybrid · 3 days in office",
-    "guessed": false
-   },
-   "description": "About Skipify\nSkipify is a fintech company based in San Francisco, California whose mission is to connect people to the merchants and financial products they trust and love through innovative, reliable, and secure digital experiences that feel more like magic than software. Built in partnership with the world's largest financial institutions, acquirers and card networks, Skipify's Commerce Identity Cloud helps merchants significantly boost approval and conversion rates by minimizing friction and abandonment at checkout.\n\nSkipify has been recognized as a Fast Company Best Workplace for Innovators, Top 100 Financial Technology Company, \"The Future of Payment Infrastructure\" by Money20/20, and a CB Insights Retail Tech 100 honoree. Skipify is backed by some of the world's leading fintech and commerce enablement investors, including Samsung NEXT, Amex Ventures, Synchrony Ventures, Point72, Flourish Ventures, and Worldpay to name a few.\n\nAbout the role\nThis role will have cross functional impact, shaping the story we share with customers and influencing product development through the user experience. As a core member of our team, you will report to our EVP of Product and Go to Market, while working closely with the CEO to shape high-stakes slide decks that win over partners and customers. Beyond the product, you own the company’s \"narrative assets\"—from the corporate website to product mockups and demos, having a direct impact on Skipify’s success.\n\nKey Responsibilities\nStrategic Narrative & Sales Enablement\n\n• Product Storytelling: Create compelling, visual slide decks that articulate the product’s value proposition for executive-level meetings, partners, and customers.\n• Functional Demos: Build and maintain high-fidelity demos that showcase \"the future of the product\" to external stakeholders and early adopters.\n• Executive Collaboration: Support the CEO and Executive Team in visualizing new features and business opportunities before they hit the development queue.\nBrand & Digital Presence\n\n• Website Ownership: Manage the company website, ensuring it is geared toward our target audience and remains updated with our latest product evolution.\n• Cohesive Brand Identity: Maintain visual and messaging consistency across the product interface, the marketing site, and all external partner-facing collateral.\nUX Design & Engineering Partnership\n\n• Experience Architecture: Work closely with the Product Lead to map out user journeys, wireframes, and high-level UX flows that align with our strategic goals.\n• Technical Collaboration: Partner with the Lead Engineer to design functionality that is technically feasible, scalable, and high-performing.\n• Figma Prototyping: Own the Figma workspace, creating pixel-perfect mockups and interactive demos that serve as the \"blueprints\" for the engineering team.\n• Design-to-Dev Handoff: Ensure a seamless transition from design to code by providing clear specifications, assets, and real-time support during the build phase.\n\nWho You Are\n\n• The Bridge: You can speak \"Business\" with the CEO, \"Strategy\" with the Product Lead, and \"Technical Specs\" with the Lead Engineer.\n• Visual Communicator: You believe a great slide deck or a clean mockup is a powerful sales tool, not just a design task.\n• Startup-Minded: You thrive in ambiguity and are comfortable pivoting from a high-level UX workshop to updating a landing page in the same afternoon.\n• Master of Figma: You don't just make things look pretty; you build organized, scalable component libraries and prototypes that feel like real software.\n• 5-8 years experience in design, ideally working on fintech products and digital platforms with deep knowledge of the payments industry, including competitive landscape, market trends, and evolving merchant needs\n\n• Exceptional communication skills, with a demonstrated ability to influence internal and external stakeholders.\n• Ability to work from our New York office 2-3 days per week\n\nNon-Negotiables\n\n• You exemplify Skipify values - you have a positive mindset, embrace feedback, and are accountable for what you do.\n• You take pride in what you do and who you do it with.\n• You go the extra mile and get things done the right way, with a collaborative spirit that brings others along with you to win together.\n• You bring your A-game - striving to do your best work; the kind that raises the bar and up-levels those around you.\n\nBenefits\n\n• Competitive Salary, with a target range of $140,000-$180,000, depending on candidate experience.\n• 4 weeks accrued time off, plus additional time off for illness, bereavement, natural-disaster, and jury duty.\n• 90% coverage of health, dental, vision for Employees and dependents\n• Wellness reimbursement USD 125 / month\n• 401k platform\n• USD 500 home office set up reimbursement\n• Parental leave policy [within first year of welcoming a child]\n• Flexible WFH policy",
-   "pay": {
-    "summary": "$140K–$180K",
-    "ranges": [
-     {
-      "min": 140000,
-      "max": 180000,
-      "label": "",
-      "hourly": false,
-      "text": "$140K–$180K"
-     }
-    ],
-    "picked": {
-     "min": 140000,
-     "max": 180000,
-     "label": "",
-     "hourly": false,
-     "text": "$140K–$180K"
-    }
-   },
-   "applyUrl": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "product",
-   "score": 87,
-   "reasons": [
-    "NYC area",
-    "E-commerce",
-    "Growth / CRO",
-    "Design systems",
     "Prototyping",
     "8+ yrs"
    ],
@@ -819,6 +836,90 @@
    "baseline": false
   },
   {
+   "key": "rp:skipify-jobs:6d93031a-9046-41a9-87af-71aea3c69bbe",
+   "ats": "Rippling",
+   "company": "Skipify Jobs",
+   "title": "Product Designer",
+   "location": "New York, NY",
+   "url": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
+   "setup": {
+    "type": "Hybrid",
+    "days": 3,
+    "fixedDays": [],
+    "summary": "Hybrid · 3 days in office",
+    "guessed": false
+   },
+   "description": "About Skipify\nSkipify is a fintech company based in San Francisco, California whose mission is to connect people to the merchants and financial products they trust and love through innovative, reliable, and secure digital experiences that feel more like magic than software. Built in partnership with the world's largest financial institutions, acquirers and card networks, Skipify's Commerce Identity Cloud helps merchants significantly boost approval and conversion rates by minimizing friction and abandonment at checkout.\n\nSkipify has been recognized as a Fast Company Best Workplace for Innovators, Top 100 Financial Technology Company, \"The Future of Payment Infrastructure\" by Money20/20, and a CB Insights Retail Tech 100 honoree. Skipify is backed by some of the world's leading fintech and commerce enablement investors, including Samsung NEXT, Amex Ventures, Synchrony Ventures, Point72, Flourish Ventures, and Worldpay to name a few.\n\nAbout the role\nThis role will have cross functional impact, shaping the story we share with customers and influencing product development through the user experience. As a core member of our team, you will report to our EVP of Product and Go to Market, while working closely with the CEO to shape high-stakes slide decks that win over partners and customers. Beyond the product, you own the company’s \"narrative assets\"—from the corporate website to product mockups and demos, having a direct impact on Skipify’s success.\n\nKey Responsibilities\nStrategic Narrative & Sales Enablement\n\n• Product Storytelling: Create compelling, visual slide decks that articulate the product’s value proposition for executive-level meetings, partners, and customers.\n• Functional Demos: Build and maintain high-fidelity demos that showcase \"the future of the product\" to external stakeholders and early adopters.\n• Executive Collaboration: Support the CEO and Executive Team in visualizing new features and business opportunities before they hit the development queue.\nBrand & Digital Presence\n\n• Website Ownership: Manage the company website, ensuring it is geared toward our target audience and remains updated with our latest product evolution.\n• Cohesive Brand Identity: Maintain visual and messaging consistency across the product interface, the marketing site, and all external partner-facing collateral.\nUX Design & Engineering Partnership\n\n• Experience Architecture: Work closely with the Product Lead to map out user journeys, wireframes, and high-level UX flows that align with our strategic goals.\n• Technical Collaboration: Partner with the Lead Engineer to design functionality that is technically feasible, scalable, and high-performing.\n• Figma Prototyping: Own the Figma workspace, creating pixel-perfect mockups and interactive demos that serve as the \"blueprints\" for the engineering team.\n• Design-to-Dev Handoff: Ensure a seamless transition from design to code by providing clear specifications, assets, and real-time support during the build phase.\n\nWho You Are\n\n• The Bridge: You can speak \"Business\" with the CEO, \"Strategy\" with the Product Lead, and \"Technical Specs\" with the Lead Engineer.\n• Visual Communicator: You believe a great slide deck or a clean mockup is a powerful sales tool, not just a design task.\n• Startup-Minded: You thrive in ambiguity and are comfortable pivoting from a high-level UX workshop to updating a landing page in the same afternoon.\n• Master of Figma: You don't just make things look pretty; you build organized, scalable component libraries and prototypes that feel like real software.\n• 5-8 years experience in design, ideally working on fintech products and digital platforms with deep knowledge of the payments industry, including competitive landscape, market trends, and evolving merchant needs\n\n• Exceptional communication skills, with a demonstrated ability to influence internal and external stakeholders.\n• Ability to work from our New York office 2-3 days per week\n\nNon-Negotiables\n\n• You exemplify Skipify values - you have a positive mindset, embrace feedback, and are accountable for what you do.\n• You take pride in what you do and who you do it with.\n• You go the extra mile and get things done the right way, with a collaborative spirit that brings others along with you to win together.\n• You bring your A-game - striving to do your best work; the kind that raises the bar and up-levels those around you.\n\nBenefits\n\n• Competitive Salary, with a target range of $140,000-$180,000, depending on candidate experience.\n• 4 weeks accrued time off, plus additional time off for illness, bereavement, natural-disaster, and jury duty.\n• 90% coverage of health, dental, vision for Employees and dependents\n• Wellness reimbursement USD 125 / month\n• 401k platform\n• USD 500 home office set up reimbursement\n• Parental leave policy [within first year of welcoming a child]\n• Flexible WFH policy",
+   "pay": {
+    "summary": "$140K–$180K",
+    "ranges": [
+     {
+      "min": 140000,
+      "max": 180000,
+      "label": "",
+      "hourly": false,
+      "text": "$140K–$180K"
+     }
+    ],
+    "picked": {
+     "min": 140000,
+     "max": 180000,
+     "label": "",
+     "hourly": false,
+     "text": "$140K–$180K"
+    }
+   },
+   "applyUrl": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "product",
+   "score": 87,
+   "reasons": [
+    "NYC area",
+    "E-commerce",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "8+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "wd:stord:JR103385",
+   "ats": "Workday",
+   "company": "Stord",
+   "title": "Lead Brand Designer",
+   "location": "Remote, United States / Remote - Canada",
+   "url": "https://stord.wd503.myworkdayjobs.com/en-US/Stord_External_Career/job/Remote-United-States/Lead-Brand-Designer_JR103385",
+   "postedAt": "2026-11-14T00:33:57.001Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "ABOUT STORD\n\nStord is The Consumer Experience Company, powering seamless checkout through delivery for today's leading brands. Stord is rapidly growing and strategically scaling teams across the entire company, and seeking energetic experts to help us achieve our mission.\n\nBy combining comprehensive commerce-enablement technology with high-volume fulfillment services, Stord provides brands a platform to compete with retail giants. Stord manages over $10 billion of commerce annually through its fulfillment, warehousing, transportation, and operator-built software suite including OMS, Pre- and Post-Purchase, and WMS platforms. Stord is leveling the playing field for all brands to deliver the best consumer experience at scale.\n\nWith Stord, brands can increase cart conversion, improve unit economics, and drive sustained customer loyalty. Stord’s end-to-end commerce solutions combine best-in-class omnichannel fulfillment and shipping with leading technology to ensure fast shipping, reliable delivery promises, easy access to more channels, and improved margins on every order.\n\nHundreds of leading DTC and B2B companies like True Classic, Native, Seed Health, goodr, Sundays for Dogs, and more trust Stord to deliver industry-leading consumer experiences on every order. Stord is headquartered in Atlanta with facilities across the United States, Canada, and Europe. Stord is backed by top-tier investors including Kleiner Perkins, Franklin Templeton, Founders Fund, Strike Capital, Baillie Gifford, and Salesforce Ventures.\n\nStord is hiring a remote Lead Brand Designer to own and evolve its visual identity across the website, product marketing, events, sales collateral, and social. It's a hands-on player-coach role. You'll set creative direction, build scalable brand guidelines and templates, guide a small team of designers and freelancers, and still design high-impact work yourself. You'll partner closely with Product Marketing, Demand Gen, Content, Sales, Product Design, and leadership. We're looking for 8+ years of brand design experience (2+ leading), advanced Figma and Adobe skills, a strong portfolio, and someone organized and comfortable with ambiguity in a fast-paced environment.\n\nABOUT THE ROLE\nAre you a seasoned Swiss Army knife brand designer with the appetite to both lead and execute world-class designs, ranging from website redesigns and experiential activations to OOH, print, and more, with equal parts speed and precision? If so, read on! We're on the hunt for a Lead Brand Designer who can help us bring the brand to life and ensure the world knows Stord as the leader in commerce.\n\nIn this role, you will focus on defining, evolving, and protecting Stord's visual identity across every place customers, brands, and prospects meet us, from the website and product marketing to events, sales collateral, and social. You will translate Stord's positioning as The Consumer Experience Company into a distinctive, cohesive brand system that builds trust, sharpens differentiation, and supports pipeline growth and brand awareness. This role is a hands-on player-coach: a creative leader with strong craft who sets the design direction, raises the bar for the team's work, and still opens the files and ships.\nYou will have the opportunity to guide a small team of designers and freelance partners, and you will partner closely with Product Marketing, Demand Generation, Content, Sales, Product Design, and Executive leadership. Expect a fast-moving, collaborative environment where brand decisions connect directly to business outcomes. This is a remote opportunity.\n\nWhat You'll Do\n\n• Own the brand system: Maintain and evolve Stord's visual identity, including logo, color, typography, illustration, iconography, photography, motion, and layout, and keep it documented in clear, usable guidelines and templates.\n• Set creative direction: Define the design vision for campaigns, launches, the website, events, and sales enablement, and ensure every asset looks and feels unmistakably Stord.\n• Design high-impact work: Create standout assets across digital and print, such as landing pages, ads, decks, one-pagers, social content, trade show environments, and swag, from concept through final production.\n• Lead and coach the team: Guide designers and freelancers, give clear and constructive feedback, set quality standards, manage priorities and workflow, and help team members grow their craft.\n• Partner across the business: Work with Product Marketing, Demand Gen, Content, Sales, and Product Design to turn briefs and business goals into compelling creative, and balance speed with quality as priorities shift.\n• Scale brand consistency: Build reusable templates, design components, and self-serve resources so teams across Stord can produce on-brand work quickly, and review high-visibility work for brand alignment.\n• Connect design to results: Use performance data, feedback, and testing to inform creative decisions, and show how brand work contributes to awareness, engagement, and pipeline.\n• Manage agencies and vendors: Brief, direct, and review work from external creative partners, printers, and production vendors, and manage creative budgets where applicable.\n\nWhat You'll Need\n\n• Bachelor's degree in Graphic Design, Visual Communication, Fine Arts, or a related field, or equivalent practical experience.\n• 7+ years of brand or graphic design experience, including 2+ years leading projects, designers, or creative direction. B2B technology, SaaS, or supply chain and logistics experience is a plus.\n• Brand systems expertise: A track record of building or evolving a brand identity and scalable guidelines that teams actually use.\n• Visual craft: Exceptional typography, layout, color, and composition skills across digital, print, and presentation formats, backed by a strong portfolio.\n• Design tools fluency: Advanced proficiency in Figma and the Adobe Creative Suite (Illustrator, Photoshop, InDesign), plus experience with Google Slides or PowerPoint for sales and executive decks.\n• Leadership and feedback: Proven ability to coach designers, give actionable critique, and manage creative workflow, intake, and deadlines.\n• Cross-functional communication: Ability to present and defend design decisions to stakeholders, translate business goals into creative, and collaborate with Marketing, Sales, and Product.\n• Project management: Exceptional organization and the ability to develop systems that allow both the team and yourself to do your best work.\n• Fast-paced adaptability: Experience and comfort working in a fast-paced environment with ambiguity.\n\nBonus Points\n\n• Motion design and video skills (After Effects, Premiere, or similar), and familiarity with Webflow, HubSpot, or other web and marketing platforms.\n• Experience using AI-assisted design tools responsibly to speed up concepting and production while protecting brand quality.\n• Bachelor's or Master's degree in Graphic Design or Visual Communication from a program with a strong branding focus.\n• Experience at a high-growth B2B SaaS, e-commerce, logistics, or supply chain technology company, or at a brand-focused design agency.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://stord.wd503.myworkdayjobs.com/en-US/Stord_External_Career/job/Remote-United-States/Lead-Brand-Designer_JR103385",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "digital",
+   "score": 76,
+   "reasons": [
+    "Remote",
+    "E-commerce",
+    "Growth / CRO",
+    "Consumer",
+    "2+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "hm:https://himalayas.app/companies/dfbooking-recruitment-services/jobs/senior-ux-designer-ecommerce-experience",
    "ats": "Himalayas",
    "company": "Dfbooking Recruitment Services",
@@ -867,6 +968,37 @@
    ],
    "repostOf": null,
    "baseline": true
+  },
+  {
+   "key": "wd:uslbm:R15125",
+   "ats": "Workday",
+   "company": "US LBM",
+   "title": "Designer",
+   "location": "Jacksonville, FL",
+   "url": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Jacksonville-FL/Designer_R15125-1",
+   "postedAt": "2026-12-08T00:33:57.001Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Since 1979, Manning Building Supplies has been in the business of supplying Florida’s builders with the materials and support they need to get the job done. Now based in Jacksonville, we’ve grown from a single shop in Ocala to become the leading provider of high-quality building supplies and expert job support services throughout Eastern and Central Florida. With locations in Jacksonville, Ocala, Orlando, St. Augustine, Ft. Pierce, Lakeland, and Palm Beach, Manning Building Supplies has the staff and facilities to provide our customers with the best products and the highest level of service available.\n.\n\nA Brief Overview\n\nThe Designer Hourly uses computer or technical tools to prepare detailed presentation of building material requirements and or systems for assigned project or related segment. This position may design and complete layouts of residential roof and floor systems for pricing and manufacturing.\n\nWhat you will do\n\n• Designs residential roof and floor systems and produces layouts.\n• Discusses changes and corrections with engineers, architects and contractors prior to and during construction.\n• Presents, sells and follows-up on new jobs.\n• Prepares roof truss and truss joist floor layouts.\n• Performs job site inspections.\n• Produces materials list.\n• Determines special notes to append contracts.\n• Resolves architectural and design discrepancies.\n• Assists in the shipping department.\n• Read and understand blueprints and detailed technical drawings.\n• Use computer or other technical equipment to provide a technically accurate layout (takeoff) of customer order.\n• Adhere to local building codes and material constraints when developing material list and design layout.\n• Produce final copies for contractor use for bathrooms, kitchens, decks, patios and others as assigned.\n• Assist customers as required, providing accurate, timely and thorough customer service.\n• Measure and scale projects on-site.\n• Invoice project, schedule installation and delivery of products and materials.\n\nRequired For All Jobs\n\n• Perform other duties as assigned.\n• Comply with all policies and standards.\n• Adhere to Company’s commitment to workplace safety.\n• Participate in and complete assigned trainings.\n\nEducation Qualifications\n\n• High School or GED required.\n• Associate's Degree in civil, architectural or design related field may be required.\n• Bachelor's Degree preferred.\n• Applicable work experience may be substituted for education requirement.\n\nExperience Qualifications\n\n• 1 year of drafting experience in a construction or building materials-related industry required.\n\nSkills and Abilities\n\n• Special skills required—Proficient technical writing skills. Excellent salesmanship and communication skills. Proprietary software, AUTOCAD, computer literate, ability to read technical drawings.\n• Special knowledge required—Reading and interpreting blueprints in an architectural related industry.\n• Other—PC Literate with Microsoft Office products, AUTO CAD, and other design programs that facilitate learning in-house program with ease.\n\n.\n\nClick Here for Information Regarding Our Benefits\n\nManning Building Supplies, a Division of US LBM Holdings, LLC is an equal opportunity employer. We do not discriminate on the basis of race, color, religion, creed, national origin or ancestry, sex, age, physical or mental disability, veteran or military status, genetic information, sexual orientation, gender identity, marital status, military status, order of protection status, or any other legally recognized protected basis under federal, state, or local law.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Jacksonville-FL/Designer_R15125-1",
+   "firstSeen": "2026-12-07T17:35:56.025Z",
+   "track": "digital",
+   "score": 65,
+   "reasons": [
+    "Remote"
+   ],
+   "repostOf": null,
+   "baseline": false
   },
   {
    "key": "hm:https://himalayas.app/companies/reflex-media-inc/jobs/ui-ux-designer",
@@ -1781,6 +1913,39 @@
    "baseline": true
   },
   {
+   "key": "wk:raydar:E40900ABFA",
+   "ats": "Workable",
+   "company": "Raydar",
+   "title": "Product Designer",
+   "location": "New York, New York, United States",
+   "url": "https://apply.workable.com/raydar/j/E40900ABFA/",
+   "postedAt": "2026-12-01T00:00:00.000Z",
+   "setup": {
+    "type": "On-site",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Setup not stated, likely office-based",
+    "guessed": true
+   },
+   "description": "About the company\nOur client is a software company.\nThe role\nRaydar is recruiting for this role on behalf of our client. Shape the direction and behavior of an automated tool that reviews software interfaces, working across product definition, quality evaluation and the interfaces teams use with it. The role blends broad product thinking with hands-on design and building, from early definition through to shipping.\nWhat you'll do\n- Help set the direction for what the product should do next, based on what engineering teams need.\n- Define how the automated tool reviews an interface, what it pays attention to, and how it chooses a change.\n- Assess the tool's output, set the quality bar, and turn that judgment into clear evaluation standards.\n- Propose new capabilities, then prototype and ship them.\n- Design and build the interfaces where teams review and work with the tool.\n\nWhat we're looking for\n- Track record at product-led or AI-focused companies in consumer or design software.\n- Experience as a product designer or design engineer.\n- Experience writing code and shipping software that you have designed yourself.\n- An accessible portfolio that shows strong craft in both design and technical execution.\n- Daily fluency building software with generative AI assistants.\nBonus points\n- Background that moved from a design role into founding a company.\n- Experience designing or improving AI agents.\n\nCompensation and benefits\n- Base salary: USD 200,000 to 250,000 per year\n- Equity\nLocation and work model\n- New York, NY, United States\n- On-site\n- Usually six days a week in the office\n- Full-time",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://apply.workable.com/raydar/j/E40900ABFA/",
+   "firstSeen": "2026-12-01T00:00:00.000Z",
+   "track": "product",
+   "score": 68,
+   "reasons": [
+    "NYC area",
+    "Prototyping",
+    "Consumer"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "hm:https://himalayas.app/companies/technology-advancement-group/jobs/senior-designer",
    "ats": "Himalayas",
    "company": "Technology Advancement Group",
@@ -2322,38 +2487,6 @@
     "Design systems",
     "Prototyping",
     "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/active-theory/jobs/senior-designer",
-   "ats": "Himalayas",
-   "company": "Active Theory",
-   "title": "Senior Designer",
-   "location": "Remote · Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-   "url": "https://himalayas.app/companies/active-theory/jobs/senior-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/active-theory/jobs/senior-designer",
-   "postedAt": "2026-11-22T16:58:19.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Reports to: Associate Creative Director or Creative Director\nLocation and Timezone: Remote. North America or Latin America, friendly to EST\nWorks closely with: Creative, Production, Tech\nThe Role\nThe Senior Designer role at Active Theory is for an experienced practitioner who has moved beyond core execution into a position of project ownership and creative influence. You are expected to lead design tracks with a high degree of independence, translating complex briefs into cohesive visual systems. While you work closely with Creative Directors, you are the primary driver of the visual craft on your projects, ensuring excellence from concept to final delivery.\nCore Responsibilities\nIdeation\n\n• Gathering and evaluating user requirements, in collaboration with the team\n\n• Ideation and concepting both individually and with the team\n\n• Illustrate design ideas using storyboards, process flows and sitemaps\n\n• Prepare concepts in static and animated forms\n\n• Demonstrate value and understanding of 2D and 3D visual communication in conceptual work\n\nExecution\n\n• Find creative ways to solve user challenges (e.g. usability, findability)\n\n• Mockup and design digital executions according to the highest industry standards\n\n• Animate concepts, layouts, and user interface with high taste for contemporary\n\n• Create designs by leading the look and feel of every experience, beginning with thorough research of the project domain, brand and client\n\n• Use animation tools to produce special effects, 2D assets and complete, immersive, experiences\n\n• Ability to integrate AI-driven tools into creative processes\n\nTeam Collaboration\n\n• Assist in knowledge transfer of good design and animation practice and to other team members including providing guidance for junior designers and fellow designers\n\n• Communicate status updates regularly with Producers and the broader project team(s)\n\n• Collaborate within small-to-medium sized teams to resolve issues and dependencies to deliver to client expectations\n\n• Participate in knowledge sharing and lessons learned sessions from project experiences\n\nWhat Success Looks Like\n\n• The work feels cohesive, intentional, is confidently designed and consistently meets highest industry standards\n\n• Teammates experience optimistic collaboration and consistent quality of output\n\n• Performance at conceptual through final delivery parts of the project\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/active-theory/jobs/senior-designer?utm_source=api",
-   "firstSeen": "2026-11-22T16:58:19.000Z",
-   "track": "digital",
-   "score": 65,
-   "reasons": [
-    "Remote"
    ],
    "repostOf": null,
    "baseline": true
