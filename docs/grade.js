@@ -13,7 +13,7 @@ const pts = l => [1, 2.5, 3.5, 4, 4.5, 5.3, 6.5, 7.5, 8, 8.5, 9.2][RANK.indexOf(
 // ---------- 1. Split the posting into required / preferred / duties ----------
 const HEAD = {
   pref: /\b(nice[- ]to[- ]have|preferred|bonus|plus(es)?\b|extra credit|ideally|it'?s a plus)/i,
-  req: /\b(requirements?|required|qualifications|must[- ]haves?|what you('ll)? (need|bring)|you have|who you are|about you|what we'?re looking for|you should have|skills)\b/i,
+  req: /\b(requirements?|required|qualifications|must[- ]haves?|what you('ll)? (need|bring)|you have|who you are|about you|about you and the role|who we'?re looking for|the ideal candidate|ideal candidate|your experience|your background|what you('ll)? have|what we'?re looking for|you should have|skills)\b/i,
   duty: /\b(responsibilities|what you'?ll do|in this role|you will|the role|day[- ]to[- ]day|what you'?ll own|your impact)\b/i,
 };
 function sections(text) {
@@ -29,6 +29,9 @@ function sections(text) {
   }
   // No headings found: treat everything as required (never inflate)
   if (!out.req.length && !out.duty.length) { out.req = out.other; out.other = []; }
+  // "X and/or Y" (or "X or Y"): when one option is something you have, the line is met, so it can't cap or add a gap
+  const HAVE = /\b(e-?commerce|dtc|direct[- ]to[- ]consumer|consumer|retail|web(sites?)?|landing pages?|marketing sites?|growth|conversion|cro|a\/b|experiment\w*|figma|responsive|digital)\b/i;
+  for (const k of ['req', 'duty']) { const met = out[k].filter(l => /\band\/or\b|\bor\b/i.test(l) && HAVE.test(l)); out.met = (out.met || []).concat(met); out[k] = out[k].filter(l => !met.includes(l)); }
   // a line marked as a plus or not required is preferred, even under a Requirements heading
   const soft = /\b(a plus|is a plus|plus\b|preferred|nice[- ]to[- ]have|bonus|not required|ideally)\b/i;
   for (const k of ['req', 'duty']) { out.pref.push(...out[k].filter(l => soft.test(l))); out[k] = out[k].filter(l => !soft.test(l)); }
@@ -54,6 +57,10 @@ const CAPS = [
     gap: 'Daily agentic AI or Claude Code use, likely tested', bridge: 'JetTank and GA4 rebuild, built with Claude and Figma Make (still learning Claude Code)' },
   { id: 'motion', cap: 'C', test: s => inAny(/\b(after effects|rive|lottie|motion design|motion graphics|video (editing|production)|print|out[- ]of[- ]home|booths?|swag|illustration)\b/i, s.req, s.duty),
     gap: 'Motion, video, brand or print craft as a core duty', bridge: 'Visual and web craft; no motion portfolio' },
+  { id: 'b2b', cap: 'C+', test: s => inAny(/\b(b2b|business[- ]to[- ]business|enterprise (saas|software|products?|customers?)|saas products?)\b/i, s.req),
+    gap: 'B2B or enterprise SaaS product experience', bridge: 'Consumer e-commerce at scale; name any internal tools or admin work you have done' },
+  { id: 'aiui', cap: 'C+', test: s => inAny(/\b(ai[- ](powered |native |driven )?(interfaces?|products?|experiences?|features?|tools?|assistants?|agents?)|llms?|large language models?|conversational (ai|interfaces?|ux|design)|generative ai|gen ?ai|chatbots?|agentic|prompt design)\b/i, s.req),
+    gap: 'Designing AI interfaces (LLM, chat or agent experiences)', bridge: 'Your Lab work prototyping with Claude, if it shows real UI for an AI feature' },
   { id: 'domain', cap: 'C+', test: s => inAny(/\b(experience (in|with)|background in|knowledge of)\b[^.]{0,60}\b(enterprise saas|regulated|hipaa|healthcare|health ?tech|legal|payments?|fintech|banking|insurance|benefits)\b/i, s.req),
     gap: 'Domain depth (enterprise SaaS, health, legal, payments or fintech)', bridge: 'E-commerce subscription and checkout work' },
   { id: 'creative', cap: 'D', test: s => {   // the core of the role is creative or brand craft, not product and web
@@ -115,7 +122,7 @@ export function gradeJob(job) {
   var p1note = ecom ? (designedFlows ? 'Conversion work, plus designed flows beyond your templated funnels' : 'E-commerce or conversion work, your strongest area') : designedFlows ? 'Designed onboarding or activation flows, not your templated funnels' : 'Funnel work not central';
   }
   // marketplace, reservation or licensing workflows are designed product flows, not your conversion funnels
-  if (countIn(/\b(workflows?|reservations?|licens\w+|marketplaces?|bookings?|admin\w*)\b/i, s.duty, s.req) >= 2) { p1 = Math.min(p1, 5.8); p1note = 'Marketplace and transaction workflows, designed flows you have in part; not conversion funnels'; }
+  if (countIn(/\b(workflows?|reservations?|licens\w+|marketplaces?|bookings?|admin\w*)\b/i, s.duty, s.req) >= 2) { p1 = Math.min(p1, 5.8); p1note = `${/\b(buyers?|sellers?|two-sided|merchants? and (shoppers|customers))\b/i.test(text) && /\b(sellers?|vendors?|merchants?|hosts?|makers?|creators?)\b/i.test(text) ? 'Marketplace' : 'Transaction'} and workflow design, flows you have in part; not conversion funnels`; }
   if (!/\b(funnels?|conversion|checkout|e-?commerce|marketplaces?|reservations?|bookings?|transactions?|workflows?|onboarding|activation|user journeys?|user flows?|a\/b|experiment\w*|growth)\b/i.test(text)) { p1 = Math.min(p1, 2.5); p1note = 'No funnels, flows or conversion anywhere in the posting'; }
 
   // Pillar 2: experimentation and CRO
