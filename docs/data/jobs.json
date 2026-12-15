@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-14T14:55:52.037Z",
+ "updated": "2026-12-15T11:52:00.291Z",
  "boards": 101,
  "failures": [
-  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
-  "workday/uslbm|wd1|uslbm|US LBM: 429"
+  "workday/tiaa|wd1|Search|TIAA: 429",
+  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429",
+  "workday/cvshealth|wd1|cvs_health_careers|CVS Health: 429",
+  "workday/stord|wd503|Stord_External_Career|Stord: 429",
+  "Workday detail wd:dentsuaegis:R1138196: 429",
+  "Workday detail wd:dentsuaegis:R1107197: 429",
+  "Workday detail wd:uslbm:R15100: 429",
+  "Workday detail wd:uslbm:R14965: 429"
  ],
  "jobs": [
   {
@@ -202,54 +208,6 @@
    "baseline": false
   },
   {
-   "key": "wwr:https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
-   "ats": "We Work Remotely",
-   "company": "Anthropic",
-   "title": "Product Designer, Growth",
-   "location": "Remote · Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
-   "sourceUrl": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
-   "postedAt": "2026-12-12T18:33:01.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Headquarters: New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA\n\nAbout Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nGrowth at Anthropic is about helping people discover what Claude can do and make it part of how they work, from someone's first session to an entire company rolling out Claude. We're a small design team working across all of Anthropic's products, on problems that often don't have established playbooks, because the products and the capabilities behind them change so quickly.\n\nWe drive growth by making the product itself better, favoring foundational changes and new product experiences over small optimizations. Our focus spans whatever most limits Anthropic's growth, and priorities can shift quickly.\n\nAs a senior Product Designer on Growth, you'll own how Claude grows with people who use it for their everyday work. You'll dig into why some people make Claude a habit and others don't, find the real bottlenecks, and lead the product changes that move them. You'll set the vision for this area, partner closely with product, engineering, and data science, and raise the quality bar for the designers around you.\n\nWe're looking for designers who thrive in ambiguity and pair sharp diagnostic judgment with exceptional craft. You form a clear point of view from messy signals, prototype quickly to test it, and drive alignment across teams to ship it. You use tools like Claude Code to explore ideas and push what's possible.\n\nKey responsibilities\n\n• Own growth for how people use Claude in their everyday work, end to end, as your full-time focus\n\n• Diagnose what drives deep, habitual use and what blocks it, combining data, research, and hands-on time in the product\n\n• Set an opinionated vision for the area and turn it into a roadmap with your PM, engineering, and data science partners\n\n• Redesign core parts of the product to drive growth, from onboarding and first-run experiences to the everyday workflows people rely on most\n\n• Shape hypotheses and experiments, and judge results with a nuanced view of how we win, not just the topline metric\n\n• Deliver exceptionally crafted interactions and set the quality bar for your area\n\n• Drive alignment with partner teams whose work touches your area, connecting individual use to team and company adoption\n\n• Mentor other designers, and frame problems clearly enough that others can own them\n\n• Prototype and test ideas quickly with Claude Code and other AI tools\n\nMinimum qualifications\n\n• A portfolio of shipped product design work that shows product vision and a high level of craft\n\n• Experience owning growth for a major product area end to end, including diagnosing problems and setting direction\n\n• Deep growth design experience in activation, onboarding, retention, engagement, or expansion, on a product at meaningful scale\n\n• Hands-on experience designing, launching, and interpreting experiments, and using them to make product decisions\n\n• Fluency with product analytics such as funnels, retention, and engagement\n\n• Proficiency with design, prototyping, and AI tools, such as Figma and Claude Code, and a habit of learning new tools to push what's possible\n\n• Strong collaboration and communication skills, with experience driving alignment across product, engineering, and data science\n\nPreferred qualifications\n\n• Experience leading growth strategy across multiple teams or product areas\n\n• Experience designing enterprise/B2B SaaS, productivity, or collaboration tools\n\n• Experience with product-led growth, from a single user to a team to a company-wide rollout\n\n• Experience mentoring designers or shaping a design practice\n\n• Comfort querying data yourself with SQL or a similar tool\n\n• Experience prototyping with front-end code (e.g., HTML/CSS/JS)\n\n• Experience defining AI-powered workflows for yourself or your team\n\n• A clear point of view on when a product should ask for attention, and when it should stay out of the way\n\n• Passion for building safe, beneficial AI that helps people do their best work\n\nRepresentative projects\n\n• Diagnose why some people make a product part of their daily work and others drift away, then lead the changes that close the gap\n\n• Redesign a core part of the product so people return to it more often and get more value each time\n\n• Set the vision for a product's first-run experience and lead it through experiments to a redesigned, permanent flow\n\n• Design the path from one person's daily use to their whole team adopting it\n\nThe annual compensation range for this role is listed below.\n\nFor sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.\n\nAnnual Salary:\n$305,000—$460,000 USD\n\nLogistics\n\nMinimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience\n\nRequired field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience\n\nMinimum years of experience: Years of experience required will correlate with the internal job level requirements for the position\n\nLocation-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.\n\nVisa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.\n\nFor roles performing work in California: We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.\n\nWe encourage you to apply even if you do not believe you meet every single qualification. Not all strong candidates will meet every single qualification as listed. Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.\n\nYour safety matters to us. To protect yourself from potential scams, remember that Anthropic recruiters only contact you from @anthropic.com email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit anthropic.com/careers directly for confirmed position openings.\n\nHow we're different\n\nWe believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.\n\nThe easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI & Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.\n\nCome work with us!\n\nAnthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. Guidance on Candidates' AI Usage: Learn about our policy for using AI in our application process.\n\nTo apply: https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "pay": {
-    "summary": "$305K–$460K",
-    "ranges": [
-     {
-      "min": 305000,
-      "max": 460000,
-      "label": "",
-      "hourly": false,
-      "text": "$305K–$460K"
-     }
-    ],
-    "picked": {
-     "min": 305000,
-     "max": 460000,
-     "label": "",
-     "hourly": false,
-     "text": "$305K–$460K"
-    }
-   },
-   "applyUrl": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
-   "firstSeen": "2026-12-12T20:44:01.033Z",
-   "track": "product",
-   "score": 81,
-   "reasons": [
-    "Remote",
-    "Growth / CRO",
-    "Prototyping"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
    "key": "ab:granted:0f4a0416-37a8-4534-a931-0ea0e204f464",
    "ats": "Ashby",
    "company": "Granted",
@@ -303,38 +261,6 @@
    "baseline": false
   },
   {
-   "key": "hm:https://himalayas.app/companies/noctyra/jobs/brand-designer",
-   "ats": "Himalayas",
-   "company": "Noctyra",
-   "title": "Brand Designer",
-   "location": "Remote · Canada, United States",
-   "url": "https://himalayas.app/companies/noctyra/jobs/brand-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/noctyra/jobs/brand-designer",
-   "postedAt": "2026-12-10T17:41:02.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "This role designs the visual system that carries a client's name, voice, and product. The work covers the mark, the typography, the color, and the rules for using them. The system has to hold on a website, in a commercial document, and inside a product interface, so the organization does not look like a different company on each surface.\nThe system is finished when people who were not in the room can apply it. You work with the writer and with product and web design so the name, the words, and the visual system describe one company.\nResponsibilities\n\n• Design the mark, or revise one the client will keep, and write the rules for clear space, scale, color, and misuse.\n\n• Set the typography and the color, including how they behave in a long document and on a small screen.\n\n• Specify the system for a marketing site, a commercial document, and a product interface.\n\n• Produce the files and the written rules the client's team will keep.\n\n• Review applications of the system during the engagement and correct the ones that break it.\n\n• Coordinate with the writer and the product and web designers so the verbal and visual systems agree.\n\n• Hand over a system that survives after the engagement, without a standing dependency on the firm.\n\nQualifications\n\n• A visual identity an organization kept using across more than one surface, with the system and the rules available to show.\n\n• A mark, typography, and color specified together, not a single campaign image.\n\n• Usage rules that someone else applied correctly.\n\n• Work designed for a product interface as well as for print and for the web.\n\n• The judgment to cut a treatment that looks strong and cannot be used at the sizes the client needs.\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/noctyra/jobs/brand-designer?utm_source=api",
-   "firstSeen": "2026-12-11T11:55:04.121Z",
-   "track": "digital",
-   "score": 65,
-   "reasons": [
-    "Remote"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
    "key": "gh:figma:6282422004",
    "ats": "Greenhouse",
    "company": "Figma",
@@ -377,52 +303,6 @@
     "NYC area",
     "Prototyping",
     "8+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "wd:cvshealth:R1097137",
-   "ats": "Workday",
-   "company": "CVS Health",
-   "title": "Senior Designer, Enterprise Brand",
-   "location": "",
-   "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/job/Senior-Designer--Enterprise-Brand_R1097137-1",
-   "postedAt": "2026-12-10T14:55:52.037Z",
-   "setup": {
-    "type": "",
-    "days": null,
-    "fixedDays": [],
-    "summary": "",
-    "guessed": false
-   },
-   "description": "We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one person, one family and one community at a time.\n\nPosition Summary\nReporting to the Enterprise Brand Creative Director, the Senior Designer plays a key role in shaping and executing creative initiatives across brand and marketing communications. This individual combines exceptional design expertise with strategic thinking to develop impactful, on-brand creative solutions that drive business results.\nThe ideal candidate is a highly skilled visual storyteller with strong experience across print and digital channels, a passion for innovation, and the ability to influence creative direction through collaboration, presentation, and mentorship.\nKey Responsibilities\n\n• Develop innovative, high-impact creative concepts and executions that strengthen and evolve the brand while maintaining consistency across all touchpoints.\n• Translate marketing and business objectives into compelling visual solutions across paid, owned, and earned channels.\n• Present and defend creative concepts to senior leaders and stakeholders, incorporating feedback while advocating for strong design solutions.\n• Collaborate with cross-functional teams, agency partners, and production teams to ensure successful project execution from concept through delivery.\n• Design and deliver a broad range of assets, including: Brand identity and brand expression Print and direct mail Email marketing Social media Digital advertising and marketing communications Environmental and signage applications\n• Provide creative guidance, feedback, and mentorship to designers as needed.\n• Contribute to the ongoing evolution of brand standards, design systems, and creative best practices.\n• Ensure all work meets the highest standards of quality, craftsmanship, and brand integrity.\nRequired Qualifications\n\n• 7+ years of professional design experience, including senior-level experience within a brand design firm, advertising agency, or corporate brand environment.\n• Strong portfolio demonstrating breakthrough creative work across multiple channels and mediums.\n• Deep expertise in: Typography Composition and layout Color theory Visual storytelling Brand systems and design thinking\n• Advanced proficiency in digital and print design, with working knowledge of motion design principles.\n• Experience working within complex corporate brand architectures and identity systems.\n• Ability to develop original creative solutions while balancing business objectives, brand standards, and audience needs.\n• Strong presentation and communication skills with the ability to influence stakeholders and sell creative ideas.\n• Proven ability to collaborate effectively across creative, marketing, production, and cross-functional teams.\n• Strong strategic and creative problem-solving skills.\n• Exceptional attention to detail and commitment to quality.\n• Ability to manage multiple priorities and perform in a fast-paced, deadline-driven environment.\n• Knowledge of print production, implementation, and execution processes.\n• Expert proficiency with Adobe Creative Cloud, Mac platform, and Microsoft Office applications.\n• Comfortable leveraging emerging technologies and AI-powered creative tools to enhance creative development and workflow efficiency.\nPreferred Qualifications\n\n• Experience mentoring or leading other designers.\n• Familiarity with AI-enabled creative platforms and evolving design technologies.\n• Experience working within highly regulated or complex enterprise brand environments.\nEducation:\nBachelor's degree required\n\nAnticipated Weekly Hours\n40\n\nTime Type\nFull time\n\nPay Range\nThe typical pay range for this role is:\n\n$66,330.00 - $145,860.00\nThis pay range represents the base hourly rate or base annual full-time salary for all positions in the job grade within which this position falls.  The actual base salary offer will depend on a variety of factors including experience, education, geography and other relevant factors.  This position is eligible for a CVS Health bonus, commission or short-term incentive program in addition to the base pay range listed above. \n \nOur people fuel our future. Our teams reflect the customers, patients, members and communities we serve and we are committed to fostering a workplace where every colleague feels valued and that they belong.\n\nGreat benefits for great people\n\nWe take pride in offering a comprehensive and competitive mix of pay and benefits that reflects our commitment to our colleagues and their families.\n\nThis full‑time position is eligible for a comprehensive benefits package designed to support the physical, emotional, and financial well‑being of colleagues and their families. The benefits for this position include medical, dental, and vision coverage, paid time off, retirement savings options, wellness programs, and other resources, based on eligibility.\nAdditional details about available benefits are provided during the application process and on Benefits Moments.\n\nWe anticipate the application window for this opening will close on: 01/18/2027\n\nQualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state and local laws.",
-   "pay": {
-    "summary": "$66K–$146K",
-    "ranges": [
-     {
-      "min": 66330,
-      "max": 145860,
-      "label": "",
-      "hourly": false,
-      "text": "$66K–$146K"
-     }
-    ],
-    "picked": {
-     "min": 66330,
-     "max": 145860,
-     "label": "",
-     "hourly": false,
-     "text": "$66K–$146K"
-    }
-   },
-   "applyUrl": "https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/job/Senior-Designer--Enterprise-Brand_R1097137-1",
-   "firstSeen": "2026-12-10T22:47:34.889Z",
-   "track": "digital",
-   "score": 49,
-   "reasons": [
-    "Design systems",
-    "7+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -473,6 +353,53 @@
     "Design systems",
     "Prototyping",
     "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "wd:dentsuaegis:R1128045",
+   "ats": "Workday",
+   "company": "Dentsu",
+   "title": "Senior Designer, Growth",
+   "location": "New York",
+   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
+   "postedAt": "2026-12-03T11:52:00.291Z",
+   "setup": {
+    "type": "Hybrid",
+    "days": 3,
+    "fixedDays": [],
+    "summary": "Hybrid · 3 days in office",
+    "guessed": false
+   },
+   "description": "Job Description:\nSenior Designer/Design Manager, Growth\nHands-on Presentation Design & Visual Storytelling\n \nRole Overview\nThe Growth/New Business team is seeking a highly skilled Senior Designer/Design Manager to help bring our new business efforts to life through exceptional visual storytelling, presentation design, and creative problem-solving. This is a hands-on design role focused on creating high-impact pitch decks, RFP responses, capabilities materials, and business development communications.\n \nWhat You'll Do\n·                Support the design and development of high-impact pitch decks, RFP responses, and business development presentations.\n·                Transform complex business, strategy, and data-driven content into compelling visual narratives.\n·                Partner closely with Growth, Pursuit, Marketing, Strategy, and subject matter experts.\n·                Create presentation systems, visual frameworks, templates, infographics, and data visualizations.\n·                Design capabilities materials, thought leadership assets, case studies, microsites, and digital communications.\n·                Work with the senior design leads and support on pitch deliverables\n·                Present work internally and incorporate stakeholder feedback.\nQualifications\n·                4-6+ years of experience in presentation design, visual design, information design, or brand design.\n·                Expert proficiency in PowerPoint, Keynote, Figma, and Adobe Creative Suite.\n·                Strong portfolio showcasing pitch decks, presentation design, and visual storytelling.\n·                Expertise in typography, layout, information hierarchy, and data visualization.\n·                Experience developing visual systems and adapting to multiple brands.\n·                Agency and business development experience preferred.\n·                Experience with motion design, AI design tools, and multimedia content is a plus.\nWhat Makes You Successful\n·                Exceptional attention to detail and design craft.\n·                Comfortable working under tight deadlines and changing priorities.\n·                Strong collaboration and communication skills.\n·                Ability to balance strategic thinking with hands-on execution.\n·                Passion for visual storytelling and helping teams win new business.\n \nAdditional Information \nAt dentsu, we believe great work happens when we’re connected. Our hybrid way of working combines remote flexibility with regular in-person collaboration to spark ideas and strengthen our teams. Many of our employees who live within commuting distance (90 minutes) from one of our Headquarter or Hub Offices (New York, Chicago, Detroit, Los Angeles) are required to work in the office 2-3 days per week including one Team Day. The minimum number of days may vary by office and role. Dentsu may designate other HQ or Hub offices at any time. Those who do not live near an office may be designated as a remote employee, depending on the role and business needs. Regardless of your work location, we expect you to be flexible to meet the needs of our Company and clients, which may include attendance in an office from time to time.\nThe anticipated base salary range for this position is $82,800 – $100,000. Placement within the salary range is based on a variety of factors, including relevant experience, knowledge, skills, and other factors permitted by law. \nBenefits available with this position include: \n·       Medical, vision, and dental insurance, \n·       Life insurance, \n·       Short-term and long-term disability insurance, \n·       401k, \n·       Flexible paid time off, \n·       At least 15 paid holidays per year, \n·       Paid sick and safe leave, and \n·       Paid parental leave. \nDentsu also complies with applicable state and local laws regarding employee leave benefits, including, but not limited to providing time off pursuant to the Colorado Healthy Families and Workplaces Act, in accordance with its plans and policies. For further details regarding Dentsu benefits, please visit www.dentsubenefitsplus.com. \nTo begin the application process, please click on the “Apply” button at the top of this job posting. Applications will be reviewed on an ongoing basis, and qualified candidates will be contacted for next steps.  #LI-RB1 #LI-Hybrid\n\nLocation:\nNew York\nBrand:\nDentsu Solutions\nTime Type:\nFull time\nContract Type:\nPermanent\nDentsu is committed to providing equal employment opportunities to all applicants and employees. We do this without regard to race, color, national origin, sex , sexual orientation, gender identity, age, pregnancy, childbirth or related medical conditions, ancestry, physical or mental disability, marital status, political affiliation, religious practices and observances, citizenship status, genetic information, veteran status, or any other basis protected under applicable federal, state, or local law. \n\n  \n\nDentsu is committed to providing reasonable accommodation to, among others, individuals with disabilities and disabled veterans. If you need an accommodation because of a disability to search and apply for a career opportunity with us, please send an e-mail to ApplicantAccommodations@dentsu.com by clicking on the link to let us  know the nature of your accommodation request and your contact information. We are here to support you.",
+   "pay": {
+    "summary": "$83K–$100K",
+    "ranges": [
+     {
+      "min": 82800,
+      "max": 100000,
+      "label": "",
+      "hourly": false,
+      "text": "$83K–$100K"
+     }
+    ],
+    "picked": {
+     "min": 82800,
+     "max": 100000,
+     "label": "",
+     "hourly": false,
+     "text": "$83K–$100K"
+    }
+   },
+   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
+   "firstSeen": "2026-12-10T06:11:19.145Z",
+   "track": "digital",
+   "score": 65,
+   "reasons": [
+    "NYC area",
+    "Growth / CRO",
+    "6+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -608,6 +535,41 @@
    "baseline": false
   },
   {
+   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "ats": "Ashby",
+   "company": "Reacher",
+   "title": "Product Designer",
+   "location": "Los Angeles / Remote",
+   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "postedAt": "2026-12-03T06:35:00.077+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Location: Los Angeles, or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. Reacher Plus is our AI-native managed service, and the Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles, Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "product",
+   "score": 86,
+   "reasons": [
+    "Remote",
+    "E-commerce",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
    "ats": "Ashby",
    "company": "Lunar Solar Group",
@@ -659,41 +621,6 @@
    "baseline": false
   },
   {
-   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "ats": "Ashby",
-   "company": "Reacher",
-   "title": "Product Designer",
-   "location": "Los Angeles / Remote",
-   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "postedAt": "2026-12-03T06:35:00.077+00:00",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Location: Los Angeles, or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. Reacher Plus is our AI-native managed service, and the Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles, Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "product",
-   "score": 86,
-   "reasons": [
-    "Remote",
-    "E-commerce",
-    "Prototyping",
-    "Consumer",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
    "key": "ab:hex:954a640c-47f8-4186-b6cc-79f1c6ebe255",
    "ats": "Ashby",
    "company": "Hex",
@@ -735,6 +662,55 @@
    "reasons": [
     "Remote",
     "Growth / CRO",
+    "Prototyping",
+    "8+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "rp:skipify-jobs:6d93031a-9046-41a9-87af-71aea3c69bbe",
+   "ats": "Rippling",
+   "company": "Skipify Jobs",
+   "title": "Product Designer",
+   "location": "New York, NY",
+   "url": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
+   "setup": {
+    "type": "Hybrid",
+    "days": 3,
+    "fixedDays": [],
+    "summary": "Hybrid · 3 days in office",
+    "guessed": false
+   },
+   "description": "About Skipify\nSkipify is a fintech company based in San Francisco, California whose mission is to connect people to the merchants and financial products they trust and love through innovative, reliable, and secure digital experiences that feel more like magic than software. Built in partnership with the world's largest financial institutions, acquirers and card networks, Skipify's Commerce Identity Cloud helps merchants significantly boost approval and conversion rates by minimizing friction and abandonment at checkout.\n\nSkipify has been recognized as a Fast Company Best Workplace for Innovators, Top 100 Financial Technology Company, \"The Future of Payment Infrastructure\" by Money20/20, and a CB Insights Retail Tech 100 honoree. Skipify is backed by some of the world's leading fintech and commerce enablement investors, including Samsung NEXT, Amex Ventures, Synchrony Ventures, Point72, Flourish Ventures, and Worldpay to name a few.\n\nAbout the role\nThis role will have cross functional impact, shaping the story we share with customers and influencing product development through the user experience. As a core member of our team, you will report to our EVP of Product and Go to Market, while working closely with the CEO to shape high-stakes slide decks that win over partners and customers. Beyond the product, you own the company’s \"narrative assets\"—from the corporate website to product mockups and demos, having a direct impact on Skipify’s success.\n\nKey Responsibilities\nStrategic Narrative & Sales Enablement\n\n• Product Storytelling: Create compelling, visual slide decks that articulate the product’s value proposition for executive-level meetings, partners, and customers.\n• Functional Demos: Build and maintain high-fidelity demos that showcase \"the future of the product\" to external stakeholders and early adopters.\n• Executive Collaboration: Support the CEO and Executive Team in visualizing new features and business opportunities before they hit the development queue.\nBrand & Digital Presence\n\n• Website Ownership: Manage the company website, ensuring it is geared toward our target audience and remains updated with our latest product evolution.\n• Cohesive Brand Identity: Maintain visual and messaging consistency across the product interface, the marketing site, and all external partner-facing collateral.\nUX Design & Engineering Partnership\n\n• Experience Architecture: Work closely with the Product Lead to map out user journeys, wireframes, and high-level UX flows that align with our strategic goals.\n• Technical Collaboration: Partner with the Lead Engineer to design functionality that is technically feasible, scalable, and high-performing.\n• Figma Prototyping: Own the Figma workspace, creating pixel-perfect mockups and interactive demos that serve as the \"blueprints\" for the engineering team.\n• Design-to-Dev Handoff: Ensure a seamless transition from design to code by providing clear specifications, assets, and real-time support during the build phase.\n\nWho You Are\n\n• The Bridge: You can speak \"Business\" with the CEO, \"Strategy\" with the Product Lead, and \"Technical Specs\" with the Lead Engineer.\n• Visual Communicator: You believe a great slide deck or a clean mockup is a powerful sales tool, not just a design task.\n• Startup-Minded: You thrive in ambiguity and are comfortable pivoting from a high-level UX workshop to updating a landing page in the same afternoon.\n• Master of Figma: You don't just make things look pretty; you build organized, scalable component libraries and prototypes that feel like real software.\n• 5-8 years experience in design, ideally working on fintech products and digital platforms with deep knowledge of the payments industry, including competitive landscape, market trends, and evolving merchant needs\n\n• Exceptional communication skills, with a demonstrated ability to influence internal and external stakeholders.\n• Ability to work from our New York office 2-3 days per week\n\nNon-Negotiables\n\n• You exemplify Skipify values - you have a positive mindset, embrace feedback, and are accountable for what you do.\n• You take pride in what you do and who you do it with.\n• You go the extra mile and get things done the right way, with a collaborative spirit that brings others along with you to win together.\n• You bring your A-game - striving to do your best work; the kind that raises the bar and up-levels those around you.\n\nBenefits\n\n• Competitive Salary, with a target range of $140,000-$180,000, depending on candidate experience.\n• 4 weeks accrued time off, plus additional time off for illness, bereavement, natural-disaster, and jury duty.\n• 90% coverage of health, dental, vision for Employees and dependents\n• Wellness reimbursement USD 125 / month\n• 401k platform\n• USD 500 home office set up reimbursement\n• Parental leave policy [within first year of welcoming a child]\n• Flexible WFH policy",
+   "pay": {
+    "summary": "$140K–$180K",
+    "ranges": [
+     {
+      "min": 140000,
+      "max": 180000,
+      "label": "",
+      "hourly": false,
+      "text": "$140K–$180K"
+     }
+    ],
+    "picked": {
+     "min": 140000,
+     "max": 180000,
+     "label": "",
+     "hourly": false,
+     "text": "$140K–$180K"
+    }
+   },
+   "applyUrl": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "product",
+   "score": 87,
+   "reasons": [
+    "NYC area",
+    "E-commerce",
+    "Growth / CRO",
+    "Design systems",
     "Prototyping",
     "8+ yrs"
    ],
@@ -832,55 +808,6 @@
     "5+ yrs"
    ],
    "repostOf": "2026-12-05T15:26:10.000Z",
-   "baseline": false
-  },
-  {
-   "key": "rp:skipify-jobs:6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "ats": "Rippling",
-   "company": "Skipify Jobs",
-   "title": "Product Designer",
-   "location": "New York, NY",
-   "url": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "setup": {
-    "type": "Hybrid",
-    "days": 3,
-    "fixedDays": [],
-    "summary": "Hybrid · 3 days in office",
-    "guessed": false
-   },
-   "description": "About Skipify\nSkipify is a fintech company based in San Francisco, California whose mission is to connect people to the merchants and financial products they trust and love through innovative, reliable, and secure digital experiences that feel more like magic than software. Built in partnership with the world's largest financial institutions, acquirers and card networks, Skipify's Commerce Identity Cloud helps merchants significantly boost approval and conversion rates by minimizing friction and abandonment at checkout.\n\nSkipify has been recognized as a Fast Company Best Workplace for Innovators, Top 100 Financial Technology Company, \"The Future of Payment Infrastructure\" by Money20/20, and a CB Insights Retail Tech 100 honoree. Skipify is backed by some of the world's leading fintech and commerce enablement investors, including Samsung NEXT, Amex Ventures, Synchrony Ventures, Point72, Flourish Ventures, and Worldpay to name a few.\n\nAbout the role\nThis role will have cross functional impact, shaping the story we share with customers and influencing product development through the user experience. As a core member of our team, you will report to our EVP of Product and Go to Market, while working closely with the CEO to shape high-stakes slide decks that win over partners and customers. Beyond the product, you own the company’s \"narrative assets\"—from the corporate website to product mockups and demos, having a direct impact on Skipify’s success.\n\nKey Responsibilities\nStrategic Narrative & Sales Enablement\n\n• Product Storytelling: Create compelling, visual slide decks that articulate the product’s value proposition for executive-level meetings, partners, and customers.\n• Functional Demos: Build and maintain high-fidelity demos that showcase \"the future of the product\" to external stakeholders and early adopters.\n• Executive Collaboration: Support the CEO and Executive Team in visualizing new features and business opportunities before they hit the development queue.\nBrand & Digital Presence\n\n• Website Ownership: Manage the company website, ensuring it is geared toward our target audience and remains updated with our latest product evolution.\n• Cohesive Brand Identity: Maintain visual and messaging consistency across the product interface, the marketing site, and all external partner-facing collateral.\nUX Design & Engineering Partnership\n\n• Experience Architecture: Work closely with the Product Lead to map out user journeys, wireframes, and high-level UX flows that align with our strategic goals.\n• Technical Collaboration: Partner with the Lead Engineer to design functionality that is technically feasible, scalable, and high-performing.\n• Figma Prototyping: Own the Figma workspace, creating pixel-perfect mockups and interactive demos that serve as the \"blueprints\" for the engineering team.\n• Design-to-Dev Handoff: Ensure a seamless transition from design to code by providing clear specifications, assets, and real-time support during the build phase.\n\nWho You Are\n\n• The Bridge: You can speak \"Business\" with the CEO, \"Strategy\" with the Product Lead, and \"Technical Specs\" with the Lead Engineer.\n• Visual Communicator: You believe a great slide deck or a clean mockup is a powerful sales tool, not just a design task.\n• Startup-Minded: You thrive in ambiguity and are comfortable pivoting from a high-level UX workshop to updating a landing page in the same afternoon.\n• Master of Figma: You don't just make things look pretty; you build organized, scalable component libraries and prototypes that feel like real software.\n• 5-8 years experience in design, ideally working on fintech products and digital platforms with deep knowledge of the payments industry, including competitive landscape, market trends, and evolving merchant needs\n\n• Exceptional communication skills, with a demonstrated ability to influence internal and external stakeholders.\n• Ability to work from our New York office 2-3 days per week\n\nNon-Negotiables\n\n• You exemplify Skipify values - you have a positive mindset, embrace feedback, and are accountable for what you do.\n• You take pride in what you do and who you do it with.\n• You go the extra mile and get things done the right way, with a collaborative spirit that brings others along with you to win together.\n• You bring your A-game - striving to do your best work; the kind that raises the bar and up-levels those around you.\n\nBenefits\n\n• Competitive Salary, with a target range of $140,000-$180,000, depending on candidate experience.\n• 4 weeks accrued time off, plus additional time off for illness, bereavement, natural-disaster, and jury duty.\n• 90% coverage of health, dental, vision for Employees and dependents\n• Wellness reimbursement USD 125 / month\n• 401k platform\n• USD 500 home office set up reimbursement\n• Parental leave policy [within first year of welcoming a child]\n• Flexible WFH policy",
-   "pay": {
-    "summary": "$140K–$180K",
-    "ranges": [
-     {
-      "min": 140000,
-      "max": 180000,
-      "label": "",
-      "hourly": false,
-      "text": "$140K–$180K"
-     }
-    ],
-    "picked": {
-     "min": 140000,
-     "max": 180000,
-     "label": "",
-     "hourly": false,
-     "text": "$140K–$180K"
-    }
-   },
-   "applyUrl": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "product",
-   "score": 87,
-   "reasons": [
-    "NYC area",
-    "E-commerce",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "8+ yrs"
-   ],
-   "repostOf": null,
    "baseline": false
   },
   {
@@ -1790,95 +1717,6 @@
    "baseline": true
   },
   {
-   "key": "gh:dropbox:8404838",
-   "ats": "Greenhouse",
-   "company": "Dropbox",
-   "title": "Product Designer",
-   "location": "Remote - US: Select locations",
-   "url": "https://jobs.dropbox.com/listing/8404838?gh_jid=8404838",
-   "postedAt": "2026-11-30T22:05:48-05:00",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Role Description\n\nThis past year, Dropbox took a major step in its evolution from file storage to action. We launched a new experience that brings AI-powered action directly to the files and context people already have—helping them move from finding and understanding information to getting work done.\n\nAs a Lead Product Designer on Smarter Dropbox, you’ll help define what comes next. You’ll set a compelling design vision and lead strategic initiatives that turn customer needs into thoughtful, intuitive experiences across platforms. You will deliver high-quality designs that meet a range of customer needs: people using AI for the first time alongside people deeply familiar with AI paradigms. This is an opportunity to shape both the product and the team: raising the bar for craft and storytelling, exploring AI-first ways of working, and helping others do their best work. Ultimately, your work will help make Dropbox a trusted place where customers can put their content to work and turn it into meaningful outcomes.\n\nResponsibilities\n\n• Define the right problems: Identify opportunities to meaningfully improve how customers work and drive business growth. Turn broad, ambiguous challenges into clear problems and a focused direction for multiple teams.\n\n• Lead from concept to launch: Own strategic design projects from early exploration through delivery. Build support for bold ideas grounded in customer needs, and guide the team toward solutions that make a meaningful difference.\n\n• Deliver exceptional designs: Create thoughtful, polished, easy-to-use experiences that make complex workflows feel simple. Design for a range of customers, platforms, and use cases. Partner with other designers to strengthen shared components and patterns, making the product more consistent and intuitive.\n\n• Shape long-term strategy: Help set the long-term design vision and influence what we build and why. Partner with leaders across Design, Product, and Engineering to connect customer needs with business priorities and align teams around a shared direction.\n\nRequirements\n\n• 9+ years of experience for hands-on design roles, with a track record of leading complex projects and turning challenging problems into simple, elegant experiences.\n\n• A portfolio of launched products or features that shows your contributions and their measurable impact on customers and the business.\n\n• Experience partnering with Engineering, Product Management, and senior leaders to shape product direction and bring high-quality experiences to market.\n\n• Strong written, verbal, and visual communication skills. You can tell a compelling story, explain your design decisions, and build support for your ideas.\n\n• Experience using generative AI to explore ideas and create prototypes.\n\nPreferred Qualifications\n\n• Experience designing consumer or business products where AI plays a central role in the customer experience.\n\n• Strong track record of raising design quality beyond your own projects—for example, by mentoring designers, teaching prototyping, or leading improvements across the company.\n\n• Experience leading design projects on remote or distributed teams, helping people collaborate across time zones and organizational boundaries.\n\nDurable Skills\n\nAI fluency means using these tools to amplify human judgment, not replace it. We believe people with these skills will thrive as work and technology continue to evolve:\n\n• Awareness: Understand yourself and others.\n\n• Judgment: Evaluate information and make decisions in complex situations.\n\n• Adaptability: Learn, adjust, and stay effective through change.\n\n• Connection: Communicate, collaborate, and build trust.\n\nTo learn more about why these skills matter and what the data shows about thriving through change, read this blog post from our Chief People Officer, Melanie Rosenwasser.\n\nCompensation\nUS Zone 1\n\nThis role is not available in Zone 1\n\nUS Zone 2\n$182,500—$246,900 USD\n\nUS Zone 3\n$162,200—$219,400 USD",
-   "pay": {
-    "summary": "$183K–$247K",
-    "ranges": [
-     {
-      "min": 182500,
-      "max": 246900,
-      "label": "",
-      "hourly": false,
-      "text": "$183K–$247K"
-     },
-     {
-      "min": 162200,
-      "max": 219400,
-      "label": "",
-      "hourly": false,
-      "text": "$162K–$219K"
-     }
-    ],
-    "picked": {
-     "min": 182500,
-     "max": 246900,
-     "label": "",
-     "hourly": false,
-     "text": "$183K–$247K"
-    }
-   },
-   "applyUrl": "https://jobs.dropbox.com/listing/8404838?gh_jid=8404838",
-   "firstSeen": "2026-11-30T22:05:48-05:00",
-   "track": "product",
-   "score": 84,
-   "reasons": [
-    "Remote",
-    "Growth / CRO",
-    "Prototyping",
-    "Consumer",
-    "9+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "wk:raydar:E40900ABFA",
-   "ats": "Workable",
-   "company": "Raydar",
-   "title": "Product Designer",
-   "location": "New York, New York, United States",
-   "url": "https://apply.workable.com/raydar/j/E40900ABFA/",
-   "postedAt": "2026-12-01T00:00:00.000Z",
-   "setup": {
-    "type": "On-site",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Setup not stated, likely office-based",
-    "guessed": true
-   },
-   "description": "About the company\nOur client is a software company.\nThe role\nRaydar is recruiting for this role on behalf of our client. Shape the direction and behavior of an automated tool that reviews software interfaces, working across product definition, quality evaluation and the interfaces teams use with it. The role blends broad product thinking with hands-on design and building, from early definition through to shipping.\nWhat you'll do\n- Help set the direction for what the product should do next, based on what engineering teams need.\n- Define how the automated tool reviews an interface, what it pays attention to, and how it chooses a change.\n- Assess the tool's output, set the quality bar, and turn that judgment into clear evaluation standards.\n- Propose new capabilities, then prototype and ship them.\n- Design and build the interfaces where teams review and work with the tool.\n\nWhat we're looking for\n- Track record at product-led or AI-focused companies in consumer or design software.\n- Experience as a product designer or design engineer.\n- Experience writing code and shipping software that you have designed yourself.\n- An accessible portfolio that shows strong craft in both design and technical execution.\n- Daily fluency building software with generative AI assistants.\nBonus points\n- Background that moved from a design role into founding a company.\n- Experience designing or improving AI agents.\n\nCompensation and benefits\n- Base salary: USD 200,000 to 250,000 per year\n- Equity\nLocation and work model\n- New York, NY, United States\n- On-site\n- Usually six days a week in the office\n- Full-time",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://apply.workable.com/raydar/j/E40900ABFA/",
-   "firstSeen": "2026-12-01T00:00:00.000Z",
-   "track": "product",
-   "score": 68,
-   "reasons": [
-    "NYC area",
-    "Prototyping",
-    "Consumer"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
    "key": "hm:https://himalayas.app/companies/technology-advancement-group/jobs/senior-designer",
    "ats": "Himalayas",
    "company": "Technology Advancement Group",
@@ -2339,39 +2177,6 @@
     "Prototyping",
     "Consumer",
     "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/smartclout-media/jobs/web-designer",
-   "ats": "Himalayas",
-   "company": "SmartClout Media",
-   "title": "Web Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/smartclout-media/jobs/web-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/smartclout-media/jobs/web-designer",
-   "postedAt": "2026-11-23T16:50:22.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Category: Communications\n\nLocation: Stevensville Maryland United States\n\nSmartClout Media LLC, an innovative digital marketing startup serving clients in Maryland and beyond, is actively searching for a talented and focused remote Web Designer to join our forward-thinking team. This part-time, work-from-home, 1099 contract position is perfect for a driven college student eager to immerse themselves in the world of web design with a special emphasis on creating fully responsive websites.\n\nRole Summary\n\nIn this role, you'll specialize in crafting visually stunning and functional websites that provide seamless experiences across all devices. Utilizing drag-and-drop builders on platforms like WordPress and Duda.co, along with light HTML, CSS, and JavaScript for customizations, you will ensure every website adapts flawlessly to desktops, tablets, and mobiles.\n\nKey Responsibilities\n\n• Design and develop fully responsive, visually appealing websites using drag-and-drop builders on WordPress and Duda.co, ensuring optimal viewing experiences across a wide range of devices\n\n• Customize templates to align with client requirements and branding using basic HTML, CSS, and JavaScript\n\n• Collaborate closely with clients and team members to understand and execute design requirements innovatively\n\n• Undertake regular website updates, maintenance, and optimization for speed, scalability, and SEO\n\n• Apply best practices in user experience and responsive design to all projects\n\n• Conduct thorough testing and debugging to ensure high-quality outputs\n\n• Keep stakeholders updated on project progress through effective communication\n\nHow to Apply: Please submit your resume, cover letter, and portfolio link demonstrating your work with responsive design on drag-and-drop CMS platforms. We're excited to see how you can help shape the future at SmartClout Media LLC! For questions about this role or assistance applying, email: and note the position title in the subject.\n\nSmartClout Media LLC is dedicated to promoting diversity and inclusivity within our team. We are an Equal Opportunity Employer and welcome applications from candidates of all backgrounds.\n\nRequirements\nIdeal Candidate\n\n• Pursuing a degree in Web Design, Graphic Design, Computer Science, or a related field with a keen interest in responsive web design\n\n• Proficient with WordPress, Duda.co, and other drag-and-drop web design tools, with a good understanding of how to create responsive designs\n\n• Foundational knowledge in HTML, CSS, and JavaScript to enhance design and functionality\n\n• A strong eye for design with attention to detail, color, and layout\n\n• Ability to manage multiple projects simultaneously with effective time management\n\n• Excellent collaborative and communication skills\n\n• A portfolio that demonstrates experience in creating responsive and aesthetically pleasing websites\n\nBenefits\nCompensation & Perks\n\n• Competitive part-time compensation as a 1099 contractor, with scheduling flexibility to support academic commitments\n\n• Year-round opportunity to build your portfolio and gain hands-on experience\n\n• Possibility of earning academic credit through coordination with your institution\n\n• Work in a dynamic startup environment on a range of exciting projects\n\n• Potential for transitioning into a full-time role within our growing team\n\nDetailsOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/smartclout-media/jobs/web-designer?utm_source=api",
-   "firstSeen": "2026-11-23T16:50:22.000Z",
-   "track": "digital",
-   "score": 40,
-   "reasons": [
-    "Remote",
-    "Part-time"
    ],
    "repostOf": null,
    "baseline": true
