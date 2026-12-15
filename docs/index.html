@@ -311,6 +311,11 @@ dialog::backdrop{background:rgb(0 0 0/.45)}
 .gr li span{padding-top:1px}
 .gr li span small{display:block;color:var(--mute)}
 .gr .capl{margin:10px 0 0;font-size:13px;font-weight:600;color:var(--warn)}
+.gr ul.rq{gap:8px}.gr ul.rq li{display:grid;grid-template-columns:5.2em 1fr;gap:10px;align-items:start}.gr ul.rq small{display:block;color:var(--mute)}
+.gr .st{font-size:12px;font-weight:600;text-align:center;padding:2px 0;border-radius:6px;border:1px solid}
+.gr .st.met{color:var(--go);border-color:color-mix(in srgb,var(--go) 50%,transparent);background:color-mix(in srgb,var(--go) 12%,transparent)}
+.gr .st.partial{color:light-dark(#8a5208,#f0b35c);border-color:color-mix(in srgb,#e8a13d 55%,transparent);background:color-mix(in srgb,#e8a13d 12%,transparent)}
+.gr .st.missing{color:light-dark(#c4262b,#ff7a7d);border-color:color-mix(in srgb,#e5484d 50%,transparent);background:color-mix(in srgb,#e5484d 12%,transparent)}
 .gr ul.gaps{gap:8px}.gr ul.gaps li{display:block;padding-left:12px;border-left:2px solid var(--line)}.gr ul.gaps li span small{display:block;color:var(--mute)}
 .gr .flagl{margin:0;font-size:14px;color:var(--ink)}
 .gr dl.next{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:6px 10px;margin:0;font-size:14px}.gr dl.next dt{color:var(--mute)}.gr dl.next dd{margin:0}
@@ -641,6 +646,7 @@ function sheet(k){
    <h4>Role fit · ${g.roleGrade}</h4><ul>${g.role.map(row).join('')}</ul>
    <h4>Life fit · ${g.lifeGrade}</h4><ul>${g.life.map(row).join('')}</ul>
    ${g.capLine?`<p class="capl">${esc(g.capLine)}</p>`:''}
+   ${g.reqs?.length?`<h4>Requirements check · ${['Met','Partial','Missing'].map(k=>`${g.reqs.filter(x=>x.status===k).length} ${k.toLowerCase()}`).join(', ')}</h4><ul class="rq">${g.reqs.map(x=>`<li><span class="st ${x.status.toLowerCase()}">${x.status}</span><span>${esc(x.text.replace(/^[•\-*–·]\s*/,''))}<small>${esc(x.label)}</small></span></li>`).join('')}</ul>`:''}
    ${g.gaps?.length?`<h4>Real gaps and the closest honest bridge</h4><ul class="gaps">${g.gaps.map(x=>`<li><span>${esc(x.gap)}<small>${esc(x.bridge)}</small></span></li>`).join('')}</ul>`:''}
    ${g.flags?.length?`<h4>Red flags</h4><p class="flagl">${g.flags.map(esc).join(' · ')}</p>`:''}
    ${g.resume?`<h4>Next steps</h4><dl class="next"><dt>Resume</dt><dd>${esc(g.resume)}</dd><dt>Outreach</dt><dd>${esc(g.outreach)}</dd>${g.salary?`<dt>Salary entry</dt><dd><span class="num">${esc(g.salary)}</span> <button class="lnk" data-copy="${esc(g.salary)}">Copy</button></dd>`:''}</dl>`:''}
