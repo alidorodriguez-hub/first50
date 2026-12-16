@@ -311,6 +311,12 @@ dialog::backdrop{background:rgb(0 0 0/.45)}
 .gr li span{padding-top:1px}
 .gr li span small{display:block;color:var(--mute)}
 .gr .capl{margin:10px 0 0;font-size:13px;font-weight:600;color:var(--warn)}
+.alert.fu{display:block}.alert.fu>p{margin:0 0 4px}
+.fulist{list-style:none;margin:0;padding:0;display:grid}
+.fulist li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:8px 0;border-top:1px solid var(--line)}
+.fulist .nm{font-weight:600;text-align:left;color:var(--ink);text-decoration:none;padding:4px 0}.fulist .nm span{font-weight:400;color:var(--mute)}
+.fuacts{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}.fuacts .b{padding:6px 12px;font-size:14px}
+.alert.fu>small{display:block;margin-top:6px}#fuClearAll{margin-top:8px}
 .gr ul.rq{gap:8px}.gr ul.rq li{display:grid;grid-template-columns:5.2em 1fr;gap:10px;align-items:start}.gr ul.rq small{display:block;color:var(--mute)}
 .gr .st{font-size:12px;font-weight:600;text-align:center;padding:2px 0;border-radius:6px;border:1px solid}
 .gr .st.met{color:var(--go);border-color:color-mix(in srgb,var(--go) 50%,transparent);background:color-mix(in srgb,var(--go) 12%,transparent)}
@@ -564,7 +570,10 @@ function render(){
  const ghosts=items.filter(t=>['Applied','Follow up'].includes(t.status)&&idle(t));
  const snoozed=st.ghostSnooze&&Date.now()<st.ghostSnooze;
  const names=l=>l.slice(0,3).map(t=>esc(t.job.company)).join(', ')+(l.length>3?` and ${l.length-3} more`:'');
- $('alerts').innerHTML=(due.length?`<div class="alert"><p><b>${due.length} follow-up${due.length>1?'s':''} due</b><small>${names(due)}</small></p></div>`:'')
+ $('alerts').innerHTML=(due.length?`<div class="alert fu"><p><b>${due.length} follow-up${due.length>1?'s':''} due</b></p>
+   <ul class="fulist">${[...due].sort((a,b)=>String(a.followUp).localeCompare(String(b.followUp))).slice(0,5).map(t=>`<li data-k="${esc(t.job.key)}"><button class="lnk nm" data-fu="open">${esc(t.job.company)} <span>· ${esc(t.job.title)}</span></button>
+    <span class="fuacts"><button class="b go" data-fu="again" title="Log it and remind me again in ${FOLLOW_DAYS} days">Followed up</button><button class="b" data-fu="done" title="Log it, no more reminders">Done</button><button class="lnk" data-fu="later">Tomorrow</button><button class="lnk" data-fu="skip">Clear</button></span></li>`).join('')}</ul>
+   ${due.length>5?`<small>${due.length-5} more in the Follow up section below.</small>`:''}${due.length>1?`<button class="lnk" id="fuClearAll">Clear all ${due.length}</button>`:''}</div>`:'')
   +(ghosts.length&&!snoozed?`<div class="alert ghost"><p><b>${ghosts.length} job${ghosts.length>1?'s have':' has'} had no activity in 2 weeks</b><small>${names(ghosts)}. Move to Ghosted?</small></p><button class="b" id="ghostReview">Review</button><button class="lnk" id="ghostSnooze">Not now</button></div>`:'');
  $('vBoard').classList.toggle('selecting',selecting);
  $('selBtn').textContent=selecting?'Done selecting':'Select jobs';
@@ -661,6 +670,18 @@ function sheet(k){
 }
 
 function track(k){const j=find(k);if(!j||st.tracked[k])return;st.tracked[k]={job:snap(j),status:'Applied',added:Date.now(),updated:Date.now(),note:'',followUp:'',outreach:false,log:[]};pending=null;save();render();toast('Moved to Applied',()=>{delete st.tracked[k]})}
+function setStatus(t,v){const was=t.status;t.status=v;t.updated=Date.now();
+ // leaving Follow up drops a due date, so the job doesn't jump straight back
+ if(was==='Follow up'&&v!=='Follow up'&&t.followUp&&t.followUp<=today()){t.followUp='';(t.log=t.log||[]).push({d:today(),what:'Follow-up cleared'})}
+ if(v!=='Applied'&&v!=='Follow up')t.followUp='';save();render()}
+// quick actions from the banner, no need to open the job
+function fuAction(t,a){const before=JSON.stringify(t);
+ if(a==='again'){(t.log=t.log||[]).push({d:today(),what:'Followed up'});t.status='Applied';t.followUp=plus(FOLLOW_DAYS)}
+ if(a==='done'){(t.log=t.log||[]).push({d:today(),what:'Followed up'});t.status='Applied';t.followUp=''}
+ if(a==='skip'){(t.log=t.log||[]).push({d:today(),what:'Follow-up cleared'});t.status='Applied';t.followUp=''}
+ if(a==='later'){t.status='Applied';t.followUp=plus(1)}
+ t.updated=Date.now();save();render();
+ toast(a==='again'?`Followed up. Next one in ${FOLLOW_DAYS} days`:a==='done'?'Followed up. No more reminders':a==='skip'?'Follow-up cleared, back in Applied':'Moved to tomorrow',()=>{st.tracked[t.job.key]=JSON.parse(before);save();render()})}
 function setFollow(t,v){t.followUp=v;t.updated=Date.now();if(t.status==='Follow up'&&v&&v>today())t.status='Applied';save();render()}
 function act(a,k,el){
  const j=find(k);if(!j)return;
@@ -711,20 +732,19 @@ $('vHidden').addEventListener('click',e=>{const b=e.target.closest('button[data-
  save();render()});
 $('sheet').addEventListener('click',e=>{if(e.target===$('sheet'))$('sheet').close()});
 $('sh').addEventListener('change',e=>{const t=st.tracked[openKey];if(!t)return;
- if(e.target.id==='shStatus'){t.status=e.target.value;t.updated=Date.now();save();render()}
+ if(e.target.id==='shStatus')setStatus(t,e.target.value)
  if(e.target.id==='shFollow')setFollow(t,e.target.value);
  if(e.target.id==='shOut'){t.outreach=e.target.checked;if(t.outreach){(t.log=t.log||[]).push({d:today(),what:'Reached out'});if(!t.followUp)t.followUp=plus(FOLLOW_DAYS)}t.updated=Date.now();save();render()}});
 $('sh').addEventListener('input',e=>{const t=st.tracked[openKey];if(!t)return;if(e.target.id==='shNote'){t.note=e.target.value;t.updated=Date.now();save()}if(e.target.id==='shWho'){t.outreachWho=e.target.value;save()}});
-$('interviews').addEventListener('change',e=>{const s=e.target.closest('select');if(!s)return;const t=st.tracked[s.closest('.tk').dataset.k];t.status=s.value;t.updated=Date.now();save();render()});
-$('board').addEventListener('change',e=>{const s=e.target.closest('select');if(!s)return;const t=st.tracked[s.closest('.tk').dataset.k];t.status=s.value;t.updated=Date.now();save();render()});
+$('interviews').addEventListener('change',e=>{const s=e.target.closest('select');if(!s)return;setStatus(st.tracked[s.closest('.tk').dataset.k],s.value)});
 $('board').addEventListener('click',e=>{if(!selecting)return;const all=e.target.closest('.all');
  if(all){const ks=Object.values(st.tracked).filter(t=>t.status===all.dataset.col).map(t=>t.job.key);const on=ks.every(k=>picked.has(k));ks.forEach(k=>on?picked.delete(k):picked.add(k));render();return}
  const tk=e.target.closest('.tk');if(!tk)return;e.preventDefault();e.stopPropagation();const k=tk.dataset.k;picked.has(k)?picked.delete(k):picked.add(k);render()},true);
 $('interviews').addEventListener('click',e=>{if(!selecting)return;const all=e.target.closest('.all');
  if(all){const ks=Object.values(st.tracked).filter(t=>t.status===all.dataset.col).map(t=>t.job.key);const on=ks.every(k=>picked.has(k));ks.forEach(k=>on?picked.delete(k):picked.add(k));render();return}
  const tk=e.target.closest('.tk');if(!tk)return;e.preventDefault();e.stopPropagation();const k=tk.dataset.k;picked.has(k)?picked.delete(k):picked.add(k);render()},true);
-$('followups').addEventListener('change',e=>{const s=e.target.closest('select');if(!s)return;const t=st.tracked[s.closest('.tk').dataset.k];t.status=s.value;t.updated=Date.now();save();render()});
-$('board').addEventListener('change',e=>{const s=e.target.closest('select');if(!s)return;const t=st.tracked[s.closest('.tk').dataset.k];t.status=s.value;t.updated=Date.now();save();render()});
+$('followups').addEventListener('change',e=>{const s=e.target.closest('select');if(!s)return;setStatus(st.tracked[s.closest('.tk').dataset.k],s.value)});
+$('board').addEventListener('change',e=>{const s=e.target.closest('select');if(!s)return;setStatus(st.tracked[s.closest('.tk').dataset.k],s.value)});
 $('board').addEventListener('click',e=>{if(!selecting)return;const all=e.target.closest('.all');
  if(all){const ks=Object.values(st.tracked).filter(t=>t.status===all.dataset.col).map(t=>t.job.key);const on=ks.every(k=>picked.has(k));ks.forEach(k=>on?picked.delete(k):picked.add(k));render();return}
  const tk=e.target.closest('.tk');if(!tk)return;e.preventDefault();e.stopPropagation();const k=tk.dataset.k;picked.has(k)?picked.delete(k):picked.add(k);render()},true);
@@ -733,9 +753,13 @@ $('followups').addEventListener('click',e=>{if(!selecting)return;const all=e.tar
  const tk=e.target.closest('.tk');if(!tk)return;e.preventDefault();e.stopPropagation();const k=tk.dataset.k;picked.has(k)?picked.delete(k):picked.add(k);render()},true);
 $('selBtn').addEventListener('click',()=>{selecting=!selecting;picked.clear();render()});
 $('bCancel').addEventListener('click',()=>{selecting=false;picked.clear();render()});
-$('bMove').addEventListener('click',()=>{const to=$('bTo').value,before={};for(const k of picked){const t=st.tracked[k];if(t){before[k]=JSON.stringify(t);t.status=to;t.updated=Date.now();if(to!=='Applied'&&to!=='Follow up')t.followUp=''}}
+$('bMove').addEventListener('click',()=>{const to=$('bTo').value,before={};for(const k of picked){const t=st.tracked[k];if(t){before[k]=JSON.stringify(t);const was=t.status;t.status=to;t.updated=Date.now();if(to!=='Applied'&&to!=='Follow up')t.followUp='';if(was==='Follow up'&&to!=='Follow up'&&t.followUp&&t.followUp<=today())t.followUp=''}}
  const n=Object.keys(before).length;selecting=false;picked.clear();save();render();toast(`Moved ${n} to ${to}`,()=>{for(const[k,v]of Object.entries(before))st.tracked[k]=JSON.parse(v)})});
 $('alerts').addEventListener('click',e=>{
+ const f=e.target.closest('[data-fu]');if(f){const t=st.tracked[f.closest('li').dataset.k];if(!t)return;if(f.dataset.fu==='open')sheet(t.job.key);else fuAction(t,f.dataset.fu);return}
+ if(e.target.id==='fuClearAll'){const due=Object.values(st.tracked).filter(t=>t.status==='Follow up'),before=due.map(t=>JSON.stringify(t));
+  for(const t of due){t.status='Applied';t.followUp='';t.updated=Date.now();(t.log=t.log||[]).push({d:today(),what:'Follow-up cleared'})}save();render();
+  toast(`Cleared ${due.length} follow-ups`,()=>{for(const b of before){const t=JSON.parse(b);st.tracked[t.job.key]=t}save();render()});return}
  if(e.target.id==='ghostReview'){selecting=true;picked=new Set(Object.values(st.tracked).filter(t=>['Applied','Follow up'].includes(t.status)&&idle(t)).map(t=>t.job.key));$('bTo').value='Ghosted';render()}
  if(e.target.id==='ghostSnooze'){st.ghostSnooze=Date.now()+3*864e5;save();render()}});
 $('clearDemo').addEventListener('click',()=>{for(const[k,t]of Object.entries(st.tracked))if(t.demo)delete st.tracked[k];save();render()});
