@@ -1,11 +1,59 @@
 {
- "updated": "2026-12-16T16:19:39.345Z",
+ "updated": "2026-12-16T23:10:42.045Z",
  "boards": 101,
  "failures": [
   "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
   "workday/td|wd3|TD_Bank_Careers|TD Bank: 429"
  ],
  "jobs": [
+  {
+   "key": "gh:gitlab:8987667002",
+   "ats": "Greenhouse",
+   "company": "GitLab",
+   "title": "Senior UX Designer, Marketing",
+   "location": "Remote, Canada; Remote, United States",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987667002",
+   "postedAt": "2026-12-16T11:51:18-05:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n\n*Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.\n\nAn overview of this role\n\nWe're looking for a senior UX Designer to help shape GitLab's marketing website. This role is about quality and optimization, grounded in strong design craft and data-led thinking. You'll deeply understand the customer journey end to end, and help guide it as the market shifts, always keeping the customer's experience front and center. You'll shape the design patterns and quality standards that bring the site to the next level of enterprise maturity, with performance always the primary KPI. AI helps you build and scale that work faster. You'll take briefs, bring a strong point of view on the right design direction, and stay accountable for how the work performs once it's live. You'll design experiences and help shape what gets tested, suggesting experiments and contributing to the testing roadmap alongside the team that runs them, while staying on top of performance through analytics and other tools.\n\nThis person is a strong visual designer with exceptional UX chops, ideally with a background designing for SaaS marketing websites. You're comfortable with design systems and know how to use AI tools to help systemize components and scale design decisions, rather than rebuilding the wheel on every project.\n\nYou'll work closely with our design manager, CRO, website manager, and fellow designers on the team to ship high-quality UI that looks great, performs well, and reflects our brand. You're someone who can take a brief, propose a direction, test it, and iterate based on real user behavior.\n\nIf you enjoy the craft of marketing design as much as the discipline of measuring impact, this role is for you.\n\nWhat You'll Do\n\n• Design and Optimize User Experiences: Develop intuitive, visually appealing, and conversion-focused designs for the marketing website and other digital touchpoints.\n\n• Evolve the Design System: Bring experience and best practices to help shape our design system, keeping it consistent, well-documented, and built to scale.\n\n• Shape the Customer Journey: Understand the end-to-end customer journey across the site, and evolve it as the market and buyer needs shift, with conversion always top of mind.\n\n• Cross-Functional Collaboration: Partner with marketing, brand, analytics, and engineering teams to align designs with business goals and ensure seamless implementation.\n\n• Brand Consistency: Ensure all marketing assets adhere to brand guidelines and deliver a cohesive user experience.\n\n• Balance Consistency with Momentum: Balance maintaining a cohesive, evergreen experience across our web properties with pushing innovation and big campaign moments that need a different gear.\n\n• Prototyping and Wireframing: Create wireframes, mockups, and prototypes to communicate design ideas effectively to stakeholders.\n\n• Accessibility and Usability: Design with accessibility standards (e.g., WCAG) in mind to ensure an inclusive user experience.\n\n• Stay Data-Informed: Keep a close eye on performance using analytics, heatmaps, and session replay tools, and use what you learn to identify opportunities, and refine UX/UI over time.\n\n• Contribute to the Testing Roadmap: Suggest and help prioritize A/B tests and experiments, partnering closely with the team that runs them.\n\n• Trend Awareness: Stay current on UX/UI trends, tools, and best practices, and bring fresh thinking to the team.\n\nWhat You'll Bring\n\n• Deep, hands-on expertise in UX/UI design, ideally in a B2B, SaaS, or marketing context\n\n• A portfolio that demonstrates strong visual and UI design, along with examples of how your design decisions were shaped by data or testing\n\n• Figma proficiency and daily, hands-on use of Claude or other AI tools. Experience with Recraft.ai is a plus.\n\n• Working knowledge of HTML/CSS fundamentals, enough to have informed conversations with engineers\n\n• Strong command of CRO fundamentals and how to apply analytics to inform design decisions\n\n• Experience contributing to A/B testing roadmaps and interpreting experiment results, even if you haven't run tests yourself\n\n• Experience with performance monitoring platforms (e.g., ContentSquare, Hotjar)\n\n• Uses AI tools, including building your own where nothing off-the-shelf fits, to drive efficiency, quality, and innovation across the team’s design work.\n\n• Experience building and maintaining design systems, including component libraries, documentation, and design token management\n\n• Strong communication skills and a collaborative approach to feedback, with the ability to explain the \"why\" behind a design or test result to non-design stakeholders\n\nAbout the Team\n\nThe marketing site is GitLab's front door, and this is your chance to shape the first impression millions of visitors get. We're a collaborative, supportive team that wants to see each other succeed, and we genuinely enjoy exploring new ideas and tools together.\n\nOur team leads GitLab's digital marketing platform, or simply the \"Marketing Site,\" which refers to about.gitlab.com. Our scope is also expanding into other properties, like GitLab's docs site. We own the following repositories:\n\n• Buyer Experience\n\n• GitLab Blog\n\n• Navigation\n\n• Slippers Design System\n\nThe base salary range for this role’s listed level is currently for residents of the United States only. This range is intended to reflect the role's base salary rate in locations throughout the US. Grade level and salary ranges are determined through interviews and a review of education, experience, knowledge, skills, abilities of the applicant, equity with other team members, alignment with market data, and geographic location. The base salary range does not include any bonuses, equity, or benefits. See more information on our benefits and equity. Sales roles are also eligible for incentive pay targeted at up to 100% of the offered base salary.\n\nUnited States Salary Range\n$139,200—$235,200 USD\n\nHow GitLab Supports Full-Time Employees\n\n• Benefits to support your health, finances, and well-being\n\n• Flexible Paid Time Off\n\n• Team Member Resource Groups\n\n• Equity Compensation & Employee Stock Purchase Plan\n\n• Growth and Development Fund\n\n• Parental Leave\n\nPlease note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from underrepresented groups are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application.\n\nCountry Hiring Guidelines: GitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisition team can help answer any questions about location after starting the recruiting process.\n\nPrivacy Policy: Please review our Recruitment Privacy Policy. Your privacy is important to us.\n\nGitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartime or campaign badge veterans, and Armed Forces service medal veterans), or any other basis protected by law. GitLab will not tolerate discrimination or harassment based on any of these characteristics. See also GitLab’s EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know during the recruiting process.",
+   "pay": {
+    "summary": "$139K–$235K",
+    "ranges": [
+     {
+      "min": 139200,
+      "max": 235200,
+      "label": "",
+      "hourly": false,
+      "text": "$139K–$235K"
+     }
+    ],
+    "picked": {
+     "min": 139200,
+     "max": 235200,
+     "label": "",
+     "hourly": false,
+     "text": "$139K–$235K"
+    }
+   },
+   "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8987667002",
+   "firstSeen": "2026-12-16T23:10:42.045Z",
+   "track": "stretch",
+   "score": 70,
+   "reasons": [
+    "Remote",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
   {
    "key": "hm:https://himalayas.app/companies/bjak/jobs/product-designer-ui-ux",
    "ats": "Himalayas",
@@ -639,41 +687,6 @@
    "baseline": false
   },
   {
-   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "ats": "Ashby",
-   "company": "Reacher",
-   "title": "Product Designer",
-   "location": "Los Angeles / Remote",
-   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "postedAt": "2026-12-03T06:35:00.077+00:00",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Location: Los Angeles, or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. The Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles, Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "product",
-   "score": 86,
-   "reasons": [
-    "Remote",
-    "E-commerce",
-    "Prototyping",
-    "Consumer",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
    "key": "ab:quo:53c8fc5d-e301-435a-a760-fbe431e17e62",
    "ats": "Ashby",
    "company": "Quo",
@@ -737,6 +750,41 @@
    "baseline": false
   },
   {
+   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "ats": "Ashby",
+   "company": "Reacher",
+   "title": "Product Designer",
+   "location": "Los Angeles / Remote",
+   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "postedAt": "2026-12-03T06:35:00.077+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Location: Los Angeles, or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. The Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles, Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "product",
+   "score": 86,
+   "reasons": [
+    "Remote",
+    "E-commerce",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
    "ats": "Ashby",
    "company": "Lunar Solar Group",
@@ -783,55 +831,6 @@
     "Prototyping",
     "Consumer",
     "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "rp:skipify-jobs:6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "ats": "Rippling",
-   "company": "Skipify Jobs",
-   "title": "Product Designer",
-   "location": "New York, NY",
-   "url": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "setup": {
-    "type": "Hybrid",
-    "days": 3,
-    "fixedDays": [],
-    "summary": "Hybrid · 3 days in office",
-    "guessed": false
-   },
-   "description": "About Skipify\nSkipify is a fintech company based in San Francisco, California whose mission is to connect people to the merchants and financial products they trust and love through innovative, reliable, and secure digital experiences that feel more like magic than software. Built in partnership with the world's largest financial institutions, acquirers and card networks, Skipify's Commerce Identity Cloud helps merchants significantly boost approval and conversion rates by minimizing friction and abandonment at checkout.\n\nSkipify has been recognized as a Fast Company Best Workplace for Innovators, Top 100 Financial Technology Company, \"The Future of Payment Infrastructure\" by Money20/20, and a CB Insights Retail Tech 100 honoree. Skipify is backed by some of the world's leading fintech and commerce enablement investors, including Samsung NEXT, Amex Ventures, Synchrony Ventures, Point72, Flourish Ventures, and Worldpay to name a few.\n\nAbout the role\nThis role will have cross functional impact, shaping the story we share with customers and influencing product development through the user experience. As a core member of our team, you will report to our EVP of Product and Go to Market, while working closely with the CEO to shape high-stakes slide decks that win over partners and customers. Beyond the product, you own the company’s \"narrative assets\"—from the corporate website to product mockups and demos, having a direct impact on Skipify’s success.\n\nKey Responsibilities\nStrategic Narrative & Sales Enablement\n\n• Product Storytelling: Create compelling, visual slide decks that articulate the product’s value proposition for executive-level meetings, partners, and customers.\n• Functional Demos: Build and maintain high-fidelity demos that showcase \"the future of the product\" to external stakeholders and early adopters.\n• Executive Collaboration: Support the CEO and Executive Team in visualizing new features and business opportunities before they hit the development queue.\nBrand & Digital Presence\n\n• Website Ownership: Manage the company website, ensuring it is geared toward our target audience and remains updated with our latest product evolution.\n• Cohesive Brand Identity: Maintain visual and messaging consistency across the product interface, the marketing site, and all external partner-facing collateral.\nUX Design & Engineering Partnership\n\n• Experience Architecture: Work closely with the Product Lead to map out user journeys, wireframes, and high-level UX flows that align with our strategic goals.\n• Technical Collaboration: Partner with the Lead Engineer to design functionality that is technically feasible, scalable, and high-performing.\n• Figma Prototyping: Own the Figma workspace, creating pixel-perfect mockups and interactive demos that serve as the \"blueprints\" for the engineering team.\n• Design-to-Dev Handoff: Ensure a seamless transition from design to code by providing clear specifications, assets, and real-time support during the build phase.\n\nWho You Are\n\n• The Bridge: You can speak \"Business\" with the CEO, \"Strategy\" with the Product Lead, and \"Technical Specs\" with the Lead Engineer.\n• Visual Communicator: You believe a great slide deck or a clean mockup is a powerful sales tool, not just a design task.\n• Startup-Minded: You thrive in ambiguity and are comfortable pivoting from a high-level UX workshop to updating a landing page in the same afternoon.\n• Master of Figma: You don't just make things look pretty; you build organized, scalable component libraries and prototypes that feel like real software.\n• 5-8 years experience in design, ideally working on fintech products and digital platforms with deep knowledge of the payments industry, including competitive landscape, market trends, and evolving merchant needs\n\n• Exceptional communication skills, with a demonstrated ability to influence internal and external stakeholders.\n• Ability to work from our New York office 2-3 days per week\n\nNon-Negotiables\n\n• You exemplify Skipify values - you have a positive mindset, embrace feedback, and are accountable for what you do.\n• You take pride in what you do and who you do it with.\n• You go the extra mile and get things done the right way, with a collaborative spirit that brings others along with you to win together.\n• You bring your A-game - striving to do your best work; the kind that raises the bar and up-levels those around you.\n\nBenefits\n\n• Competitive Salary, with a target range of $140,000-$180,000, depending on candidate experience.\n• 4 weeks accrued time off, plus additional time off for illness, bereavement, natural-disaster, and jury duty.\n• 90% coverage of health, dental, vision for Employees and dependents\n• Wellness reimbursement USD 125 / month\n• 401k platform\n• USD 500 home office set up reimbursement\n• Parental leave policy [within first year of welcoming a child]\n• Flexible WFH policy",
-   "pay": {
-    "summary": "$140K–$180K",
-    "ranges": [
-     {
-      "min": 140000,
-      "max": 180000,
-      "label": "",
-      "hourly": false,
-      "text": "$140K–$180K"
-     }
-    ],
-    "picked": {
-     "min": 140000,
-     "max": 180000,
-     "label": "",
-     "hourly": false,
-     "text": "$140K–$180K"
-    }
-   },
-   "applyUrl": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "product",
-   "score": 87,
-   "reasons": [
-    "NYC area",
-    "E-commerce",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "8+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -927,6 +926,55 @@
     "5+ yrs"
    ],
    "repostOf": "2026-12-05T15:26:10.000Z",
+   "baseline": false
+  },
+  {
+   "key": "rp:skipify-jobs:6d93031a-9046-41a9-87af-71aea3c69bbe",
+   "ats": "Rippling",
+   "company": "Skipify Jobs",
+   "title": "Product Designer",
+   "location": "New York, NY",
+   "url": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
+   "setup": {
+    "type": "Hybrid",
+    "days": 3,
+    "fixedDays": [],
+    "summary": "Hybrid · 3 days in office",
+    "guessed": false
+   },
+   "description": "About Skipify\nSkipify is a fintech company based in San Francisco, California whose mission is to connect people to the merchants and financial products they trust and love through innovative, reliable, and secure digital experiences that feel more like magic than software. Built in partnership with the world's largest financial institutions, acquirers and card networks, Skipify's Commerce Identity Cloud helps merchants significantly boost approval and conversion rates by minimizing friction and abandonment at checkout.\n\nSkipify has been recognized as a Fast Company Best Workplace for Innovators, Top 100 Financial Technology Company, \"The Future of Payment Infrastructure\" by Money20/20, and a CB Insights Retail Tech 100 honoree. Skipify is backed by some of the world's leading fintech and commerce enablement investors, including Samsung NEXT, Amex Ventures, Synchrony Ventures, Point72, Flourish Ventures, and Worldpay to name a few.\n\nAbout the role\nThis role will have cross functional impact, shaping the story we share with customers and influencing product development through the user experience. As a core member of our team, you will report to our EVP of Product and Go to Market, while working closely with the CEO to shape high-stakes slide decks that win over partners and customers. Beyond the product, you own the company’s \"narrative assets\"—from the corporate website to product mockups and demos, having a direct impact on Skipify’s success.\n\nKey Responsibilities\nStrategic Narrative & Sales Enablement\n\n• Product Storytelling: Create compelling, visual slide decks that articulate the product’s value proposition for executive-level meetings, partners, and customers.\n• Functional Demos: Build and maintain high-fidelity demos that showcase \"the future of the product\" to external stakeholders and early adopters.\n• Executive Collaboration: Support the CEO and Executive Team in visualizing new features and business opportunities before they hit the development queue.\nBrand & Digital Presence\n\n• Website Ownership: Manage the company website, ensuring it is geared toward our target audience and remains updated with our latest product evolution.\n• Cohesive Brand Identity: Maintain visual and messaging consistency across the product interface, the marketing site, and all external partner-facing collateral.\nUX Design & Engineering Partnership\n\n• Experience Architecture: Work closely with the Product Lead to map out user journeys, wireframes, and high-level UX flows that align with our strategic goals.\n• Technical Collaboration: Partner with the Lead Engineer to design functionality that is technically feasible, scalable, and high-performing.\n• Figma Prototyping: Own the Figma workspace, creating pixel-perfect mockups and interactive demos that serve as the \"blueprints\" for the engineering team.\n• Design-to-Dev Handoff: Ensure a seamless transition from design to code by providing clear specifications, assets, and real-time support during the build phase.\n\nWho You Are\n\n• The Bridge: You can speak \"Business\" with the CEO, \"Strategy\" with the Product Lead, and \"Technical Specs\" with the Lead Engineer.\n• Visual Communicator: You believe a great slide deck or a clean mockup is a powerful sales tool, not just a design task.\n• Startup-Minded: You thrive in ambiguity and are comfortable pivoting from a high-level UX workshop to updating a landing page in the same afternoon.\n• Master of Figma: You don't just make things look pretty; you build organized, scalable component libraries and prototypes that feel like real software.\n• 5-8 years experience in design, ideally working on fintech products and digital platforms with deep knowledge of the payments industry, including competitive landscape, market trends, and evolving merchant needs\n\n• Exceptional communication skills, with a demonstrated ability to influence internal and external stakeholders.\n• Ability to work from our New York office 2-3 days per week\n\nNon-Negotiables\n\n• You exemplify Skipify values - you have a positive mindset, embrace feedback, and are accountable for what you do.\n• You take pride in what you do and who you do it with.\n• You go the extra mile and get things done the right way, with a collaborative spirit that brings others along with you to win together.\n• You bring your A-game - striving to do your best work; the kind that raises the bar and up-levels those around you.\n\nBenefits\n\n• Competitive Salary, with a target range of $140,000-$180,000, depending on candidate experience.\n• 4 weeks accrued time off, plus additional time off for illness, bereavement, natural-disaster, and jury duty.\n• 90% coverage of health, dental, vision for Employees and dependents\n• Wellness reimbursement USD 125 / month\n• 401k platform\n• USD 500 home office set up reimbursement\n• Parental leave policy [within first year of welcoming a child]\n• Flexible WFH policy",
+   "pay": {
+    "summary": "$140K–$180K",
+    "ranges": [
+     {
+      "min": 140000,
+      "max": 180000,
+      "label": "",
+      "hourly": false,
+      "text": "$140K–$180K"
+     }
+    ],
+    "picked": {
+     "min": 140000,
+     "max": 180000,
+     "label": "",
+     "hourly": false,
+     "text": "$140K–$180K"
+    }
+   },
+   "applyUrl": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "product",
+   "score": 87,
+   "reasons": [
+    "NYC area",
+    "E-commerce",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "8+ yrs"
+   ],
+   "repostOf": null,
    "baseline": false
   },
   {
@@ -2162,89 +2210,6 @@
     "Design systems",
     "Prototyping",
     "4+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/instacart/jobs/product-designer-ii-l4-ads-experiences",
-   "ats": "Himalayas",
-   "company": "Instacart",
-   "title": "Product Designer II (L4) - Ads Experiences",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/instacart/jobs/product-designer-ii-l4-ads-experiences?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/instacart/jobs/product-designer-ii-l4-ads-experiences",
-   "postedAt": "2026-11-25T19:30:15.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "We're transforming the grocery industry\n\nAt Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers.\n\nInstacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table.\n\nInstacart is a Flex First team\n\nThere’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. Learn more about our flexible approach to where we work.\n\nOverview\nThe Ads Experience team at Instacart is redefining what shoppable media can be — creating advertising experiences that connect brands with high-intent customers in meaningful, inspiring ways. As one of the fastest-growing parts of our business, we work within a complex ecosystem, balancing the needs of customers, retailers, and advertisers. We’re helping realize Instacart’s mission of creating a world where everyone has access to the food they love by building experiences that feel native to the shopping journey, enhancing discovery and storytelling across the Instacart ecosystem.\nOur Instacart Design Team is an innovative and collaborative group comprising Product Designers, Content Designers, Researchers, and Program Managers. United by a passion for design excellence, we are committed to making grocery shopping as seamless and effortless as possible. We distinguish ourselves by delivering extraordinary results in ordinary tasks, always driven by curiosity, empathy, and creativity in our pursuit of excellence.\nAs a Product Designer II on the Ads team, you’ll join a dynamic group helping build relevant and engaging ad experiences across our consumer-facing apps, including the Instacart app and in-store Caper Carts. In this role, you’ll explore and prototype delightful product experiences that seamlessly integrate into the shopping experience and drive strong performance for advertisers. You’ll be responsible for delivering on new ways for customers to interact with brands, bringing a strong user-centered mindset that balances advertiser and business goals. You’ll partner with other designers, user research, and cross-functional partners to evolve our ad experiences to increase customer engagement with personalized and differentiated experiences.\nAbout the Job\n\n• Design and deliver end-to-end solutions for our consumer advertising platform that feel native to the shopping journey, balancing customer intent with the goals for CPG brands and retailers.\n\n• Explore complex, ambiguous problem spaces, using data and experimentation to evaluate the performance of ad placements, iterate on relevance, and improve engagement rates.\n\n• Collaborate with other consumer-facing teams to establish a shared understanding of the problem space, bringing people together to solve complex challenges as well as creating and testing new concepts that are intuitive, delightful, and drive impact.\n\n• Create and present compelling ideas that showcase how Instacart’s advertising platform helps brands achieve their goals through innovative solutions, blending data-driven insights with impactful storytelling to engage and inspire advertisers.\n\n• Develop and utilize design systems in Figma, enhancing the visual design while ensuring WCAG accessibility standards.\n\nAbout You\nMinimum Qualifications\n\n• You have 3+ years of experience in digital product design, preferably in consumer products or advertising.\n\n• Comfortable collaborating closely with product and engineering partners to define scope, align on trade-offs, and ship high-quality, user-centered design solutions.\n\n• Demonstrated success with working in iterative environments with experimentation, A/B testing, or data-driven decision-making.\n\n• Exceptional communication skills, excelling in cross-functional collaboration to address and solve complex challenges.\n\n• Proficient in maintaining comprehensive design documentation, ensuring smooth collaboration in both synchronous and asynchronous remote work environments.\n\n• Strong portfolio showcasing your problem-solving skills, a high level of craft and quality exemplifying a high caliber of design; you MUST provide a link to your portfolio (and password if applicable) to be considered for this role.\n\nPreferred Qualifications\n\n• Experience designing consumer-facing ad experiences across different surface types including digital and physical displays, with video and interactive formats.\n\n• Experience working with motion design and animation, especially for prototypes for presentations or user research.\n\n• Prior agency experience or pitching to external clients.\n\nInstacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy here.\n\nOffers may vary based on many factors, such as candidate experience and skills required for the role. Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please read more about our benefits offerings here.\n\nFor US based candidates, the base pay ranges for a successful candidate are listed below.\n\nCA, NY, CT, NJ\n\n$144,000$160,000 USD\n\nWA\n\n$139,000$154,000 USD\n\nOR, DE, ME, MA, MD, NH, RI, VT, DC, PA, VA, CO, TX, IL, HI\n\n$132,000$147,000 USD\n\nAll other states\n\n$120,000$133,000 USD\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "$120K–$160K",
-    "ranges": [
-     {
-      "min": 120000,
-      "max": 160000,
-      "label": "",
-      "hourly": false,
-      "text": "$120K–$160K"
-     }
-    ],
-    "picked": {
-     "min": 120000,
-     "max": 160000,
-     "label": "",
-     "hourly": false,
-     "text": "$120K–$160K"
-    }
-   },
-   "applyUrl": "https://himalayas.app/companies/instacart/jobs/product-designer-ii-l4-ads-experiences?utm_source=api",
-   "firstSeen": "2026-11-25T19:30:15.000Z",
-   "track": "product",
-   "score": 88,
-   "reasons": [
-    "Remote",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "Consumer",
-    "3+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/xperteez-technology/jobs/ux-ui-designer-remote-contact",
-   "ats": "Himalayas",
-   "company": "Xperteez Technology",
-   "title": "UX/UI Designer | Remote - Contact",
-   "location": "Remote · Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola, Anguilla, Antarctica, Antigua and Barbuda, Argentina, Armenia, Aruba, Australia, Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belarus, Belgium, Belize, Benin, Bermuda, Bhutan, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Botswana, Bouvet Island, Brazil, British Indian Ocean Territory, Brunei Darussalam, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Canada, Cayman Islands, Central African Republic, Chad, Chile, China, Christmas Island, Cocos (Keeling) Islands, Colombia, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Costa Rica, Croatia, Cuba, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Dominica, Dominican Republic, Ecuador, Egypt, El Salvador, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Falkland Islands (Malvinas), Faroe Islands, Fiji, Finland, France, French Guiana, French Polynesia, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Grenada, Guadeloupe, Guam, Guatemala, Guernsey, Guinea, Guinea-Bissau, Guyana, Haiti, Heard Island and McDonald Islands, Holy See (Vatican City State), Honduras, Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jamaica, Japan, Jersey, Jordan, Kazakhstan, Kenya, Kiribati, Kosovo, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Macao, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Martinique, Mauritania, Mauritius, Mayotte, Mexico, Micronesia, Federated States of, Moldova, Monaco, Mongolia, Montenegro, Montserrat, Morocco, Mozambique, Myanmar, Namibia, Nauru, Nepal, Netherlands, New Caledonia, New Zealand, Nicaragua, Niger, Nigeria, Niue, Norfolk Island, North Macedonia, Northern Mariana Islands, Norway, Oman, Pakistan, Palau, Palestine, State of, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Pitcairn, Poland, Portugal, Puerto Rico, Qatar, Romania, Russian Federation, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Samoa, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Singapore, Sint Maarten (Dutch part), Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Georgia and the South Sandwich Islands, South Korea, South Sudan, Spain, Sri Lanka, Sudan, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Taiwan, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo, Tokelau, Tonga, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Turks and Caicos Islands, Tuvalu, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States, United States Minor Outlying Islands, Uruguay, Uzbekistan, Vanuatu, Venezuela, Vietnam, Virgin Islands, British, Virgin Islands, U.S., Wallis and Futuna, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/ux-ui-designer-remote-contact?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/xperteez-technology/jobs/ux-ui-designer-remote-contact",
-   "postedAt": "2026-11-25T16:49:47.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Role Title: UX/UI Designer\nRole Type: Contractor\nLocation: Remote - Northern America, Latin America, Europe, UK, Oceania.\nWe are engaging UX/UI Designers to participate in a dynamic project focused on video annotation for advanced robotic arm tasks.\nIn this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.\nAs a contributor, you will assess and annotate videos of robotic arms completing various procedures, ensuring each session is accurately graded according to established guidelines. This opportunity is ideal for detail-oriented professionals interested in the intersection of UX/UI, video analysis, and AI training.\nRequired Skills\n\n• video annotation\n\n• data labeling\n\n• attention to detail\n\n• written communication\n\n• time management\n\n• video annotation tools\n\n• collaboration\n\nScope of Work\n\n• Review video footage of robotic arms completing specific tasks and annotate sessions as instructed.\n\n• Apply detailed, accurate tags and grading based on provided guidelines and project requirements.\n\n• Utilize video annotation tools to mark key actions, behaviors, and outcomes within each session.\n\n• Document observations and rationales clearly and concisely for each annotated task.\n\n• Collaborate with project trainers and fellow contributors to ensure consistency and quality across annotations.\n\n• Provide feedback to enhance labeling guidelines and annotation processes as the project evolves.\n\n• Meet project deliverables by organizing and submitting completed annotations within requested timeframes.\n\nPreferred Qualifications\n\n• Background in UX/UI design, web design, video/music editing, photography, filmmaking, audiovisual production, robotics, or engineering (mechanical/electronics).\n\n• Proven experience with video annotation or data labeling, ideally for AI training or machine learning purposes.\n\n• Exceptional attention to detail, with a track record of producing high-quality, precise work.\n\n• Strong written communication skills for clear documentation and collaboration.\n\n• Familiarity with video annotation tools and digital content review workflows.\n\n• Experience in collaborative project environments and comfort working with remote teams.\n\n• Interest in robotics, advanced technologies, or AI-driven projects is a strong plus.\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/ux-ui-designer-remote-contact?utm_source=api",
-   "firstSeen": "2026-11-25T16:49:47.000Z",
-   "track": "product",
-   "score": 70,
-   "reasons": [
-    "Remote"
    ],
    "repostOf": null,
    "baseline": true
