@@ -1,13 +1,48 @@
 {
- "updated": "2026-12-17T03:15:32.011Z",
+ "updated": "2026-12-17T10:18:51.838Z",
  "boards": 101,
  "failures": [
   "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
   "workday/horizonmedia|wd1|CareerOpportunities|Horizon Media: 429",
-  "workday/iheartmedia|wd5|External_iHM|iHeartMedia: 429",
-  "Workday detail wd:uslbm:R15100: 429"
+  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429"
  ],
  "jobs": [
+  {
+   "key": "hm:https://himalayas.app/companies/sourcing-unicorns/jobs/senior-ui-designer",
+   "ats": "Himalayas",
+   "company": "Sourcing Unicorns",
+   "title": "Senior UI Designer",
+   "location": "Remote · Spain, United States",
+   "url": "https://himalayas.app/companies/sourcing-unicorns/jobs/senior-ui-designer?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/sourcing-unicorns/jobs/senior-ui-designer",
+   "postedAt": "2026-12-17T04:59:21.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "About Us!\nAt Sourcing Unicorns, we recruit globally across the creative and experiential industry, always on the lookout for exceptional talent to bring bold ideas to life. For this opportunity, we’re proud to collaborate with the team at Fivestone Studios to find the unicorn, the one who will truly make a difference. Together, we ensure a smooth and human-centered hiring experience that reflects the studio’s vision.\nAbout Fivestone Studios!\nFivestone Studios is a Nashville-based creative media agency that an international clientele trust as their creative secret weapon. Our MO is taking on giants and make heroes of our clients through an impressive arsenal of strategy, design, digital media production & interactive technology capabilities.\nOur primary goal at Fivestone Studios is to make a space for creative warriors to grow, thrive and take on their own giants. We use our Five Stones as our lens for success and our foundation for a healthy culture: honor, bravery, vision, generosity and excellence. If you have a passion for teamwork, are willing to leave your ego at the door, and have a strong drive for creative excellence, we would love to talk.\nYour Mission\nWe’re looking for a Senior UI Designer to own the visual quality and consistency of our digital products. You’ll turn complex workflows into clear, intuitive interfaces and evolve the design system that supports them across multiple applications.\nYou’ll partner with UX Designers who lead research and user flows, bringing those flows to life through thoughtful typography, color, spacing, layout, and interaction. You’ll carry your designs from concept through developer handoff and work with engineers to make sure the details hold up in production.\nKey Responsibilities\nVisual Design\n\n• Design polished, pixel-accurate interfaces across multiple applications, from early concepts through developer handoff.\n\n• Use typography, color, spacing, and layout to make complex workflows easier to navigate.\n\nDesign Systems\n\n• Own the architecture of the Figma component library and build, maintain, and scale it across products.\n\n• Define and document design tokens, variables, component variants, and Auto Layout patterns so product squads can build consistent interfaces.\n\nPrototyping & Motion\n\n• Create interactive prototypes to communicate how interfaces should look and behave.\n\n• Define subtle micro-interactions and transitions that make the product feel responsive and refined.\n\nCollaboration & Mentorship\n\n• Work closely with UX Designers, Product Managers, and Front-End Engineers to develop feasible designs and support faithful implementation.\n\n• Participate in design reviews, give actionable feedback, and help teammates improve the visual quality of their work.\n\nRequirements\nJob Requirements\n\n•\nUI and visual product design experience. At least 5 years of experience specializing in UI or visual product design for digital products such as SaaS, consumer apps, or complex web platforms.\n\n•\nPortfolio. A live portfolio link is required with your application. Your work should demonstrate strong visual craft, clear typographic hierarchy, deliberate spacing, and a strong eye for contemporary UI design.\n\n•\nAdvanced Figma skills. Deep fluency in Auto Layout, Variables and design tokens, complex component variants, and developer handoff specifications.\n\n•\nDesign systems experience. A track record of contributing to or maintaining a scalable design system used across multiple products.\n\nNice to Have\n\n• Experience with motion design or advanced interactive prototyping in tools such as Rive or Figma.\nEngagement Opportunity\nThe collaboration will begin on a freelance basis and is a remote position.\nThank you for applying. We’re committed to an inclusive process and we welcome talent from all walks of life. We aim to review every application. Roles in experiential can be ultra-specialized; if it’s not a fit for this one, we may still flag your profile for future opportunities. Thanks for helping grow the Sourcing Unicorns talent ecosystem.\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://himalayas.app/companies/sourcing-unicorns/jobs/senior-ui-designer?utm_source=api",
+   "firstSeen": "2026-12-17T10:18:51.838Z",
+   "track": "digital",
+   "score": 75,
+   "reasons": [
+    "Remote",
+    "Design systems",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
   {
    "key": "gh:gitlab:8987667002",
    "ats": "Greenhouse",
@@ -52,41 +87,6 @@
     "Growth / CRO",
     "Design systems",
     "Prototyping"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/bjak/jobs/product-designer-ui-ux",
-   "ats": "Himalayas",
-   "company": "Bjak",
-   "title": "Product Designer (UI/UX)",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/bjak/jobs/product-designer-ui-ux?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/bjak/jobs/product-designer-ui-ux",
-   "postedAt": "2026-11-14T00:35:53.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "About BJAK\nThe original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.\n\nStarted in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.\n\nToday, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.\n\nWe have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few.\n\nIf you're this person, we'd love to talk to you.\nThe Role\nWe are looking for a Product Designer to shape intuitive, high-quality product experiences across BJAK's financial products.\n\nThis role is for someone who enjoys solving product problems through thoughtful interface design. You'll work closely with product managers and engineers to simplify complex financial workflows into experiences that feel fast, intuitive and trustworthy.\nWhat You'll Own\n\n• Design end-to-end product experiences from concept to production.\n\n• Transform product requirements into user flows, wireframes, prototypes and polished interfaces.\n\n• Design intuitive experiences across insurance, payments, claims, investments and other financial products.\n\n• Build and maintain scalable design systems and reusable UI components.\n\n• Collaborate closely with engineers to ensure designs are implemented accurately.\n\n• Improve usability through rapid iteration using product data and user feedback.\n\n• Maintain consistency across mobile and web experiences.\n\n• Continuously refine interactions, accessibility and overall product quality.\n\nWhat We're Looking For\n\n• 3+ years of experience designing digital products.\n\n• Strong portfolio demonstrating product thinking and excellent visual design.\n\n• Advanced proficiency in Figma and interactive prototyping.\n\n• Strong understanding of design systems, component libraries and responsive design.\n\n• Strong understanding of information architecture and user flows.\n\n• Excellent visual design skills including typography, spacing, layout and interaction design.\n\n• Ability to simplify complex workflows into intuitive experiences.\n\n• Portfolio is required.\n\nDesign Stack\n\n• Figma\n\n• FigJam\n\n• Design Systems\n\n• Interactive Prototyping\n\n• Auto Layout\n\n• Component Libraries\n\nThe Kind of Builder We Want\n\n• Thinks about solving customer problems, not just designing screens.\n\n• Balances business goals with user experience.\n\n• Obsesses over clarity, simplicity and consistency.\n\n• Works collaboratively with engineers and product teams.\n\n• Takes ownership from idea through launch.\n\n• Continuously improves products using real user insights.\n\nThis Role Is Not For\n\n• Designers who only focus on visuals without considering usability.\n\n• People who require fully detailed specifications before contributing.\n\n• Designers who struggle to explain design decisions.\n\n• Individuals who don't enjoy fast-moving startup environments.\n\n• Candidates who exaggerate ownership or cannot explain what they personally designed.\n\nLocation\n\nThis role is remote, but candidates must be based in US. We are hiring specifically for this market, so applicants should already be based in US.\n\nLanguage\n\nEnglish is our primary working language across global teams. Strong English communication is required.\n\nInterview Process\n\n• Portfolio Review\n\n• Practical Design Task (if applicable)\n\n• Role-specific Interview\n\n• CEO / Final Interview\n\nFor strong candidates, we aim to complete the process and make an offer within one week.\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/bjak/jobs/product-designer-ui-ux?utm_source=api",
-   "firstSeen": "2026-12-16T16:19:39.345Z",
-   "track": "product",
-   "score": 77,
-   "reasons": [
-    "Remote",
-    "Design systems",
-    "Prototyping",
-    "3+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -537,6 +537,55 @@
    "baseline": false
   },
   {
+   "key": "hm:https://himalayas.app/companies/lumin-digital/jobs/product-designer",
+   "ats": "Himalayas",
+   "company": "Lumin Digital",
+   "title": "Product Designer",
+   "location": "Remote · United States",
+   "url": "https://himalayas.app/companies/lumin-digital/jobs/product-designer?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/lumin-digital/jobs/product-designer",
+   "postedAt": "2026-11-19T23:03:57.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Lumin Digital is looking for a Product Designer to join our cross-functional team. In this role, you’ll collaborate across a range of product areas, contributing to important initiatives alongside senior and lead designers while taking ownership of more targeted design projects.We’re building a digital banking platform that helps people and their financial institutions thrive together. At Lumin, we value trust, respect, and boldness and we support each other in delivering thoughtful, detail-oriented experiences that drive real outcomes.This is a great opportunity for a designer who enjoys refining the details, partnering with others, and growing their craft within a supportive, collaborative environment.\n\n﻿\n\"}\" data-trix-content-type=\"undefined\" data-trix-id=\"329\" class=\"attachment attachment--content\"﻿Essential Functions and Responsibilities:\n\nContribute to a variety of product areas, supporting senior and lead designers on strategic initiatives. Take ownership of smaller, scoped design projects from exploration through final executionWork closely with Product Managers, Engineers, and Researchers to translate ideas into wireframes, prototypes, and polished designsParticipate in user research efforts and incorporate insights into your work\n\nPresent your designs and clearly explain your thinking, responding thoughtfully to feedbackApply and extend our design system, contributing to consistent, high-quality experiences across the platformPerform other duties as assigned.\n\n﻿﻿\n\nPhysical Demands:\n\nWhile performing the duties of this Job, the employee is regularly required to sit; use hands to type, handle, or feel and talk or hear\n\nSpecific vision abilities required by this job include close vision\n\nAbility to occasionally lift/move up to 25 pounds\n\nIndividuals with a disability who are otherwise able to perform the essential functions of the job may request reasonable accommodation through the Human Resources department.\n\nPosition Specifications\n\nEducation:\n\nBachelor’s degree in Design, Human-Computer Interaction, or a related field preferred (or equivalent practical experience)\n\nExperience:\n\n2–4 years of relevant product design experience (in-house product company or agency environment)\n\nExperience designing digital product experiences\n\nExperience contributing to or evolving a design system (experience building one from scratch is a strong plus)\n\nExperience designing UI components, patterns, and page-level templates\n\nExperience applying user research insights and incorporating feedback into design decisions\n\nPortfolio required, showcasing real-world, shipped product work (design system contributions strongly preferred)\n\nKnowledge, Skills, Abilities:\n\nStrong systems thinking and ability to create cohesive, connected experiences across products\n\nAbility to define and refine components, patterns, and structural foundations within a design system\n\nExcellent visual design craft and attention to detail\n\nProficiency in Figma (required)\n\nProficiency in Adobe Creative Suite (required)\n\nStrong collaboration and communication skills\n\nAbility to participate in research synthesis and translate insights into thoughtful design solutions\n\nComfort working remotely and collaborating across time zones\n\nIllustration skills are a plus, particularly when applied in professional product environments\n\nFintech experience is a plus, but not required\n\nCuriosity about leveraging AI to enhance design workflows and user experiences\n\nTravel:\n\nMinimal, generally 12 days or less per year, ~2X team get togethers a year\n\n$130,000 - $145,000 a year\n\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "$130K–$145K",
+    "ranges": [
+     {
+      "min": 130000,
+      "max": 145000,
+      "label": "",
+      "hourly": false,
+      "text": "$130K–$145K"
+     }
+    ],
+    "picked": {
+     "min": 130000,
+     "max": 145000,
+     "label": "",
+     "hourly": false,
+     "text": "$130K–$145K"
+    }
+   },
+   "applyUrl": "https://himalayas.app/companies/lumin-digital/jobs/product-designer?utm_source=api",
+   "firstSeen": "2026-12-10T22:47:34.889Z",
+   "track": "product",
+   "score": 77,
+   "reasons": [
+    "Remote",
+    "Design systems",
+    "Prototyping",
+    "4+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "hm:https://himalayas.app/companies/noctyra/jobs/web-designer",
    "ats": "Himalayas",
    "company": "Noctyra",
@@ -667,6 +716,41 @@
    "baseline": false
   },
   {
+   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "ats": "Ashby",
+   "company": "Reacher",
+   "title": "Product Designer",
+   "location": "Los Angeles / Remote",
+   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "postedAt": "2026-12-03T06:35:00.077+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Location: Los Angeles, or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. The Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles, Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "product",
+   "score": 86,
+   "reasons": [
+    "Remote",
+    "E-commerce",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
    "ats": "Ashby",
    "company": "Lunar Solar Group",
@@ -718,36 +802,50 @@
    "baseline": false
   },
   {
-   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "ats": "Ashby",
-   "company": "Reacher",
+   "key": "rp:skipify-jobs:6d93031a-9046-41a9-87af-71aea3c69bbe",
+   "ats": "Rippling",
+   "company": "Skipify Jobs",
    "title": "Product Designer",
-   "location": "Los Angeles / Remote",
-   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "postedAt": "2026-12-03T06:35:00.077+00:00",
+   "location": "New York, NY",
+   "url": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
    "setup": {
-    "type": "Remote",
-    "days": null,
+    "type": "Hybrid",
+    "days": 3,
     "fixedDays": [],
-    "summary": "Remote",
+    "summary": "Hybrid · 3 days in office",
     "guessed": false
    },
-   "description": "Location: Los Angeles, or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. The Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles, Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
+   "description": "About Skipify\nSkipify is a fintech company based in San Francisco, California whose mission is to connect people to the merchants and financial products they trust and love through innovative, reliable, and secure digital experiences that feel more like magic than software. Built in partnership with the world's largest financial institutions, acquirers and card networks, Skipify's Commerce Identity Cloud helps merchants significantly boost approval and conversion rates by minimizing friction and abandonment at checkout.\n\nSkipify has been recognized as a Fast Company Best Workplace for Innovators, Top 100 Financial Technology Company, \"The Future of Payment Infrastructure\" by Money20/20, and a CB Insights Retail Tech 100 honoree. Skipify is backed by some of the world's leading fintech and commerce enablement investors, including Samsung NEXT, Amex Ventures, Synchrony Ventures, Point72, Flourish Ventures, and Worldpay to name a few.\n\nAbout the role\nThis role will have cross functional impact, shaping the story we share with customers and influencing product development through the user experience. As a core member of our team, you will report to our EVP of Product and Go to Market, while working closely with the CEO to shape high-stakes slide decks that win over partners and customers. Beyond the product, you own the company’s \"narrative assets\"—from the corporate website to product mockups and demos, having a direct impact on Skipify’s success.\n\nKey Responsibilities\nStrategic Narrative & Sales Enablement\n\n• Product Storytelling: Create compelling, visual slide decks that articulate the product’s value proposition for executive-level meetings, partners, and customers.\n• Functional Demos: Build and maintain high-fidelity demos that showcase \"the future of the product\" to external stakeholders and early adopters.\n• Executive Collaboration: Support the CEO and Executive Team in visualizing new features and business opportunities before they hit the development queue.\nBrand & Digital Presence\n\n• Website Ownership: Manage the company website, ensuring it is geared toward our target audience and remains updated with our latest product evolution.\n• Cohesive Brand Identity: Maintain visual and messaging consistency across the product interface, the marketing site, and all external partner-facing collateral.\nUX Design & Engineering Partnership\n\n• Experience Architecture: Work closely with the Product Lead to map out user journeys, wireframes, and high-level UX flows that align with our strategic goals.\n• Technical Collaboration: Partner with the Lead Engineer to design functionality that is technically feasible, scalable, and high-performing.\n• Figma Prototyping: Own the Figma workspace, creating pixel-perfect mockups and interactive demos that serve as the \"blueprints\" for the engineering team.\n• Design-to-Dev Handoff: Ensure a seamless transition from design to code by providing clear specifications, assets, and real-time support during the build phase.\n\nWho You Are\n\n• The Bridge: You can speak \"Business\" with the CEO, \"Strategy\" with the Product Lead, and \"Technical Specs\" with the Lead Engineer.\n• Visual Communicator: You believe a great slide deck or a clean mockup is a powerful sales tool, not just a design task.\n• Startup-Minded: You thrive in ambiguity and are comfortable pivoting from a high-level UX workshop to updating a landing page in the same afternoon.\n• Master of Figma: You don't just make things look pretty; you build organized, scalable component libraries and prototypes that feel like real software.\n• 5-8 years experience in design, ideally working on fintech products and digital platforms with deep knowledge of the payments industry, including competitive landscape, market trends, and evolving merchant needs\n\n• Exceptional communication skills, with a demonstrated ability to influence internal and external stakeholders.\n• Ability to work from our New York office 2-3 days per week\n\nNon-Negotiables\n\n• You exemplify Skipify values - you have a positive mindset, embrace feedback, and are accountable for what you do.\n• You take pride in what you do and who you do it with.\n• You go the extra mile and get things done the right way, with a collaborative spirit that brings others along with you to win together.\n• You bring your A-game - striving to do your best work; the kind that raises the bar and up-levels those around you.\n\nBenefits\n\n• Competitive Salary, with a target range of $140,000-$180,000, depending on candidate experience.\n• 4 weeks accrued time off, plus additional time off for illness, bereavement, natural-disaster, and jury duty.\n• 90% coverage of health, dental, vision for Employees and dependents\n• Wellness reimbursement USD 125 / month\n• 401k platform\n• USD 500 home office set up reimbursement\n• Parental leave policy [within first year of welcoming a child]\n• Flexible WFH policy",
    "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
+    "summary": "$140K–$180K",
+    "ranges": [
+     {
+      "min": 140000,
+      "max": 180000,
+      "label": "",
+      "hourly": false,
+      "text": "$140K–$180K"
+     }
+    ],
+    "picked": {
+     "min": 140000,
+     "max": 180000,
+     "label": "",
+     "hourly": false,
+     "text": "$140K–$180K"
+    }
    },
-   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
+   "applyUrl": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
    "firstSeen": "2026-12-09T02:55:06.610Z",
    "track": "product",
-   "score": 86,
+   "score": 87,
    "reasons": [
-    "Remote",
+    "NYC area",
     "E-commerce",
+    "Growth / CRO",
+    "Design systems",
     "Prototyping",
-    "Consumer",
-    "5+ yrs"
+    "8+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -843,55 +941,6 @@
     "5+ yrs"
    ],
    "repostOf": "2026-12-05T15:26:10.000Z",
-   "baseline": false
-  },
-  {
-   "key": "rp:skipify-jobs:6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "ats": "Rippling",
-   "company": "Skipify Jobs",
-   "title": "Product Designer",
-   "location": "New York, NY",
-   "url": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "setup": {
-    "type": "Hybrid",
-    "days": 3,
-    "fixedDays": [],
-    "summary": "Hybrid · 3 days in office",
-    "guessed": false
-   },
-   "description": "About Skipify\nSkipify is a fintech company based in San Francisco, California whose mission is to connect people to the merchants and financial products they trust and love through innovative, reliable, and secure digital experiences that feel more like magic than software. Built in partnership with the world's largest financial institutions, acquirers and card networks, Skipify's Commerce Identity Cloud helps merchants significantly boost approval and conversion rates by minimizing friction and abandonment at checkout.\n\nSkipify has been recognized as a Fast Company Best Workplace for Innovators, Top 100 Financial Technology Company, \"The Future of Payment Infrastructure\" by Money20/20, and a CB Insights Retail Tech 100 honoree. Skipify is backed by some of the world's leading fintech and commerce enablement investors, including Samsung NEXT, Amex Ventures, Synchrony Ventures, Point72, Flourish Ventures, and Worldpay to name a few.\n\nAbout the role\nThis role will have cross functional impact, shaping the story we share with customers and influencing product development through the user experience. As a core member of our team, you will report to our EVP of Product and Go to Market, while working closely with the CEO to shape high-stakes slide decks that win over partners and customers. Beyond the product, you own the company’s \"narrative assets\"—from the corporate website to product mockups and demos, having a direct impact on Skipify’s success.\n\nKey Responsibilities\nStrategic Narrative & Sales Enablement\n\n• Product Storytelling: Create compelling, visual slide decks that articulate the product’s value proposition for executive-level meetings, partners, and customers.\n• Functional Demos: Build and maintain high-fidelity demos that showcase \"the future of the product\" to external stakeholders and early adopters.\n• Executive Collaboration: Support the CEO and Executive Team in visualizing new features and business opportunities before they hit the development queue.\nBrand & Digital Presence\n\n• Website Ownership: Manage the company website, ensuring it is geared toward our target audience and remains updated with our latest product evolution.\n• Cohesive Brand Identity: Maintain visual and messaging consistency across the product interface, the marketing site, and all external partner-facing collateral.\nUX Design & Engineering Partnership\n\n• Experience Architecture: Work closely with the Product Lead to map out user journeys, wireframes, and high-level UX flows that align with our strategic goals.\n• Technical Collaboration: Partner with the Lead Engineer to design functionality that is technically feasible, scalable, and high-performing.\n• Figma Prototyping: Own the Figma workspace, creating pixel-perfect mockups and interactive demos that serve as the \"blueprints\" for the engineering team.\n• Design-to-Dev Handoff: Ensure a seamless transition from design to code by providing clear specifications, assets, and real-time support during the build phase.\n\nWho You Are\n\n• The Bridge: You can speak \"Business\" with the CEO, \"Strategy\" with the Product Lead, and \"Technical Specs\" with the Lead Engineer.\n• Visual Communicator: You believe a great slide deck or a clean mockup is a powerful sales tool, not just a design task.\n• Startup-Minded: You thrive in ambiguity and are comfortable pivoting from a high-level UX workshop to updating a landing page in the same afternoon.\n• Master of Figma: You don't just make things look pretty; you build organized, scalable component libraries and prototypes that feel like real software.\n• 5-8 years experience in design, ideally working on fintech products and digital platforms with deep knowledge of the payments industry, including competitive landscape, market trends, and evolving merchant needs\n\n• Exceptional communication skills, with a demonstrated ability to influence internal and external stakeholders.\n• Ability to work from our New York office 2-3 days per week\n\nNon-Negotiables\n\n• You exemplify Skipify values - you have a positive mindset, embrace feedback, and are accountable for what you do.\n• You take pride in what you do and who you do it with.\n• You go the extra mile and get things done the right way, with a collaborative spirit that brings others along with you to win together.\n• You bring your A-game - striving to do your best work; the kind that raises the bar and up-levels those around you.\n\nBenefits\n\n• Competitive Salary, with a target range of $140,000-$180,000, depending on candidate experience.\n• 4 weeks accrued time off, plus additional time off for illness, bereavement, natural-disaster, and jury duty.\n• 90% coverage of health, dental, vision for Employees and dependents\n• Wellness reimbursement USD 125 / month\n• 401k platform\n• USD 500 home office set up reimbursement\n• Parental leave policy [within first year of welcoming a child]\n• Flexible WFH policy",
-   "pay": {
-    "summary": "$140K–$180K",
-    "ranges": [
-     {
-      "min": 140000,
-      "max": 180000,
-      "label": "",
-      "hourly": false,
-      "text": "$140K–$180K"
-     }
-    ],
-    "picked": {
-     "min": 140000,
-     "max": 180000,
-     "label": "",
-     "hourly": false,
-     "text": "$140K–$180K"
-    }
-   },
-   "applyUrl": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "product",
-   "score": 87,
-   "reasons": [
-    "NYC area",
-    "E-commerce",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "8+ yrs"
-   ],
-   "repostOf": null,
    "baseline": false
   },
   {
@@ -2077,56 +2126,6 @@
     "Remote",
     "Design systems",
     "Prototyping"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/steno/jobs/product-designer",
-   "ats": "Himalayas",
-   "company": "Steno",
-   "title": "Product Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/steno/jobs/product-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/steno/jobs/product-designer",
-   "postedAt": "2026-11-26T08:57:08.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Product Designer, Product (Remote)\n\nFull-Time, Remote / Salary, Exempt\n\nIncludes Exceptional Benefits, Flexible PTO, Flexible Schedule, Equity\n\nAt Steno, we’re growing fast and transforming the litigation technology industry with best-in-class court reporting, modern solutions that add value for lawyers, and an exceptional client experience. We partner with law firms to simplify complex workflows, deliver reliable outcomes and case insights, and revolutionize a traditionally outdated space while we expand across the country.\n\nSteno has experienced rapid growth and market adoption since its release in early 2019, and we're now ready to bring on additional design talent. Great products start with great design and people who care about the details. In this role, you'll own the design of a core product area at Steno, working closely with product and engineering to deliver measurable results.\n\nWho are you?\n\nWe're looking for a Product Designer who thrives on solving problems inside an existing, complex system. You'll take features from problem framing through implementation, working within Steno's design system and product surfaces to deliver seamless, intuitive experiences for our users.\n\nAt Steno, we build products by deeply understanding our users' pain points first. We want a designer who works the same way: someone who digs into the real problem before jumping to a solution, designs within real constraints, and cares about the details that matter. You move quickly, explain your decisions and trade-offs, and follow your work through to make sure it ships the way you designed it.\n\nYou have deep expertise in visual and interaction design, and you're comfortable building on someone else's design system rather than starting from a blank canvas. Exceptional communication skills are a must, along with a hospitality mindset that leads with empathy, and the ability to stay steady under pressure.\n\nOn a regular basis you will:\n\n• Own the design of your product area end-to-end, framing problems alongside product managers and carrying them through to pixel-level polish while balancing vision, craft, speed, and business needs\n\n• Partner directly with product and engineering from planning through execution, shaping what gets built, not just how it looks\n\n• Build working prototypes by leveraging AI tools to test ideas and validate direction\n\n• Validate that what ships matches what was designed, and catch any downstream effects a change might have elsewhere in the product\n\n• Contribute to the broader design system while advocating for accessibility and inclusive user experiences\n\n• Create new patterns that are intuitive, practical, and consistent, evolving Steno's design system intentionally as we scale\n\n• Use data, research, and feedback to iterate on existing features and identify new opportunities for improvement\n\n• Contribute to design culture across the org by collaborating, presenting work, and sharing feedback with other designers\n\nYou'll thrive here if:\n\n• You have 4+ years of experience in product design, ideally including work on complex, workflow-heavy SaaS products\n\n• You're skilled in Figma and use AI prototyping tools to explore and test ideas quickly\n\n• You understand AI's strengths and limits well enough to make sound design decisions\n\n• You've designed within an existing product and design system, and you know when to follow a pattern and when to evolve it\n\n• You have experience partnering closely with cross-functional teams (product, engineering, and beyond) to drive complex features from concept through implementation\n\n• You have exceptional problem-solving skills and strong attention to detail, with a track record of bringing clarity to ambiguous problems\n\n• You have strong visual and interaction design skills, and you know which details matter\n\n• You explain design decisions and tradeoffs clearly to both technical and non-technical partners\n\n• You're a self-starter who manages your time well in a remote environment\n\n• You're humble, you know no system is perfect, and you see mistakes as opportunities to improve\n\nBonus points if:\n\n• You've contributed to or evolved a design system at an existing company\n\n• You have experience at a start-up\n\n• You have experience working on a remote or distributed team\n\nCompensation & Benefits:\n\n• Salary: $109,000 - $145,000\n\n• Health, Vision, & Dental Benefits: generous company-sponsored health plans for both employees and dependents, including comprehensive vision & dental\n\n• Wellness/Mental Health: shared benefits to be used among employees and families\n\n• Flexible Paid Time Off: allowing employees to find balance in their lives\n\n• Options of Equity: we know our success is nothing without our team\n\n• Access to a 401k through Empower\n\n• Home office setup and a monthly stipend to offset internet and phone costs\n\nOur Team:\n\nThe Product team is a highly reliable, innovation-driven group responsible for building the technology that powers Steno's services. We work cross-functionally to conduct user research, define new product features, and pitch product strategy to stakeholders, collaborating closely with Product and Engineering to bring ideas to life. This multi-time-zone team values asynchronous work to maximize flexibility and efficiency, ensuring seamless collaboration across diverse locations.\n\nApplication Information:\n\n•\nSteno is an equal opportunity employer and does not discriminate based on any characteristics that are protected under the law. All employment decisions are based on qualifications, merit, and business needs.\n\n• Applicants needing special assistance or accommodations for interviews or website access should contact us at .\n\n•\nSteno personnel will always have either a steno.com email address or will contact you via Rippling Recruiting. Act with caution if asked for personal information. Background checks, for example, are only conducted after an offer is extended.\n\n• Applicants should receive a confirmation email immediately after applying. If you haven't received it, check your email spam folder and approve the sender address to ensure receipt of future communications.\n\n• Information provided to Steno, such as professional credentials and skills, educational and work history, the results of technical skills assessments or working exercises, and other information that may be included on a resume or application, is collected and stored in our system. Still, we never disclose or sell your personal information.\n\n•\nSteno uses AI-assisted tools for this role to identify and prioritize candidates whose experience aligns with the role. All hiring decisions are made by our People team.\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "$109K–$145K",
-    "ranges": [
-     {
-      "min": 109000,
-      "max": 145000,
-      "label": "",
-      "hourly": false,
-      "text": "$109K–$145K"
-     }
-    ],
-    "picked": {
-     "min": 109000,
-     "max": 145000,
-     "label": "",
-     "hourly": false,
-     "text": "$109K–$145K"
-    }
-   },
-   "applyUrl": "https://himalayas.app/companies/steno/jobs/product-designer?utm_source=api",
-   "firstSeen": "2026-11-26T08:57:08.000Z",
-   "track": "product",
-   "score": 85,
-   "reasons": [
-    "Remote",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "4+ yrs"
    ],
    "repostOf": null,
    "baseline": true
