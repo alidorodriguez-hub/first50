@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T10:18:51.838Z",
+ "updated": "2026-12-17T16:47:54.614Z",
  "boards": 101,
  "failures": [
-  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
-  "workday/horizonmedia|wd1|CareerOpportunities|Horizon Media: 429",
-  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429"
+  "Workday detail wd:dentsuaegis:R1138196: 429",
+  "Workday detail wd:dentsuaegis:R1136814: 429",
+  "Workday detail wd:dentsuaegis:R1132736: 429"
  ],
  "jobs": [
   {
@@ -87,6 +87,41 @@
     "Growth / CRO",
     "Design systems",
     "Prototyping"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "hm:https://himalayas.app/companies/bjak/jobs/product-designer-ui-ux",
+   "ats": "Himalayas",
+   "company": "Bjak",
+   "title": "Product Designer (UI/UX)",
+   "location": "Remote · United States",
+   "url": "https://himalayas.app/companies/bjak/jobs/product-designer-ui-ux?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/bjak/jobs/product-designer-ui-ux",
+   "postedAt": "2026-11-14T00:35:53.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "About BJAK\nThe original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.\n\nStarted in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.\n\nToday, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.\n\nWe have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few.\n\nIf you're this person, we'd love to talk to you.\nThe Role\nWe are looking for a Product Designer to shape intuitive, high-quality product experiences across BJAK's financial products.\n\nThis role is for someone who enjoys solving product problems through thoughtful interface design. You'll work closely with product managers and engineers to simplify complex financial workflows into experiences that feel fast, intuitive and trustworthy.\nWhat You'll Own\n\n• Design end-to-end product experiences from concept to production.\n\n• Transform product requirements into user flows, wireframes, prototypes and polished interfaces.\n\n• Design intuitive experiences across insurance, payments, claims, investments and other financial products.\n\n• Build and maintain scalable design systems and reusable UI components.\n\n• Collaborate closely with engineers to ensure designs are implemented accurately.\n\n• Improve usability through rapid iteration using product data and user feedback.\n\n• Maintain consistency across mobile and web experiences.\n\n• Continuously refine interactions, accessibility and overall product quality.\n\nWhat We're Looking For\n\n• 3+ years of experience designing digital products.\n\n• Strong portfolio demonstrating product thinking and excellent visual design.\n\n• Advanced proficiency in Figma and interactive prototyping.\n\n• Strong understanding of design systems, component libraries and responsive design.\n\n• Strong understanding of information architecture and user flows.\n\n• Excellent visual design skills including typography, spacing, layout and interaction design.\n\n• Ability to simplify complex workflows into intuitive experiences.\n\n• Portfolio is required.\n\nDesign Stack\n\n• Figma\n\n• FigJam\n\n• Design Systems\n\n• Interactive Prototyping\n\n• Auto Layout\n\n• Component Libraries\n\nThe Kind of Builder We Want\n\n• Thinks about solving customer problems, not just designing screens.\n\n• Balances business goals with user experience.\n\n• Obsesses over clarity, simplicity and consistency.\n\n• Works collaboratively with engineers and product teams.\n\n• Takes ownership from idea through launch.\n\n• Continuously improves products using real user insights.\n\nThis Role Is Not For\n\n• Designers who only focus on visuals without considering usability.\n\n• People who require fully detailed specifications before contributing.\n\n• Designers who struggle to explain design decisions.\n\n• Individuals who don't enjoy fast-moving startup environments.\n\n• Candidates who exaggerate ownership or cannot explain what they personally designed.\n\nLocation\n\nThis role is remote, but candidates must be based in US. We are hiring specifically for this market, so applicants should already be based in US.\n\nLanguage\n\nEnglish is our primary working language across global teams. Strong English communication is required.\n\nInterview Process\n\n• Portfolio Review\n\n• Practical Design Task (if applicable)\n\n• Role-specific Interview\n\n• CEO / Final Interview\n\nFor strong candidates, we aim to complete the process and make an offer within one week.\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://himalayas.app/companies/bjak/jobs/product-designer-ui-ux?utm_source=api",
+   "firstSeen": "2026-12-16T16:19:39.345Z",
+   "track": "product",
+   "score": 77,
+   "reasons": [
+    "Remote",
+    "Design systems",
+    "Prototyping",
+    "3+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -286,57 +321,6 @@
    "baseline": false
   },
   {
-   "key": "hm:https://himalayas.app/companies/livefront/jobs/product-designer",
-   "ats": "Himalayas",
-   "company": "Livefront",
-   "title": "Product Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/livefront/jobs/product-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/livefront/jobs/product-designer",
-   "postedAt": "2026-11-19T17:16:46.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "At Livefront, we help companies design and build world-class digital products that command attention and inspire joy. We’ve helped household names like CVS, Samsung, General Mills, and Optum create experiences that have reached millions of people, and startups like HomeSpotter and Credly build entirely new businesses that challenge their industries’ status quo.\n\nWe’re looking for an outstanding Product Designer to join our team.\n\nWho you are\n\nYou’re a versatile designer who thrives at every stage of the product design lifecycle. You are a skilled presenter who is equally comfortable researching user needs, creating user flows, crafting visuals, building prototypes, and bringing ideas to life. You have a track record of leading high-profile product initiatives to great outcomes for users and businesses alike. You’re a terrific communicator who can help steer cross-functional teams from idea to implementation. You have a demonstrated ability to approach multifaceted problems holistically and create elegant, simple solutions. Above all, you’re a self-starter who thrives in autonomy and can work effectively with little oversight.\n\nWhat you will be doing\n\n• Work directly with clients, stakeholders, and internal teams to design and build user-friendly digital experiences that align with client goals and user needs.\n\n• Collaborate closely with clients to understand their needs and define requirements.\n\n• Test and refine designs to deliver flawless user experiences throughout the entire product lifecycle.\n\n• Mentor and work with other members of the Livefront product design team.\n\n• Work with zero-to-one and established design systems to maintain and update style guides, assets, and deliverables.\n\n• Work with engineers to answer design questions, make adjustments, and provide assets for the design-to-development hand-off process.\n\n• Work within the production constraints of each platform for which we’re designing and/or engineering.\n\n• Manage your time across a mix of both small and large projects with overlapping priority and urgency.\n\n• Organize and maintain working files inside a collaborative file structure.\n\n• Adopt new practices and tools as our work and the design industry evolves.\n\n• Proofread copy and fix errors and formatting in design source files and production decks.\n\n• Note: The above is not meant to be an all-inclusive list of duties and responsibilities, but constitutes a general definition of the position's scope and function within the Livefront design team.\n\nWhy you should apply\n\n• You want to work with passionate and talented people who are always looking for ways to make things better.\n\n• You desire a work environment where respect, mutual trust, and egoless collaboration are paramount.\n\n• You want colleagues who take their work seriously but not themselves, and who know how to find fun in the work.\n\n• You like being part of a team with a reputation for excellence that gives back to the community by educating, mentoring, and sponsoring.\n\n• You want to work on products and accounts that have outsized impact and reach.\n\n• You believe in sweating the details, committing to quality, and taking pride in going the extra mile.\n\nWhat you bring to the table\n\n• A standout portfolio showcasing exemplary visual design chops and product sensibilities.\n\n• At least 3-5 years of relevant experience, ideally in a consulting environment or as part of an in-house, cross-functional product team.\n\n• Mastery of current UI/UX best practices, as well as modern design tools like Figma, Sketch, Adobe Creative Suite, and various prototyping tools.\n\n• Experience designing consumer-facing native applications for iOS and/or Android and a fluent command of each platform’s native design communication skills and a strong ability to present and defend creative choices persuasively at varying levels of resolution.\n\n• Above-average discipline and personal organization skills.\n\n• Obvious comfort with critique in the context of an iterative design process.\n\n• Experience producing design decks to communicate design flows to clients and engineers.\n\n• A demonstrated hunger for personal and professional growth within the field.\n\n• A self-evident love and care for the craft of product design.\n\n• Comfort with occasional travel to our HQ in MN.\n\nBonus points if you...\n\n• Have experience conducting customer research ranging from qualitative data analysis to hands-on usability testing.\n\n• Have illustration, animation, and/or 3D design chops.\n\n• Have experience with motion design tools like Adobe After Effects and/or Cinema4D.\n\nWhat to expect\n\nWhen applying, please include a short note about yourself, a summary of your work experience, and a link to your portfolio.Please note that submissions without a portfolio will not be considered.\n\nOur hiring process moves quickly and consists of several stages for candidates who capture our attention with their initial submission, sometimes including but not limited to a short preliminary phone interview, a series of video interviews, and a short take-home exercise which you'll have up to a week to complete.\n\nCompensation is $90,000 - $135,000 a year.\n\nAdditional information\n\nWe go out of our way to evaluate all employees and job applicants equally based on merit, competence, and qualifications. We encourage candidates from all backgrounds to apply and consider all qualified applicants.\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "$90K–$135K",
-    "ranges": [
-     {
-      "min": 90000,
-      "max": 135000,
-      "label": "",
-      "hourly": false,
-      "text": "$90K–$135K"
-     }
-    ],
-    "picked": {
-     "min": 90000,
-     "max": 135000,
-     "label": "",
-     "hourly": false,
-     "text": "$90K–$135K"
-    }
-   },
-   "applyUrl": "https://himalayas.app/companies/livefront/jobs/product-designer?utm_source=api",
-   "firstSeen": "2026-12-13T08:55:22.063Z",
-   "track": "product",
-   "score": 88,
-   "reasons": [
-    "Remote",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "Consumer",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
    "key": "hm:https://himalayas.app/companies/zoo-corporation/jobs/designer",
    "ats": "Himalayas",
    "company": "Zoo Corporation",
@@ -435,6 +419,38 @@
     "4 days in office",
     "Design systems",
     "Prototyping"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "hm:https://himalayas.app/companies/noctyra/jobs/brand-designer",
+   "ats": "Himalayas",
+   "company": "Noctyra",
+   "title": "Brand Designer",
+   "location": "Remote · Canada, United States",
+   "url": "https://himalayas.app/companies/noctyra/jobs/brand-designer?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/noctyra/jobs/brand-designer",
+   "postedAt": "2026-12-10T17:41:02.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "This role designs the visual system that carries a client's name, voice, and product. The work covers the mark, the typography, the color, and the rules for using them. The system has to hold on a website, in a commercial document, and inside a product interface, so the organization does not look like a different company on each surface.\nThe system is finished when people who were not in the room can apply it. You work with the writer and with product and web design so the name, the words, and the visual system describe one company.\nResponsibilities\n\n• Design the mark, or revise one the client will keep, and write the rules for clear space, scale, color, and misuse.\n\n• Set the typography and the color, including how they behave in a long document and on a small screen.\n\n• Specify the system for a marketing site, a commercial document, and a product interface.\n\n• Produce the files and the written rules the client's team will keep.\n\n• Review applications of the system during the engagement and correct the ones that break it.\n\n• Coordinate with the writer and the product and web designers so the verbal and visual systems agree.\n\n• Hand over a system that survives after the engagement, without a standing dependency on the firm.\n\nQualifications\n\n• A visual identity an organization kept using across more than one surface, with the system and the rules available to show.\n\n• A mark, typography, and color specified together, not a single campaign image.\n\n• Usage rules that someone else applied correctly.\n\n• Work designed for a product interface as well as for print and for the web.\n\n• The judgment to cut a treatment that looks strong and cannot be used at the sizes the client needs.\n\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://himalayas.app/companies/noctyra/jobs/brand-designer?utm_source=api",
+   "firstSeen": "2026-12-11T11:55:04.121Z",
+   "track": "digital",
+   "score": 65,
+   "reasons": [
+    "Remote"
    ],
    "repostOf": null,
    "baseline": false
@@ -586,6 +602,84 @@
    "baseline": false
   },
   {
+   "key": "wd:dentsuaegis:R1128045",
+   "ats": "Workday",
+   "company": "Dentsu",
+   "title": "Senior Designer, Growth",
+   "location": "New York",
+   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
+   "postedAt": "2026-12-03T16:47:54.614Z",
+   "setup": {
+    "type": "Hybrid",
+    "days": 3,
+    "fixedDays": [],
+    "summary": "Hybrid · 3 days in office",
+    "guessed": false
+   },
+   "description": "Job Description:\nSenior Designer/Design Manager, Growth\nHands-on Presentation Design & Visual Storytelling\n \nRole Overview\nThe Growth/New Business team is seeking a highly skilled Senior Designer/Design Manager to help bring our new business efforts to life through exceptional visual storytelling, presentation design, and creative problem-solving. This is a hands-on design role focused on creating high-impact pitch decks, RFP responses, capabilities materials, and business development communications.\n \nWhat You'll Do\n·                Support the design and development of high-impact pitch decks, RFP responses, and business development presentations.\n·                Transform complex business, strategy, and data-driven content into compelling visual narratives.\n·                Partner closely with Growth, Pursuit, Marketing, Strategy, and subject matter experts.\n·                Create presentation systems, visual frameworks, templates, infographics, and data visualizations.\n·                Design capabilities materials, thought leadership assets, case studies, microsites, and digital communications.\n·                Work with the senior design leads and support on pitch deliverables\n·                Present work internally and incorporate stakeholder feedback.\nQualifications\n·                4-6+ years of experience in presentation design, visual design, information design, or brand design.\n·                Expert proficiency in PowerPoint, Keynote, Figma, and Adobe Creative Suite.\n·                Strong portfolio showcasing pitch decks, presentation design, and visual storytelling.\n·                Expertise in typography, layout, information hierarchy, and data visualization.\n·                Experience developing visual systems and adapting to multiple brands.\n·                Agency and business development experience preferred.\n·                Experience with motion design, AI design tools, and multimedia content is a plus.\nWhat Makes You Successful\n·                Exceptional attention to detail and design craft.\n·                Comfortable working under tight deadlines and changing priorities.\n·                Strong collaboration and communication skills.\n·                Ability to balance strategic thinking with hands-on execution.\n·                Passion for visual storytelling and helping teams win new business.\n \nAdditional Information \nAt dentsu, we believe great work happens when we’re connected. Our hybrid way of working combines remote flexibility with regular in-person collaboration to spark ideas and strengthen our teams. Many of our employees who live within commuting distance (90 minutes) from one of our Headquarter or Hub Offices (New York, Chicago, Detroit, Los Angeles) are required to work in the office 2-3 days per week including one Team Day. The minimum number of days may vary by office and role. Dentsu may designate other HQ or Hub offices at any time. Those who do not live near an office may be designated as a remote employee, depending on the role and business needs. Regardless of your work location, we expect you to be flexible to meet the needs of our Company and clients, which may include attendance in an office from time to time.\nThe anticipated base salary range for this position is $82,800 – $100,000. Placement within the salary range is based on a variety of factors, including relevant experience, knowledge, skills, and other factors permitted by law. \nBenefits available with this position include: \n·       Medical, vision, and dental insurance, \n·       Life insurance, \n·       Short-term and long-term disability insurance, \n·       401k, \n·       Flexible paid time off, \n·       At least 15 paid holidays per year, \n·       Paid sick and safe leave, and \n·       Paid parental leave. \nDentsu also complies with applicable state and local laws regarding employee leave benefits, including, but not limited to providing time off pursuant to the Colorado Healthy Families and Workplaces Act, in accordance with its plans and policies. For further details regarding Dentsu benefits, please visit www.dentsubenefitsplus.com. \nTo begin the application process, please click on the “Apply” button at the top of this job posting. Applications will be reviewed on an ongoing basis, and qualified candidates will be contacted for next steps.  #LI-RB1 #LI-Hybrid\n\nLocation:\nNew York\nBrand:\nDentsu Solutions\nTime Type:\nFull time\nContract Type:\nPermanent\nDentsu is committed to providing equal employment opportunities to all applicants and employees. We do this without regard to race, color, national origin, sex , sexual orientation, gender identity, age, pregnancy, childbirth or related medical conditions, ancestry, physical or mental disability, marital status, political affiliation, religious practices and observances, citizenship status, genetic information, veteran status, or any other basis protected under applicable federal, state, or local law. \n\n  \n\nDentsu is committed to providing reasonable accommodation to, among others, individuals with disabilities and disabled veterans. If you need an accommodation because of a disability to search and apply for a career opportunity with us, please send an e-mail to ApplicantAccommodations@dentsu.com by clicking on the link to let us  know the nature of your accommodation request and your contact information. We are here to support you.",
+   "pay": {
+    "summary": "$83K–$100K",
+    "ranges": [
+     {
+      "min": 82800,
+      "max": 100000,
+      "label": "",
+      "hourly": false,
+      "text": "$83K–$100K"
+     }
+    ],
+    "picked": {
+     "min": 82800,
+     "max": 100000,
+     "label": "",
+     "hourly": false,
+     "text": "$83K–$100K"
+    }
+   },
+   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
+   "firstSeen": "2026-12-10T06:11:19.145Z",
+   "track": "digital",
+   "score": 65,
+   "reasons": [
+    "NYC area",
+    "Growth / CRO",
+    "6+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "wd:dentsuaegis:R1132736",
+   "ats": "Workday",
+   "company": "Dentsu",
+   "title": "Senior UI / UX Designer",
+   "location": "USA-Remote-Maryland",
+   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/USA-Remote-Maryland/Senior-UI---UX-Designer_R1132736",
+   "postedAt": "2026-11-17T16:47:54.614Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/USA-Remote-Maryland/Senior-UI---UX-Designer_R1132736",
+   "firstSeen": "2026-12-10T06:11:19.145Z",
+   "track": "stretch",
+   "score": 55,
+   "reasons": [
+    "Remote"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "hm:https://himalayas.app/companies/noctyra/jobs/web-designer",
    "ats": "Himalayas",
    "company": "Noctyra",
@@ -613,6 +707,41 @@
    "score": 65,
    "reasons": [
     "Remote"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "hm:https://himalayas.app/companies/elsa-speak/jobs/ui-ux-designer-learning-team-853775575",
+   "ats": "Himalayas",
+   "company": "ELSA Speak",
+   "title": "UI/UX Designer, Learning Team",
+   "location": "Remote · American Samoa, Australia, Bangladesh, Bhutan, Brazil, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, India, Indonesia, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Micronesia, Federated States of, Mongolia, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Russian Federation, Samoa, Singapore, Solomon Islands, South Korea, Sri Lanka, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, United States, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna",
+   "url": "https://himalayas.app/companies/elsa-speak/jobs/ui-ux-designer-learning-team-853775575?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/elsa-speak/jobs/ui-ux-designer-learning-team-853775575",
+   "postedAt": "2026-12-07T16:49:11.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Location preferred: APAC, Brazil, or US\nAbout ELSA\nELSA is a leading innovator in English communication assessment technology, dedicated to transforming how people improve their English skills. Our flagship product, ELSA Speak, acts as a personal mobile coach, helping users enhance their communication abilities by providing real-time feedback on what they say (grammar and vocabulary) and how they say it (pronunciation and intonation). By leveraging advanced signal processing and generative AI, ELSA Speak identifies user errors and delivers precise, consistent and actionable guidance for improvement.\nAt ELSA, our vision is to be the global leader in teaching real-time, conversational English, with the aim of helping over 1.5 billion language learners worldwide. We are here to celebrate and empower every individual on the global stage to build confidence, be understood, and help share their story. Come join our very talented team of people working to make a difference using the power of AI, with our proprietary speech recognition technology!\nAbout the Role\nWe are seeking a UI/UX Designer to join the Learn Team within ELSAs AI Department a cross-functional team shaping the future of learning experiences across ELSA product ecosystem.\nYoull design intuitive, motivating, and data-informed learning interfaces, working closely with Learning Experience Designers, AI engineers, and Product Managers. The ideal candidate combines strong UX design skills with an understanding of learning design and pedagogy, creating user journeys that are not only beautiful but also educationally effective.\nKey Responsibilities\n1. Learning-Focused UX & Product Design\n\n• Design and prototype learner journeys and interfaces that make complex language learning goals feel simple, rewarding, and intuitive.\n\n• Apply learning experience principles to enhance engagement, flow, and comprehension.\n\n• Conduct user research, usability testing, and data analysis to inform design decisions and improve learning outcomes.\n\n2. Collaboration Across AI, Product, and Learning\n\n• Work closely with Learning Experience Designers to translate pedagogical goals into user-centered product features.\n\n• Partner with AI and Product teams to design experiences that integrate real-time feedback, personalization, and adaptive learning.\n\n• Create design systems and guidelines to ensure consistent, high-quality learner experiences across platforms.\n\n3. Data-Driven Design & Iteration\n\n• Use quantitative and qualitative data (engagement metrics, completion rates, UX tests) to measure and improve design effectiveness.\n\n• Collaborate with the analytics and AI teams to visualize learner progress and feedback in meaningful ways.\n\n• Iterate rapidly using tools like Figma, Figjam, Looker or Amplitude to validate design hypotheses.\n\nQualifications\n\nRequired\n\n• Bachelors degree in UI/UX Design, HCI, Interaction Design, Educational Technology, or a related field.\n\n• 46 years of experience in UI/UX, product design, or learning design, ideally in EdTech, SaaS, or mobile-first environments.\n\n• Proven ability to prototype, test, and iterate learning-focused interfaces in tools such as Figma, Sketch, or Adobe XD.\n\n• Experience designing data-informed and user-centered workflows.\n\n• Familiarity with learning psychology, instructional design principles, or digital education environments.\n\n• Excellent visual design, communication, and storytelling skills.\n\nPreferred\n\n• Experience designing AI-powered or adaptive learning systems.\n\n• Familiarity with language learning products or communication training.\n\n• Understanding of localization and accessibility in global markets.\n\n• Basic skills in motion design or micro-interaction prototyping.\n\nWhy Join ELSA\n\n• Shape the future of AI-driven English learning, reaching billions of users globally.\n\n• Collaborate with a world-class team at the intersection of AI, product, and pedagogy.\n\n• Contribute to a mission that helps people build confidence and communicate freely.\n\n• Competitive compensation and benefits package.\n\n• Flexible remote-first environment with opportunities for impact and growth.\n\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://himalayas.app/companies/elsa-speak/jobs/ui-ux-designer-learning-team-853775575?utm_source=api",
+   "firstSeen": "2026-12-09T15:57:58.113Z",
+   "track": "product",
+   "score": 85,
+   "reasons": [
+    "Remote",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping"
    ],
    "repostOf": null,
    "baseline": false
