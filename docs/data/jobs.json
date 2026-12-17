@@ -1,12 +1,46 @@
 {
- "updated": "2026-12-17T16:47:54.614Z",
+ "updated": "2026-12-17T20:57:27.598Z",
  "boards": 101,
  "failures": [
-  "Workday detail wd:dentsuaegis:R1138196: 429",
-  "Workday detail wd:dentsuaegis:R1136814: 429",
-  "Workday detail wd:dentsuaegis:R1132736: 429"
+  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
+  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429"
  ],
  "jobs": [
+  {
+   "key": "wwr:https://weworkremotely.com/remote-jobs/tithely-product-designer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
+   "ats": "We Work Remotely",
+   "company": "Tithely",
+   "title": "Product Designer",
+   "location": "Remote · USA Only",
+   "url": "https://weworkremotely.com/remote-jobs/tithely-product-designer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
+   "sourceUrl": "https://weworkremotely.com/remote-jobs/tithely-product-designer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
+   "postedAt": "2026-12-17T20:40:08.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Headquarters: Remote - USA\n\nAs a Product Designer, you’ll help church staff and members get more done with tools that feel clear, simple and easy to learn. You’ll design across Tithely’s connected platform, including giving, church management, messaging and web tools. This work helps the Product team build tools churches love and keep using. By turning complex workflows into simple experiences, you’ll help churches spend less time on administration and more time on ministry.\nPrimary Responsibilities of the Role\nDesign & Prototyping\n\n• Own design work for your assigned features from discovery through delivery, including user flows, wireframes, interactive prototypes and production-ready UI, so every release solves a real problem for churches.\n• Design connected experiences across Tithely’s giving, church management, messaging and web tools so the platform feels like one product to church staff and members.\n• Simplify complex, multi-step workflows so our products stay intuitive, accessible and easy for church staff and members to learn and use.\n• Build high-fidelity mockups and interactive prototypes in Figma to show how features work and gather feedback before anything is built.\n• Use AI tools and rapid prototyping to explore ideas, test assumptions and improve how the design team works.\n• Apply and help evolve shared components, UX patterns and style standards for typography, color and iconography so experiences stay consistent across web and mobile.\nResearch & Testing\n\n• Plan and run customer interviews and usability tests in partnership with CX, and share what you learn so it shapes product decisions.\n• Spot friction points such as responsiveness and accessibility issues, and refine designs based on real user feedback to improve shipped experiences.\nCollaboration & Delivery\n\n• Partner with product managers and engineers to understand problems, explore solutions and make thoughtful tradeoffs between user needs and technical constraints.\n• Share work early in design critiques and stakeholder reviews, and use feedback to sharpen your craft and decisions.\n• Review builds and run design QA with engineers so what ships matches the design and works well on web and mobile.\nQualifications\nA Successful Candidate Will:\n\n• Be Tech Savvy by experimenting with useful tools, including AI, and applying them thoughtfully to improve design work.\n• Manage Complexity by turning complex workflows and competing requirements into clear, usable experiences.\n• Be Customer Focused by using research and feedback to address the real needs of church staff and members.\n• Collaborate by building strong working relationships with product managers, engineers and fellow designers.\n• Communicate Effectively by explaining design decisions and tradeoffs clearly to teammates and stakeholders.\n• Show Nimble Learning by seeking out feedback and quickly applying new ideas, tools and methods to grow as a designer.\nRequired Technical Qualifications:\n\n• 3+ years of product or UX design experience, ideally on SaaS products with multiple user roles and complex workflows.\n• A portfolio showing strong visual and interaction design, your role in key decisions, and how research shaped shipped work.\n• Strong Figma skills, including reusable components, auto layout, interactive prototypes and shared design libraries.\n• Experience using AI tools to explore ideas, build prototypes or improve design workflows, with examples of how they improved the work.\n• Experience running user research and usability testing and using the findings to improve designs.\n• Experience working with engineers on design QA to launch web and mobile products.\nPreferred Technical Qualifications:\n\n• Experience designing church management software (ChMS), giving or fintech tools, nonprofit software or multi-role admin platforms.\n• Experience contributing to a design system.\n• Familiarity with product analytics tools such as Mixpanel, Amplitude, FullStory or Pendo.\n• Basic understanding of HTML, CSS and JavaScript.\nOffice Requirements:\n\n• We are a fully distributed team (100% remote) with travel sometimes required 1-2 times per year.\n• A stable work environment with designated workspace and access to high-speed internet.\n• US-based and legally able to work full time in the US. Sponsorships are not available at this time.\n• Tithely is currently able to employ in the following states: AL, AR, AZ, CA, CO, FL, GA, IA, ID, IL, IN, KS, KY, MA, MI, MN, MT, NC, NE, NJ, NV, NY, OH, OR, PA, SC, TN, TX, UT, VA, WA, WV\nAdditional Information\nHealth insurance, dental, vision for your family, 401K, paid time off, sick leave, parental leave, and more. We believe taking care of our team is important and want to be sure you have what you need.\n\nTithely is an Equal Opportunity Employer\nYourgiving, Inc. DBA Tithe.ly (herein, “the Company”) is an Equal Opportunity Employer that does not discriminate on the basis of actual or perceived race (including hairstyles), color, alienage or national origin, ancestry, citizenship status, sex, gender, gender identity, pregnancy, childbirth or related medical condition, religious creed, physical disability or handicap, mental disability or handicap, age, medical condition (cancer), marital status, veteran status, sexual orientation, genetic information, arrest record, or any other characteristic protected by federal, state or local law. Our management team is dedicated to this policy with respect to recruitment, hiring, placement, promotion, transfer, training, compensation, benefits, employee activities and general treatment during employment.\n\nTo apply: https://weworkremotely.com/remote-jobs/tithely-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://weworkremotely.com/remote-jobs/tithely-product-designer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
+   "firstSeen": "2026-12-17T20:57:27.598Z",
+   "track": "product",
+   "score": 77,
+   "reasons": [
+    "Remote",
+    "Design systems",
+    "Prototyping",
+    "3+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
   {
    "key": "hm:https://himalayas.app/companies/sourcing-unicorns/jobs/senior-ui-designer",
    "ats": "Himalayas",
@@ -122,6 +156,42 @@
     "Design systems",
     "Prototyping",
     "3+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "hm:https://himalayas.app/companies/termgrid-inc/jobs/product-designer-remote-6455505015",
+   "ats": "Himalayas",
+   "company": "Termgrid Inc.",
+   "title": "Product Designer - Remote",
+   "location": "Remote · United States",
+   "url": "https://himalayas.app/companies/termgrid-inc/jobs/product-designer-remote-6455505015?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/termgrid-inc/jobs/product-designer-remote-6455505015",
+   "postedAt": "2026-12-06T21:57:52.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Termgrid is rewriting the rules of private capital markets. We built the category-defining operating system for deal professionals — the platform where the world's most sophisticated private equity sponsors, lenders, and advisors manage every stage of their financing workflows.\n\nFounded in 2019 by Dipish (Harvard MBA, IIT, Columbia; ex-Providence Equity) and Vishal (Columbia MS CS; ex-CTO Link3D, acquired by Nasdaq: MTLS), Termgrid has achieved what few fintech companies dream of: 4 of the top 5 global private equity firms trust us as their core technology partner. 1600+ institutions. 30,000+ professionals.\n\nThe RoleYou will be the second designer at Termgrid. You will own design for one product area end to end and work directly with the Design Lead, product managers, and engineers.\n\nThis role is for a designer who cares what happens after launch. We measure design by whether people adopt a feature, finish the task, and come back, and we want someone who is as comfortable reading a funnel as drawing a flow\n\nWhat You’ll Do\n\n•\nOwn a product area end to end - Take problems from framing through flows, high-fidelity design, engineering handoff, and QA.\n\n•\nMake complexity clear - Turn dense financial data into tables, comparisons, and dashboards that hold up with real, messy inputs.\n\n•\nDesign AI-powered experiences - Shape assistants, generated summaries, and suggestions people can trust: show where an answer came from, make it easy to review and correct, and design for cases where the AI is unsure or wrong.\n\n•\nDesign for adoption - Improve onboarding, feature discovery, empty states and in-product guidance so new capabilities get found and used.\n\n•\nLearn from real usage - Agree on success metrics with the product manager before design starts. After launch, read funnels, usage and session data, and test changes through feature flags, beta groups and staged rollouts before they reach everyone.\n\n•\nBuild with the design system - Work in Figma and Claude with shared components, and contribute new patterns when gaps appear.\n\n•\nPrototype with AI - Use AI tools to explore ideas and build working prototypes, then test them with users and internal teams. Know when an AI-generated idea is wrong, and why.\n\n•\nExplain your decisions - Write a short, clear rationale that a product manager and an engineer can act on without a call.\n\nWhat We’re Looking For\n\n• 2 to 4 years of product design experience, with at least one shipped B2B, SaaS, or data-heavy web product\n\n• A data-driven way of working: you have used product analytics (Pendo, Mixpanel, Amplitude or similar) to find a problem or prove a result\n\n• A portfolio of 2 to 3 case studies that show your reasoning, your own contribution, and what happened after launch (or how you would have measured it), not only final screens\n\n• Strong Figma and Claude skills: components, variants, auto layout and pattern design\n\n• Comfort building working, coded prototypes with AI tools (such as Claude, v0 or Cursor) as part of your design workflow\nExperience working with engineers through build and QA\n\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://himalayas.app/companies/termgrid-inc/jobs/product-designer-remote-6455505015?utm_source=api",
+   "firstSeen": "2026-12-16T16:19:39.345Z",
+   "track": "product",
+   "score": 85,
+   "reasons": [
+    "Remote",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "4+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -597,84 +667,6 @@
     "Design systems",
     "Prototyping",
     "4+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "wd:dentsuaegis:R1128045",
-   "ats": "Workday",
-   "company": "Dentsu",
-   "title": "Senior Designer, Growth",
-   "location": "New York",
-   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
-   "postedAt": "2026-12-03T16:47:54.614Z",
-   "setup": {
-    "type": "Hybrid",
-    "days": 3,
-    "fixedDays": [],
-    "summary": "Hybrid · 3 days in office",
-    "guessed": false
-   },
-   "description": "Job Description:\nSenior Designer/Design Manager, Growth\nHands-on Presentation Design & Visual Storytelling\n \nRole Overview\nThe Growth/New Business team is seeking a highly skilled Senior Designer/Design Manager to help bring our new business efforts to life through exceptional visual storytelling, presentation design, and creative problem-solving. This is a hands-on design role focused on creating high-impact pitch decks, RFP responses, capabilities materials, and business development communications.\n \nWhat You'll Do\n·                Support the design and development of high-impact pitch decks, RFP responses, and business development presentations.\n·                Transform complex business, strategy, and data-driven content into compelling visual narratives.\n·                Partner closely with Growth, Pursuit, Marketing, Strategy, and subject matter experts.\n·                Create presentation systems, visual frameworks, templates, infographics, and data visualizations.\n·                Design capabilities materials, thought leadership assets, case studies, microsites, and digital communications.\n·                Work with the senior design leads and support on pitch deliverables\n·                Present work internally and incorporate stakeholder feedback.\nQualifications\n·                4-6+ years of experience in presentation design, visual design, information design, or brand design.\n·                Expert proficiency in PowerPoint, Keynote, Figma, and Adobe Creative Suite.\n·                Strong portfolio showcasing pitch decks, presentation design, and visual storytelling.\n·                Expertise in typography, layout, information hierarchy, and data visualization.\n·                Experience developing visual systems and adapting to multiple brands.\n·                Agency and business development experience preferred.\n·                Experience with motion design, AI design tools, and multimedia content is a plus.\nWhat Makes You Successful\n·                Exceptional attention to detail and design craft.\n·                Comfortable working under tight deadlines and changing priorities.\n·                Strong collaboration and communication skills.\n·                Ability to balance strategic thinking with hands-on execution.\n·                Passion for visual storytelling and helping teams win new business.\n \nAdditional Information \nAt dentsu, we believe great work happens when we’re connected. Our hybrid way of working combines remote flexibility with regular in-person collaboration to spark ideas and strengthen our teams. Many of our employees who live within commuting distance (90 minutes) from one of our Headquarter or Hub Offices (New York, Chicago, Detroit, Los Angeles) are required to work in the office 2-3 days per week including one Team Day. The minimum number of days may vary by office and role. Dentsu may designate other HQ or Hub offices at any time. Those who do not live near an office may be designated as a remote employee, depending on the role and business needs. Regardless of your work location, we expect you to be flexible to meet the needs of our Company and clients, which may include attendance in an office from time to time.\nThe anticipated base salary range for this position is $82,800 – $100,000. Placement within the salary range is based on a variety of factors, including relevant experience, knowledge, skills, and other factors permitted by law. \nBenefits available with this position include: \n·       Medical, vision, and dental insurance, \n·       Life insurance, \n·       Short-term and long-term disability insurance, \n·       401k, \n·       Flexible paid time off, \n·       At least 15 paid holidays per year, \n·       Paid sick and safe leave, and \n·       Paid parental leave. \nDentsu also complies with applicable state and local laws regarding employee leave benefits, including, but not limited to providing time off pursuant to the Colorado Healthy Families and Workplaces Act, in accordance with its plans and policies. For further details regarding Dentsu benefits, please visit www.dentsubenefitsplus.com. \nTo begin the application process, please click on the “Apply” button at the top of this job posting. Applications will be reviewed on an ongoing basis, and qualified candidates will be contacted for next steps.  #LI-RB1 #LI-Hybrid\n\nLocation:\nNew York\nBrand:\nDentsu Solutions\nTime Type:\nFull time\nContract Type:\nPermanent\nDentsu is committed to providing equal employment opportunities to all applicants and employees. We do this without regard to race, color, national origin, sex , sexual orientation, gender identity, age, pregnancy, childbirth or related medical conditions, ancestry, physical or mental disability, marital status, political affiliation, religious practices and observances, citizenship status, genetic information, veteran status, or any other basis protected under applicable federal, state, or local law. \n\n  \n\nDentsu is committed to providing reasonable accommodation to, among others, individuals with disabilities and disabled veterans. If you need an accommodation because of a disability to search and apply for a career opportunity with us, please send an e-mail to ApplicantAccommodations@dentsu.com by clicking on the link to let us  know the nature of your accommodation request and your contact information. We are here to support you.",
-   "pay": {
-    "summary": "$83K–$100K",
-    "ranges": [
-     {
-      "min": 82800,
-      "max": 100000,
-      "label": "",
-      "hourly": false,
-      "text": "$83K–$100K"
-     }
-    ],
-    "picked": {
-     "min": 82800,
-     "max": 100000,
-     "label": "",
-     "hourly": false,
-     "text": "$83K–$100K"
-    }
-   },
-   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
-   "firstSeen": "2026-12-10T06:11:19.145Z",
-   "track": "digital",
-   "score": 65,
-   "reasons": [
-    "NYC area",
-    "Growth / CRO",
-    "6+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "wd:dentsuaegis:R1132736",
-   "ats": "Workday",
-   "company": "Dentsu",
-   "title": "Senior UI / UX Designer",
-   "location": "USA-Remote-Maryland",
-   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/USA-Remote-Maryland/Senior-UI---UX-Designer_R1132736",
-   "postedAt": "2026-11-17T16:47:54.614Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/USA-Remote-Maryland/Senior-UI---UX-Designer_R1132736",
-   "firstSeen": "2026-12-10T06:11:19.145Z",
-   "track": "stretch",
-   "score": 55,
-   "reasons": [
-    "Remote"
    ],
    "repostOf": null,
    "baseline": false
@@ -2207,54 +2199,6 @@
     "Design systems",
     "Prototyping",
     "7+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/dealeron/jobs/ux-designer",
-   "ats": "Himalayas",
-   "company": "DealerOn",
-   "title": "UX Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/dealeron/jobs/ux-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/dealeron/jobs/ux-designer",
-   "postedAt": "2026-11-26T16:52:34.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "About DealerOn\n\nWe are an online marketing company providing website and agency services to automotive dealerships across North and South America. We are known for our cutting-edge products that streamline the car buying process and provide an experience both shoppers and dealers love. Our business has been recognized on the Inc. 5000 list of fastest growing companies six years in a row, expanding to over 30 manufacturer relationships, and over 5,000 dealer partners. We are proud of what our company has done, and it’s all due to the talented and diverse team we’ve been lucky enough to assemble.\n\nJob Description\n\nThe UX Designer is responsible for applying strong UX critical thinking to design and prototype visually compelling user interfaces (UI) for the various digital services we offer. The UX Designer is also expected to balance analytical problem-solving with a sharp eye for visual aesthetics and assist in developing the overall functionality of our products. To ensure a great user experience, the UX Designer must iterate design and solutions in accordance with business needs and user validation methods. This is a mid-level, remote position.\n\nEssential Functions:\n\n• Translate product requirements and user needs into user flows, wireframes, mockups and prototypes\n\n• Facilitate the product vision by researching, conceiving, sketching, prototyping and user-testing for digital product solutions\n\n• Design and deliver interactive prototypes utilizing and contributing to established design systems and component libraries.\n\n• Identify design problems and devise solutions\n\n• Make strategic UX design decisions that align with product roadmaps and support both short-term business goals and long-term product strategy\n\n• Leverage UX/UI best practices to design solutions\n\n• Take a user-centered design approach to rapidly test and iterate designs\n\n• Partner with stakeholders to understand and translate business requirements and user feedback into wholistic design solutions\n\n• Collaborate with development teams to ensure seamless handoff and design fidelity during implementation\n\n• Communicate design processes, ideas and solutions to teams and clients\n\n• Champion new ideas offering innovative solutions through exceptional product design\n\nRequired Skills/Experience:\n\n• Bachelor’s degree or higher in a design-focused field (such as HCI, UX/UI Design, Product Design, or Visual Communication) OR equivalent professional UX/UI design experience backed by a strong portfolio and resume\n\n• A minimum of three years of professional experience in UX/UI or Product Design\n\n• Portfolio demonstrating strong UX critical thinking and exceptional visual design skills\n\n• Portfolio of work showcasing web application designs from concept to production\n\n• Knowledge of mobile-first and responsive design\n\n• Strong written and verbal communications\n\n• Strong grasp of user-centered design principles, information architecture (IA), and interaction design\n\nPreferred Skills/Experience:\n\n• Advanced proficiency in Figma for interactive prototyping using design system variables and components\n\n• Foundational understanding of HTML/CSS structure\n\n• Ability to work in a fast-paced environment\n\n• Ability to collaborate and communicate closely with teams and stakeholders\n\n• Comfortable providing and receiving constructive criticism and feedback\n\n• Empathy for user needs and a passion for creating impactful, user-centered experiences\n\n• Experience using AI prototyping and design tools to accelerate workflows such as Figma Make or Claude Design\n\n• Deep understanding of UI component usage and visual design principles (scale, visual hierarchy, balance, contrast, and gestalt principles)\n\nThis position is open to US residents only.\n\nThe targeted salary range for this position is $69,800 - $102,600.\n\nThe posted salary range for this position may be adjusted based on job-related factors permitted by law, such as experience and training; internal pay equity; licensure and certifications; market factors; departmental budgets; and responsibility. Our Talent Acquisition Team will be happy to answer any questions.\n\nPerks and Benefits:\n\nAside from the awesome people you will get to interact with on a daily basis, we offer a number of benefits, including:\n\n• Medical, dental and vision insurance\n\n• Company matched 401K plan\n\n• Flexible PTO + Sick Leave\n\n• 6 weeks paid Parental Leave\n\n• 8 Paid National Holidays\n\n• Company-paid basic Life Insurance\n\n• Voluntary supplemental Life Insurance\n\n• Voluntary long-term/short-term disability insurance\n\n• Voluntary Pet Insurance\n\n• Optional Healthcare/Dependent Care FSA Account\n\nDealerOn is an Equal Opportunity Employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. We also participate in E-Verify (for more information, click here: E-Verify Participation and Right to Work). A successful candidate must pass a background check as a condition of joining the team.\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "$70K–$103K",
-    "ranges": [
-     {
-      "min": 69800,
-      "max": 102600,
-      "label": "",
-      "hourly": false,
-      "text": "$70K–$103K"
-     }
-    ],
-    "picked": {
-     "min": 69800,
-     "max": 102600,
-     "label": "",
-     "hourly": false,
-     "text": "$70K–$103K"
-    }
-   },
-   "applyUrl": "https://himalayas.app/companies/dealeron/jobs/ux-designer?utm_source=api",
-   "firstSeen": "2026-11-26T16:52:34.000Z",
-   "track": "product",
-   "score": 77,
-   "reasons": [
-    "Remote",
-    "Design systems",
-    "Prototyping"
    ],
    "repostOf": null,
    "baseline": true
