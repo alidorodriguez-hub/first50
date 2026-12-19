@@ -317,6 +317,10 @@ dialog::backdrop{background:rgb(0 0 0/.45)}
 .fulist .nm{font-weight:600;text-align:left;color:var(--ink);text-decoration:none;padding:4px 0}.fulist .nm span{font-weight:400;color:var(--mute)}
 .fuacts{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}.fuacts .b{padding:6px 12px;font-size:14px}
 .alert.fu>small{display:block;margin-top:6px}#fuClearAll{margin-top:8px}
+.strow{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+form.edit{display:grid;gap:12px;margin-top:8px}.ef{display:grid;gap:4px}.ef span{font-size:14px;color:var(--mute)}
+.ef input,.ef select,.ef textarea{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%;box-sizing:border-box}
+.ef textarea{resize:vertical;line-height:1.45}.ef2{display:grid;grid-template-columns:2fr 1fr;gap:12px}
 .gr ul.rq{gap:8px}.gr ul.rq li{display:grid;grid-template-columns:5.2em 1fr;gap:10px;align-items:start}.gr ul.rq small{display:block;color:var(--mute)}
 .gr .st{font-size:12px;font-weight:600;text-align:center;padding:2px 0;border-radius:6px;border:1px solid}
 .gr .st.met{color:var(--go);border-color:color-mix(in srgb,var(--go) 50%,transparent);background:color-mix(in srgb,var(--go) 12%,transparent)}
@@ -451,8 +455,9 @@ const TR={product:'Product',digital:'Digital',stretch:'Stretch'};
 const STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>';
 
 function enrich(j){ // fill in anything the checker did not
-  if(!j.setup||!('guessed' in j.setup))j.setup=extractSetup(j.description||'',j.location||'',j.workplace||'');   // re-read older saves with the newer reader
-  if(!j.pay||typeof j.pay==='string'||(!j.pay.picked&&j.description))j.pay=extractPay(j.description||'',typeof j.pay==='string'?j.pay:'');
+  if(!j.setup||!('guessed' in j.setup))j.setup=extractSetup(j.description||'',j.location||'',j.workplace||'');
+  if(j.setupOverride){const o=j.setupOverride;j.setup={type:o.type,days:o.days||null,fixedDays:[],guessed:false,summary:o.type+(o.type==='Hybrid'&&o.days?` · ${o.days} days in office`:o.type==='On-site'?' · 5 days in office':'')}}   // re-read older saves with the newer reader
+  if(!j.pay||typeof j.pay==='string'||(!j.pay.picked&&j.description))j.pay=extractPay(j.description||'',j.payText||(typeof j.pay==='string'?j.pay:''));
   if(!j.applyUrl)j.applyUrl=applyLink(j.ats,j.url);
   j.grade=j.description?gradeJob(j):null;
   return j;
@@ -548,7 +553,7 @@ function linkBoard(){
   const hit=board.find(([,t])=>(t.job.url&&idUrl(j.url)&&normUrl(t.job.url)===normUrl(j.url))||(normT(t.job.title)===normT(j.title)&&coMatch(t.job.company,j.company)));
   if(!hit)continue;
   const[k,t]=hit;linked.set(j.key,k);
-  if(!t.job.description&&j.description){
+  if(!t.job.description&&j.description&&!t.job.edited){   // never overwrite details you edited
    const keepUrl=t.job.url&&!/linkedin\.com/.test(t.job.url)?t.job.url:j.url;
    t.job={...snap(j),key:t.job.key,company:t.job.company||j.company,url:keepUrl,applyUrl:j.applyUrl};
    t.filledFrom=j.key;filled.push(t.job.company);
@@ -616,6 +621,28 @@ function render(){
 }
 
 let dockIO=null;
+// edit a tracked job's details (link, pay, setup, description) when the posting was read wrong
+function editSheet(k){const t=st.tracked[k];if(!t)return;const j=t.job,o=j.setupOverride||{};
+ const f=(id,label,val,type='text',extra='')=>`<label class="ef"><span>${label}</span><input id="${id}" type="${type}" value="${esc(val||'')}" ${extra}></label>`;
+ $('sh').innerHTML=`<div class="shtop"><span class="co">Edit details</span><button class="x" data-a="close" aria-label="Close">×</button></div>
+  <h2>${esc(j.title)}</h2>
+  <form id="editF" class="edit">
+   ${f('eTitle','Position',j.title,'text','required')}${f('eCo','Company',j.company,'text','required')}${f('eLoc','Location',j.location)}
+   ${f('eUrl','Job posting link',j.url,'url','placeholder="https://"')}${f('eApply','Application link (if different)',j.applyUrl&&j.applyUrl!==j.url?j.applyUrl:'','url','placeholder="Leave empty to use the job link"')}
+   ${f('ePay','Pay',j.payText||'','text','placeholder="$120,000 - $140,000 or $70-80/hr"')}
+   <div class="ef2"><label class="ef"><span>Work setup</span><select id="eSet"><option value="">As the posting says</option>${['Remote','Hybrid','On-site'].map(x=>`<option${o.type===x?' selected':''}>${x}</option>`).join('')}</select></label>
+   ${f('eDays','Days in office',o.days||'','number','min="1" max="5"')}</div>
+   <label class="ef"><span>Full job description</span><textarea id="eDesc" rows="10">${esc(j.description||'')}</textarea></label>
+   <p class="meta" style="margin:0">Saving rereads the pay, setup and grade from what's here.</p>
+   <div class="acts"><button class="b go" type="submit">Save changes</button><button class="b" type="button" data-a="editCancel">Cancel</button></div>
+  </form>`;
+ $('editF').addEventListener('submit',e=>{e.preventDefault();const before=JSON.stringify(t),v=id=>$(id).value.trim();
+  Object.assign(j,{title:v('eTitle'),company:v('eCo'),location:v('eLoc'),url:v('eUrl'),payText:v('ePay'),description:$('eDesc').value,edited:true});
+  j.applyUrl=v('eApply')||j.url;   // an empty application link means use the job link
+  j.setupOverride=v('eSet')?{type:v('eSet'),days:+v('eDays')||null}:undefined;if(!j.setupOverride)delete j.setupOverride;
+  delete j.setup;delete j.grade;j.pay=extractPay(j.description||'',j.payText||'');enrich(j);
+  t.updated=Date.now();save();render();sheet(k);toast('Details saved',()=>{st.tracked[k]=JSON.parse(before);enrich(st.tracked[k].job);save();render();sheet(k)})});
+ $('eTitle').focus()}
 function sheet(k){
  const j=find(k);if(!j)return;openKey=k;const t=st.tracked[k];const on=!!st.starred[k];
  if(!st.seen[k]){st.seen[k]=Date.now();save()}
@@ -629,7 +656,7 @@ function sheet(k){
  $('sh').innerHTML=`<div class="shtop"><span class="co">${esc(j.company)}</span><button class="x" data-a="close" aria-label="Close">×</button></div>
   <h2>${esc(j.title)}</h2>
   ${t?'':'<button class="lnk undo" data-a="unsee">Opened by mistake? Keep it in New</button>'}
-  ${t?`<select id="shStatus" aria-label="Status">${STATUS.map(o=>`<option${o===t.status?' selected':''}>${o}</option>`).join('')}</select>`:''}
+  ${t?`<div class="strow"><select id="shStatus" aria-label="Status">${STATUS.map(o=>`<option${o===t.status?' selected':''}>${o}</option>`).join('')}</select><button class="lnk" data-a="edit">Edit details</button></div>`:''}
   <div class="acts" id="topActs" style="margin:12px 0 16px">${actsH}</div>
   ${confirmH}
   <dl class="grid">
@@ -703,6 +730,8 @@ function act(a,k,el){
  if(t&&a==='fuClear')setFollow(t,'');
  if(t&&(a==='fu2'||a==='fudone')){(t.log=t.log||[]).push({d:today(),what:'Followed up'});t.status='Applied';setFollow(t,a==='fu2'?plus(FOLLOW_DAYS):'')}
  if(a==='unsee'){delete st.seen[k];save();if($('sheet').open)$('sheet').close();render()}
+ if(a==='edit')editSheet(k);
+ if(a==='editCancel')sheet(k);
  if(a==='close')$('sheet').close();
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;
