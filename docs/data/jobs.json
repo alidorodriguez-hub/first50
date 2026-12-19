@@ -1,9 +1,11 @@
 {
- "updated": "2026-12-19T00:11:47.945Z",
+ "updated": "2026-12-19T05:15:34.546Z",
  "boards": 101,
  "failures": [
-  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
-  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429"
+  "Workday detail wd:dentsuaegis:R1136814: 429",
+  "Workday detail wd:dentsuaegis:R1107197: 429",
+  "Workday detail wd:dentsuaegis:R1123096: 429",
+  "Workday detail wd:dentsuaegis:R1128045: 429"
  ],
  "jobs": [
   {
@@ -156,6 +158,42 @@
     "Design systems",
     "Prototyping",
     "3+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "hm:https://himalayas.app/companies/termgrid-inc/jobs/product-designer-remote-6455505015",
+   "ats": "Himalayas",
+   "company": "Termgrid Inc.",
+   "title": "Product Designer - Remote",
+   "location": "Remote · United States",
+   "url": "https://himalayas.app/companies/termgrid-inc/jobs/product-designer-remote-6455505015?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/termgrid-inc/jobs/product-designer-remote-6455505015",
+   "postedAt": "2026-12-06T21:57:52.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Termgrid is rewriting the rules of private capital markets. We built the category-defining operating system for deal professionals — the platform where the world's most sophisticated private equity sponsors, lenders, and advisors manage every stage of their financing workflows.\n\nFounded in 2019 by Dipish (Harvard MBA, IIT, Columbia; ex-Providence Equity) and Vishal (Columbia MS CS; ex-CTO Link3D, acquired by Nasdaq: MTLS), Termgrid has achieved what few fintech companies dream of: 4 of the top 5 global private equity firms trust us as their core technology partner. 1600+ institutions. 30,000+ professionals.\n\nThe RoleYou will be the second designer at Termgrid. You will own design for one product area end to end and work directly with the Design Lead, product managers, and engineers.\n\nThis role is for a designer who cares what happens after launch. We measure design by whether people adopt a feature, finish the task, and come back, and we want someone who is as comfortable reading a funnel as drawing a flow\n\nWhat You’ll Do\n\n•\nOwn a product area end to end - Take problems from framing through flows, high-fidelity design, engineering handoff, and QA.\n\n•\nMake complexity clear - Turn dense financial data into tables, comparisons, and dashboards that hold up with real, messy inputs.\n\n•\nDesign AI-powered experiences - Shape assistants, generated summaries, and suggestions people can trust: show where an answer came from, make it easy to review and correct, and design for cases where the AI is unsure or wrong.\n\n•\nDesign for adoption - Improve onboarding, feature discovery, empty states and in-product guidance so new capabilities get found and used.\n\n•\nLearn from real usage - Agree on success metrics with the product manager before design starts. After launch, read funnels, usage and session data, and test changes through feature flags, beta groups and staged rollouts before they reach everyone.\n\n•\nBuild with the design system - Work in Figma and Claude with shared components, and contribute new patterns when gaps appear.\n\n•\nPrototype with AI - Use AI tools to explore ideas and build working prototypes, then test them with users and internal teams. Know when an AI-generated idea is wrong, and why.\n\n•\nExplain your decisions - Write a short, clear rationale that a product manager and an engineer can act on without a call.\n\nWhat We’re Looking For\n\n• 2 to 4 years of product design experience, with at least one shipped B2B, SaaS, or data-heavy web product\n\n• A data-driven way of working: you have used product analytics (Pendo, Mixpanel, Amplitude or similar) to find a problem or prove a result\n\n• A portfolio of 2 to 3 case studies that show your reasoning, your own contribution, and what happened after launch (or how you would have measured it), not only final screens\n\n• Strong Figma and Claude skills: components, variants, auto layout and pattern design\n\n• Comfort building working, coded prototypes with AI tools (such as Claude, v0 or Cursor) as part of your design workflow\nExperience working with engineers through build and QA\n\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://himalayas.app/companies/termgrid-inc/jobs/product-designer-remote-6455505015?utm_source=api",
+   "firstSeen": "2026-12-16T16:19:39.345Z",
+   "track": "product",
+   "score": 85,
+   "reasons": [
+    "Remote",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "4+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -345,6 +383,43 @@
    "firstSeen": "2026-12-13T08:55:22.063Z",
    "track": "product",
    "score": 88,
+   "reasons": [
+    "Remote",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "hm:https://himalayas.app/companies/rezilient-health/jobs/senior-ux-designer",
+   "ats": "Himalayas",
+   "company": "Rezilient Health",
+   "title": "Senior UX Designer",
+   "location": "Remote · United States",
+   "url": "https://himalayas.app/companies/rezilient-health/jobs/senior-ux-designer?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/rezilient-health/jobs/senior-ux-designer",
+   "postedAt": "2026-11-30T17:08:40.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "About the Company\nAt Rezilient, we're redefining what primary care looks like, making it more accessible, seamless, and patient-centered than ever before. Through our innovative CloudClinic model, we combine virtual provider visits with smart, tech-enabled infrastructure to deliver timely, personalized care. By removing traditional barriers to access and continuously expanding our specialty offerings, we're building a healthcare experience that's as convenient as it is comprehensive. We are a Series B company, which means the work is real, the pace is fast, and the design decisions you make now become the patterns we scale on.\nAbout the Role\nRezilient is seeking a Senior UX Designer to help build a member app people love coming back to. As we extend care beyond the clinic, you'll shape how members understand their health, connect with their care team, and take useful next steps between visits.\nThis is a hands-on individual-contributor role spanning research, interaction and visual design, prototyping, and iteration after launch. Your initial focus will be the member-facing mobile experience. You'll partner closely with Product, Engineering, Clinical Operations, and Growth to create a coherent experience across the app and the care it connects members to. Care-team workflow improvements will be prioritized alongside member-facing work, rather than treated as a separate, unlimited mandate.\nAI will be an important part of what you design, but not the answer to every problem. You'll help determine when AI makes an interaction more useful and when a simpler approach is better. Where AI is involved, you'll design for transparency, user control, appropriate human review, and recovery when something goes wrong.\nOur ideal candidate brings deep consumer mobile experience, strong interaction and visual design skills, and a record of improving products after launch. You care about the details of the shipped experience, learn directly from users, and can explain how your work helped people accomplish something that matters to them.\nWhat You'll Design\n\n• The member mobile experience: Onboarding, access to care, navigation, communication, and between-visit engagement that feel coherent, useful, and easy to return to.\n\n• Health and wearable data experiences: Clear ways for members to connect devices, understand relevant health information, and identify useful next steps without being overwhelmed by data.\n\n• Member-facing AI experiences: Assistance with intake, care navigation, education, and follow-up, with clear boundaries and a straightforward handoff to a person when needed.\n\n• Connections to the care team: Member-to-care-team handoffs and supporting workflows that keep the digital experience connected to how care is delivered.\n\n• Efficient clinical workflows: Intuitive experiences for medics, providers, and care navigators across visit preparation, encounters, documentation, orders, and referrals, designed to reduce repetitive work and context switching so care teams can focus on members.\n\n• Care-team coordination: Clear task queues, messaging, and handoffs that make ownership, priority, and next steps visible across virtual and CloudClinic care, helping teams move work forward without losing clinical context.\n\n• Innovative AI-assisted care delivery: New ways to summarize relevant information, draft documentation, and support follow-up, designed and tested with care teams, with appropriate clinician review, easy correction, and clear accountability.\n\n• Trust, control, and recovery: Consent and permission flows, review and correction, understandable explanations, and recovery when information is incomplete or a system is wrong, slow, or unavailable.\n\n• Reusable mobile patterns: Accessible components and interaction patterns, including loading, empty, error, and success states, that maintain a consistent quality bar as the product grows.\n\nKey Responsibilities\n\n• Own end-to-end member experience design: Take priority journeys from discovery and workflow mapping through prototypes, production-ready designs, implementation review, and post-launch iteration.\n\n• Partner in product discovery: Work closely with the Product Manager and mobile engineering lead to define problems, explore alternatives, and make informed tradeoffs before committing to a solution.\n\n• Deliver a high standard of craft: Create polished interaction and visual designs with clear information hierarchy, thoughtful content, and platform-appropriate mobile patterns. Partner with Engineering through design QA so the shipped experience meets the intended quality bar.\n\n• Learn directly from users: Run practical interviews, concept tests, and usability sessions with members and, where relevant, medics, providers, and care navigators. Combine those findings with product data to challenge assumptions and guide iteration.\n\n• Accelerate product and design cycles with AI: Rethink traditional research, synthesis, prototyping, and validation workflows using AI to test more ideas, reach evidence-backed decisions faster, and shorten the path from problem to shipped experience. Demonstrate measurable improvements in cycle time while preserving research integrity, privacy, and design quality.\n\n• Build realistic prototypes: Use Figma and approved prototyping tools to test interactions before implementation. For AI-powered flows, explore representative model outputs and failure cases rather than relying only on idealized mockups.\n\n• Develop reusable design foundations: Define and document components, patterns, and guidance with Engineering so quality and consistency scale beyond individual features.\n\n• Connect design to member outcomes: Partner with Product and Engineering to evaluate onboarding success, task completion, comprehension, satisfaction, and meaningful repeat engagement. Use AI acceptance, correction, and override behavior as additional diagnostic signals, not substitutes for a useful member experience.\n\n• Design responsibly: Work with Clinical Operations, Quality, and Compliance to translate agreed safety expectations into clear review, consent, escalation, and recovery flows. Use approved tools and appropriately protected or synthetic data for research and prototyping.\n\n• Support focused delivery: Participate in planning, backlog refinement, and delivery rituals, keeping design work well-scoped and aligned with product priorities. Establish practical design review and learning habits without adding unnecessary process.\n\nRequirements\nRequired Qualifications\n\n• Senior-level design experience: 5+ years in UX, product design, or interaction design in a high-growth, technology-enabled environment, with a record of taking work from an unclear problem through launch and iteration.\n\n• Deep consumer mobile experience: Experience designing and shipping a consumer health, wellness, or fitness app used by a substantial active user base. You can explain the audience, scale, your contribution, and what changed as the product grew.\n\n• Strong interaction and visual design: A portfolio showing excellent craft and shipped mobile experiences, with a clear account of the problem, research, tradeoffs, and results. Anonymized examples and directional results are welcome when work is confidential.\n\n• Research and evaluation skills: Experience learning directly from users and combining qualitative findings with product data to make and test design decisions.\n\n• Mobile and accessibility fundamentals: Familiarity with iOS and Android interaction patterns and the ability to design for people with different abilities, levels of health literacy, and comfort with technology.\n\n• Prototyping and systems skills: Strong proficiency in Figma, including component-based design, interactive prototyping, design systems, and clear communication of behavior and intent to engineers.\n\n• Sound AI design judgment: An understanding of uncertainty, disclosure, review and correction, permissions, and human handoff. You can reason about failure cases and avoid creating unwarranted trust in an automated response.\n\n• Thoughtful use of AI tools: Fluency with AI-enabled design, research, and productivity tools, and the judgment to know where they help and where direct human research and review remain necessary.\n\n• Cross-functional ownership: Proven ability to partner closely with Product and Engineering on a small team where priorities evolve and designers are expected to remain hands-on.\n\n• Systems thinking and communication: The ability to simplify complex journeys, explain design rationale, facilitate tradeoff discussions, and incorporate clinical, technical, and business feedback without losing sight of member needs.\n\nPreferred Qualifications\n\n• Shipped AI-powered features: Experience bringing AI interactions to real users, including evaluating quality, handling errors, and learning after release.\n\n• High-trust products: Experience in care delivery or another regulated environment where privacy, clarity, and safety influence design decisions.\n\n• Sustained engagement: Experience helping people build useful habits or follow through on health goals without relying on unnecessary notifications or manipulative patterns.\n\n• Connected health experiences: Work with wearable or device data, personalized health information, or experiences spanning an app and a human care team.\n\n• Clinical workflow familiarity: Experience with documentation, referrals, care-team tasks, or patient-provider messaging, and familiarity with clinical data standards such as FHIR or HL7.\n\n• Early-stage design practice: Experience establishing practical design foundations and research habits on a small team while continuing to deliver hands-on product work.\n\nBenefits\nAt Rezilient Health, we're on a mission to make humane healthcare truly abundant, and we invest in the people who make that possible. This is a high-impact role where your ideas directly shape how care is delivered, within a supportive, collaborative, and diverse team that believes healthcare is fundamentally a human experience. We back that commitment with a robust total rewards package:\n\n• Meaningful ownership through stock options, allowing you to share directly in the value you help create as we grow\n\n• Competitive base compensation\n\n• Comprehensive medical, dental, and vision coverage options, with Rezilient contributing toward your premiums\n\n• Complimentary access to Rezilient's clinical programs for you and your household members, the same connected care we deliver to our patients\n\n• 401(k) retirement plan to support your long-term financial well-being\n\n• Flexible Paid Time Off, so you can recharge without counting days\n\n• Dedicated Paid Sick Leave, separate from your FTO, for when health needs come first\n\n• 11 paid company holidays each year\n\n• Paid family leave to support you through life's biggest moments\n\n• Optional ancillary benefits, including life insurance, disability coverage, and a Health Savings Account (HSA)\n\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://himalayas.app/companies/rezilient-health/jobs/senior-ux-designer?utm_source=api",
+   "firstSeen": "2026-12-13T08:55:22.063Z",
+   "track": "stretch",
+   "score": 73,
    "reasons": [
     "Remote",
     "Growth / CRO",
@@ -606,6 +681,37 @@
    "baseline": false
   },
   {
+   "key": "wd:dentsuaegis:R1128045",
+   "ats": "Workday",
+   "company": "Dentsu",
+   "title": "Senior Designer, Growth",
+   "location": "New York",
+   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
+   "postedAt": "2026-12-04T05:15:34.546Z",
+   "setup": {
+    "type": "On-site",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Setup not stated, likely office-based",
+    "guessed": true
+   },
+   "description": "",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
+   "firstSeen": "2026-12-10T06:11:19.145Z",
+   "track": "digital",
+   "score": 57,
+   "reasons": [
+    "NYC area"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "hm:https://himalayas.app/companies/noctyra/jobs/web-designer",
    "ats": "Himalayas",
    "company": "Noctyra",
@@ -771,41 +877,6 @@
    "baseline": false
   },
   {
-   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "ats": "Ashby",
-   "company": "Reacher",
-   "title": "Product Designer",
-   "location": "Los Angeles / Remote",
-   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "postedAt": "2026-12-03T06:35:00.077+00:00",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Location: Los Angeles (HQ), or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. The Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles (HQ), Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "product",
-   "score": 86,
-   "reasons": [
-    "Remote",
-    "E-commerce",
-    "Prototyping",
-    "Consumer",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
    "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
    "ats": "Ashby",
    "company": "Lunar Solar Group",
@@ -849,6 +920,41 @@
     "E-commerce",
     "Growth / CRO",
     "Design systems",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "ats": "Ashby",
+   "company": "Reacher",
+   "title": "Product Designer",
+   "location": "Los Angeles / Remote",
+   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "postedAt": "2026-12-03T06:35:00.077+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Location: Los Angeles (HQ), or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. The Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles (HQ), Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "product",
+   "score": 86,
+   "reasons": [
+    "Remote",
+    "E-commerce",
     "Prototyping",
     "Consumer",
     "5+ yrs"
@@ -1552,39 +1658,6 @@
    "baseline": true
   },
   {
-   "key": "hm:https://himalayas.app/companies/akitabox/jobs/ui-ux-designer",
-   "ats": "Himalayas",
-   "company": "AkitaBox",
-   "title": "UI/UX Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/akitabox/jobs/ui-ux-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/akitabox/jobs/ui-ux-designer",
-   "postedAt": "2026-12-02T05:23:38.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Company Overview\nAkitaBox is a fast-growing Software-as-a-Service (SaaS) company pioneering next-generation software for the Facilities sector. We are building brand-new, greenfield solutions from the ground up, disrupting traditional workflows, and leveraging modern technologies to deliver unmatched value to our customers. We are looking for a forward-thinking UI/UX Designer to join our product team and help shape the future of our platform.\nRole Summary\nWe are looking for a skilled UI/UX Designer to lead the visual and interaction design of our next-generation B2B SaaS platform. In this role, you will untangle complex enterprise workflows and transform them into seamless, intuitive web and mobile interfaces.\nYou’ll act as a strategic partner to Product Management and Engineering within an agile development loop. Beyond crafting day-to-day features, you will lead usability and design sessions with stakeholders,leveraging concepting tools to accelerate discovery and design of our system. Establish new scalable patterns that keep our growing product visually cohesive, accessible, and fast to build, while also proactively identifying problem solving opportunities as we go.\nResponsibilities:\n\n• Understand and reconcile complex, interdependent and occasionally competing requirements to create elegant UI solutions.\n\n• Apply best practices and established design patterns to common design problems.\n\n• Collaborate with Product to balance UI design with engineering effort and business priorities.\n\n• Present and collaborate user experience interface concepts and design approaches using wireframes or other tools clearly and convincingly.\n\n• Work with developers to implement designs and validate features as they are built.\n\n• Communicate UX best practices to successfully promote and build consensus for your ideas and designs.\n\n• Establish and maintain UX design guidelines, using design assets, specs, and guidelines to communicate UI direction to stakeholders and implementation teams.\n\n• Continually improve UX design through usability testing and other user feedback forums.\n\n• Stay current with the latest visual and interactive design trends and thinking.\n\n• Responsible for the overall aesthetic vision for AkitaBox products, ensuring design cohesiveness from end to end.\n\n• Look for efficiency in design workflow and recommend ways to improve the design and development partnership.\n\nRequirements\n\n• 5+ Years professional experience working as a UI/UX Designer in the digital design field, successfully delivering web, mobile and/or software apps.\n\n• BA or BFA in a relevant field, or equivalent number of years of relevant experience.\n\n• Able to juggle multiple priorities and projects in a dynamic and fast-paced environment.\n\n• Knowledge and understanding of software product lifecycle and experience working in a collaborative agile environment.\n\n• Must understand mobile design, responsive design and be proficient in designing for touch devices.\n\n• Strong understanding of user experience, usability and accessibility principles.\n\n• Deep knowledge of user-centered design principles & design.\n\n• Experience with UX Research methodologies.\n\n• Ability to build high fidelity interactive wireframes. Expert proficiency in tools like Sketch and InVision.\n\n• Experience with web and mobile development technologies (e.g. HTML and CSS).\n\n• Experience working with dashboards, multi-step forms, and progressive disclosure patterns.\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/akitabox/jobs/ui-ux-designer?utm_source=api",
-   "firstSeen": "2026-12-02T05:23:38.000Z",
-   "track": "product",
-   "score": 70,
-   "reasons": [
-    "Remote",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
    "key": "hm:https://himalayas.app/companies/praxent/jobs/product-designer-s-ux-ui",
    "ats": "Himalayas",
    "company": "Praxent",
@@ -1932,157 +2005,6 @@
    "reasons": [
     "Remote",
     "Prototyping"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-designer-general-opportunity-8508150358",
-   "ats": "Himalayas",
-   "company": "Blink Interactive, Inc.",
-   "title": "Senior UX Designer- General Opportunity",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-designer-general-opportunity-8508150358?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-designer-general-opportunity-8508150358",
-   "postedAt": "2026-11-28T00:36:47.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "At Blink, we constantly have new opportunities so if you are interested in working for Blink, apply and we will contact you if a position that fits your experience comes in.\nPlease indicate on this application if you are interested in Freelance or Longterm Contract work ( Embedded)\nFreelance varies in length projects at Blink usually range from 1-4 months in length. Most opportunities are full-time, but sometimes part-time needs arise as well. This is a great opportunity to work with a diverse group of clients from various industries.\nBlink's Embedded practice supports long-term contract opportunities (6-18 months) with some of Blink’s largest clients.\n\nFreelance - $70-$100/hr (1099)\n\nEmbedded- Please review the salary ranges listed in the job descriptions, posted on our career page.\nThese are all great opportunities to work with a diverse group of clients from various industries. Our client’s needs are always changing! While we may not have a need now - that could change next week. If you are interested in embedded opportunities, please indicate that below and apply directly to those opportunities listed on our website. You can submit your information to us via this application and we'll reach out to you as those opportunities arise.\nAbout Us:\nBlink UX is a design consulting firm creating products that people use, love and remember. Blink has over two decades of experience in UX research, strategy, and design partnering with innovative industry leaders including Amazon, Chase, Gates Foundation, Google, Meta, and NASA. For more information visit blinkux.com.\nOur Culture\nMaintaining a positive company culture requires the same careful curation, management, and rigor as any other aspect of a business. At Blink, we consciously design our culture to ensure that employees have the structure and guidance they need to fully develop their skills and abilities for a happy and rewarding career. Be sure to read up on the unique aspects of our company culture framework and ensure they align with your working style.\nOur Pay Philosophy\nWe provide clear career paths and opportunities for growth while maintaining a strong sense of inclusivity in our workforce. We continue to infuse the same philosophy when it comes to posting positions by practicing salary transparency; each role is assigned a clear salary band which our recruiters will review at the start of the interview process.\nSo while the above pay rate or salary range represents the expected hourly rate or salary for this position, in determining your actual pay it will be reviewed by a recruiter and take into consideration: your experience, your location, etc\nEEO\nWhen hiring, we aim to build teams of compassionate people with diverse experiences, thoughts, and skills. All qualified applicants will receive consideration for employment without regard to race, color, national origin, religion, sexual preference, gender identity or age, disability, or length of time spent unemployed.\nFollowing your application submission we encourage you to disclose personal demographic information in order to help us comply with federal and state Equal Employment Opportunity record-keeping requirements. We will also use this information in an anonymous aggregated form to help us measure and improve diversity at Blink.\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "$70–$100/hr",
-    "ranges": [
-     {
-      "min": 70,
-      "max": 100,
-      "label": "",
-      "hourly": true,
-      "text": "$70–$100/hr"
-     }
-    ],
-    "picked": {
-     "min": 70,
-     "max": 100,
-     "label": "",
-     "hourly": true,
-     "text": "$70–$100/hr"
-    }
-   },
-   "applyUrl": "https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-designer-general-opportunity-8508150358?utm_source=api",
-   "firstSeen": "2026-11-28T00:36:47.000Z",
-   "track": "stretch",
-   "score": 63,
-   "reasons": [
-    "Remote",
-    "Growth / CRO"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/golden-section/jobs/ui-ux-designer",
-   "ats": "Himalayas",
-   "company": "Golden Section",
-   "title": "UI/UX Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/golden-section/jobs/ui-ux-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/golden-section/jobs/ui-ux-designer",
-   "postedAt": "2026-11-28T00:34:29.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "UI/UX Designer (AI-Accelerated)\nLocation: Fully Remote (HQ based in Houston, TX)\nEmployment Type: Contractor (10–40 hrs/week)\nAbout the Role\nWhale Song is seeking a forward-thinking UI/UX Designer to shape the user experience and visual design of digital products. At Whale Song, we prioritize speed to delivery without sacrificing quality. In this role, you will be expected to leverage modern AI-driven UI/UX tools to streamline workflows, rapidly iterate on concepts, and move from ideation to high-fidelity prototypes at an accelerated pace.\nYou will work independently and collaboratively, balancing creative intuition with the efficiency of automated design systems. From AI-assisted user research to generative wireframing, you’ll ensure that every solution is both intuitive and delivered with high velocity.\nResponsibilities\n\n• AI-Enhanced Prototyping: Utilize AI design tools (e.g., Figma AI features, Uizard, or similar) to accelerate the creation of wireframes, layouts, and interactive prototypes.\n\n• Rapid Iteration: Maintain a high \"speed to delivery\" by using generative tools to explore multiple design directions quickly before narrowing down the optimal solution.\n\n• Define Information Architecture: Organize content and workflows to ensure logical and intuitive user navigation.\n\n• Create Personas & Workflows: Develop user personas and journey maps, utilizing data-driven AI insights to validate user behaviors.\n\n• Cross-Functional Collaboration: Work closely with product managers and developers to ensure designs are implemented effectively and aligned with project objectives.\n\n• Apply User-Centered Design: Enhance usability and accessibility across web and mobile platforms, ensuring \"fast\" doesn't mean \"sloppy.\"\n\nQualifications\n\n• Experience: 4–7 years in UI/UX design for web and mobile applications.\n\n• AI Tool Proficiency: Demonstrated experience using AI-powered design tools to automate repetitive tasks, generate assets, or expedite the wireframing process.\n\n• Design Skills: Expert proficiency in Figma; experience with AI plugins and automated design system management is highly preferred.\n\n• Efficiency Mindset: A proven track record of meeting tight deadlines through smart workflow optimization and tool mastery.\n\n• User-Centered Approach: Strong understanding of usability principles, interaction design, and accessibility best practices.\n\n• Portfolio Required: Must show examples of high-quality work with a focus on how you’ve optimized your design process for speed and scale.\n\nWhy Join Whale Song\n\n• Shape meaningful digital experiences for mid-market and enterprise clients.\n\n• Work in a culture that values strategy, creativity, and efficiency.\n\n• Stay on the cutting edge of design technology in a flexible, supportive environment.\n\nSalary: $25 per HourOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/golden-section/jobs/ui-ux-designer?utm_source=api",
-   "firstSeen": "2026-11-28T00:34:29.000Z",
-   "track": "product",
-   "score": 77,
-   "reasons": [
-    "Remote",
-    "Design systems",
-    "Prototyping",
-    "7+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/fluxcap/jobs/product-designer",
-   "ats": "Himalayas",
-   "company": "Fluxcap",
-   "title": "Product Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/fluxcap/jobs/product-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/fluxcap/jobs/product-designer",
-   "postedAt": "2026-11-28T00:25:29.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Product Designer (Contract)\nPart-time contract | Remote within the United States, with optional hybrid work in New York City or Washington, DC\nMake complex legal work feel clear and manageable.\nWe’re looking for a part-time product designer to improve how lawyers research, review evidence, and build a case in FluxCap. You’ll work directly with our legal and engineering teams, from understanding a workflow through implementing and testing the design.\nWhat you’ll do\n\n• Talk with lawyers and the team to understand how they research, review evidence, and develop a case.\n\n• Turn complicated workflows into clear interactions, prototypes, and polished interfaces.\n\n• Design how people review AI-generated work, inspect sources, and make corrections.\n\n• Work closely with engineers through implementation and refine the product’s design patterns.\n\nWhat you’ll bring\n\n• A portfolio showing thoughtful UX and strong visual craft in shipped digital products.\n\n• Experience making information-heavy or professional tools easier to use.\n\n• Comfort moving from an open question to a testable design, with clear explanations of your choices.\n\n• Experience collaborating with engineers and working within an existing product.\n\n• Experience with AI products is useful. Legal experience is not required.\n\nRole details\n\n• Hourly rate: $70–$155\n\n• Expected commitment: 15–30 hours per week\n\n• Initial contract: 2–3 months\n\nInterview process\nSend your portfolio, a resume or short introduction. Include one or two projects that show how you made a complex workflow easier to use. Tell us what you owned and how you worked with engineering.\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/fluxcap/jobs/product-designer?utm_source=api",
-   "firstSeen": "2026-11-28T00:25:29.000Z",
-   "track": "product",
-   "score": 48,
-   "reasons": [
-    "Remote",
-    "Prototyping",
-    "Part-time"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/life-science-connect/jobs/ux-ui-designer",
-   "ats": "Himalayas",
-   "company": "Life Science Connect",
-   "title": "UX/UI Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/life-science-connect/jobs/ux-ui-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/life-science-connect/jobs/ux-ui-designer",
-   "postedAt": "2026-11-28T00:25:00.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "About Life Science Connect\nLife Science Connect is a B2B media and data company serving the life sciences industry. We publish 15 industry websites and their email newsletters (including Bioprocess Online, Cell & Gene, Clinical Leader, Outsourced Pharma and Pharmaceutical Online), run sponsor-facing products such as Storefronts and supplier directories, and operate RFP Navigator, a platform for managing biopharma outsourcing RFPs. We are modernizing the user experience across all of it, and we are using AI to change how our content and data reach readers and clients.\n\nThe role\nWe're hiring our first dedicated UX/UI designer. You'll be a design partner to product, not only an executor of requirements: you'll help imagine and shape new experiences, products and interfaces for both our readers and our customers, then turn them into finished, buildable designs across web, email and SaaS. You'll work day-to-day with our Senior Product Manager, Audience & Data, alongside engineering, editorial and commercial teams.\n\nThe role starts as a 1099 contract as soon as possible, at about 22–28 hours a week. We plan to convert to a full-time position in Q1 2027. We're looking for someone who wants the full-time role. The contract start gets us working together sooner.\n\nWhat you'll work on first\n\n•\nWebsite UX across 15 sites. For our move to a new CMS, we have core page templates and a design system in Figma, and the matching components are already built in our Storybook component library on Chromatic. You'll redesign, refine and extend them: a sponsored \"Related Content\" sidebar for article pages, sponsor Storefront microsite pages, and a searchable supplier directory with tiers and filters. Then you'll roll the changes out across all 15 site themes.\n\n•\nEmail newsletter system. Design a modular email system and theme it into about 26 newsletter templates (editorial, sponsored and personalized \"matched for you\" sends). It has to render in Outlook, Gmail and Apple Mail, and work with mobile stacking, dark mode and images off.\n\n•\nRFP Navigator. A UX refresh of our B2B SaaS platform for two audiences: drug developers who issue RFPs and the CDMOs and CROs who answer them. This covers the marketing site, onboarding and the core RFP workflows.\n\nNext on the roadmap: interactive AI content experiences (research content you can ask questions of), personalized on-site and reader-agent experiences, and self-service data products for clients.\n\nWhat you'll do\n\n• Partner with product to brainstorm and shape new experiences, products and interfaces for readers (the life science professionals who use our sites and newsletters) and customers (the sponsors and clients who buy our marketing, data and platform products).\n\n• Turn PM requirements, briefs and rough prototypes into wireframes and high-fidelity Figma designs: desktop, tablet and mobile, with all states (empty, loading, error, logged-in vs anonymous).\n\n• Present options and iterate with the PM, usually two or three review rounds per page type.\n\n• Work within the existing design system (Figma plus our Storybook component library in Chromatic): reuse what's already built, and add new components back to the shared library.\n\n• Spec designs for developers: layout, spacing, type, color tokens, interactions, responsive rules, content and data rules, accessibility (WCAG 2.2 AA) and analytics events.\n\n• Answer developer questions and review built pages against the designs before release.\n\n• Use AI tools to move faster, and help the team adopt them.\n\nWhat you bring (required skills)\n\n• About 5–7 years of professional UX/UI design experience.\n\n• A portfolio that shows work in at least two of these three areas: B2B SaaS or web application UX, content or media websites, and email or newsletter design.\n\n• Strong Figma skills, including working inside another team's design system.\n\n• Responsive design and clean developer handoff.\n\n• Practical knowledge of email design constraints: client rendering, mobile stacking, dark mode and image-off fallbacks.\n\n• Working knowledge of accessibility (WCAG 2.x AA).\n\n•\nAI fluency: you already use AI tools in your design workflow and can show how.\n\n• You're a self-starter. You take direction, work independently and communicate progress without being chased.\n\n• You can present your thinking clearly to product, editorial and commercial stakeholders.\n\nNice to have\n\n• Mobile app UX.\n\n• HTML/CSS, especially for email. We have engineers to build, but it helps if you can carry a design closer to code or a working prototype.\n\n• Life sciences, B2B publishing or media experience.\n\n• Data products, dashboards, or AI and conversational interfaces.\n\n• Designing against a coded component library (Storybook / Chromatic).\n\nHow we work\n\n• Remote, with a weekly working session with the PM plus reviews as needed.\n\n• Figma for design, specs and handoff, plus shared tools for tickets and feedback.\n\n•\nLife Science Connect owns all work product.\n\nWe do not offer visa sponsorship for this role.\n\nTo view all our job postings and showcases for some of our employees, visit: Originally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/life-science-connect/jobs/ux-ui-designer?utm_source=api",
-   "firstSeen": "2026-11-28T00:25:00.000Z",
-   "track": "product",
-   "score": 77,
-   "reasons": [
-    "Remote",
-    "Design systems",
-    "Prototyping",
-    "7+ yrs"
    ],
    "repostOf": null,
    "baseline": true
