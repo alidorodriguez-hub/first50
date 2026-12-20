@@ -1,10 +1,44 @@
 {
- "updated": "2026-12-19T22:26:55.912Z",
+ "updated": "2026-12-20T01:18:59.115Z",
  "boards": 101,
  "failures": [
+  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
   "workday/td|wd3|TD_Bank_Careers|TD Bank: 429"
  ],
  "jobs": [
+  {
+   "key": "hm:https://himalayas.app/companies/prointegrate/jobs/digital-designer",
+   "ats": "Himalayas",
+   "company": "Prointegrate",
+   "title": "Digital Designer",
+   "location": "Remote · United States",
+   "url": "https://himalayas.app/companies/prointegrate/jobs/digital-designer?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/prointegrate/jobs/digital-designer",
+   "postedAt": "2026-12-19T22:49:16.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Role Title: Digital Artist\nRole Type: Contractor\nLocation: Remote - US only\nmicro1 is engaging Digital Artists to contribute their creative and technical expertise to a unique project focused on evaluating and enhancing AI-generated images. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters. This opportunity is ideal for those who excel in visual analysis, detailed critique, and clear communication, leveraging both original creations and digital photography skills to advance the state of AI image modeling.\nScope of Work\n\n• Upload your own original digital images or photographs in line with provided project specifications.\n\n• Conduct side-by-side evaluations of your artwork against AI-generated counterparts, documenting every visible difference and deviation.\n\n• Identify and articulate issues related to anatomy, color, lighting, perspective, texture, and fine detail.\n\n• Detect and describe common AI artifacts, including warped anatomy, smeared or broken textures, inconsistent shadows, and irregular reflections or text.\n\n• Compose concise, visually precise written feedback using industry-standard terminology to describe each flaw, referencing specific locations within images.\n\n• Deliver thorough, methodical reviews, prioritizing accuracy and visual detail over speed to maintain consistent quality across all assignments.\n\n• Collaborate with project coordinators and other contributors to ensure comprehensive image assessment and feedback alignment.\n\nPreferred Qualifications\n\n• Located in the United States, with valid authorization to contract within the country.\n\n• Minimum of 2 years’ experience in digital art, retouching, compositing, 3D rendering, graphic design, color grading, or photography, with a portfolio of original works.\n\n• Proficiency in image editing and creation tools such as Photoshop, Lightroom, Procreate, Blender, or similar platforms.\n\n• Exceptional written and verbal communication skills, with emphasis on descriptive and technical visual vocabulary.\n\n• Demonstrated ability to detect subtle differences and accurately identify artifacts unique to AI-generated images.\n\n• Basic understanding of AI image generation processes and knowledge of typical failure points (e.g., Midjourney, Stable Diffusion, Firefly, Flux experience is a plus).\n\n• Experience in image evaluation, data annotation, or quality assurance in creative or technical projects is advantageous.\n\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://himalayas.app/companies/prointegrate/jobs/digital-designer?utm_source=api",
+   "firstSeen": "2026-12-20T01:18:59.115Z",
+   "track": "digital",
+   "score": 55,
+   "reasons": [
+    "Remote",
+    "2+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
   {
    "key": "hm:https://himalayas.app/companies/toybox/jobs/product-designer-remote",
    "ats": "Himalayas",
@@ -72,42 +106,6 @@
     "Design systems",
     "Prototyping",
     "Consumer"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/sourcing-unicorns/jobs/senior-ui-designer",
-   "ats": "Himalayas",
-   "company": "Sourcing Unicorns",
-   "title": "Senior UI Designer",
-   "location": "Remote · Spain, United States",
-   "url": "https://himalayas.app/companies/sourcing-unicorns/jobs/senior-ui-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/sourcing-unicorns/jobs/senior-ui-designer",
-   "postedAt": "2026-12-17T04:59:21.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "About Us!\nAt Sourcing Unicorns, we recruit globally across the creative and experiential industry, always on the lookout for exceptional talent to bring bold ideas to life. For this opportunity, we’re proud to collaborate with the team at Fivestone Studios to find the unicorn, the one who will truly make a difference. Together, we ensure a smooth and human-centered hiring experience that reflects the studio’s vision.\nAbout Fivestone Studios!\nFivestone Studios is a Nashville-based creative media agency that an international clientele trust as their creative secret weapon. Our MO is taking on giants and make heroes of our clients through an impressive arsenal of strategy, design, digital media production & interactive technology capabilities.\nOur primary goal at Fivestone Studios is to make a space for creative warriors to grow, thrive and take on their own giants. We use our Five Stones as our lens for success and our foundation for a healthy culture: honor, bravery, vision, generosity and excellence. If you have a passion for teamwork, are willing to leave your ego at the door, and have a strong drive for creative excellence, we would love to talk.\nYour Mission\nWe’re looking for a Senior UI Designer to own the visual quality and consistency of our digital products. You’ll turn complex workflows into clear, intuitive interfaces and evolve the design system that supports them across multiple applications.\nYou’ll partner with UX Designers who lead research and user flows, bringing those flows to life through thoughtful typography, color, spacing, layout, and interaction. You’ll carry your designs from concept through developer handoff and work with engineers to make sure the details hold up in production.\nKey Responsibilities\nVisual Design\n\n• Design polished, pixel-accurate interfaces across multiple applications, from early concepts through developer handoff.\n\n• Use typography, color, spacing, and layout to make complex workflows easier to navigate.\n\nDesign Systems\n\n• Own the architecture of the Figma component library and build, maintain, and scale it across products.\n\n• Define and document design tokens, variables, component variants, and Auto Layout patterns so product squads can build consistent interfaces.\n\nPrototyping & Motion\n\n• Create interactive prototypes to communicate how interfaces should look and behave.\n\n• Define subtle micro-interactions and transitions that make the product feel responsive and refined.\n\nCollaboration & Mentorship\n\n• Work closely with UX Designers, Product Managers, and Front-End Engineers to develop feasible designs and support faithful implementation.\n\n• Participate in design reviews, give actionable feedback, and help teammates improve the visual quality of their work.\n\nRequirements\nJob Requirements\n\n•\nUI and visual product design experience. At least 5 years of experience specializing in UI or visual product design for digital products such as SaaS, consumer apps, or complex web platforms.\n\n•\nPortfolio. A live portfolio link is required with your application. Your work should demonstrate strong visual craft, clear typographic hierarchy, deliberate spacing, and a strong eye for contemporary UI design.\n\n•\nAdvanced Figma skills. Deep fluency in Auto Layout, Variables and design tokens, complex component variants, and developer handoff specifications.\n\n•\nDesign systems experience. A track record of contributing to or maintaining a scalable design system used across multiple products.\n\nNice to Have\n\n• Experience with motion design or advanced interactive prototyping in tools such as Rive or Figma.\nEngagement Opportunity\nThe collaboration will begin on a freelance basis and is a remote position.\nThank you for applying. We’re committed to an inclusive process and we welcome talent from all walks of life. We aim to review every application. Roles in experiential can be ultra-specialized; if it’s not a fit for this one, we may still flag your profile for future opportunities. Thanks for helping grow the Sourcing Unicorns talent ecosystem.\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/sourcing-unicorns/jobs/senior-ui-designer?utm_source=api",
-   "firstSeen": "2026-12-17T10:18:51.838Z",
-   "track": "digital",
-   "score": 75,
-   "reasons": [
-    "Remote",
-    "Design systems",
-    "Prototyping",
-    "Consumer",
-    "5+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -327,6 +325,53 @@
     "Consumer"
    ],
    "repostOf": "2026-12-12T05:09:55.754Z",
+   "baseline": false
+  },
+  {
+   "key": "wk:raydar:FBFF43C1E6",
+   "ats": "Workable",
+   "company": "Raydar",
+   "title": "Senior Brand Designer",
+   "location": "United States (Remote)",
+   "url": "https://apply.workable.com/raydar/j/FBFF43C1E6/",
+   "postedAt": "2026-09-02T00:00:00.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "About the company\n\nOur client is a profitable, rapidly scaling voice AI company building intelligent agents for enterprise sales, support, and logistics calls. Its platform is used by thousands of businesses, including major global brands, and the company grew annual recurring revenue from roughly $5M to $80M in one year with a team of about 50 people. The business is backed by leading venture investors and is defining a new category in customer experience software.\n\nThe role and why it matters\n\nThis is the company's first senior brand design hire. Reporting directly to the Chief Product Officer, the Senior Brand Designer will define the visual language of voice AI and own how the company appears across every customer touchpoint. The work is highly visible, hands-on, and central to turning fast technical innovation into a clear and memorable category brand.\n\nWhat you'll do\n\n• Own the visual identity across the website, launch campaigns, social media, blog content, sales collateral, events, signage, one-pagers, and merchandise.\n• Translate complex voice AI concepts into diagrams, illustrations, and product marketing graphics that customers immediately understand.\n• Extend the brand system across typography, color, illustration, templates, and reusable standards.\n• Build assets from minimal briefs, move quickly, and maintain high craft across digital, print, and experiential work.\n• Partner closely with product, marketing, and executive leaders to keep every public touchpoint consistent and distinctive.\n• Create systems that help teams produce on-brand work without design support for every asset.\n\nWhat we're looking for\n\n• Three to twelve years of brand or marketing design experience, ideally four to eight years.\n• At least 1.5 years of experience at a venture-backed startup.\n• Strong brand or marketing design work at a scaling B2B SaaS company or another well-known technology brand.\n• A portfolio demonstrating range across web, social, print, events, and campaigns, with excellent typography, layout, color, and composition.\n• Fluency in Figma and Adobe Creative Suite.\n• A computer science, computer engineering, or electrical engineering degree from a top-tier university.\n• A hands-on individual contributor mindset, strong ownership, and comfort executing end to end with limited direction.\n\nBonus points\n\n• Motion design, illustration, 3D, or web implementation skills.\n• Experience building a brand system for an early or high-growth company.\n• Work that makes complex technical products feel accessible and compelling.\n\nCompensation and benefits\n\n• $190K-$240K base salary.\n• Significant equity with a four-year vesting schedule and one-year cliff.\n• Fully covered medical, dental, and vision insurance.\n• Daily meal credit plus wellness and commuter benefits.\n• Visa sponsorship and transfers may be available, including H-1B, TN, L-1, E-3, and F-1 OPT or CPT.\n\nLocation and work model\n\nThis is a full-time remote role for candidates based in the United States or Canada. Bay Area candidates or candidates open to relocating to Redwood City are preferred. The company operates on a demanding six-day schedule, Monday through Friday plus Sunday, with Sunday work generally lighter but still expected.",
+   "pay": {
+    "summary": "$190K–$240K",
+    "ranges": [
+     {
+      "min": 190000,
+      "max": 240000,
+      "label": "",
+      "hourly": false,
+      "text": "$190K–$240K"
+     }
+    ],
+    "picked": {
+     "min": 190000,
+     "max": 240000,
+     "label": "",
+     "hourly": false,
+     "text": "$190K–$240K"
+    }
+   },
+   "applyUrl": "https://apply.workable.com/raydar/j/FBFF43C1E6/",
+   "firstSeen": "2026-12-14T00:33:57.001Z",
+   "track": "digital",
+   "score": 73,
+   "reasons": [
+    "Remote",
+    "Growth / CRO",
+    "5+ yrs"
+   ],
+   "repostOf": null,
    "baseline": false
   },
   {
@@ -662,102 +707,6 @@
     "Design systems",
     "Prototyping",
     "4+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "wd:dentsuaegis:R1136814",
-   "ats": "Workday",
-   "company": "Dentsu",
-   "title": "Designer, Presentation Deck/Information Design",
-   "location": "USA-Office-Illinois-Chicago-515 North State Street / USA-Office-New York-New York-150 E 42nd St",
-   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/USA-Office-Illinois-Chicago-515-North-State-Street/Designer--Brand-Identity_R1136814",
-   "postedAt": "2026-12-16T22:26:55.912Z",
-   "setup": {
-    "type": "Hybrid",
-    "days": 3,
-    "fixedDays": [],
-    "summary": "Hybrid · 3 days in office",
-    "guessed": false
-   },
-   "description": "Job Description:\nhybrid with 3 days per week onsite in our offices required**\n\nDesigner, Presentation Deck/Information Design\n \nDentsu Creative is seeking a Chicago or New York based Designer to join our creative team, working on presentation decks and information design as well as design and art direction for shopper marketing and retail deliverables for a global spirits brand. You will concept and execute a variety of deliverables including print, retail and shopper marketing, retail media and commerce assets, in-store experiences, personalization programs, and AI-enabled creative production. You will report to a Group Creative Director. You have a background in branding and visual design and have 5+ years of experience in an agency environment.\n \nRole Overview:\nAs a Designer specializing in presentation deck design/information design and print deliverables for shopper marketing, retail and brand identity, you will play a key role with Design Directors and Strategy leads to elevate the design standards of our agency's output. Your primary objective is to concept and execute distinctive ideas and designs, ensuring the creative strategic development and overall concept development of our client's brand.\nResponsibilities:\n·       Hands on visual/graphic and branding design including concepting and executing branding and design ideas\n·       Presentation deck and information deck design\n·       Revise and edit designs, ensuring alignment with client expectations and project goals.\n·       You will develop on-brand creative activations rooted in strategy that serve as a framework for bringing art and messaging to life for specific audiences, across channels.\n·       You will partner with our teams to create concepts that enhance response strategies and achieve client goals.\n·       You understand unique audiences and creating content that is relevant to each.\n·       You will stay current with the latest trends and technologies\n·       You will present work internally.\n·       You have a love for what’s happening in culture, and across various industries\nQualifications and Skills:\n·       3+ years of experience in hands on brand and visual design and art direction\n·       Bachelor’s degree in advertising, design or related field\n·       Experience in an agency setting\n·       Experience designing all deliverables for shopper marketing, retail/print and experiential\n·       Experience developing design systems, brand identity and brand guidelines experience\n·       Portfolio showcasing successful brand identity projects, print design and strong typography\n·       Knowledge of design trends, tools, and technologies\n·       Adept at designing in PowerPoint, Keynote, Google Slides, Figma and the Adobe Creative Suite\n·       AI image generation experience a plus\n\nAdditional Information \nAt dentsu, we believe great work happens when we’re connected. Our hybrid way of working combines remote flexibility with regular in-person collaboration to spark ideas and strengthen our teams. Many of our employees who live within commuting distance (90 minutes) from one of our Headquarter or Hub Offices (New York, Chicago, Detroit, Los Angeles) are required to work in the office 2-3 days per week including one Team Day. The minimum number of days may vary by office and role. Dentsu may designate other HQ or Hub offices at any time. Those who do not live near an office may be designated as a remote employee, depending on the role and business needs. Regardless of your work location, we expect you to be flexible to meet the needs of our Company and clients, which may include attendance in an office from time to time.\n\nThe anticipated base salary range for this position is $55,000 – $83,500. Placement within the salary range is based on a variety of factors, including relevant experience, knowledge, skills, and other factors permitted by law. \nBenefits available with this position include: \n·       Medical, vision, and dental insurance, \n·       Life insurance, \n·       Short-term and long-term disability insurance, \n·       401k, \n·       Flexible paid time off, \n·       At least 15 paid holidays per year, \n·       Paid sick and safe leave, and \n·       Paid parental leave. \n\nDentsu also complies with applicable state and local laws regarding employee leave benefits, including, but not limited to providing time off pursuant to the Colorado Healthy Families and Workplaces Act, in accordance with its plans and policies. For further details regarding Dentsu benefits, please visit www.dentsubenefitsplus.com. \n\nTo begin the application process, please click on the “Apply” button at the top of this job posting. Applications will be reviewed on an ongoing basis, and qualified candidates will be contacted for next steps.  #LI-RB1 #LI-Hybrid\n\nLocation:\nUSA-Office-Illinois-Chicago-515 North State Street\nBrand:\nDentsu Creative\nTime Type:\nFull time\nContract Type:\nPermanent\nDentsu is committed to providing equal employment opportunities to all applicants and employees. We do this without regard to race, color, national origin, sex , sexual orientation, gender identity, age, pregnancy, childbirth or related medical conditions, ancestry, physical or mental disability, marital status, political affiliation, religious practices and observances, citizenship status, genetic information, veteran status, or any other basis protected under applicable federal, state, or local law. \n\n  \n\nDentsu is committed to providing reasonable accommodation to, among others, individuals with disabilities and disabled veterans. If you need an accommodation because of a disability to search and apply for a career opportunity with us, please send an e-mail to ApplicantAccommodations@dentsu.com by clicking on the link to let us  know the nature of your accommodation request and your contact information. We are here to support you.",
-   "pay": {
-    "summary": "$55K–$84K",
-    "ranges": [
-     {
-      "min": 55000,
-      "max": 83500,
-      "label": "",
-      "hourly": false,
-      "text": "$55K–$84K"
-     }
-    ],
-    "picked": {
-     "min": 55000,
-     "max": 83500,
-     "label": "",
-     "hourly": false,
-     "text": "$55K–$84K"
-    }
-   },
-   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/USA-Office-Illinois-Chicago-515-North-State-Street/Designer--Brand-Identity_R1136814",
-   "firstSeen": "2026-12-10T06:11:19.145Z",
-   "track": "digital",
-   "score": 41,
-   "reasons": [
-    "NYC area",
-    "E-commerce",
-    "Design systems",
-    "Pay under your floor",
-    "3+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "wd:dentsuaegis:R1128045",
-   "ats": "Workday",
-   "company": "Dentsu",
-   "title": "Senior Designer, Growth",
-   "location": "New York",
-   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
-   "postedAt": "2026-12-03T22:26:55.912Z",
-   "setup": {
-    "type": "Hybrid",
-    "days": 3,
-    "fixedDays": [],
-    "summary": "Hybrid · 3 days in office",
-    "guessed": false
-   },
-   "description": "Job Description:\nSenior Designer/Design Manager, Growth\nHands-on Presentation Design & Visual Storytelling\n \nRole Overview\nThe Growth/New Business team is seeking a highly skilled Senior Designer/Design Manager to help bring our new business efforts to life through exceptional visual storytelling, presentation design, and creative problem-solving. This is a hands-on design role focused on creating high-impact pitch decks, RFP responses, capabilities materials, and business development communications.\n \nWhat You'll Do\n·                Support the design and development of high-impact pitch decks, RFP responses, and business development presentations.\n·                Transform complex business, strategy, and data-driven content into compelling visual narratives.\n·                Partner closely with Growth, Pursuit, Marketing, Strategy, and subject matter experts.\n·                Create presentation systems, visual frameworks, templates, infographics, and data visualizations.\n·                Design capabilities materials, thought leadership assets, case studies, microsites, and digital communications.\n·                Work with the senior design leads and support on pitch deliverables\n·                Present work internally and incorporate stakeholder feedback.\nQualifications\n·                4-6+ years of experience in presentation design, visual design, information design, or brand design.\n·                Expert proficiency in PowerPoint, Keynote, Figma, and Adobe Creative Suite.\n·                Strong portfolio showcasing pitch decks, presentation design, and visual storytelling.\n·                Expertise in typography, layout, information hierarchy, and data visualization.\n·                Experience developing visual systems and adapting to multiple brands.\n·                Agency and business development experience preferred.\n·                Experience with motion design, AI design tools, and multimedia content is a plus.\nWhat Makes You Successful\n·                Exceptional attention to detail and design craft.\n·                Comfortable working under tight deadlines and changing priorities.\n·                Strong collaboration and communication skills.\n·                Ability to balance strategic thinking with hands-on execution.\n·                Passion for visual storytelling and helping teams win new business.\n \nAdditional Information \nAt dentsu, we believe great work happens when we’re connected. Our hybrid way of working combines remote flexibility with regular in-person collaboration to spark ideas and strengthen our teams. Many of our employees who live within commuting distance (90 minutes) from one of our Headquarter or Hub Offices (New York, Chicago, Detroit, Los Angeles) are required to work in the office 2-3 days per week including one Team Day. The minimum number of days may vary by office and role. Dentsu may designate other HQ or Hub offices at any time. Those who do not live near an office may be designated as a remote employee, depending on the role and business needs. Regardless of your work location, we expect you to be flexible to meet the needs of our Company and clients, which may include attendance in an office from time to time.\nThe anticipated base salary range for this position is $82,800 – $100,000. Placement within the salary range is based on a variety of factors, including relevant experience, knowledge, skills, and other factors permitted by law. \nBenefits available with this position include: \n·       Medical, vision, and dental insurance, \n·       Life insurance, \n·       Short-term and long-term disability insurance, \n·       401k, \n·       Flexible paid time off, \n·       At least 15 paid holidays per year, \n·       Paid sick and safe leave, and \n·       Paid parental leave. \nDentsu also complies with applicable state and local laws regarding employee leave benefits, including, but not limited to providing time off pursuant to the Colorado Healthy Families and Workplaces Act, in accordance with its plans and policies. For further details regarding Dentsu benefits, please visit www.dentsubenefitsplus.com. \nTo begin the application process, please click on the “Apply” button at the top of this job posting. Applications will be reviewed on an ongoing basis, and qualified candidates will be contacted for next steps.  #LI-RB1 #LI-Hybrid\n\nLocation:\nNew York\nBrand:\nDentsu Solutions\nTime Type:\nFull time\nContract Type:\nPermanent\nDentsu is committed to providing equal employment opportunities to all applicants and employees. We do this without regard to race, color, national origin, sex , sexual orientation, gender identity, age, pregnancy, childbirth or related medical conditions, ancestry, physical or mental disability, marital status, political affiliation, religious practices and observances, citizenship status, genetic information, veteran status, or any other basis protected under applicable federal, state, or local law. \n\n  \n\nDentsu is committed to providing reasonable accommodation to, among others, individuals with disabilities and disabled veterans. If you need an accommodation because of a disability to search and apply for a career opportunity with us, please send an e-mail to ApplicantAccommodations@dentsu.com by clicking on the link to let us  know the nature of your accommodation request and your contact information. We are here to support you.",
-   "pay": {
-    "summary": "$83K–$100K",
-    "ranges": [
-     {
-      "min": 82800,
-      "max": 100000,
-      "label": "",
-      "hourly": false,
-      "text": "$83K–$100K"
-     }
-    ],
-    "picked": {
-     "min": 82800,
-     "max": 100000,
-     "label": "",
-     "hourly": false,
-     "text": "$83K–$100K"
-    }
-   },
-   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
-   "firstSeen": "2026-12-10T06:11:19.145Z",
-   "track": "digital",
-   "score": 65,
-   "reasons": [
-    "NYC area",
-    "Growth / CRO",
-    "6+ yrs"
    ],
    "repostOf": null,
    "baseline": false
