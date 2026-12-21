@@ -18,7 +18,7 @@ const HEAD = {
   req: /\b(requirements?|knowledge,? skills,? (and|&) abilities|knowledge\/skills\/abilities|ksas?|position specifications|required|qualifications|must[- ]haves?|what you('ll)? (need|bring)|you have|who you are|about you|about you and the role|who we'?re looking for|the ideal candidate|ideal candidate|your experience|your background|what you('ll)? have|what we('?re| are) looking for|who we('?re| are) looking for|you should have|skills)\b/i,
   duty: /\b(responsibilities|key responsibilities|essential (duties|functions)|what you'?ll do|in this role|you will|the role|day[- ]to[- ]day|what you'?ll own|your impact)\b/i,
   // headings that end the requirements: pay, perks, company info
-  other: /^\W*(benefits|perks|compensation|salary|pay( range| transparency)?|what we offer|why (join|work)|about (us|the company|the team)$|our (values|culture|mission)|location|equal opportunity|how we work|life at)\b/i,
+  other: /^\W*(benefits|perks|compensation|salary|pay( range| transparency)?|what we offer|why (join|work)|about (us|the company|the team)$|our (values|culture|mission)|culture|location|equal opportunity|how we work|life at|why you'?ll love|what you'?ll love|working conditions|work(ing)? environment|physical (demands|requirements)|interview(ing)? process|hiring process|our process|what to expect)\b/i,
 };
 function sections(text) {
   const out = { req: [], pref: [], duty: [], other: [] };
@@ -43,6 +43,13 @@ function sections(text) {
   // "X and/or Y" (or "X or Y"): when one option is something you have, the line is met, so it can't cap or add a gap
   const HAVE = /\b(e-?commerce|dtc|direct[- ]to[- ]consumer|consumer|retail|web(sites?)?|landing pages?|marketing sites?|growth|conversion|cro|a\/b|experiment\w*|figma|responsive|digital)\b/i;
   for (const k of ['req', 'duty']) { const met = out[k].filter(l => /\band\/or\b|\bor\b/i.test(l) && HAVE.test(l)); out.met = (out.met || []).concat(met); out[k] = out[k].filter(l => !met.includes(l)); }
+  // a hard requirement with a "preferably / ideally / preferred / a plus" clause: the hard part stays Required, the rest is Preferred
+  const SOFT_CLAUSE = /(\s*[,;]\s*|\s+\(|\s+)(?=(preferably|ideally|bonus if|nice to have|with [^,.()]{0,60}(preferred|a (strong |big )?plus))\b)|\s*\((?=[^)]*\b(a (strong |big )?plus|preferred|preferably|ideally)\b)/i;
+  for (const k of ['req']) out[k] = out[k].flatMap(l => {
+    const m = l.match(SOFT_CLAUSE); if (!m || m.index < 15) return [l];
+    const hard = l.slice(0, m.index).replace(/[\s,;(]+$/, ''), rest = l.slice(m.index).replace(/^[\s,;(]+|\)\s*\.?$/g, '');
+    out.pref.push(rest.charAt(0).toUpperCase() + rest.slice(1)); return [hard];
+  });
   // a line marked as a plus or not required is preferred, even under a Requirements heading
   const soft = /\b(a plus|is a plus|are a plus|preferred|nice[- ]to[- ]have|bonus|not required)\b|^\W*(ideally|plus)\b/i;
   const isSoft = l => soft.test(l.replace(/\([^)]*\)/g, '')) && !/\(required\)/i.test(l);
@@ -99,6 +106,9 @@ function rate(text) {
     ? { status: 'Met', label: `You have ${YOUR_YEARS}+ years${+(y[2] || y[1]) < YOUR_YEARS - 2 ? ', above what they ask' : ''}`, bridge: '' }
     : { status: 'Partial', label: `Asks for ${y[1]}+ years`, bridge: '' };
   const hit = PROFILE.find(([, , re]) => re.test(text));
+  const STRONG = /^(E-commerce|Conversion|Figma)/;   // what your profile shows at an expert level
+  if (hit && hit[0] === 'Met' && /\b(lead\w*|expert\w*)\b/i.test(text) && !STRONG.test(hit[1])) return { status: 'Partial', label: hit[1] + ', at a lead or expert level', bridge: '' };
+  if (!hit && /\b(lead\w*|expert\w*)\b/i.test(text)) return { status: 'Partial', label: 'Asks for a lead or expert level', bridge: '' };
   if (hit) return { status: hit[0], label: hit[1] + (hit[0] === 'Partial' && /\b(lead\w*|expert\w*|advanced|deep)\b/i.test(text) ? ', at a lead or expert level' : ''), bridge: hit[3] || '' };
   return GENERIC.test(text) ? { status: 'Met', label: 'Core product design work', bridge: '' } : { status: 'Partial', label: 'Closest match is your general design experience', bridge: '' };
 }
@@ -106,7 +116,10 @@ function checkRequirements(s) {
   const items = [];
   // duties asking for more ownership in a discipline you cover: Partial or Missing and named as gaps, never a cap
   const OWN = /\b(lead\w*|own\w*|run\w*|establish\w*|build\w*|driv\w*|set(ting)? up|define\w*|champion\w*|facilitat\w*|moderat\w*)\b/i;
-  if (!s.reqFromDuties) for (const text of s.duty) { if (!OWN.test(text)) continue; const hit = PROFILE.find(([st, , re]) => st !== 'Met' && re.test(text)); if (hit) items.push({ text, kind: 'Duty', status: hit[0], label: hit[1] + (hit[0] === 'Partial' ? ', with more ownership than you have had' : ''), bridge: hit[3] || '' }); }
+  const asReq = new Set(s.reqFromDuties ? s.req : []);
+  for (const text of s.duty) { if (asReq.has(text)) continue;
+    const hit = PROFILE.find(([st, , re]) => st !== 'Met' && re.test(text));
+    if (hit) { const own = OWN.test(text) && hit[0] === 'Partial'; items.push({ text, kind: 'Duty', own, status: hit[0], label: hit[1] + (own ? ', with more ownership than you have had' : ''), bridge: hit[3] || '' }); } }
   for (const text of s.req) { const r = rate(text); if (r) items.push({ text, kind: /\(required\)/i.test(text) ? 'Required' : 'Required', ...r }); }
   for (const text of s.met || []) items.push({ text, kind: 'Required', status: 'Met', label: 'One of the options is yours', bridge: '' });
   for (const text of s.pref || []) { const r = rate(text); if (r) items.push({ text, kind: /\bplus|bonus\b/i.test(text) ? 'Plus' : 'Preferred', ...r }); }
@@ -330,7 +343,7 @@ export function gradeJob(job) {
   if (coreHit) capsHit.push({ cap: 'D+', why: `The core of the role is ${coreHit[1].replace(/^([A-Z])(?=[a-z])/, c => c.toLowerCase())}, which you don't have${q(coreHit[2].test(title) ? title : s.duty.find(l => coreHit[2].test(l)))}`, noStack: true });
   if (missing.length >= 2) capsHit.push({ cap: 'C-', why: `${missing.length} required items missing${q(missing[0].text.replace(/^[•\-*–·]\s*/, ''))}`, noStack: true });
   if (coreHit && !gaps.some(g => coreHit[2].test(g.gap))) gaps.unshift({ gap: coreHit[1] + ' as the core of the role', bridge: coreHit[3] || '' });
-  for (const x of reqs.filter(x => x.kind === 'Duty')) if (!gaps.some(g => g.gap === x.label)) gaps.push({ gap: x.label, bridge: x.bridge });
+  for (const x of reqs.filter(x => x.kind === 'Duty' && x.own)) if (!gaps.some(g => g.gap === x.label)) gaps.push({ gap: x.label, bridge: x.bridge });
   for (const m of missing) { const re = PROFILE.find(x => x[1] === m.label)[2]; if (!gaps.some(g => re.test(g.gap) || g.gap === m.label)) gaps.push({ gap: m.label, bridge: m.bridge }); }
   if (capsHit.length) {
     const stackable = capsHit.filter(c => !c.noStack);
