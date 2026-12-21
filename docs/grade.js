@@ -69,13 +69,15 @@ const PROFILE = [
   ['Missing', 'Managing designers', /\b(manag\w* (a team of |the )?designers|line manag\w*|direct reports?|hiring (and|&) (developing|growing)|build(ing)? (and lead(ing)?)? a design team)\b/i, 'None formal; you have not managed a design team'],
   ['Missing', 'Art direction or brand-led creative', /\b(art direct\w*|brand (identity|identities|creative|campaigns?)|campaign creative)\b/i, 'None honest; your work is conversion-focused web'],
   ['Missing', 'Regulated domain experience', /\b(hipaa|healthcare|health ?tech|clinical|fintech|banking|insurtech|insurance (industry|products?|carriers?|companies|domain|space)|legal tech|regulated (industr\w+|domains?|environments?))\b/i, 'None direct'],
-  ['Missing', '3D, game, motion or hardware design', /\b(3d|game (design|ui)|unity|unreal|hardware|industrial design|motion design)\b/i, 'None direct'],
-  ['Missing', 'Writing production code', /\b(production code|front[- ]end (development|engineering)|react|typescript|swift|kotlin)\b/i, 'None; you prototype, not ship code'],
+  ['Missing', '3D, game, motion or hardware design', /\b(3d|game (design|ui)|unity|unreal|hardware|industrial design|motion (design|graphics)|after effects|lottie|animation)\b/i, 'None direct'],
+  ['Missing', 'Writing production code', /\b(production code|front[- ]end (development|engineering|code)|react|typescript|swift|kotlin|vue|angular)\b/i, 'None; you prototype, not ship code'],
+  ['Missing', 'UX or design certification', /\b(certif\w+|nn\/g|nielsen norman|hfi|cuxp|google ux)\b/i, 'None; you hold no UX or design certifications'],
+  ['Missing', 'Formal user research (running or moderating studies)', /\b(conduct\w*|lead\w*|run\w*|moderat\w*|plan\w*|formal|own\w*)\b[^.;]{0,40}\b(user research|research|usability|interviews|studies)\b|\b(research|usability) (studies|methods|leadership|program)\b/i, 'Informal research and post-launch data reviews (GA4, Clarity)'],
+  ['Missing', 'Owning a design system', /\b(own|build|lead|establish|create|architect)\w*[^.,;]{0,30}design system|design system (owner|lead)/i, 'Systematic Figma component workflows, contributing not owning'],
   ['Partial', 'Brand guidelines', /\bbrand (guidelines|standards|systems?|voice)\b/i, 'Applied brand guidelines across e-commerce sites'],
   ['Partial', 'Running experiments yourself', /\b(a\/b|experiment\w*|split tests?|hypothes\w+)\b/i, 'Growth+ funnel tests, 2.23% CVR (small sample, directional)'],
   ['Partial', 'User research and usability testing', /\b(user research|usability|user interviews?|research\w*)\b/i, 'Informal research and post-launch data reviews'],
   ['Partial', 'Accessibility standards', /\b(accessib\w+|wcag|a11y|section 508)\b/i, 'WCAG-checked color palette in First 50 (Lab)'],
-  ['Partial', 'Owning a design system', /\b(own|build|lead|establish|create|architect)\w*[^.,;]{0,30}design system/i, 'Systematic Figma component workflows'],
   ['Partial', 'Data analysis', /\b(sql|data analysis|quantitative|analytics)\b/i, 'Reading GA4 and test results for conversion work'],
   ['Partial', 'Facilitation and workshops', /\b(workshops?|facilitat\w+)\b/i, 'Stakeholder reviews and handoffs'],
   ['Partial', 'Mentoring designers', /\bmentor\w*\b/i, 'Informal guidance; no formal mentoring'],
@@ -89,7 +91,7 @@ const PROFILE = [
   ['Met', 'Working style', /\b(agile|scrum|ambiguity|ownership|self[- ]starter|detail|curious|autonom\w+|remote)\b/i],
 ];
 const YOUR_YEARS = 10;
-const UNCLEAR = /\b(certif\w+|licens(e|ed) (to|in)|authoriz\w+ to work|work authorization|citizen\w*|clearance)\b/i;
+const UNCLEAR = /\b(licens(e|ed) (to|in)|authoriz\w+ to work|work authorization|citizen\w*|clearance)\b/i;   // certifications are known: you have none
 const GENERIC = /\b(design\w*|experiences?|systems thinking|cohesive|user[- ]centered|problem[- ]solv\w+|detail|craft|product)\b/i;
 function rate(text) {
   if (/\b(bachelor'?s?|degree|b\.?a\.?|b\.?s\.?|bfa|mfa|diploma)\b/i.test(text)) {
@@ -107,6 +109,14 @@ function rate(text) {
     : { status: 'Partial', label: `Asks for ${y[1]}+ years`, bridge: '' };
   const hit = PROFILE.find(([, , re]) => re.test(text));
   const STRONG = /^(E-commerce|Conversion|Figma)/;   // what your profile shows at an expert level
+  if (/\b(lead\w*|expert\w*|advanced|deep)\b/i.test(text)) {
+    const parts = text.replace(/^[^:]*:\s*/, '').split(/,|;|\band\b|\bor\b|\//).map(x => x.trim()).filter(x => x.length > 2);
+    if (parts.length >= 3) {
+      const deep = parts.filter(x => { const h = PROFILE.find(([, , re]) => re.test(x)); return h && h[0] === 'Met' && STRONG.test(h[1]); }).length;
+      return deep / parts.length > 0.5 ? { status: 'Met', label: `Expert level across a list: you cover ${deep} of ${parts.length} with real depth`, bridge: '' }
+        : { status: 'Partial', label: `Expert level across a list: you cover ${deep} of ${parts.length} with real depth`, bridge: '' };
+    }
+  }
   if (hit && hit[0] === 'Met' && /\b(lead\w*|expert\w*)\b/i.test(text) && !STRONG.test(hit[1])) return { status: 'Partial', label: hit[1] + ', at a lead or expert level', bridge: '' };
   if (!hit && /\b(lead\w*|expert\w*)\b/i.test(text)) return { status: 'Partial', label: 'Asks for a lead or expert level', bridge: '' };
   if (hit) return { status: hit[0], label: hit[1] + (hit[0] === 'Partial' && /\b(lead\w*|expert\w*|advanced|deep)\b/i.test(text) ? ', at a lead or expert level' : ''), bridge: hit[3] || '' };
@@ -115,11 +125,11 @@ function rate(text) {
 function checkRequirements(s) {
   const items = [];
   // duties asking for more ownership in a discipline you cover: Partial or Missing and named as gaps, never a cap
-  const OWN = /\b(lead\w*|own\w*|run\w*|establish\w*|build\w*|driv\w*|set(ting)? up|define\w*|champion\w*|facilitat\w*|moderat\w*)\b/i;
+  const OWN = /\b(lead\w*|own\w*|run\w*|conduct\w*|plan\w*|establish\w*|build\w*|driv\w*|set(ting)? up|define\w*|champion\w*|facilitat\w*|moderat\w*)\b/i;
   const asReq = new Set(s.reqFromDuties ? s.req : []);
   for (const text of s.duty) { if (asReq.has(text)) continue;
     const hit = PROFILE.find(([st, , re]) => st !== 'Met' && re.test(text));
-    if (hit) { const own = OWN.test(text) && hit[0] === 'Partial'; items.push({ text, kind: 'Duty', own, status: hit[0], label: hit[1] + (own ? ', with more ownership than you have had' : ''), bridge: hit[3] || '' }); } }
+    if (hit) { const own = OWN.test(text); items.push({ text, kind: 'Duty', own, status: hit[0], label: hit[1] + (own && hit[0] === 'Partial' ? ', with more ownership than you have had' : ''), bridge: hit[3] || '' }); } }
   for (const text of s.req) { const r = rate(text); if (r) items.push({ text, kind: /\(required\)/i.test(text) ? 'Required' : 'Required', ...r }); }
   for (const text of s.met || []) items.push({ text, kind: 'Required', status: 'Met', label: 'One of the options is yours', bridge: '' });
   for (const text of s.pref || []) { const r = rate(text); if (r) items.push({ text, kind: /\bplus|bonus\b/i.test(text) ? 'Plus' : 'Preferred', ...r }); }
@@ -414,7 +424,7 @@ export function gradeJob(job) {
   salary = salary ? String(salary) : '';
 
   return {
-    overall: letter, verdict, why, capLine, reqs,
+    overall: letter, verdict, why, capLine, reqs, dutyCount: s.duty.length - (s.reqFromDuties ? s.req.length : 0),
     roleGrade: toLetter(avg(roleCrit)), lifeGrade: lifeAvg == null ? '?' : toLetter(lifeAvg),
     role: roleCrit, life: lifeCrit, gaps, flags: [...new Set(flags)], resume, outreach, salary,
     weighted: Math.round(weighted * 10) / 10,
