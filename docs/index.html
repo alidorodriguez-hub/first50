@@ -153,6 +153,11 @@ main{max-width:1240px;margin:0 auto;padding:16px max(4vw,16px) 48px}
 .tk .facts{font-size:13px;margin-top:4px}
 .tk select{width:100%;margin-top:8px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:0 8px;font-size:14px}
 .bbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 12px}
+.bsearch{display:flex;align-items:center;gap:8px;flex:1 1 260px;max-width:420px;padding:0 6px 0 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--mute)}
+.bsearch:focus-within{border-color:var(--hot);box-shadow:0 0 0 3px color-mix(in srgb,var(--hot) 25%,transparent)}
+.bsearch input{flex:1;min-width:0;border:0;background:none;color:var(--ink);font:inherit;padding:10px 0;outline:none}
+.bsearch input::-webkit-search-cancel-button{display:none}
+.bqx{border:0;background:none;color:var(--mute);font-size:20px;line-height:1;padding:4px 8px;cursor:pointer;border-radius:6px}.bqx:hover{color:var(--ink)}
 .alert{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--hot);border-radius:12px;padding:12px 14px;margin:0 0 10px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
 .alert p{margin:0;flex:1 1 260px;font-size:15px}.alert p small{display:block;color:var(--mute)}
 .alert.ghost{border-left-color:#9a9ea6}
@@ -196,7 +201,7 @@ details.add summary{font-weight:600;cursor:pointer;min-height:28px}
         <button class="b p" type="submit">Add to Applied</button>
       </form>
     </details>
-    <div class="bbar"><button class="b" id="selBtn">Select jobs</button><span class="meta" id="demoNote" hidden>Sample board · <button class="lnk" id="clearDemo">Clear it</button></span></div>
+    <div class="bbar"><label class="bsearch"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><input id="bq" type="search" placeholder="Search company, role or notes" aria-label="Search the board" autocomplete="off"><button type="button" class="bqx" id="bqx" aria-label="Clear search" hidden>×</button></label><span class="meta" id="bqn" aria-live="polite"></span><button class="b" id="selBtn">Select jobs</button><span class="meta" id="demoNote" hidden>Sample board · <button class="lnk" id="clearDemo">Clear it</button></span></div>
     <section class="iv" id="interviews" aria-label="Interviewing"></section>
     <div class="board" id="board"></div>
     <section class="iv fu" id="followups" aria-label="Follow up"></section>
@@ -572,6 +577,10 @@ function render(){
  $('starred').innerHTML=stars.length?stars.map(card).join(''):'<p class="empty">Star jobs you want to come back to before applying.</p>';
  autoFollow();
  const items=Object.values(st.tracked);
+ // board search: company, role, location or notes; every section and column shows only the matches
+ const bq=($('bq')?.value||'').trim().toLowerCase();
+ const shown=bq?items.filter(t=>[t.job.company,t.job.title,t.job.location,t.note,t.outreachWho].join(' ').toLowerCase().includes(bq)):items;
+ if($('bqn'))$('bqn').textContent=bq?(shown.length?`${shown.length} match${shown.length>1?'es':''}`:'No jobs match'):'';if($('bqx'))$('bqx').hidden=!bq;
  const due=items.filter(t=>t.status==='Follow up');
  const ghosts=items.filter(t=>['Applied','Follow up'].includes(t.status)&&idle(t));
  const snoozed=st.ghostSnooze&&Date.now()<st.ghostSnooze;
@@ -593,11 +602,11 @@ function render(){
    <input type="checkbox" class="ck" aria-label="Select ${esc(t.job.title)}"${picked.has(t.job.key)?' checked':''}>
    <button class="open" data-a="details"><h4>${esc(t.job.title)}</h4><div class="meta">${esc(t.job.company)} · applied ${new Date(t.added).toLocaleDateString(undefined,{month:'short',day:'numeric'})}</div>${facts(t.job)}${tags(t)}</button>
    <div class="trow"><select aria-label="Status">${STATUS.map(o=>`<option${o===c?' selected':''}>${o}</option>`).join('')}</select><button class="trash" data-del="${esc(t.job.key)}" aria-label="Remove ${esc(t.job.title)} from board"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 5h11M7.5 5V3.5h3V5M5 5l.8 9.2c.05.7.6 1.3 1.3 1.3h3.8c.7 0 1.25-.6 1.3-1.3L13 5M7.6 8v4.5M10.4 8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>`;
- const section=(id,c,sort,empty)=>{const list=items.filter(t=>t.status===c).sort(sort);
+ const section=(id,c,sort,empty)=>{const list=shown.filter(t=>t.status===c).sort(sort);
   $(id).innerHTML=`<h2><i></i>${c} <span class="num">${list.length}</span>${list.length?`<button class="all" data-col="${c}">Select all</button>`:''}</h2>${list.length?`<div class="ivg">${list.map(t=>tkCard(t,c)).join('')}</div>`:`<p class="none">${empty}</p>`}`};
  section('interviews','Interviewing',(a,b)=>b.updated-a.updated,'No interviews yet. Move a job here when you hear back, and it stays up top for thank-you notes and follow-ups.');
  section('followups','Follow up',(a,b)=>String(a.followUp).localeCompare(String(b.followUp)),'No follow-ups yet. Jobs you set a follow-up date on after outreach land here, soonest first.');
- $('board').innerHTML=BOARD_COLS.map(([c,col])=>{const list=items.filter(t=>t.status===c).sort((a,b)=>c==='Follow up'?String(a.followUp).localeCompare(String(b.followUp)):b.updated-a.updated);
+ $('board').innerHTML=BOARD_COLS.map(([c,col])=>{const list=shown.filter(t=>t.status===c).sort((a,b)=>c==='Follow up'?String(a.followUp).localeCompare(String(b.followUp)):b.updated-a.updated);
   return `<div class="col"><h2><i style="background:${col}"></i>${c}${list.length?`<button class="all" data-col="${c}">Select all</button>`:''}<span class="num">${list.length}</span></h2><div class="cards">${list.map(t=>tkCard(t,c)).join('')||'<p class="meta">Empty</p>'}</div></div>`}).join('');
  $('batch').hidden=!(selecting&&view==='board');
  $('bCount').textContent=`${picked.size} selected`;
@@ -812,6 +821,11 @@ render();
 $('syncGo').addEventListener('click',()=>{const t=$('syncTok').value;if(t.trim().length<20){Sync.show('Paste the whole token first.');return}$('syncTok').value='';Sync.connect(t)});
 $('syncNow').addEventListener('click',()=>Sync.run());$('syncOff2').addEventListener('click',()=>Sync.off());
 Sync.show();Sync.run();
+$('bq').addEventListener('input',()=>render());
+$('bq').addEventListener('keydown',e=>{if(e.key==='Escape'){$('bq').value='';render()}});
+$('bqx').addEventListener('click',()=>{$('bq').value='';render();$('bq').focus()});
+// press / to search the board
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!/input|textarea|select/i.test(document.activeElement?.tagName||'')&&!$('vBoard').hidden){e.preventDefault();$('bq').focus()}});
 // pick up new jobs from the checker while the app stays open
 setInterval(()=>{if(document.hidden||data===SAMPLE)return;fetch('data/jobs.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.updated!==data.updated){d.jobs.forEach(enrich);data=d;render()}}).catch(()=>{})},5*60*1000);
 fetch('data/jobs.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{d.jobs.forEach(enrich);data=d;render()})
