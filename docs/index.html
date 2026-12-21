@@ -686,7 +686,8 @@ function sheet(k){
    ${(()=>{const rq=(g.reqs||[]).filter(x=>x.kind==='Required'||!x.kind),opt=(g.reqs||[]).filter(x=>x.kind&&x.kind!=='Required');
     const li=x=>`<li><span class="st ${x.status.toLowerCase()}">${x.status}</span><span>${esc(x.text.replace(/^[•\-*–·]\s*/,''))}<small>${esc(x.label)}</small></span></li>`;
     return (rq.length?`<h4>Requirements check · ${['Met','Partial','Missing','Unclear'].map(k=>[k,rq.filter(x=>x.status===k).length]).filter(([k,n])=>n||k!=='Unclear').map(([k,n])=>`${n} ${k.toLowerCase()}`).join(', ')}</h4><ul class="rq">${rq.map(li).join('')}</ul>`:'')
-     +(opt.length?`<h4>Preferred and plus · never a gap or a cap</h4><ul class="rq opt">${opt.map(x=>li({...x,label:x.kind+' · '+x.label})).join('')}</ul>`:'')})()}
+     +(opt.some(x=>x.kind==='Duty')?`<h4>From the duties · named as gaps, never a cap</h4><ul class="rq">${opt.filter(x=>x.kind==='Duty').map(li).join('')}</ul>`:'')
+     +(opt.some(x=>x.kind!=='Duty')?`<h4>Preferred and plus · never a gap or a cap</h4><ul class="rq opt">${opt.filter(x=>x.kind!=='Duty').map(x=>li({...x,label:x.kind+' · '+x.label})).join('')}</ul>`:'')})()}
    ${g.gaps?.length?`<h4>Real gaps and the closest honest bridge</h4><ul class="gaps">${g.gaps.map(x=>`<li><span>${esc(x.gap)}<small>${esc(x.bridge)}</small></span></li>`).join('')}</ul>`:''}
    ${g.flags?.length?`<h4>Red flags</h4><p class="flagl">${g.flags.map(esc).join(' · ')}</p>`:''}
    ${g.resume?`<h4>Next steps</h4><dl class="next"><dt>Resume</dt><dd>${esc(g.resume)}</dd><dt>Outreach</dt><dd>${esc(g.outreach)}</dd>${g.salary?`<dt>Salary entry</dt><dd><span class="num">${esc(g.salary)}</span> <button class="lnk" data-copy="${esc(g.salary)}">Copy</button></dd>`:''}</dl>`:''}
