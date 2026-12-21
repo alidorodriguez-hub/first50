@@ -61,7 +61,7 @@ const LABEL = /(zone|tier|geo|region|band)\s*([0-9]+|[a-d]|one|two|three)\b|new 
 const MINE = /new york|\bnyc\b|long island|melville|(zone|tier|geo|region)\s*(1|a|one)\b/i;
 
 const val = s => { const k = /k/i.test(s); const v = parseFloat(s.replace(/[,\s$kK]/g, '')); return k ? v * 1000 : v; };
-const money = v => v >= 1000 ? `$${Math.round(v / 1000)}K` : `$${v}`;
+const money = v => v >= 10000 ? `$${Math.round(v / 1000)}K` : `$${Math.round(v).toLocaleString("en-US")}`;
 
 export function extractPay(text, atsPay = '') {
   // older saves may still hold entities, and Greenhouse puts the dash between pay spans: "$60,000&mdash;$140,000"
@@ -71,14 +71,16 @@ export function extractPay(text, atsPay = '') {
     let a = val(m[1]), b = val(m[2]);
     if (a < 1000 && b >= 1000) a *= 1000;
     const after = src.slice(m.index + m[0].length, m.index + m[0].length + 40);
-    const hourly = b < 500 && /^\s*(\/|per|an?)\s*(hour|hr)/i.test(after);
-    if (!hourly && !(a >= 20000 && b >= a && b <= 1e6)) continue;
+    const hourly = b < 500 && /^\s*(usd\s*)?(\/|per|an?)\s*(hour|hr)/i.test(after);
+    // pay in any period: per month x12, per week x52, per hour x2080
+    const period = hourly ? 'hour' : /^\s*(usd\s*)?(\/|per|a)\s*(month|mo)\b/i.test(after) ? 'month' : /^\s*(usd\s*)?(\/|per|a)\s*(week|wk)\b/i.test(after) ? 'week' : 'year';
+    if (period === 'year' && !(a >= 20000 && b >= a && b <= 1e6)) continue;
     const before = src.slice(Math.max(0, m.index - 90), m.index).split('\n').pop();
     const near = (after.match(/^\s*\(([^)]{2,40})\)/) || [])[1] || '';
     const labels = [...`${before} ${near}`.matchAll(LABEL)].map(x => x[0]);
     const label = labels.length ? labels[labels.length - 1].trim().replace(/\b\w/g, c => c.toUpperCase()) : '';
     if (ranges.some(r => r.min === a && r.max === b)) continue;
-    ranges.push({ min: a, max: b, label, hourly, text: `${money(a)}–${money(b)}${hourly ? '/hr' : ''}` });
+    ranges.push({ min: a, max: b, label, hourly, period, text: `${money(a)}–${money(b)}${{ hour: '/hr', month: '/month', week: '/week', year: '' }[period]}` });
   }
   if (!ranges.length) {   // a pay table: a "Low  High" header row, then rows like "Long Island/Melville  $90,400  $132,700"
     const lines = src.split('\n');
@@ -97,9 +99,13 @@ export function extractPay(text, atsPay = '') {
   if (!ranges.length) {   // a single rate: "$65/hr", "$65 an hour", "$120,000 per year"
     const h = src.match(/\$\s?(\d{2,3}(?:\.\d{1,2})?)\s*(?:\/\s*|per\s+|an?\s+)(?:hour|hr)\b/i);
     const y = src.match(/\$\s?(\d{2,3}(?:,\d{3})|\d{2,3}\s?[kK])\s*(?:\/\s*|per\s+|a\s+)(?:year|yr|annum)\b/i);
-    if (h) { const v = +h[1]; ranges.push({ min: v, max: v, label: '', hourly: true, text: `$${v}/hr` }); }
+    const mo = src.match(/\$\s?(\d{1,3}(?:,\d{3})*(?:\.\d{2})?)\s*(?:usd\s*)?(?:\/\s*|per\s+|a\s+)(month|mo|week|wk)\b/i);
+    if (h) { const v = +h[1]; ranges.push({ min: v, max: v, label: '', hourly: true, period: 'hour', text: `$${v}/hr` }); }
+    else if (mo) { const v = val(mo[1]), per = /^w/i.test(mo[2]) ? 'week' : 'month'; ranges.push({ min: v, max: v, label: '', hourly: false, period: per, text: `${money(v)}/${per}` }); }
     else if (y) { const v = val(y[1]); if (v >= 20000) ranges.push({ min: v, max: v, label: '', hourly: false, text: money(v) }); }
   }
+  const MULT = { hour: 2080, month: 12, week: 52, year: 1 };
+  for (const r of ranges) { const k = MULT[r.period || (r.hourly ? 'hour' : 'year')]; r.annualMin = Math.round(r.min * k); r.annualMax = Math.round(r.max * k); }
   const picked = ranges.find(r => MINE.test(r.label)) || ranges[0] || null;
   const summary = picked ? picked.text + (picked.label && ranges.length > 1 ? ` (${picked.label})` : '') : '';
   return { summary, ranges, picked };

@@ -12,30 +12,44 @@ const pts = l => [1, 2.5, 3.5, 4, 4.5, 5.3, 6.5, 7.5, 8, 8.5, 9.2][RANK.indexOf(
 
 // ---------- 1. Split the posting into required / preferred / duties ----------
 // lines that are never requirements: physical demands, accommodation and EEO text, pay, benefits, travel
-const NOT_REQ = /\b(final offer|offer will (depend|be based)|base (salary|pay)|total compensation|equity|bonus eligib\w+|scam|fraud\w*|phishing|never (ask|request) (you )?(for )?(money|payment|bank)|official (email|domain)|@[a-z0-9-]+\.(com|io|co)\b|our mission|we are an? |we'?re an? |founded in|headquartered|our values|core values|candidates? (located|based|living) in|preference (will be given|for candidates)|must (reside|live) in|located within|time ?zone preference|internet (connection|access|speed)|high[- ]speed internet|reliable internet|home office (setup|equipment)|equipment (will be )?provided|company[- ]provided (laptop|equipment)|originally posted|posted on|interview process|hiring process|phone screen|take[- ]home|portfolio review round|next steps in our|award[- ]winning|awards?\b|best (places|companies) to work|great place to work|named (one of|a top)|recognized (as|by)|our culture|work environment|office environment|noise level|extended periods|operate (standard )?(office )?equipment|use of (a )?(computer|office equipment)|standard office equipment|driver'?s'? licen[sc]e|driving licen[sc]e|proof of (auto |car |vehicle )?insurance|reliable transportation|own (a )?(car|vehicle)|lift|lifting|pounds|lbs\b|close vision|manual dexterity|prolonged (sitting|standing)|reasonable accommodation|equal (employment )?opportunity|eeo\b|regardless of (race|age)|background check|drug (test|screen)|e-?verify|salary|compensation|pay range|401\(?k|health insurance|pto\b|paid time off|benefits|travel(ing)? (up to|is|of|requirements?)|days (or fewer )?per year)\b|\$\s?\d{2,3}(,\d{3}|k)/i;
+const NOT_REQ = /^\W*(type|trial|reports to|details|start date|contract (length|duration)|duration|employment type)\s*:|\b(to apply|please (send|include|submit|attach)|apply (via|through|with|by)|include a link|cover letter|final offer|offer will (depend|be based)|base (salary|pay)|total compensation|equity|bonus eligib\w+|scam|fraud\w*|phishing|never (ask|request) (you )?(for )?(money|payment|bank)|official (email|domain)|@[a-z0-9-]+\.(com|io|co)\b|our mission|we are an? |we'?re an? |founded in|headquartered|our values|core values|candidates? (located|based|living) in|preference (will be given|for candidates)|must (reside|live) in|located within|time ?zone preference|internet (connection|access|speed)|high[- ]speed internet|reliable internet|home office (setup|equipment)|equipment (will be )?provided|company[- ]provided (laptop|equipment)|originally posted|posted on|interview process|hiring process|phone screen|take[- ]home|portfolio review round|next steps in our|award[- ]winning|awards?\b|best (places|companies) to work|great place to work|named (one of|a top)|recognized (as|by)|our culture|work environment|office environment|noise level|extended periods|operate (standard )?(office )?equipment|use of (a )?(computer|office equipment)|standard office equipment|driver'?s'? licen[sc]e|driving licen[sc]e|proof of (auto |car |vehicle )?insurance|reliable transportation|own (a )?(car|vehicle)|lift|lifting|pounds|lbs\b|close vision|manual dexterity|prolonged (sitting|standing)|reasonable accommodation|equal (employment )?opportunity|eeo\b|regardless of (race|age)|background check|drug (test|screen)|e-?verify|salary|compensation|pay range|401\(?k|health insurance|pto\b|paid time off|benefits|travel(ing)? (up to|is|of|requirements?)|days (or fewer )?per year)\b|\$\s?\d{2,3}(,\d{3}|k)/i;
 const TOOLS_RE = /\b(figma|sketch|jira|adobe|photoshop|illustrator|html|css|react)\b/i;
 const HEAD = {
-  pref: /\b(nice[- ]to[- ]have|preferred|bonus|plus(es)?\b|extra credit|ideally|it'?s a plus)/i,
-  req: /\b(requirements?|knowledge,? skills,? (and|&) abilities|knowledge\/skills\/abilities|ksas?|position specifications|required|qualifications|must[- ]haves?|what you('ll)? (need|bring)|you have|who you are|about you|about you and the role|who we'?re looking for|the ideal candidate|ideal candidate|your experience|your background|what you('ll)? have|what we('?re| are) looking for|who we('?re| are) looking for|you should have|skills)\b/i,
+  pref: /\b(great fit if|bonus points|nice[- ]to[- ]have|preferred|bonus|plus(es)?\b|extra credit|ideally|it'?s a plus)/i,
+  req: /\b(requirements?|what you'?ll need|our ideal candidate|knowledge,? skills,? (and|&) abilities|knowledge\/skills\/abilities|ksas?|position specifications|required|qualifications|must[- ]haves?|what you('ll)? (need|bring)|you have|who you are|about you|about you and the role|who we'?re looking for|the ideal candidate|ideal candidate|your experience|your background|what you('ll)? have|what we('?re| are) looking for|who we('?re| are) looking for|you should have|skills)\b/i,
   duty: /\b(responsibilities|key responsibilities|essential (duties|functions)|what you'?ll do|in this role|you will|the role|day[- ]to[- ]day|what you'?ll own|your impact)\b/i,
+  // screening lines: shown as information, never scored
+  screen: /^\W*(not a (good |great )?fit if|this (role|job|position) (is|isn'?t) not for|this (role|job) isn'?t for|not for you if|not for)\b/i,
+  // a tool list ("Design Stack") is one item
+  stack: /^\W*((our|design|tech|product) )?(stack|tool ?kit|tools we use|our tools)\W*$/i,
   // headings that end the requirements: pay, perks, company info
-  other: /^\W*(benefits|perks|compensation|salary|pay( range| transparency)?|what we offer|why (join|work)|about (us|the company|the team)$|our (values|culture|mission)|culture|location|equal opportunity|how we work|life at|why you'?ll love|what you'?ll love|working conditions|work(ing)? environment|physical (demands|requirements)|interview(ing)? process|hiring process|our process|what to expect)\b/i,
+  other: /^\W*(details|type|trial( period)?|reports to|how to apply|to apply|application (process|instructions)|why [A-Z][\w.]*( perks)?$|benefits|perks|compensation|salary|pay( range| transparency)?|what we offer|why (join|work)|about (us|the company|the team)$|our (values|culture|mission)|culture|location|equal opportunity|how we work|life at|why you'?ll love|what you'?ll love|working conditions|work(ing)? environment|physical (demands|requirements)|interview(ing)? process|hiring process|our process|what to expect)\b/i,
 };
 export function sections(text) {
-  const out = { req: [], pref: [], duty: [], other: [] };
+  const out = { req: [], pref: [], duty: [], other: [], screen: [], stack: [] };
+  let sawReqHead = false;
   let cur = 'other';
   // a paragraph of labeled sub-items ("Portfolio Excellence: ... Advanced Figma Expertise: ...") becomes one item per label
   // a section header in the middle of a line ("Remote, US Key Responsibilities: ...") starts its own line
   const HEADS_INLINE = /\s*\b(Key Responsibilities|Responsibilities|What You'?ll Do|What You Will Do|What You'?ll Bring|What You Will Bring|What We'?re Looking For|Minimum Qualifications|Preferred Qualifications|Basic Qualifications|Qualifications|Requirements|About You|Nice to Have|Bonus Points|Benefits|Perks|Why You'?ll Love[^:\n]{0,30}|(?:Desired|Required|Preferred|Minimum) (?:Hardware and Software |Technical )?(?:Competencies|Skills|Education and Experience|Education|Experience|Qualifications))\s*:?\s+(?=[A-Z0-9•\-*])/g;
   const src = String(text || '').replace(HEADS_INLINE, (m, h) => `\n${h}:\n`);
   // run-on items split at each label: "Master Journey Mapping: ... Workshop Facilitation: ..."
-  const split = src.split('\n').flatMap(l => l.split(/(?<=[a-z0-9)]\.)\s+(?=[A-Z0-9])/)).flatMap(l => l.split(/(?<=[.;!])\s+(?=[A-Z][\w&/'’-]*(?:\s+[A-Z&][\w&/'’-]*){0,4}:\s)|\s+(?=[A-Z][a-z&/'’-]+(?:\s+[A-Z&][\w&/'’-]*){1,4}:\s)/));
+  // one bullet is one item, label and all; only a run-on paragraph splits at sentences and labels
+  const split = []; let nextIsBullet = false;
+  for (const l of src.split('\n')) {
+    const t = l.trim(); if (/^[•\-*–·]$/.test(t)) { nextIsBullet = true; continue; }
+    const bullet = nextIsBullet || /^([•\-*–·]|\d+[.)])\s/.test(t); nextIsBullet = false;
+    if (bullet || t.length < 160) { split.push(l); continue; }
+    split.push(...l.split(/(?<=[a-z0-9)]\.)\s+(?=[A-Z0-9])/).flatMap(x => x.split(/(?<=[.;!])\s+(?=[A-Z][\w&/'’-]*(?:\s+[A-Z&][\w&/'’-]*){0,4}:\s)|\s+(?=[A-Z][a-z&/'’-]+(?:\s+[A-Z&][\w&/'’-]*){1,4}:\s)/)));
+  }
   for (const raw of split) {
     const line = raw.trim(); if (!line || !/[a-z]{3}/i.test(line)) continue;   // blank or bullet-only lines are never items
+    if (cur === 'stack' && line.split(/\s+/).length <= 4 && !HEAD.other.test(line) && !HEAD.req.test(line) && !HEAD.screen.test(line)) { out.stack.push(line.replace(/^[•\-*–·]\s*/, '')); continue; }
+    if (/^\W*(you'?d|you would|you'?ll) be a great fit if\b/i.test(line) && line.length < 70) { cur = 'pref'; continue; }
     if (line.split(/\s+/).length <= 3 && /\.$/.test(line) && !TOOLS_RE.test(line)) continue;   // a value label like "Take ownership."
     // a heading is short: a bullet, or a line of more than 6 words ("Proficiency in Figma ... (required)"), is content
     const isHead = line.length < 70 && !/[.!]$/.test(line) && !/^([•\-*–·]|\d+[.)])\s/.test(line) && line.split(/\s+/).length <= 6 && !/\b(is|are) (a |an )?(strong |big |huge )?(plus|bonus)\b/i.test(line);
-    if (isHead) { if (HEAD.other.test(line)) { cur = 'other'; continue; } const k = ['pref', 'req', 'duty'].find(k => HEAD[k].test(line)); if (k) { cur = k; continue; }
+    if (isHead) { if (HEAD.screen.test(line)) { cur = 'screen'; continue; } if (HEAD.stack.test(line)) { cur = 'stack'; continue; } if (HEAD.other.test(line)) { cur = 'other'; continue; } const k = ['pref', 'req', 'duty'].find(k => HEAD[k].test(line)); if (k) { cur = k; if (k === 'req') sawReqHead = true; continue; }
       // a sub-heading like "Education:" or "Position Specifications" is a label, not a requirement
       // a standalone Title Case line ("Desired Hardware and Software Competencies") is a label, never an item
       const words = line.replace(/:$/, '').split(/\s+/), caps = words.filter(w => /^[A-Z&]/.test(w)).length;
@@ -46,6 +60,9 @@ export function sections(text) {
     const inline = ['pref', 'req'].find(k => new RegExp('^(' + HEAD[k].source + ')\\s*[:\\-]', 'i').test(line));
     out[inline || cur].push(line);
   }
+  if (out.stack.length) out.req.push(out.stack.join(', '));   // the whole stack is one item
+  out.req.push(...out.pref.filter(l => /\(required\)/i.test(l))); out.pref = out.pref.filter(l => !/\(required\)/i.test(l));   // "(required)" wins, even in a "great fit if" list
+  if (sawReqHead && !out.req.length) out.incomplete = true;   // a requirements header with nothing read under it
   // No headings found: treat everything as required (never inflate)
   if (!out.req.length && !out.duty.length) { out.req = out.other; out.other = []; }
   else if (!out.req.length && out.duty.length) { out.req = out.duty.slice(0, Math.ceil(out.duty.length / 2)); out.reqFromDuties = true; }   // no Qualifications: the first half of the duties stand in
@@ -84,6 +101,7 @@ const PROFILE = [
   ['Missing', 'UX or design certification', /\b(certif\w+|nn\/g|nielsen norman|hfi|cuxp|google ux)\b/i, 'None; you hold no UX or design certifications'],
   ['Missing', 'Formal user research (running or moderating studies)', /\b(conduct\w*|lead\w*|run\w*|moderat\w*|plan\w*|formal|own\w*)\b[^.;]{0,40}\b(user research|research|usability|interviews|studies)\b|\b(research|usability) (studies|methods|leadership|program)\b/i, 'Informal research and post-launch data reviews (GA4, Clarity)'],
   ['Missing', 'Owning a design system', /\b(own|build|lead|establish|create|architect)\w*[^.,;]{0,30}design system|design system (owner|lead)/i, 'Systematic Figma component workflows, contributing not owning'],
+  ['Met', 'CRO and analytics-informed design', /\b(cro|conversion rate optimi[sz]ation|cro fundamentals|analytics[- ]informed|data[- ]informed|data[- ]driven (design|decisions?)|informed by (data|analytics))\b/i],
   ['Partial', 'Brand guidelines', /\bbrand (guidelines|standards|systems?|voice)\b/i, 'Applied brand guidelines across e-commerce sites'],
   ['Partial', 'Running experiments yourself', /\b(a\/b|experiment\w*|split tests?|hypothes\w+)\b/i, 'Growth+ funnel tests, 2.23% CVR (small sample, directional)'],
   ['Partial', 'User research and usability testing', /\b(user research|usability|user interviews?|research\w*)\b/i, 'Informal research and post-launch data reviews'],
@@ -105,6 +123,8 @@ const concept = l => l.split(' · ')[0];   // a label without the quoted words
 // tools your profile shows; anything else named is checked one by one
 const MY_TOOLS = /^(figma|figjam|jira|google analytics|ga4|microsoft clarity|clarity|wix|claude)$/i;
 const TOOLS = /\b(figma|figjam|sketch|adobe xd|xd|photoshop|illustrator|indesign|after effects|adobe creative (suite|cloud)|jira|confluence|miro|mural|maze|usertesting|hotjar|google analytics|ga4|microsoft clarity|fullstory|amplitude|mixpanel|optimizely|vwo|shopify|webflow|framer|protopie|principle|invision|zeplin|notion|asana|lovable|wix|claude|chatgpt|copilot|dovetail|lookback|tableau|looker)\b/gi;
+const TOOL_KIN = [/^(hotjar|contentsquare|fullstory|microsoft clarity|clarity|crazy ?egg|mouseflow|quantum metric|heap|lucky orange)$/i, /^(google analytics|ga4|amplitude|mixpanel|adobe analytics|heap)$/i, /^(figma|sketch|adobe xd|xd|invision)$/i, /^(jira|asana|linear|trello|monday|clickup)$/i];
+const kinOfMine = t => TOOL_KIN.some(g => g.test(t) && ['figma', 'jira', 'google analytics', 'ga4', 'microsoft clarity', 'clarity'].some(m => g.test(m)));
 const INFORMAL = /^(Formal user research|Owning a design system)/;   // you have informal experience in these
 const UNCLEAR = /\b(licens(e|ed) (to|in)|authoriz\w+ to work|work authorization|citizen\w*|clearance)\b/i;   // certifications are known: you have none
 const GENERIC = /\b(design(ing|ed|s)?\b(?! (agency|requests?))|systems thinking|cohesive|user[- ]centered|problem[- ]solv\w+|detail|craft)\b/i;
@@ -121,8 +141,8 @@ function rate(text) {
   if (/\b(ai|llms?|gen ?ai|generative|chatgpt|claude|copilot|lovable)\b/i.test(body)) return { status: 'Met', label: 'AI-assisted workflow' + why(/\b(ai[\w -]{0,20}|llms?|gen ?ai|generative \w+|chatgpt|claude|copilot|lovable)\b/i, body), bridge: 'Prototyping and research synthesis with Claude' };
   // named tools, one by one
   const tools = (body.match(TOOLS) || []).filter((t, i, a) => a.findIndex(x => x.toLowerCase() === t.toLowerCase()) === i);   // as written in the posting
-  if (tools.length && !/\b(such as|including|for example|e\.g\.)\b/i.test(body)) {
-    const mine = tools.filter(t => MY_TOOLS.test(t)), other = tools.filter(t => !MY_TOOLS.test(t));
+  if (tools.length && !/\b(such as|including|for example|e\.g\.?|like)(?!\w)/i.test(body)) {
+    const mine = tools.filter(t => MY_TOOLS.test(t) || kinOfMine(t)), other = tools.filter(t => !MY_TOOLS.test(t) && !kinOfMine(t));
     const any = /\bor\b/i.test(body);
     if (!other.length || (any && mine.length)) return { status: 'Met', label: `Tools you use: ${mine.join(', ')}`, bridge: '' };
     if (!mine.length) return { status: 'Unclear', label: `Verify: ${other.join(', ')}`, bridge: '' };   // tools your profile doesn't mention
@@ -131,13 +151,16 @@ function rate(text) {
   // "such as / including / for example / e.g.": the list is examples, covering one earns it
   const ex = body.match(/^(.*?)\b(such as|including|for example|e\.g\.?|like)\b[,:]?\s*(.+)$/i);
   if (ex) {
-    const items = ex[3].replace(/[).]+$/, '').split(/\s*[,;]\s*(?:and\s+|or\s+)?|\s+(?:and|or)\s+/).filter(x => x.length > 1);
-    const hits = items.map(x => { const h = PROFILE.find(([, , re]) => re.test(x)); const t = (x.match(TOOLS) || [])[0]; return t ? [MY_TOOLS.test(t) ? 'Met' : 'Unclear', x] : h ? [h[0], x] : null; }).filter(Boolean);
+    const items = ex[3].replace(/^[.\s:,]+/, '').replace(/[).]+$/, '').split(/\s*[,;]\s*(?:and\s+|or\s+)?|\s+(?:and|or)\s+/).filter(x => x.length > 1);
+    const hits = items.map(x => { const h = PROFILE.find(([, , re]) => re.test(x)); const t = (x.match(TOOLS) || [])[0] || (x.match(/\b(contentsquare|crazy ?egg|mouseflow|quantum metric|heap|lucky orange|adobe analytics|linear|trello|clickup)\b/i) || [])[0]; return t ? [MY_TOOLS.test(t) || kinOfMine(t) ? 'Met' : 'Unclear', x] : h ? [h[0], x] : null; }).filter(Boolean);
     const met = hits.find(h => h[0] === 'Met'), part = hits.find(h => h[0] === 'Partial');
     const exTools = items.map(x => (x.match(TOOLS) || [])[0]).filter(Boolean);
     if (!met && exTools.length && exTools.length >= items.length - 1) return { status: 'Unclear', label: `Verify: ${exTools.join(', ')}`, bridge: '' };
     const methods = /\b(research|usability|stud(y|ies)|interviews?|testing methods)\b/i.test(ex[1]);
     if (met && methods) return { status: 'Partial', label: `Research methods, no formal studies (you have ${met[1].slice(0, 30)})`, bridge: 'Informal research and post-launch data reviews (GA4, Clarity)' };
+    if (met && /\b(build\w*|own\w*|creat\w*|lead|leading|spearhead\w*|establish\w*|architect\w*)\b[^.]{0,40}\b(design systems?|systems?|librar\w+|programs?|practices?|frameworks?|process\w*|strateg\w+)\b/i.test(ex[1])) return { status: 'Partial', label: `You have contributed, not owned · "${(ex[1].match(/\b(build\w*|own\w*|creat\w*|lead\w*|spearhead\w*|establish\w*|architect\w*)\b/i) || [''])[0]}"`, bridge: 'Systematic Figma component workflows, contributing not owning' };
+    const kinT = met && (met[1].match(TOOLS) || [])[0];
+    if (met && kinT && !MY_TOOLS.test(kinT)) return { status: 'Met', label: `Same kind of tool you use counts for ${kinT}`, bridge: '' };
     if (met) return { status: 'Met', label: `One of the examples is yours: ${met[1].slice(0, 40)}`, bridge: '' };
     if (part) return { status: 'Partial', label: `Closest example: ${part[1].slice(0, 40)}`, bridge: '' };
   }
@@ -148,7 +171,8 @@ function rate(text) {
     const missing = PROFILE.find(([st, , re]) => st === 'Missing' && re.test(body));
     if (met) return { status: 'Met', label: met[1] + why(met[2], alts.find(a => met[2].test(a))) + ' (one side of an "or")', bridge: '' };
   }
-  const r = rateCore(text);
+  let r = rateCore(text);
+  if (r && /\b(even if you haven'?t|even if you have not|or equivalent|or similar|or comparable)\b/i.test(body) && r.status !== 'Met') r = { ...r, status: r.status === 'Missing' ? 'Partial' : 'Met', label: r.label + ' (relaxed by the posting)' };
   // "familiarity with" something you have done informally is Partial at minimum
   if (r && r.status === 'Missing' && INFORMAL.test(r.label) && /\b(familiar\w*|exposure|awareness|working knowledge|understanding of|basic)\b/i.test(body)) return { ...r, status: 'Partial', label: r.label.replace(/^Formal user research.*$/, 'Familiarity with research (you have informal experience)').replace(/^Owning a design system.*$/, 'Familiarity with design systems (you contribute to them)') };
   return r;
@@ -328,6 +352,7 @@ export function gradeJob(job) {
   }
   const clash = Object.entries(byWhat).find(([, v]) => v.size > 1);
   yearsConflict = clash ? [...clash[1]].map(v => `${v} years of ${clash[0]}`) : null;
+  if (s.incomplete) flags.push('Parse incomplete: a requirements section was found but nothing was read from it. Check the posting');
   if (yearsConflict) flags.push(`The posting gives two different figures: ${yearsConflict.join(' and ')}. Ask which one is real`);
   const aboveTitle = /\b(staff|lead|principal|senior ii|sr\.? ii|director|head of|manager)\b/i.test(title);
   const consultRank = /\b(senior|sr\.?) associate\b/i.test(title);   // a mid-level consulting rank, not a senior design title
@@ -364,12 +389,15 @@ export function gradeJob(job) {
   const hybridish = setup.type === 'Hybrid' || setup.type === 'On-site';
   let pay = null, paynote = 'Not listed, check the original posting', landing = null;
   if (p) {
-    const yr = v => p.hourly ? v * 2080 : v;
+    const per = p.period || (p.hourly ? 'hour' : 'year'), yr = v => v * ({ hour: 2080, month: 12, week: 52, year: 1 }[per]);
     const lo = yr(p.min), hi = yr(p.max), gapsLower = 0.35;
     landing = Math.round((lo + (hi - lo) * gapsLower) / 1000) * 1000;
     if (hi / lo > 2) flags.push(`Pay band over 2x wide (${job.pay.summary}), a sign the level is undefined`);
     else if (hi / lo > 1.4) flags.push('Wide pay band');
-    if (p.hourly) {   // hourly pay usually means contract: judge it against your $60 to $70/hr contract range
+    if (hi < 60000) {   // under $60K a year, however it's quoted: an F, and the grade is capped at D
+      pay = 0; paynote = `${job.pay.summary}, about $${Math.round(lo / 1000)}K${hi !== lo ? `–$${Math.round(hi / 1000)}K` : ''} a year, far under your range`;
+      capsHit.push({ cap: 'D', why: `Pay of ${job.pay.summary} is under $60K a year`, noStack: true });
+    } else if (p.hourly) {   // hourly pay usually means contract: judge it against your $60 to $70/hr contract range
       const rate = p.min + (p.max - p.min) * gapsLower;
       pay = rate >= 70 ? 8 : rate >= 60 ? 6.5 : rate >= 50 ? 4 : 2;
       paynote = `$${Math.round(rate)}/hr, likely contract or no benefits; your contract range is $60 to $70/hr`;
@@ -377,7 +405,7 @@ export function gradeJob(job) {
     } else {
       const [floor, ideal] = hybridish ? [115000, 125000] : [105000, 115000];
       pay = landing >= ideal + 15000 ? 9 : landing >= ideal ? 8 : landing >= floor ? 6.5 : landing >= floor - 10000 ? 4.5 : 2.5;
-      paynote = `Likely landing near $${Math.round(landing / 1000)}K (${job.pay.summary}); your ${hybridish ? 'hybrid target is $125K' : 'remote ideal is $115K'}`;
+      paynote = `Likely landing near $${Math.round(landing / 1000)}K (${job.pay.summary}${per === 'month' || per === 'week' ? `, about $${Math.round(lo / 1000)}K–$${Math.round(hi / 1000)}K a year` : ''}); your ${hybridish ? 'hybrid target is $125K' : 'remote ideal is $115K'}`;
     }
   } else flags.push('No pay listed');
 
@@ -489,7 +517,7 @@ export function gradeJob(job) {
   salary = salary ? String(salary) : '';
 
   return {
-    overall: letter, verdict, why, capLine, reqs, dutyCount: s.duty.length - (s.reqFromDuties ? s.req.length : 0),
+    overall: letter, verdict, why, capLine, reqs, screens: s.screen || [], dutyCount: s.duty.length - (s.reqFromDuties ? s.req.length : 0),
     roleGrade: toLetter(avg(roleCrit)), lifeGrade: lifeAvg == null ? '?' : toLetter(lifeAvg),
     role: roleCrit, life: lifeCrit, gaps, flags: [...new Set(flags)], resume, outreach, salary,
     weighted: Math.round(weighted * 10) / 10,
