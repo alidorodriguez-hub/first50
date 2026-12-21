@@ -38,7 +38,8 @@ export function sections(text) {
       // a standalone Title Case line ("Desired Hardware and Software Competencies") is a label, never an item
       const words = line.replace(/:$/, '').split(/\s+/), caps = words.filter(w => /^[A-Z&]/.test(w)).length;
       if (/:\s*$/.test(line) || (words.length <= 8 && caps / words.length >= 0.6 && !/[.,]/.test(line))) { if (/\b(experience|education|skills|abilities|knowledge|qualifications|specifications|competencies)\b/i.test(line) ) cur = 'req'; continue; } }
-    if (NOT_REQ.test(line) || /@[a-z0-9-]+\.[a-z]{2,}/i.test(line)) { out.other.push(line); continue; }   // physical demands, legal text, pay, perks, travel
+    const aboutCompany = /^\W*(we|we're|our|at [A-Z][\w&.'-]*|today,|together,|join (us|our)|founded|since \d{4})\b/i.test(line) && !/\byou('ll| will)\b/i.test(line);
+    if (aboutCompany || NOT_REQ.test(line) || /@[a-z0-9-]+\.[a-z]{2,}/i.test(line) || /\b(this (role|position) is (fully )?remote|remote[- ]first company)\b/i.test(line)) { out.other.push(line); continue; }   // physical demands, legal text, pay, perks, travel
     // inline hints inside a line ("Preferred: ...", "Required: ...")
     const inline = ['pref', 'req'].find(k => new RegExp('^(' + HEAD[k].source + ')\\s*[:\\-]', 'i').test(line));
     out[inline || cur].push(line);
@@ -74,9 +75,10 @@ const PROFILE = [
   ['Missing', 'Native iOS, Android or desktop apps', /\b(native (ios|android|mobile|desktop|apps?)|ios and android|android and ios|(ios|android) apps?|desktop (apps?|applications?)|swiftui)\b/i, 'Responsive mobile web for e-commerce'],
   ['Missing', 'Managing designers', /\b(manag\w* (a team of |the )?designers|line manag\w*|direct reports?|hiring (and|&) (developing|growing)|build(ing)? (and lead(ing)?)? a design team)\b/i, 'None formal; you have not managed a design team'],
   ['Missing', 'Art direction or brand-led creative', /\b(art direct\w*|brand (identity|identities|creative|campaigns?)|campaign creative)\b/i, 'None honest; your work is conversion-focused web'],
+  ['Missing', 'Admin tools and multi-user workflows', /\b(admin(istrative|istrator)? (tools?|consoles?|panels?|portals?|interfaces?)|back[- ]office|power users?|multi[- ](user|role|tenant)|role[- ]based|internal tools?|staff[- ]facing)\b/i, 'Customer-facing e-commerce flows, not back-office tools'],
   ['Missing', 'Regulated domain experience', /\b(hipaa|healthcare|health ?tech|clinical|fintech|banking|insurtech|insurance (industry|products?|carriers?|companies|domain|space)|legal tech|regulated (industr\w+|domains?|environments?))\b/i, 'None direct'],
   ['Missing', '3D, game, motion or hardware design', /\b(3d|game (design|ui)|unity|unreal|hardware|industrial design|motion (design|graphics)|after effects|lottie|animation)\b/i, 'None direct'],
-  ['Missing', 'Writing production code', /\b(production code|front[- ]end (development|engineering|code)|react|typescript|swift|kotlin|vue|angular)\b/i, 'None; you prototype, not ship code'],
+  ['Missing', 'Writing production code', /\b([Pp]roduction code|[Ff]ront[- ]end ([Dd]evelopment|[Ee]ngineering|[Cc]ode)|React(JS|\.js)?|TypeScript|Typescript|SwiftUI|Swift|Kotlin|Vue(\.js)?|Angular)\b/, 'None; you prototype, not ship code'],
   ['Missing', 'UX or design certification', /\b(certif\w+|nn\/g|nielsen norman|hfi|cuxp|google ux)\b/i, 'None; you hold no UX or design certifications'],
   ['Missing', 'Formal user research (running or moderating studies)', /\b(conduct\w*|lead\w*|run\w*|moderat\w*|plan\w*|formal|own\w*)\b[^.;]{0,40}\b(user research|research|usability|interviews|studies)\b|\b(research|usability) (studies|methods|leadership|program)\b/i, 'Informal research and post-launch data reviews (GA4, Clarity)'],
   ['Missing', 'Owning a design system', /\b(own|build|lead|establish|create|architect)\w*[^.,;]{0,30}design system|design system (owner|lead)/i, 'Systematic Figma component workflows, contributing not owning'],
@@ -88,13 +90,13 @@ const PROFILE = [
   ['Partial', 'Facilitation and workshops', /\b(workshops?|facilitat\w+)\b/i, 'Stakeholder reviews and handoffs'],
   ['Partial', 'Mentoring designers', /\bmentor\w*\b/i, 'Informal guidance; no formal mentoring'],
   ['Partial', 'Coding or code prototypes', /\b(html|css|javascript|coding|code)\b/i, 'Prototyping support with Claude'],
-  ['Met', 'E-commerce, consumer or web work', /\b(e-?commerce|dtc|direct[- ]to[- ]consumer|consumer|retail|shopify|checkout|landing pages?|marketing sites?|websites?|web)\b/i],
+  ['Met', 'E-commerce, consumer or web work', /\b(e-?commerce|dtc|direct[- ]to[- ]consumer|b2c|consumer|retail|shopify|checkout|transactional|purchase flows?|landing pages?|marketing sites?|websites?|web)\b/i],
   ['Met', 'Conversion and growth', /\b(conversion|cro|growth|funnels?)\b/i],
   ['Met', 'Figma, prototyping and visual craft', /\b(figma|sketch|prototyp\w+|visual design|ui design|interaction design|wireframes?|typography|layout|visual hierarchy|design systems?|components?|craft)\b/i],
   ['Met', 'Portfolio of shipped work', /\bportfolio\b/i],
   ['Met', 'Collaboration and communication', /\b(communicat\w+|collaborat\w+|cross[- ]functional|stakeholders?|present\w*|storytelling|partner\w*|feedback)\b/i],
   ['Met', 'Design experience', /\b(\d{1,2}|two|three|four|five|six|seven|eight)\+?\s*(-|–|to)?\s*\d*\s*(years|yrs)\b/i],
-  ['Met', 'Working style', /\b(agile|scrum|ambiguity|ownership|self[- ]starter|detail|curious|autonom\w+|remote)\b/i],
+  ['Met', 'Working style', /\b(agile|scrum|ambiguity|ownership|self[- ]starter|detail|curious|autonom\w+|remote|priorities|fast[- ]paced|adapt\w*|quickly|change)\b/i],
 ];
 const YOUR_YEARS = 10;
 const concept = l => l.split(' · ')[0];   // a label without the quoted words
@@ -111,7 +113,8 @@ function rate(text) {
   // AI: using it in your workflow is yours; designing AI experiences is not; responsible-AI judgment is partial
   if (/\b(responsible ai|ethical ai|ai ethics|ai (safety|governance|risks?)|bias in ai)\b/i.test(body)) return { status: 'Partial', label: 'Responsible-AI judgment' + why(/responsible ai|ethical ai|ai ethics|ai (safety|governance|risks?)|bias in ai/i, body), bridge: '' };
   const aiDesign = PROFILE.find(x => x[1] === 'Designing AI interfaces');
-  if (aiDesign[2].test(body)) return { status: 'Missing', label: 'Designing AI interfaces' + why(aiDesign[2], body), bridge: aiDesign[3] };
+  const usingAI = /\b(tools?|workflows?|fluen\w*|curio\w*|leverag\w*|using|use of|comfortable with|experiment\w* with)\b/i.test(body) && !/\b((llm|chat|agent\w*|conversational|ai)[- ](interfaces?|experiences?|features?|products?) (for|that)|ai[- ]powered features?|features? powered by ai|for (our )?(users|customers|members))\b/i.test(body);
+  if (aiDesign[2].test(body) && !usingAI) return { status: 'Missing', label: 'Designing AI interfaces' + why(aiDesign[2], body), bridge: aiDesign[3] };
   if (/\b(ai|llms?|gen ?ai|generative|chatgpt|claude|copilot|lovable)\b/i.test(body)) return { status: 'Met', label: 'AI-assisted workflow' + why(/\b(ai[\w -]{0,20}|llms?|gen ?ai|generative \w+|chatgpt|claude|copilot|lovable)\b/i, body), bridge: 'Prototyping and research synthesis with Claude' };
   // named tools, one by one
   const tools = (body.match(TOOLS) || []).filter((t, i, a) => a.findIndex(x => x.toLowerCase() === t.toLowerCase()) === i);   // as written in the posting
@@ -128,6 +131,8 @@ function rate(text) {
     const items = ex[3].replace(/[).]+$/, '').split(/\s*[,;]\s*(?:and\s+|or\s+)?|\s+(?:and|or)\s+/).filter(x => x.length > 1);
     const hits = items.map(x => { const h = PROFILE.find(([, , re]) => re.test(x)); const t = (x.match(TOOLS) || [])[0]; return t ? [MY_TOOLS.test(t) ? 'Met' : 'Unclear', x] : h ? [h[0], x] : null; }).filter(Boolean);
     const met = hits.find(h => h[0] === 'Met'), part = hits.find(h => h[0] === 'Partial');
+    const methods = /\b(research|usability|stud(y|ies)|interviews?|testing methods)\b/i.test(ex[1]);
+    if (met && methods) return { status: 'Partial', label: `Research methods, no formal studies (you have ${met[1].slice(0, 30)})`, bridge: 'Informal research and post-launch data reviews (GA4, Clarity)' };
     if (met) return { status: 'Met', label: `One of the examples is yours: ${met[1].slice(0, 40)}`, bridge: '' };
     if (part) return { status: 'Partial', label: `Closest example: ${part[1].slice(0, 40)}`, bridge: '' };
   }
@@ -136,7 +141,7 @@ function rate(text) {
     const alts = body.split(/\s+or\s+/i);
     const met = alts.map(a => PROFILE.find(([st, , re]) => st === 'Met' && re.test(a))).find(Boolean);
     const missing = PROFILE.find(([st, , re]) => st === 'Missing' && re.test(body));
-    if (met && missing) return { status: 'Met', label: met[1] + why(met[2], body) + ' (one side of an "or")', bridge: '' };
+    if (met) return { status: 'Met', label: met[1] + why(met[2], alts.find(a => met[2].test(a))) + ' (one side of an "or")', bridge: '' };
   }
   const r = rateCore(text);
   // "familiarity with" something you have done informally is Partial at minimum
@@ -153,6 +158,7 @@ function rateCore(text) {
   const y = text.match(/\b(\d{1,2})(?:\s*(?:-|–|to)\s*(\d{1,2}))?\+?\s*(?:years|yrs)\b/i);
   const lacking = PROFILE.find(([st, , re]) => st === 'Missing' && re.test(text));
   const partly = PROFILE.find(([st, , re]) => st === 'Partial' && re.test(text));
+  if (y && lacking) return { status: 'Missing', label: lacking[1] + why(lacking[2], text), bridge: lacking[3] || '' };
   if (y && partly) return { status: 'Partial', label: partly[1] + (/\b(lead\w*|expert\w*|deep|extensive|advanced)\b/i.test(text) ? ', at a lead or expert level' : ''), bridge: partly[3] || '' };
   if (y && !lacking) return +y[1] <= YOUR_YEARS
     ? { status: 'Met', label: `You have ${YOUR_YEARS}+ years${+(y[2] || y[1]) < YOUR_YEARS - 2 ? ', above what they ask' : ''}`, bridge: '' }
@@ -192,7 +198,7 @@ const countIn = (re, ...parts) => parts.flat().filter(l => re.test(l)).length;
 
 // ---------- 2. Caps (section 6 of the rules) ----------
 const CAPS = [
-  { id: 'code', cap: 'D', test: s => countIn(/\b(react|typescript|pull requests?|merged prs?|\bgit\b|github|rest(ful)? apis?|deploy(ing|ment)? (to|code)|front[- ]end (engineering|development))\b/i, s.req, s.duty) >= 2,
+  { id: 'code', cap: 'D', test: s => countIn(/\bReact(JS|\.js)?\b/, s.req, s.duty) + countIn(/\b(typescript|pull requests?|merged prs?|\bgit\b|github|rest(ful)? apis?|deploy(ing|ment)? (to|code)|front[- ]end (engineering|development))\b/i, s.req, s.duty) >= 2,
     gap: 'Production code: React, TypeScript, pull requests or deployment', bridge: 'None honest; this is a design engineer role' },
   { id: 'game', cap: 'D', test: s => inAny(/\b(game design|live[- ]?ops|economy design|progression|reward systems?|shipped (a )?games?)\b/i, s.req, s.duty),
     gap: 'Shipped game, progression or live-ops design', bridge: 'None honest' },
@@ -391,7 +397,7 @@ export function gradeJob(job) {
   // Caps
   const quoteFor = test => { for (const l of s.req) { const one = { req: [l], duty: [], pref: [], other: [], met: [] }; try { if (test(one)) return l.replace(/^[•\-*–·]\s*/, ''); } catch {} } return ''; };
   const q = l => (l = (l || '').replace(/^[•\-*–·]\s*/, '')) ? ` ("${l.length > 90 ? l.slice(0, 87).replace(/\s+\S*$/, '') + '…' : l}")` : '';
-  const qual = { ...s, duty: [], other: [] };   // responsibilities are not requirements: caps come from the qualifications only
+  const qual = { ...s, req: s.req.filter(l => { const r = rate(l); return !r || r.status === 'Missing' || r.status === 'Unclear'; }), duty: [], other: [] };   // a requirement you meet or partly meet can't cap   // responsibilities are not requirements: caps come from the qualifications only
   for (const c of CAPS) if (c.test(qual)) { const cap = typeof c.cap === 'function' ? c.cap(s) : c.cap; capsHit.push({ cap, why: c.gap + q(quoteFor(c.test)) }); gaps.push({ gap: c.gap, bridge: c.bridge }); }
   if (aboveTitle || seniorProduct) capsHit.push({ cap: 'B-', why: 'Level above your real level' });
 
