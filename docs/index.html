@@ -332,6 +332,7 @@ form.edit{display:grid;gap:12px;margin-top:8px}.ef{display:grid;gap:4px}.ef span
 .ef input,.ef select,.ef textarea{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%;box-sizing:border-box}
 .ef textarea{resize:vertical;line-height:1.45}.ef2{display:grid;grid-template-columns:2fr 1fr;gap:12px}
 .gr ul.screens{list-style:disc;padding-left:20px;color:var(--mute);display:block}.gr ul.screens li{margin:4px 0}
+.gr ul.screens li{display:list-item;margin:4px 0}
 .gr ul.rq{gap:8px}.gr ul.rq li{display:grid;grid-template-columns:5.2em 1fr;gap:10px;align-items:start}.gr ul.rq small{display:block;color:var(--mute)}
 .gr .st{font-size:12px;font-weight:600;text-align:center;padding:2px 0;border-radius:6px;border:1px solid}
 .gr .st.met{color:var(--go);border-color:color-mix(in srgb,var(--go) 50%,transparent);background:color-mix(in srgb,var(--go) 12%,transparent)}
@@ -706,7 +707,7 @@ function sheet(k){
      +`<h4>Duties you haven't done · interview prep, never a cap</h4>${opt.some(x=>x.kind==='Duty')?`<ul class="rq">${opt.filter(x=>x.kind==='Duty').map(li).join('')}</ul>`:`<p class="meta" style="margin:0">${g.dutyCount>0?"None. You've done every listed duty.":'No Responsibilities section in this posting.'}</p>`}`
      +(opt.some(x=>x.kind!=='Duty')?`<h4>Preferred and plus · never a gap or a cap</h4><ul class="rq opt">${opt.filter(x=>x.kind!=='Duty').map(x=>li({...x,label:x.kind+' · '+x.label})).join('')}</ul>`:'')})()}
    ${g.screens?.length?`<h4>Culture screens · information only, not scored</h4><ul class="screens">${g.screens.map(x=>`<li>${esc(x.replace(/^[•\-*–·]\s*/,''))}</li>`).join('')}</ul>`:''}
-   ${g.gaps?.length?`<h4>Real gaps and the closest honest bridge</h4><ul class="gaps">${g.gaps.map(x=>`<li><span>${esc(x.gap)}<small>${esc(x.bridge)}</small></span></li>`).join('')}</ul>`:''}
+   ${g.gaps?.length?`<h4>Real gaps and the closest honest bridge</h4><ul class="gaps">${g.gaps.map(x=>`<li><span>${esc(x.gap)}<small>${esc(x.bridge)}</small></span></li>`).join('')}</ul>`:`<h4>Real gaps and the closest honest bridge</h4><p class="meta" style="margin:0">No major gaps found.</p>`}
    ${g.flags?.length?`<h4>Red flags</h4><p class="flagl">${g.flags.map(esc).join(' · ')}</p>`:''}
    ${g.resume?`<h4>Next steps</h4><dl class="next"><dt>Resume</dt><dd>${esc(g.resume)}</dd><dt>Outreach</dt><dd>${esc(g.outreach)}</dd>${g.salary?`<dt>Salary entry</dt><dd><span class="num">${esc(g.salary)}</span> <button class="lnk" data-copy="${esc(g.salary)}">Copy</button></dd>`:''}</dl>`:''}
    <p class="fine">Automated read of what the posting requires, built on your grading rules. Check the original posting before you decide.</p></section>`:`<p class="meta">No description saved for this job, so there's no grade.</p>`}
