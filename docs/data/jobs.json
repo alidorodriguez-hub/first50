@@ -1,46 +1,11 @@
 {
- "updated": "2026-12-21T15:18:07.702Z",
+ "updated": "2026-12-21T22:41:49.797Z",
  "boards": 101,
  "failures": [
-  "workday/iheartmedia|wd5|External_iHM|iHeartMedia: 429",
-  "Workday detail wd:dentsuaegis:R1136814: 429",
-  "Workday detail wd:dentsuaegis:R1107197: 429"
+  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
+  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429"
  ],
  "jobs": [
-  {
-   "key": "hm:https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer",
-   "ats": "Himalayas",
-   "company": "Silicon Valley Insight",
-   "title": "Product Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer",
-   "postedAt": "2026-10-24T15:12:01.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "At Silicon Valley Insight (SVI) we invest heavily in our people and provide them with the flexibility required in this day and age. We empower every team member to reach their fullest potential, which helps us propel our company forward together. We're not just here to implement solutions and bill clients. Instead, we are here to help our clients build their future. If you are looking for meaningful work, SVI is the place for you!\nWe are looking for a Product Designer to join our rapidly growing and fully remote team. As a Product Designer at SVI, you will be laying the foundation for world-class solutions. You will have the opportunity to collaborate with a team, including solution architects, designers, and developers, to bring about solutions that delight our clients.\nTo learn more about our culture and what you can expect at Silicon Valley Insight, check out our Careers page.\nWhat You Will Be Doing\n\n• As part of a team, you will be shaping the right solution for the client with the right technology, at the right price point, and with the appropriate risk profile.\n\n• Interview customers to understand their needs and synthesize that data into actionable recommendations.\n\n• Help define the vision for user experience, collaborating with our Product teams to turn that vision into reality.\n\n• Lead design projects through the product development lifecycle, working closely with Business Analysts, Developers and Architects to understand problems and iterate through the solution\n\n• Plan and execute user research, deploying all the tools to understand user motivations, habits, and workflows\n\n• Produce highly engaging and functional sketches, wireframes, user flows, user journeys, prototypes, and hi-fidelity user interface designs\n\n• Designing for multiple platforms (i.e., responsive web, iOS, Android)\n\n• Champion user experience and advocate for design and user research best practices across the organization, helping to build our design culture and systems\n\n• Contribute to the company's design system that will be shared across the entire Design team\n\n• Apply human-centered design methods to understand and visualize information\n\nWhat We Look For\nThe best candidate for this role will have the proven ability to work at both a UX and a UI level to create amazing software for our clients\n\n• Three plus years of software design experience is required UX/UI\n\n• Experience working for a consulting or services firm is preferred\n\n• Ability to travel as required; Approximately 15%\n\n• BS degree in Human-Computer Interaction, Interaction Design, or other related areas is required, MS preferred.\n\n• An understanding of visual design principles and a familiarity with common design tools (i.e. Figma, InVision)\n\n• Strong analytical, problem-solving, communication, and presentation skills\n\n• Up to date on current design trends\n\n• A willingness to learn from feedback and grow from new experiences\n\n• The ability to work both independently and as part of a team\n\n• Experience with Agile software development and human centered design\n\nBenefits We Offer\n\n• A fully remote work environment\n\n• Limited travel\n\n• Flexible scheduling and work options\n\n• Five weeks PTO\n\n• Competitive salary and cash bonuses\n\n• Dedicated learning and development budget to invest in you\n\n• Health and retirement benefits\n\n• Unique wellbeing support and initiatives, from Calm App subscription to paid gym memberships\n\n• Paid 30 and 60 day sabbatical\n\n• Generous annual technology allowance\n\n• Full day off for your birthday\n\nMore perks and benefits will be disclosed during the interview process.\nAbout Silicon Valley Insight (SVI)\nWe are a technology consulting team of experienced professionals in architecture, product design, full-stack development, and business strategy. We provide end-to-end solutions for clients in multiple industries, from semiconductors to commercial real estate services. Founded in 2014, SVI began as a team of computer science students at Stanford pushing the limits of the latest technologies, including being early adopters of the React Native UI software framework at a time when few people understood the potential of either Android or cross-platform mobile development. Our passion and commitment were the same then as they are now; we want to remain at the forefront of technology and know what is possible, so once we understand a clients business, we are able to discover ways of creating meaningful, transformational change. Eight years later, we have grown to over 25 employees and have delivered amazing results for clients including HP, Airtable, and Snoop Dogg.\nTo learn more, please check out our website (siliconvalleyinsight.com) and subscribe to our social channels (@builtbySVI).\nSVI is committed to hiring and retaining a diverse workforce. We are an Equal Opportunity Employer and do not discriminate on the basis of race, color, religion, gender, sexual orientation, gender identity, national origin, age, veteran status, disability, or any other protected status.\nYou must be authorized to work in the United States.\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer?utm_source=api",
-   "firstSeen": "2026-12-21T00:23:35.099Z",
-   "track": "product",
-   "score": 77,
-   "reasons": [
-    "Remote",
-    "Design systems",
-    "Prototyping"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
   {
    "key": "hm:https://himalayas.app/companies/sufs/jobs/senior-designer-ui-ux",
    "ats": "Himalayas",
@@ -66,7 +31,10 @@
       "max": 115000,
       "label": "",
       "hourly": false,
-      "text": "$110K–$115K"
+      "period": "year",
+      "text": "$110K–$115K",
+      "annualMin": 110000,
+      "annualMax": 115000
      }
     ],
     "picked": {
@@ -74,7 +42,10 @@
      "max": 115000,
      "label": "",
      "hourly": false,
-     "text": "$110K–$115K"
+     "period": "year",
+     "text": "$110K–$115K",
+     "annualMin": 110000,
+     "annualMax": 115000
     }
    },
    "applyUrl": "https://himalayas.app/companies/sufs/jobs/senior-designer-ui-ux?utm_source=api",
@@ -255,7 +226,10 @@
       "max": 235200,
       "label": "",
       "hourly": false,
-      "text": "$139K–$235K"
+      "period": "year",
+      "text": "$139K–$235K",
+      "annualMin": 139200,
+      "annualMax": 235200
      }
     ],
     "picked": {
@@ -263,7 +237,10 @@
      "max": 235200,
      "label": "",
      "hourly": false,
-     "text": "$139K–$235K"
+     "period": "year",
+     "text": "$139K–$235K",
+     "annualMin": 139200,
+     "annualMax": 235200
     }
    },
    "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8987667002",
@@ -375,7 +352,10 @@
       "max": 50000,
       "label": "",
       "hourly": false,
-      "text": "$45K–$50K"
+      "period": "year",
+      "text": "$45K–$50K",
+      "annualMin": 45000,
+      "annualMax": 50000
      }
     ],
     "picked": {
@@ -383,7 +363,10 @@
      "max": 50000,
      "label": "",
      "hourly": false,
-     "text": "$45K–$50K"
+     "period": "year",
+     "text": "$45K–$50K",
+     "annualMin": 45000,
+     "annualMax": 50000
     }
    },
    "applyUrl": "https://himalayas.app/companies/fmg/jobs/client-experience-visual-designer-ar?utm_source=api",
@@ -424,7 +407,10 @@
       "max": 130000,
       "label": "",
       "hourly": false,
-      "text": "$120K–$130K"
+      "period": "year",
+      "text": "$120K–$130K",
+      "annualMin": 120000,
+      "annualMax": 130000
      }
     ],
     "picked": {
@@ -432,7 +418,10 @@
      "max": 130000,
      "label": "",
      "hourly": false,
-     "text": "$120K–$130K"
+     "period": "year",
+     "text": "$120K–$130K",
+     "annualMin": 120000,
+     "annualMax": 130000
     }
    },
    "applyUrl": "https://himalayas.app/companies/prelim/jobs/product-designer-6721536875?utm_source=api",
@@ -472,7 +461,10 @@
       "max": 240000,
       "label": "",
       "hourly": false,
-      "text": "$190K–$240K"
+      "period": "year",
+      "text": "$190K–$240K",
+      "annualMin": 190000,
+      "annualMax": 240000
      }
     ],
     "picked": {
@@ -480,7 +472,10 @@
      "max": 240000,
      "label": "",
      "hourly": false,
-     "text": "$190K–$240K"
+     "period": "year",
+     "text": "$190K–$240K",
+     "annualMin": 190000,
+     "annualMax": 240000
     }
    },
    "applyUrl": "https://apply.workable.com/raydar/j/FBFF43C1E6/",
@@ -520,7 +515,10 @@
       "max": 135000,
       "label": "",
       "hourly": false,
-      "text": "$90K–$135K"
+      "period": "year",
+      "text": "$90K–$135K",
+      "annualMin": 90000,
+      "annualMax": 135000
      }
     ],
     "picked": {
@@ -528,7 +526,10 @@
      "max": 135000,
      "label": "",
      "hourly": false,
-     "text": "$90K–$135K"
+     "period": "year",
+     "text": "$90K–$135K",
+     "annualMin": 90000,
+     "annualMax": 135000
     }
    },
    "applyUrl": "https://himalayas.app/companies/livefront/jobs/product-designer?utm_source=api",
@@ -608,7 +609,10 @@
       "max": 165000,
       "label": "",
       "hourly": false,
-      "text": "$125K–$165K"
+      "period": "year",
+      "text": "$125K–$165K",
+      "annualMin": 125000,
+      "annualMax": 165000
      }
     ],
     "picked": {
@@ -616,7 +620,10 @@
      "max": 165000,
      "label": "",
      "hourly": false,
-     "text": "$125K–$165K"
+     "period": "year",
+     "text": "$125K–$165K",
+     "annualMin": 125000,
+     "annualMax": 165000
     }
    },
    "applyUrl": "https://himalayas.app/companies/zoo-corporation/jobs/designer?utm_source=api",
@@ -662,7 +669,10 @@
       "max": 210000,
       "label": "",
       "hourly": false,
-      "text": "$160K–$210K"
+      "period": "year",
+      "text": "$160K–$210K",
+      "annualMin": 160000,
+      "annualMax": 210000
      }
     ],
     "picked": {
@@ -670,7 +680,10 @@
      "max": 210000,
      "label": "",
      "hourly": false,
-     "text": "$160K–$210K"
+     "period": "year",
+     "text": "$160K–$210K",
+     "annualMin": 160000,
+     "annualMax": 210000
     }
    },
    "applyUrl": "https://jobs.ashbyhq.com/granted/0f4a0416-37a8-4534-a931-0ea0e204f464/application",
@@ -710,7 +723,10 @@
       "max": 303000,
       "label": "",
       "hourly": false,
-      "text": "$169K–$303K"
+      "period": "year",
+      "text": "$169K–$303K",
+      "annualMin": 169000,
+      "annualMax": 303000
      }
     ],
     "picked": {
@@ -718,7 +734,10 @@
      "max": 303000,
      "label": "",
      "hourly": false,
-     "text": "$169K–$303K"
+     "period": "year",
+     "text": "$169K–$303K",
+     "annualMin": 169000,
+     "annualMax": 303000
     }
    },
    "applyUrl": "https://boards.greenhouse.io/figma/jobs/6282422004?gh_jid=6282422004",
@@ -758,7 +777,10 @@
       "max": 126500,
       "label": "",
       "hourly": false,
-      "text": "$81K–$127K"
+      "period": "year",
+      "text": "$81K–$127K",
+      "annualMin": 80500,
+      "annualMax": 126500
      }
     ],
     "picked": {
@@ -766,7 +788,10 @@
      "max": 126500,
      "label": "",
      "hourly": false,
-     "text": "$81K–$127K"
+     "period": "year",
+     "text": "$81K–$127K",
+     "annualMin": 80500,
+     "annualMax": 126500
     }
    },
    "applyUrl": "https://himalayas.app/companies/zoominfo/jobs/web-designer-ai-native-mid-or-senior?utm_source=api",
@@ -779,53 +804,6 @@
     "Design systems",
     "Prototyping",
     "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "wd:dentsuaegis:R1128045",
-   "ats": "Workday",
-   "company": "Dentsu",
-   "title": "Senior Designer, Growth",
-   "location": "New York",
-   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
-   "postedAt": "2026-12-03T15:18:07.702Z",
-   "setup": {
-    "type": "Hybrid",
-    "days": 3,
-    "fixedDays": [],
-    "summary": "Hybrid · 3 days in office",
-    "guessed": false
-   },
-   "description": "Job Description:\nSenior Designer/Design Manager, Growth\nHands-on Presentation Design & Visual Storytelling\n \nRole Overview\nThe Growth/New Business team is seeking a highly skilled Senior Designer/Design Manager to help bring our new business efforts to life through exceptional visual storytelling, presentation design, and creative problem-solving. This is a hands-on design role focused on creating high-impact pitch decks, RFP responses, capabilities materials, and business development communications.\n \nWhat You'll Do\n·                Support the design and development of high-impact pitch decks, RFP responses, and business development presentations.\n·                Transform complex business, strategy, and data-driven content into compelling visual narratives.\n·                Partner closely with Growth, Pursuit, Marketing, Strategy, and subject matter experts.\n·                Create presentation systems, visual frameworks, templates, infographics, and data visualizations.\n·                Design capabilities materials, thought leadership assets, case studies, microsites, and digital communications.\n·                Work with the senior design leads and support on pitch deliverables\n·                Present work internally and incorporate stakeholder feedback.\nQualifications\n·                4-6+ years of experience in presentation design, visual design, information design, or brand design.\n·                Expert proficiency in PowerPoint, Keynote, Figma, and Adobe Creative Suite.\n·                Strong portfolio showcasing pitch decks, presentation design, and visual storytelling.\n·                Expertise in typography, layout, information hierarchy, and data visualization.\n·                Experience developing visual systems and adapting to multiple brands.\n·                Agency and business development experience preferred.\n·                Experience with motion design, AI design tools, and multimedia content is a plus.\nWhat Makes You Successful\n·                Exceptional attention to detail and design craft.\n·                Comfortable working under tight deadlines and changing priorities.\n·                Strong collaboration and communication skills.\n·                Ability to balance strategic thinking with hands-on execution.\n·                Passion for visual storytelling and helping teams win new business.\n \nAdditional Information \nAt dentsu, we believe great work happens when we’re connected. Our hybrid way of working combines remote flexibility with regular in-person collaboration to spark ideas and strengthen our teams. Many of our employees who live within commuting distance (90 minutes) from one of our Headquarter or Hub Offices (New York, Chicago, Detroit, Los Angeles) are required to work in the office 2-3 days per week including one Team Day. The minimum number of days may vary by office and role. Dentsu may designate other HQ or Hub offices at any time. Those who do not live near an office may be designated as a remote employee, depending on the role and business needs. Regardless of your work location, we expect you to be flexible to meet the needs of our Company and clients, which may include attendance in an office from time to time.\nThe anticipated base salary range for this position is $82,800 – $100,000. Placement within the salary range is based on a variety of factors, including relevant experience, knowledge, skills, and other factors permitted by law. \nBenefits available with this position include: \n·       Medical, vision, and dental insurance, \n·       Life insurance, \n·       Short-term and long-term disability insurance, \n·       401k, \n·       Flexible paid time off, \n·       At least 15 paid holidays per year, \n·       Paid sick and safe leave, and \n·       Paid parental leave. \nDentsu also complies with applicable state and local laws regarding employee leave benefits, including, but not limited to providing time off pursuant to the Colorado Healthy Families and Workplaces Act, in accordance with its plans and policies. For further details regarding Dentsu benefits, please visit www.dentsubenefitsplus.com. \nTo begin the application process, please click on the “Apply” button at the top of this job posting. Applications will be reviewed on an ongoing basis, and qualified candidates will be contacted for next steps.  #LI-RB1 #LI-Hybrid\n\nLocation:\nNew York\nBrand:\nDentsu Solutions\nTime Type:\nFull time\nContract Type:\nPermanent\nDentsu is committed to providing equal employment opportunities to all applicants and employees. We do this without regard to race, color, national origin, sex , sexual orientation, gender identity, age, pregnancy, childbirth or related medical conditions, ancestry, physical or mental disability, marital status, political affiliation, religious practices and observances, citizenship status, genetic information, veteran status, or any other basis protected under applicable federal, state, or local law. \n\n  \n\nDentsu is committed to providing reasonable accommodation to, among others, individuals with disabilities and disabled veterans. If you need an accommodation because of a disability to search and apply for a career opportunity with us, please send an e-mail to ApplicantAccommodations@dentsu.com by clicking on the link to let us  know the nature of your accommodation request and your contact information. We are here to support you.",
-   "pay": {
-    "summary": "$83K–$100K",
-    "ranges": [
-     {
-      "min": 82800,
-      "max": 100000,
-      "label": "",
-      "hourly": false,
-      "text": "$83K–$100K"
-     }
-    ],
-    "picked": {
-     "min": 82800,
-     "max": 100000,
-     "label": "",
-     "hourly": false,
-     "text": "$83K–$100K"
-    }
-   },
-   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
-   "firstSeen": "2026-12-10T06:11:19.145Z",
-   "track": "digital",
-   "score": 65,
-   "reasons": [
-    "NYC area",
-    "Growth / CRO",
-    "6+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -956,21 +934,30 @@
       "max": 177300,
       "label": "New York",
       "hourly": false,
-      "text": "$151K–$177K"
+      "period": "year",
+      "text": "$151K–$177K",
+      "annualMin": 150700,
+      "annualMax": 177300
      },
      {
       "min": 135700,
       "max": 159600,
       "label": "All Other US Locations",
       "hourly": false,
-      "text": "$136K–$160K"
+      "period": "year",
+      "text": "$136K–$160K",
+      "annualMin": 135700,
+      "annualMax": 159600
      },
      {
       "min": 140700,
       "max": 165500,
       "label": "",
       "hourly": false,
-      "text": "$141K–$166K"
+      "period": "year",
+      "text": "$141K–$166K",
+      "annualMin": 140700,
+      "annualMax": 165500
      }
     ],
     "picked": {
@@ -978,7 +965,10 @@
      "max": 177300,
      "label": "New York",
      "hourly": false,
-     "text": "$151K–$177K"
+     "period": "year",
+     "text": "$151K–$177K",
+     "annualMin": 150700,
+     "annualMax": 177300
     }
    },
    "applyUrl": "https://jobs.ashbyhq.com/quo/53c8fc5d-e301-435a-a760-fbe431e17e62/application",
@@ -991,6 +981,63 @@
     "Design systems",
     "Prototyping",
     "4+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
+   "ats": "Ashby",
+   "company": "Lunar Solar Group",
+   "title": "Senior UX/UI Designer (CRO)",
+   "location": "United States",
+   "url": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31",
+   "postedAt": "2026-10-12T21:30:38.384+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "About Lunar Solar Group:\nLunar Solar Group is a high-impact advertising agency that collaborates with consumer-focused brands to identify growth opportunities and implement disruptive marketing strategies. We combine digital marketing expertise and a suite of creative services to help brands scale. As a globally recognized growth consultancy, technology studio, and full-service digital marketing agency, we solve complex growth challenges and build brands through proprietary technology, innovative strategy, channel expertise, and flawless execution. Lunar has built a track record of excellence across various verticals, including durable goods, consumer packaged goods, and SaaS. While highlighting potential growth opportunities for clients, Lunar itself continues to expand rapidly.\n\nOur Culture\nWe’re a fast-moving, highly collaborative team of senior strategists, creatives, and technologists who push the boundaries of what performance creative can achieve. We value ownership, rigor, curiosity, and the confidence to challenge assumptions—with data.\nWorking at Lunar means operating at a high bar. We celebrate wins, learn quickly from failures, and invest deeply in our people. Whether remote or hybrid, our team shows up as thoughtful partners to one another and trusted advisors to our clients.\n\nAbout the role\nLunar is hiring a Senior UX/UI Designer to help lead website and landing page design across our Shopify client roster. You'll own projects end to end: strategy, wireframes, high-fidelity UI, interactive prototypes and dev handoff.\nDesign at Lunar sits at the center of three areas of work:\n\n• Onsite design: full-site redesigns, homepages, PDPs, PLPs and carts for DTC brands on Shopify.\n\n• Landing pages: paid media landing pages and post-click funnels built in our no-code page builder.\n\n• CRO test design: A/B test variants and experiments, built from hypotheses with our CRO lead and shipped on a steady testing cadence.\n\nThis is a hands-on senior role with a strong CRO lens. You'll work closely with our CRO lead, turning test hypotheses into designs and test results into better-converting experiences.\nYou'll partner with strategy, paid media, creative, development and project management to tie every design decision to client growth goals.\n\nWhat you'll own.\n\n• Site design: Lead UX/UI for full-site redesigns, homepages, PDPs, PLPs and carts, from discovery and IA through final UI.\n\n• Landing pages: Design landing pages and post-click funnels for paid traffic, from ad click to checkout.\n\n• CRO partnership: Partner with the CRO lead on site audits, hypotheses and test roadmaps. Design A/B test variants and help analyze results.\n\n• Prototyping and handoff: Build interactive prototypes in Figma or HTML/CSS that double as client presentations and developer handoff.\n\n• Shopify execution: Design responsive, mobile-first experiences that hold up in real builds, including sections, blocks, apps and theme constraints.\n\n• Design systems: Contribute to component libraries and page-builder section systems used across clients.\n\n• Content hierarchy: Shape page narrative and provide general copy direction for headlines, offers and buy box messaging.\n\n• Client presentation: Present concepts, share rationale behind design decisions, and fold in feedback without losing the lens of best practices.\n\n• Dev collaboration: Work with developers on feasibility, handoff, and QA.\n\n• Process: Improve design SOPs, file organization and workflows, including AI-assisted design and prototyping.\n\nRequirements\n\n• 5+ years of UX/UI design experience, focused on ecommerce websites and landing pages\n\n• Hands-on CRO experience: you've designed tests, read the results and can point to conversion impact\n\n• Shopify knowledge, including themes, sections, metafields/objects, common apps and how designs get built\n\n• Advanced Figma skills: auto layout, variants, components, tokens and prototyping\n\n• Agency or multi-client experience\n\n• A portfolio showing process and shipped ecommerce work, ideally with results\n\n• DTC or CPG brand experience (supplements, beverage, beauty, wellness) preferred\n\n• Working knowledge of HTML, CSS and JavaScript preferred\n\n• Familiarity with GA4, heatmaps, session recordings and A/B testing tools such as Intelligems, Hotjar or Microsoft Clarity\n\n• Experience with landing page builders and direct-response page structure\n\n• AI proficiency a plus: experience using AI tools for design, prototyping or front-end code (e.g. Claude, Codex, Figma AI)\n\nWho you are\n\n• A designer who measures good design by how it performs\n\n• Opinionated, and able to defend a point of view with rationale and data\n\n• Comfortable presenting to clients and senior stakeholders\n\n• Fast, organized and able to run several projects at once\n\n• Detail-obsessed through QA and launch\n\n• A clear communicator with developers, strategists and copywriters\n\n• Generous with feedback and interested in mentoring other designers\n\n• Curious about new tools and quick to put them to work\n\nTop Reasons You’ll Love It Here:\n\n• Accelerated career growth and leadership opportunities.\n\n• Direct mentorship and collaboration with senior leaders across departments.\n\n• A talented, supportive, and passionate team that loves what we do.\n\n• Competitive benefits including 100% paid Medical, Dental, Vision, STD, LTD, and Life insurance.\n\n• 401K with company match.\n\n• Generous PTO and holidays, plus a day off during your birthday week!",
+   "pay": {
+    "summary": "$90K–$110K",
+    "ranges": [
+     {
+      "min": 90000,
+      "max": 110000,
+      "label": "",
+      "hourly": false,
+      "period": "year",
+      "text": "$90K–$110K",
+      "annualMin": 90000,
+      "annualMax": 110000
+     }
+    ],
+    "picked": {
+     "min": 90000,
+     "max": 110000,
+     "label": "",
+     "hourly": false,
+     "period": "year",
+     "text": "$90K–$110K",
+     "annualMin": 90000,
+     "annualMax": 110000
+    }
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "stretch",
+   "score": 83,
+   "reasons": [
+    "Remote",
+    "E-commerce",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -1031,57 +1078,6 @@
    "baseline": false
   },
   {
-   "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
-   "ats": "Ashby",
-   "company": "Lunar Solar Group",
-   "title": "Senior UX/UI Designer (CRO)",
-   "location": "United States",
-   "url": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31",
-   "postedAt": "2026-10-12T21:30:38.384+00:00",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "About Lunar Solar Group:\nLunar Solar Group is a high-impact advertising agency that collaborates with consumer-focused brands to identify growth opportunities and implement disruptive marketing strategies. We combine digital marketing expertise and a suite of creative services to help brands scale. As a globally recognized growth consultancy, technology studio, and full-service digital marketing agency, we solve complex growth challenges and build brands through proprietary technology, innovative strategy, channel expertise, and flawless execution. Lunar has built a track record of excellence across various verticals, including durable goods, consumer packaged goods, and SaaS. While highlighting potential growth opportunities for clients, Lunar itself continues to expand rapidly.\n\nOur Culture\nWe’re a fast-moving, highly collaborative team of senior strategists, creatives, and technologists who push the boundaries of what performance creative can achieve. We value ownership, rigor, curiosity, and the confidence to challenge assumptions—with data.\nWorking at Lunar means operating at a high bar. We celebrate wins, learn quickly from failures, and invest deeply in our people. Whether remote or hybrid, our team shows up as thoughtful partners to one another and trusted advisors to our clients.\n\nAbout the role\nLunar is hiring a Senior UX/UI Designer to help lead website and landing page design across our Shopify client roster. You'll own projects end to end: strategy, wireframes, high-fidelity UI, interactive prototypes and dev handoff.\nDesign at Lunar sits at the center of three areas of work:\n\n• Onsite design: full-site redesigns, homepages, PDPs, PLPs and carts for DTC brands on Shopify.\n\n• Landing pages: paid media landing pages and post-click funnels built in our no-code page builder.\n\n• CRO test design: A/B test variants and experiments, built from hypotheses with our CRO lead and shipped on a steady testing cadence.\n\nThis is a hands-on senior role with a strong CRO lens. You'll work closely with our CRO lead, turning test hypotheses into designs and test results into better-converting experiences.\nYou'll partner with strategy, paid media, creative, development and project management to tie every design decision to client growth goals.\n\nWhat you'll own.\n\n• Site design: Lead UX/UI for full-site redesigns, homepages, PDPs, PLPs and carts, from discovery and IA through final UI.\n\n• Landing pages: Design landing pages and post-click funnels for paid traffic, from ad click to checkout.\n\n• CRO partnership: Partner with the CRO lead on site audits, hypotheses and test roadmaps. Design A/B test variants and help analyze results.\n\n• Prototyping and handoff: Build interactive prototypes in Figma or HTML/CSS that double as client presentations and developer handoff.\n\n• Shopify execution: Design responsive, mobile-first experiences that hold up in real builds, including sections, blocks, apps and theme constraints.\n\n• Design systems: Contribute to component libraries and page-builder section systems used across clients.\n\n• Content hierarchy: Shape page narrative and provide general copy direction for headlines, offers and buy box messaging.\n\n• Client presentation: Present concepts, share rationale behind design decisions, and fold in feedback without losing the lens of best practices.\n\n• Dev collaboration: Work with developers on feasibility, handoff, and QA.\n\n• Process: Improve design SOPs, file organization and workflows, including AI-assisted design and prototyping.\n\nRequirements\n\n• 5+ years of UX/UI design experience, focused on ecommerce websites and landing pages\n\n• Hands-on CRO experience: you've designed tests, read the results and can point to conversion impact\n\n• Shopify knowledge, including themes, sections, metafields/objects, common apps and how designs get built\n\n• Advanced Figma skills: auto layout, variants, components, tokens and prototyping\n\n• Agency or multi-client experience\n\n• A portfolio showing process and shipped ecommerce work, ideally with results\n\n• DTC or CPG brand experience (supplements, beverage, beauty, wellness) preferred\n\n• Working knowledge of HTML, CSS and JavaScript preferred\n\n• Familiarity with GA4, heatmaps, session recordings and A/B testing tools such as Intelligems, Hotjar or Microsoft Clarity\n\n• Experience with landing page builders and direct-response page structure\n\n• AI proficiency a plus: experience using AI tools for design, prototyping or front-end code (e.g. Claude, Codex, Figma AI)\n\nWho you are\n\n• A designer who measures good design by how it performs\n\n• Opinionated, and able to defend a point of view with rationale and data\n\n• Comfortable presenting to clients and senior stakeholders\n\n• Fast, organized and able to run several projects at once\n\n• Detail-obsessed through QA and launch\n\n• A clear communicator with developers, strategists and copywriters\n\n• Generous with feedback and interested in mentoring other designers\n\n• Curious about new tools and quick to put them to work\n\nTop Reasons You’ll Love It Here:\n\n• Accelerated career growth and leadership opportunities.\n\n• Direct mentorship and collaboration with senior leaders across departments.\n\n• A talented, supportive, and passionate team that loves what we do.\n\n• Competitive benefits including 100% paid Medical, Dental, Vision, STD, LTD, and Life insurance.\n\n• 401K with company match.\n\n• Generous PTO and holidays, plus a day off during your birthday week!",
-   "pay": {
-    "summary": "$90K–$110K",
-    "ranges": [
-     {
-      "min": 90000,
-      "max": 110000,
-      "label": "",
-      "hourly": false,
-      "text": "$90K–$110K"
-     }
-    ],
-    "picked": {
-     "min": 90000,
-     "max": 110000,
-     "label": "",
-     "hourly": false,
-     "text": "$90K–$110K"
-    }
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31/application",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "stretch",
-   "score": 83,
-   "reasons": [
-    "Remote",
-    "E-commerce",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "Consumer",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
    "key": "rp:skipify-jobs:6d93031a-9046-41a9-87af-71aea3c69bbe",
    "ats": "Rippling",
    "company": "Skipify Jobs",
@@ -1104,7 +1100,10 @@
       "max": 180000,
       "label": "",
       "hourly": false,
-      "text": "$140K–$180K"
+      "period": "year",
+      "text": "$140K–$180K",
+      "annualMin": 140000,
+      "annualMax": 180000
      }
     ],
     "picked": {
@@ -1112,7 +1111,10 @@
      "max": 180000,
      "label": "",
      "hourly": false,
-     "text": "$140K–$180K"
+     "period": "year",
+     "text": "$140K–$180K",
+     "annualMin": 140000,
+     "annualMax": 180000
     }
    },
    "applyUrl": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
@@ -1153,7 +1155,10 @@
       "max": 135000,
       "label": "",
       "hourly": false,
-      "text": "$100K–$135K"
+      "period": "year",
+      "text": "$100K–$135K",
+      "annualMin": 100000,
+      "annualMax": 135000
      }
     ],
     "picked": {
@@ -1161,7 +1166,10 @@
      "max": 135000,
      "label": "",
      "hourly": false,
-     "text": "$100K–$135K"
+     "period": "year",
+     "text": "$100K–$135K",
+     "annualMin": 100000,
+     "annualMax": 135000
     }
    },
    "applyUrl": "https://ats.rippling.com/multiplayer-studio/jobs/1e832e8e-47b9-4bb4-bbc8-00a12f1dad5a",
@@ -1199,7 +1207,10 @@
       "max": 135000,
       "label": "",
       "hourly": false,
-      "text": "$100K–$135K"
+      "period": "year",
+      "text": "$100K–$135K",
+      "annualMin": 100000,
+      "annualMax": 135000
      }
     ],
     "picked": {
@@ -1207,7 +1218,10 @@
      "max": 135000,
      "label": "",
      "hourly": false,
-     "text": "$100K–$135K"
+     "period": "year",
+     "text": "$100K–$135K",
+     "annualMin": 100000,
+     "annualMax": 135000
     }
    },
    "applyUrl": "https://ats.rippling.com/multiplayer-studio/jobs/21a492b0-c3cf-4a01-a3b2-8580dad8d9c0",
@@ -1248,7 +1262,10 @@
       "max": 91800,
       "label": "",
       "hourly": false,
-      "text": "$73K–$92K"
+      "period": "year",
+      "text": "$73K–$92K",
+      "annualMin": 73000,
+      "annualMax": 91800
      }
     ],
     "picked": {
@@ -1256,7 +1273,10 @@
      "max": 91800,
      "label": "",
      "hourly": false,
-     "text": "$73K–$92K"
+     "period": "year",
+     "text": "$73K–$92K",
+     "annualMin": 73000,
+     "annualMax": 91800
     }
    },
    "applyUrl": "https://himalayas.app/companies/dfbooking-recruitment-services/jobs/senior-ux-designer-ecommerce-experience?utm_source=api",
@@ -1272,6 +1292,37 @@
    ],
    "repostOf": null,
    "baseline": true
+  },
+  {
+   "key": "wd:uslbm:R15125",
+   "ats": "Workday",
+   "company": "US LBM",
+   "title": "Designer",
+   "location": "Jacksonville, FL",
+   "url": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Jacksonville-FL/Designer_R15125-1",
+   "postedAt": "2026-12-21T22:41:49.797Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Since 1979, Manning Building Supplies has been in the business of supplying Florida’s builders with the materials and support they need to get the job done. Now based in Jacksonville, we’ve grown from a single shop in Ocala to become the leading provider of high-quality building supplies and expert job support services throughout Eastern and Central Florida. With locations in Jacksonville, Ocala, Orlando, St. Augustine, Ft. Pierce, Lakeland, and Palm Beach, Manning Building Supplies has the staff and facilities to provide our customers with the best products and the highest level of service available.\n.\n\nA Brief Overview\n\nThe Designer Hourly uses computer or technical tools to prepare detailed presentation of building material requirements and or systems for assigned project or related segment. This position may design and complete layouts of residential roof and floor systems for pricing and manufacturing.\n\nWhat you will do\n\n• Designs residential roof and floor systems and produces layouts.\n• Discusses changes and corrections with engineers, architects and contractors prior to and during construction.\n• Presents, sells and follows-up on new jobs.\n• Prepares roof truss and truss joist floor layouts.\n• Performs job site inspections.\n• Produces materials list.\n• Determines special notes to append contracts.\n• Resolves architectural and design discrepancies.\n• Assists in the shipping department.\n• Read and understand blueprints and detailed technical drawings.\n• Use computer or other technical equipment to provide a technically accurate layout (takeoff) of customer order.\n• Adhere to local building codes and material constraints when developing material list and design layout.\n• Produce final copies for contractor use for bathrooms, kitchens, decks, patios and others as assigned.\n• Assist customers as required, providing accurate, timely and thorough customer service.\n• Measure and scale projects on-site.\n• Invoice project, schedule installation and delivery of products and materials.\n\nRequired For All Jobs\n\n• Perform other duties as assigned.\n• Comply with all policies and standards.\n• Adhere to Company’s commitment to workplace safety.\n• Participate in and complete assigned trainings.\n\nEducation Qualifications\n\n• High School or GED required.\n• Associate's Degree in civil, architectural or design related field may be required.\n• Bachelor's Degree preferred.\n• Applicable work experience may be substituted for education requirement.\n\nExperience Qualifications\n\n• 1 year of drafting experience in a construction or building materials-related industry required.\n\nSkills and Abilities\n\n• Special skills required—Proficient technical writing skills. Excellent salesmanship and communication skills. Proprietary software, AUTOCAD, computer literate, ability to read technical drawings.\n• Special knowledge required—Reading and interpreting blueprints in an architectural related industry.\n• Other—PC Literate with Microsoft Office products, AUTO CAD, and other design programs that facilitate learning in-house program with ease.\n\n.\n\nClick Here for Information Regarding Our Benefits\n\nManning Building Supplies, a Division of US LBM Holdings, LLC is an equal opportunity employer. We do not discriminate on the basis of race, color, religion, creed, national origin or ancestry, sex, age, physical or mental disability, veteran or military status, genetic information, sexual orientation, gender identity, marital status, military status, order of protection status, or any other legally recognized protected basis under federal, state, or local law.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Jacksonville-FL/Designer_R15125-1",
+   "firstSeen": "2026-12-07T17:35:56.025Z",
+   "track": "digital",
+   "score": 65,
+   "reasons": [
+    "Remote"
+   ],
+   "repostOf": null,
+   "baseline": false
   },
   {
    "key": "hm:https://himalayas.app/companies/reflex-media-inc/jobs/ui-ux-designer",
@@ -1298,7 +1349,10 @@
       "max": 140000,
       "label": "",
       "hourly": false,
-      "text": "$90K–$140K"
+      "period": "year",
+      "text": "$90K–$140K",
+      "annualMin": 90000,
+      "annualMax": 140000
      }
     ],
     "picked": {
@@ -1306,7 +1360,10 @@
      "max": 140000,
      "label": "",
      "hourly": false,
-     "text": "$90K–$140K"
+     "period": "year",
+     "text": "$90K–$140K",
+     "annualMin": 90000,
+     "annualMax": 140000
     }
    },
    "applyUrl": "https://himalayas.app/companies/reflex-media-inc/jobs/ui-ux-designer?utm_source=api",
@@ -1347,7 +1404,10 @@
       "max": 140000,
       "label": "",
       "hourly": false,
-      "text": "$60K–$140K"
+      "period": "year",
+      "text": "$60K–$140K",
+      "annualMin": 60000,
+      "annualMax": 140000
      }
     ],
     "picked": {
@@ -1355,7 +1415,10 @@
      "max": 140000,
      "label": "",
      "hourly": false,
-     "text": "$60K–$140K"
+     "period": "year",
+     "text": "$60K–$140K",
+     "annualMin": 60000,
+     "annualMax": 140000
     }
    },
    "applyUrl": "https://job-boards.greenhouse.io/madethought/jobs/8457394",
@@ -1394,7 +1457,10 @@
       "max": 183000,
       "label": "",
       "hourly": false,
-      "text": "$146K–$183K"
+      "period": "year",
+      "text": "$146K–$183K",
+      "annualMin": 146000,
+      "annualMax": 183000
      }
     ],
     "picked": {
@@ -1402,7 +1468,10 @@
      "max": 183000,
      "label": "",
      "hourly": false,
-     "text": "$146K–$183K"
+     "period": "year",
+     "text": "$146K–$183K",
+     "annualMin": 146000,
+     "annualMax": 183000
     }
    },
    "applyUrl": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
@@ -1442,7 +1511,10 @@
       "max": 245220,
       "label": "",
       "hourly": false,
-      "text": "$196K–$245K"
+      "period": "year",
+      "text": "$196K–$245K",
+      "annualMin": 195640,
+      "annualMax": 245220
      }
     ],
     "picked": {
@@ -1450,7 +1522,10 @@
      "max": 245220,
      "label": "",
      "hourly": false,
-     "text": "$196K–$245K"
+     "period": "year",
+     "text": "$196K–$245K",
+     "annualMin": 195640,
+     "annualMax": 245220
     }
    },
    "applyUrl": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
@@ -1489,7 +1564,10 @@
       "max": 164000,
       "label": "",
       "hourly": false,
-      "text": "$143K–$164K"
+      "period": "year",
+      "text": "$143K–$164K",
+      "annualMin": 142600,
+      "annualMax": 164000
      }
     ],
     "picked": {
@@ -1497,7 +1575,10 @@
      "max": 164000,
      "label": "",
      "hourly": false,
-     "text": "$143K–$164K"
+     "period": "year",
+     "text": "$143K–$164K",
+     "annualMin": 142600,
+     "annualMax": 164000
     }
    },
    "applyUrl": "https://jobs.ashbyhq.com/Watershed/90548e58-8a26-48c3-b7d1-ccf333d7ded3/application",
@@ -1538,7 +1619,10 @@
       "max": 181000,
       "label": "",
       "hourly": false,
-      "text": "$132K–$181K"
+      "period": "year",
+      "text": "$132K–$181K",
+      "annualMin": 132000,
+      "annualMax": 181000
      }
     ],
     "picked": {
@@ -1546,7 +1630,10 @@
      "max": 181000,
      "label": "",
      "hourly": false,
-     "text": "$132K–$181K"
+     "period": "year",
+     "text": "$132K–$181K",
+     "annualMin": 132000,
+     "annualMax": 181000
     }
    },
    "applyUrl": "https://jobs.ashbyhq.com/ramp/506cd527-efa4-482a-8b29-e9cd06b9a0c7/application",
@@ -1586,7 +1673,10 @@
       "max": 215000,
       "label": "",
       "hourly": false,
-      "text": "$185K–$215K"
+      "period": "year",
+      "text": "$185K–$215K",
+      "annualMin": 185000,
+      "annualMax": 215000
      }
     ],
     "picked": {
@@ -1594,7 +1684,10 @@
      "max": 215000,
      "label": "",
      "hourly": false,
-     "text": "$185K–$215K"
+     "period": "year",
+     "text": "$185K–$215K",
+     "annualMin": 185000,
+     "annualMax": 215000
     }
    },
    "applyUrl": "https://jobs.ashbyhq.com/geniusai/327c3437-e953-4430-aa9f-841668fcb3ed/application",
@@ -1635,7 +1728,10 @@
       "max": 90000,
       "label": "",
       "hourly": false,
-      "text": "$80K–$90K"
+      "period": "year",
+      "text": "$80K–$90K",
+      "annualMin": 80000,
+      "annualMax": 90000
      }
     ],
     "picked": {
@@ -1643,7 +1739,10 @@
      "max": 90000,
      "label": "",
      "hourly": false,
-     "text": "$80K–$90K"
+     "period": "year",
+     "text": "$80K–$90K",
+     "annualMin": 80000,
+     "annualMax": 90000
     }
    },
    "applyUrl": "https://himalayas.app/companies/inmarket/jobs/brand-designer?utm_source=api",
@@ -1752,7 +1851,10 @@
       "max": 120000,
       "label": "",
       "hourly": false,
-      "text": "$115K–$120K"
+      "period": "year",
+      "text": "$115K–$120K",
+      "annualMin": 115000,
+      "annualMax": 120000
      }
     ],
     "picked": {
@@ -1760,7 +1862,10 @@
      "max": 120000,
      "label": "",
      "hourly": false,
-     "text": "$115K–$120K"
+     "period": "year",
+     "text": "$115K–$120K",
+     "annualMin": 115000,
+     "annualMax": 120000
     }
    },
    "applyUrl": "https://jobs.lever.co/analyticpartners/fe056813-7e5c-44c4-8620-6d33c7b88f12/apply",
@@ -1867,7 +1972,10 @@
       "max": 100000,
       "label": "",
       "hourly": false,
-      "text": "$60K–$100K"
+      "period": "year",
+      "text": "$60K–$100K",
+      "annualMin": 60000,
+      "annualMax": 100000
      }
     ],
     "picked": {
@@ -1875,7 +1983,10 @@
      "max": 100000,
      "label": "",
      "hourly": false,
-     "text": "$60K–$100K"
+     "period": "year",
+     "text": "$60K–$100K",
+     "annualMin": 60000,
+     "annualMax": 100000
     }
    },
    "applyUrl": "https://himalayas.app/companies/autopilot-is/jobs/product-designer?utm_source=api",
@@ -1986,7 +2097,10 @@
       "max": 195000,
       "label": "",
       "hourly": false,
-      "text": "$115K–$195K"
+      "period": "year",
+      "text": "$115K–$195K",
+      "annualMin": 115000,
+      "annualMax": 195000
      }
     ],
     "picked": {
@@ -1994,7 +2108,10 @@
      "max": 195000,
      "label": "",
      "hourly": false,
-     "text": "$115K–$195K"
+     "period": "year",
+     "text": "$115K–$195K",
+     "annualMin": 115000,
+     "annualMax": 195000
     }
    },
    "applyUrl": "https://himalayas.app/companies/cricut/jobs/senior-ux-designer?utm_source=api",
@@ -2030,100 +2147,39 @@
    },
    "description": "Do you care more about what converts than what looks fancy?\n\nAt Fuelerate, this role exists for one reason:\n\nto design high-converting landing pages and A/B tests for eCommerce brands.\n\nIf you enjoy turning CRO insights into clean, effective designs that drive revenue, not just “pretty pages” you’ll love this role.\n\nThis is not illustration work.\n\nThis is design that sells.\n\nWe’re Fuelerate, a growth partner for Shopify brands.\n\nWe help eCommerce companies grow using CRO, testing, and performance-driven design.\n\nWe value ownership, speed, clarity, and high standards.\n\nWe don’t micromanage, but we expect you to be proactive and responsible for your work.\n\nIf you work slowly, wait for instructions, or avoid accountability, this role is not for you.\n\nIf you like shipping high-quality work fast and seeing real results, you’ll fit right in.\n\nWhat you’ll do\n\nYou’ll design CRO-focused pages and experiments across multiple eCommerce brands:\n\n• design full Shopify redesigns focused on conversion\n\n• design A/B test variants quickly and cleanly\n\n• design landing pages for paid traffic\n\n• translate CRO strategy into clear, usable designs\n\n• collaborate closely with CRO specialists, PMs, developers, copywriters, and media buyers\n\nYou won’t work alone, a CRO strategist will guide the strategy, but you’re expected to understand CRO principles and design with intent.\n\nYou’re a great fit if you have\n\n• strong Figma skills\n\n• experience designing for eCommerce stores\n\n• understanding of CRO and UX principles\n\n• agency experience (required)\n\n• a portfolio that shows conversion-focused work, not just visuals\n\n• speed and attention to quality\n\n• a proactive, ownership mindset\n\nNot a fit if you…\n\n• work slowly or need constant feedback to move forward\n\n• design without thinking about conversion\n\n• avoid responsibility\n\nWhy Fuelerate\n\nWe’re not a slow agency.\n\n• fully remote\n\n• no pointless meetings\n\n• real ownership\n\n• strong CRO culture\n\n• exposure to high-traffic eCommerce brands\n\n• clear growth path as the company scales\n\nDetails\n\n• Type: Full-time\n\n• Trial: 3 months\n\n• Reports to: Design Lead\n\n• Compensation: $1,800–$2,300/month, based on experience and performance.\n\nReady to Apply?\n\nSubmit your application through the official link only.\n\nApplications sent via DM or email will not be considered.\n\nOriginally posted on Himalayas",
    "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
+    "summary": "$1,800–$2,300/month",
+    "ranges": [
+     {
+      "min": 1800,
+      "max": 2300,
+      "label": "",
+      "hourly": false,
+      "period": "month",
+      "text": "$1,800–$2,300/month",
+      "annualMin": 21600,
+      "annualMax": 27600
+     }
+    ],
+    "picked": {
+     "min": 1800,
+     "max": 2300,
+     "label": "",
+     "hourly": false,
+     "period": "month",
+     "text": "$1,800–$2,300/month",
+     "annualMin": 21600,
+     "annualMax": 27600
+    }
    },
    "applyUrl": "https://himalayas.app/companies/fuelerate/jobs/cro-focused-web-designer?utm_source=api",
    "firstSeen": "2026-12-01T13:00:57.000Z",
    "track": "digital",
-   "score": 83,
+   "score": 53,
    "reasons": [
     "Remote",
     "E-commerce",
-    "Growth / CRO"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/technology-advancement-group/jobs/senior-designer",
-   "ats": "Himalayas",
-   "company": "Technology Advancement Group",
-   "title": "Senior Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/technology-advancement-group/jobs/senior-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/technology-advancement-group/jobs/senior-designer",
-   "postedAt": "2026-11-30T17:08:26.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "At Tag, we love what we do and pride ourselves on an authentic culture built on our core values of integrity, innovation, sustainability, growth, and accountability.\nWe are a leading creative production and sourcing partner to brands and agencies and we have over 50 years of marketing execution experience, working with the world’s best brands. We are creative directors, graphic designers, CGI artists, writers, photographers, producers, linguists, operations experts, and account managers, coming together to deliver impactful content with craft, scale, and speed.\nOur marketing expertise digs deep into industry sectors and marketing channels, to help our clients stand out and sell more, everywhere.\nAs people, we are collaborators and makers, learners, and listeners, with a strong commitment to diversity, equity and inclusion, service, and work-life harmony.\nThe Sr. Graphic Designer role develops creative and effective design solutions, at an advanced level, for customer materials through both print and digital media. This role will also serve as a leader on the design team.\nJOB QUALIFICATIONS\n\n• Bachelor's degree in Digital Arts/Graphic Design (or related field) or equivalent years of experience\n\n• 3-5 years of relevant work experience in the graphic design industry\n\n• Advanced design knowledge and application.\n\n• Exceptional visual trouble shooting skills.\n\n• Ability to storyboard, comp visual ideas within the creative process.\n\n• Advanced conceptual creative and production skills with a strong understanding of layout principles, aesthetic design concepts and typography.\n\n• Proven experience creating campaigns and extending the look and feel through various marketing materials.\n\n• Able to complete tasks within tight schedules and under strict layout controls.\n\n• Strong verbal communication skills; dependable, detail-oriented, and well organized.\n\n• Strong presentation skills.\n\n• Proven skills in the latest Adobe Creative Suite (InDesign, Photoshop, Illustrator) and Microsoft Office, including Power Point;\n\n• Web design experience is a plus.\n\n• Experience working in an agency and/or corporate environment preferred.\n\n• Motivated, organized, and flexible.\n\n• Work well in a small team environment.\n\nJOB DUTIES\n(* denotes an “essential function”)\n\n• *Conceptualize and produce online and offline collateral for marketing and sales, including original campaigns, direct mail, brochures, print and banner ads, product sheets, PowerPoint presentations and more.\n\n• *Work closely with clients and/or project management teams to understand the client's business needs.\n\n• *Formulate forward-thinking concepts and render designs for multimedia campaigns while always elevating our client's brand\n\n• *Responsible for the design and production of a diverse range of graphic, print, and digital media collateral to support client needs.\n\n• *Develop comprehensive multimedia campaigns.\n\n• Identify fresh and innovative design solutions that push the boundaries of the client brand and explore more effective formats and/or media channels.\n\n• *Understand the restrictions and limitations of the designs deliverable process and manage client expectations (where appropriate) through providing education in relation to design limitation and/or restrictions\n\n• Ensure that all work is visually appealing and created to specification\n\n• Ensure that all work produced is to a suitably high standard and within brand guidelines and specifications.\n\n• Responsible for ensuring brand consistency while offering a fresh approach to design, artwork, digital and print output.\n\n• Provide effective visual solutions by leading the execution of client creative requests and creative projects.\n\n• Works independently and\n\n• *Carry client brand ethic, integrity and requirements downstream from the client into the greater team.\n\n• *Provide training and guidance to graphic designers in regards to methods and techniques of graphic design and layout.\n\n• Assumes responsibility and takes the lead on more complex creative design projects/assignments.\n\nPer state requirements, this posting reflects the salary range for this position for the following:\nNew York based individual: $70,000 Minimum $75,000 Maximum per annum\nCompensation varies depending on job-related factors such as experience, responsibilities, and business needs. For all other states, please inquire with the Tag Talent Acquisition Team.\nThis is the opportunity to work in an environment that best suits your needs, fueled by flexible hours and locations, strong supportive benefits, career training and development and, most importantly, an inclusive environment that eliminates barriers and elevates voices, giving every member of the Tag team an opportunity to be seen and heard.\nWe’ve made a strong commitment to diversity and inclusion and are taking a stance on equality in the workplace. We support sustainability, in our organization and with our network of partners and suppliers.\nAs an ethical employer, Tag will never ask job applicants to provide private, sensitive information upfront or make offers of employment contingent on financial requests or responsibilities from any candidate.\n#LI - Remote\n#LI - GT1\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "$70K–$75K",
-    "ranges": [
-     {
-      "min": 70000,
-      "max": 75000,
-      "label": "",
-      "hourly": false,
-      "text": "$70K–$75K"
-     }
-    ],
-    "picked": {
-     "min": 70000,
-     "max": 75000,
-     "label": "",
-     "hourly": false,
-     "text": "$70K–$75K"
-    }
-   },
-   "applyUrl": "https://himalayas.app/companies/technology-advancement-group/jobs/senior-designer?utm_source=api",
-   "firstSeen": "2026-11-30T17:08:26.000Z",
-   "track": "digital",
-   "score": 43,
-   "reasons": [
-    "Remote",
     "Growth / CRO",
-    "Pay under your floor",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/rxcloud/jobs/ui-ux-designer",
-   "ats": "Himalayas",
-   "company": "RxCloud",
-   "title": "UI/UX Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/rxcloud/jobs/ui-ux-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/rxcloud/jobs/ui-ux-designer",
-   "postedAt": "2026-11-30T17:08:14.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Job brief\nWe are looking for a UI/UX Designer to turn our software into easy-to-use products for our clients.\nUI/UX Designer responsibilities include gathering user requirements, designing graphic elements, and building navigation components. To be successful in this role, you should have experience with design software and wireframe tools. If you also have a portfolio of professional design projects that includes work with web/mobile applications, we'd like to meet you.\nUltimately, you'll create both functional and appealing features that address our client's needs and help us grow our customer base.\nResponsibilities\n\n• Gather and evaluate user requirements in collaboration with product managers and engineers.\n\n• Illustrate design ideas using storyboards, process flows, and sitemaps.\n\n• Design graphic user interfaces elements, like menus, tabs, and widgets\n\n• Build page navigation buttons and search fields.\n\n• Develop UI mock-ups and prototypes that clearly illustrate how sites function and look like\n\n• Create original graphic designs (e.g., images, sketches, and tables)\n\n• Prepare and present rough drafts to internal teams and key stakeholders.\n\n• Identify and troubleshoot UX problems (e.g., responsiveness)\n\n• Conduct layout adjustments based on user feedback.\n\n• Adhere to style standards on fonts, colors, and images.\n\nRequirements and skills\n\n• Proven work experience as a UI/UX Designer or similar role\n\n• Portfolio of design projects\n\n• Knowledge of wireframe tools (e.g., Wireframe. cc and In Vision)\n\n• Up-to-date knowledge of design software like Adobe Illustrator and Photoshop\n\n• Team spirit: strong communication skills to collaborate with various stakeholders.\n\n• Good time-management skills\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/rxcloud/jobs/ui-ux-designer?utm_source=api",
-   "firstSeen": "2026-11-30T17:08:14.000Z",
-   "track": "product",
-   "score": 73,
-   "reasons": [
-    "Remote",
-    "Prototyping"
+    "Pay under your floor"
    ],
    "repostOf": null,
    "baseline": true
