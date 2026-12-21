@@ -12,7 +12,8 @@ const pts = l => [1, 2.5, 3.5, 4, 4.5, 5.3, 6.5, 7.5, 8, 8.5, 9.2][RANK.indexOf(
 
 // ---------- 1. Split the posting into required / preferred / duties ----------
 // lines that are never requirements: physical demands, accommodation and EEO text, pay, benefits, travel
-const NOT_REQ = /\b(scam|fraud\w*|phishing|never (ask|request) (you )?(for )?(money|payment|bank)|official (email|domain)|@[a-z0-9-]+\.(com|io|co)\b|our mission|we are an? |we'?re an? |founded in|headquartered|our values|core values|candidates? (located|based|living) in|preference (will be given|for candidates)|must (reside|live) in|located within|time ?zone preference|internet (connection|access|speed)|high[- ]speed internet|reliable internet|home office (setup|equipment)|equipment (will be )?provided|company[- ]provided (laptop|equipment)|originally posted|posted on|interview process|hiring process|phone screen|take[- ]home|portfolio review round|next steps in our|award[- ]winning|awards?\b|best (places|companies) to work|great place to work|named (one of|a top)|recognized (as|by)|our culture|work environment|office environment|noise level|extended periods|operate (standard )?(office )?equipment|use of (a )?(computer|office equipment)|standard office equipment|driver'?s'? licen[sc]e|driving licen[sc]e|proof of (auto |car |vehicle )?insurance|reliable transportation|own (a )?(car|vehicle)|lift|lifting|pounds|lbs\b|close vision|manual dexterity|prolonged (sitting|standing)|reasonable accommodation|equal (employment )?opportunity|eeo\b|regardless of (race|age)|background check|drug (test|screen)|e-?verify|salary|compensation|pay range|401\(?k|health insurance|pto\b|paid time off|benefits|travel(ing)? (up to|is|of|requirements?)|days (or fewer )?per year)\b|\$\s?\d{2,3}(,\d{3}|k)/i;
+const NOT_REQ = /\b(final offer|offer will (depend|be based)|base (salary|pay)|total compensation|equity|bonus eligib\w+|scam|fraud\w*|phishing|never (ask|request) (you )?(for )?(money|payment|bank)|official (email|domain)|@[a-z0-9-]+\.(com|io|co)\b|our mission|we are an? |we'?re an? |founded in|headquartered|our values|core values|candidates? (located|based|living) in|preference (will be given|for candidates)|must (reside|live) in|located within|time ?zone preference|internet (connection|access|speed)|high[- ]speed internet|reliable internet|home office (setup|equipment)|equipment (will be )?provided|company[- ]provided (laptop|equipment)|originally posted|posted on|interview process|hiring process|phone screen|take[- ]home|portfolio review round|next steps in our|award[- ]winning|awards?\b|best (places|companies) to work|great place to work|named (one of|a top)|recognized (as|by)|our culture|work environment|office environment|noise level|extended periods|operate (standard )?(office )?equipment|use of (a )?(computer|office equipment)|standard office equipment|driver'?s'? licen[sc]e|driving licen[sc]e|proof of (auto |car |vehicle )?insurance|reliable transportation|own (a )?(car|vehicle)|lift|lifting|pounds|lbs\b|close vision|manual dexterity|prolonged (sitting|standing)|reasonable accommodation|equal (employment )?opportunity|eeo\b|regardless of (race|age)|background check|drug (test|screen)|e-?verify|salary|compensation|pay range|401\(?k|health insurance|pto\b|paid time off|benefits|travel(ing)? (up to|is|of|requirements?)|days (or fewer )?per year)\b|\$\s?\d{2,3}(,\d{3}|k)/i;
+const TOOLS_RE = /\b(figma|sketch|jira|adobe|photoshop|illustrator|html|css|react)\b/i;
 const HEAD = {
   pref: /\b(nice[- ]to[- ]have|preferred|bonus|plus(es)?\b|extra credit|ideally|it'?s a plus)/i,
   req: /\b(requirements?|knowledge,? skills,? (and|&) abilities|knowledge\/skills\/abilities|ksas?|position specifications|required|qualifications|must[- ]haves?|what you('ll)? (need|bring)|you have|who you are|about you|about you and the role|who we'?re looking for|the ideal candidate|ideal candidate|your experience|your background|what you('ll)? have|what we('?re| are) looking for|who we('?re| are) looking for|you should have|skills)\b/i,
@@ -30,7 +31,8 @@ export function sections(text) {
   // run-on items split at each label: "Master Journey Mapping: ... Workshop Facilitation: ..."
   const split = src.split('\n').flatMap(l => l.split(/(?<=[a-z0-9)]\.)\s+(?=[A-Z0-9])/)).flatMap(l => l.split(/(?<=[.;!])\s+(?=[A-Z][\w&/'’-]*(?:\s+[A-Z&][\w&/'’-]*){0,4}:\s)|\s+(?=[A-Z][a-z&/'’-]+(?:\s+[A-Z&][\w&/'’-]*){1,4}:\s)/));
   for (const raw of split) {
-    const line = raw.trim(); if (!line) continue;
+    const line = raw.trim(); if (!line || !/[a-z]{3}/i.test(line)) continue;   // blank or bullet-only lines are never items
+    if (line.split(/\s+/).length <= 3 && /\.$/.test(line) && !TOOLS_RE.test(line)) continue;   // a value label like "Take ownership."
     // a heading is short: a bullet, or a line of more than 6 words ("Proficiency in Figma ... (required)"), is content
     const isHead = line.length < 70 && !/[.!]$/.test(line) && !/^([•\-*–·]|\d+[.)])\s/.test(line) && line.split(/\s+/).length <= 6 && !/\b(is|are) (a |an )?(strong |big |huge )?(plus|bonus)\b/i.test(line);
     if (isHead) { if (HEAD.other.test(line)) { cur = 'other'; continue; } const k = ['pref', 'req', 'duty'].find(k => HEAD[k].test(line)); if (k) { cur = k; continue; }
@@ -91,12 +93,12 @@ const PROFILE = [
   ['Partial', 'Mentoring designers', /\bmentor\w*\b/i, 'Informal guidance; no formal mentoring'],
   ['Partial', 'Coding or code prototypes', /\b(html|css|javascript|coding|code)\b/i, 'Prototyping support with Claude'],
   ['Met', 'E-commerce, consumer or web work', /\b(e-?commerce|dtc|direct[- ]to[- ]consumer|b2c|consumer|retail|shopify|checkout|transactional|purchase flows?|landing pages?|marketing sites?|websites?|web)\b/i],
-  ['Met', 'Conversion and growth', /\b(conversion|cro|growth|funnels?)\b/i],
+  ['Met', 'Conversion and growth', /\b(conversion|cro|growth|funnels?|onboarding)\b/i],
   ['Met', 'Figma, prototyping and visual craft', /\b(figma|sketch|prototyp\w+|visual design|ui design|interaction design|wireframes?|typography|layout|visual hierarchy|design systems?|components?|craft)\b/i],
   ['Met', 'Portfolio of shipped work', /\bportfolio\b/i],
   ['Met', 'Collaboration and communication', /\b(communicat\w+|collaborat\w+|cross[- ]functional|stakeholders?|present\w*|storytelling|partner\w*|feedback)\b/i],
   ['Met', 'Design experience', /\b(\d{1,2}|two|three|four|five|six|seven|eight)\+?\s*(-|–|to)?\s*\d*\s*(years|yrs)\b/i],
-  ['Met', 'Working style', /\b(agile|scrum|ambiguity|ownership|self[- ]starter|detail|curious|autonom\w+|remote|priorities|fast[- ]paced|adapt\w*|quickly|change)\b/i],
+  ['Met', 'Working style', /\b(agile|scrum|ambiguity|ambiguous|open-ended|accountab\w+|follow(s)? through|judgment|explor\w+ new|ownership|self[- ]starter|detail|curious|autonom\w+|remote|priorities|fast[- ]paced|adapt\w*|quickly|change)\b/i],
 ];
 const YOUR_YEARS = 10;
 const concept = l => l.split(' · ')[0];   // a label without the quoted words
@@ -105,11 +107,12 @@ const MY_TOOLS = /^(figma|figjam|jira|google analytics|ga4|microsoft clarity|cla
 const TOOLS = /\b(figma|figjam|sketch|adobe xd|xd|photoshop|illustrator|indesign|after effects|adobe creative (suite|cloud)|jira|confluence|miro|mural|maze|usertesting|hotjar|google analytics|ga4|microsoft clarity|fullstory|amplitude|mixpanel|optimizely|vwo|shopify|webflow|framer|protopie|principle|invision|zeplin|notion|asana|lovable|wix|claude|chatgpt|copilot|dovetail|lookback|tableau|looker)\b/gi;
 const INFORMAL = /^(Formal user research|Owning a design system)/;   // you have informal experience in these
 const UNCLEAR = /\b(licens(e|ed) (to|in)|authoriz\w+ to work|work authorization|citizen\w*|clearance)\b/i;   // certifications are known: you have none
-const GENERIC = /\b(design\w*|experiences?|systems thinking|cohesive|user[- ]centered|problem[- ]solv\w+|detail|craft|product)\b/i;
+const GENERIC = /\b(design(ing|ed|s)?\b(?! (agency|requests?))|systems thinking|cohesive|user[- ]centered|problem[- ]solv\w+|detail|craft)\b/i;
 // the words in the item that earned its label, so every label comes from the item's own words
 const why = (re, text) => { const m = text.match(re); return m ? ` · "${m[0].trim().slice(0, 40)}"` : ''; };
 function rate(text) {
   const body = text.replace(/^[^:]{2,50}:\s+/, '');   // a label like "Research Mastery:" is not part of the ask
+  if (/\b(est|edt|et|eastern)\b[^.]{0,20}\b(hours|time|zone)\b|\b(hours|time ?zone)\b[^.]{0,20}\b(est|edt|eastern)\b/i.test(body)) return { status: 'Met', label: 'You work on Eastern time · "' + (body.match(/\b(est|edt|eastern)\b/i) || [''])[0] + '"', bridge: '' };
   // AI: using it in your workflow is yours; designing AI experiences is not; responsible-AI judgment is partial
   if (/\b(responsible ai|ethical ai|ai ethics|ai (safety|governance|risks?)|bias in ai)\b/i.test(body)) return { status: 'Partial', label: 'Responsible-AI judgment' + why(/responsible ai|ethical ai|ai ethics|ai (safety|governance|risks?)|bias in ai/i, body), bridge: '' };
   const aiDesign = PROFILE.find(x => x[1] === 'Designing AI interfaces');
@@ -131,6 +134,8 @@ function rate(text) {
     const items = ex[3].replace(/[).]+$/, '').split(/\s*[,;]\s*(?:and\s+|or\s+)?|\s+(?:and|or)\s+/).filter(x => x.length > 1);
     const hits = items.map(x => { const h = PROFILE.find(([, , re]) => re.test(x)); const t = (x.match(TOOLS) || [])[0]; return t ? [MY_TOOLS.test(t) ? 'Met' : 'Unclear', x] : h ? [h[0], x] : null; }).filter(Boolean);
     const met = hits.find(h => h[0] === 'Met'), part = hits.find(h => h[0] === 'Partial');
+    const exTools = items.map(x => (x.match(TOOLS) || [])[0]).filter(Boolean);
+    if (!met && exTools.length && exTools.length >= items.length - 1) return { status: 'Unclear', label: `Verify: ${exTools.join(', ')}`, bridge: '' };
     const methods = /\b(research|usability|stud(y|ies)|interviews?|testing methods)\b/i.test(ex[1]);
     if (met && methods) return { status: 'Partial', label: `Research methods, no formal studies (you have ${met[1].slice(0, 30)})`, bridge: 'Informal research and post-launch data reviews (GA4, Clarity)' };
     if (met) return { status: 'Met', label: `One of the examples is yours: ${met[1].slice(0, 40)}`, bridge: '' };
@@ -159,13 +164,13 @@ function rateCore(text) {
   const lacking = PROFILE.find(([st, , re]) => st === 'Missing' && re.test(text));
   const partly = PROFILE.find(([st, , re]) => st === 'Partial' && re.test(text));
   if (y && lacking) return { status: 'Missing', label: lacking[1] + why(lacking[2], text), bridge: lacking[3] || '' };
-  if (y && partly) return { status: 'Partial', label: partly[1] + (/\b(lead\w*|expert\w*|deep|extensive|advanced)\b/i.test(text) ? ', at a lead or expert level' : ''), bridge: partly[3] || '' };
+  if (y && partly) return { status: 'Partial', label: partly[1] + (/\b(lead|leads|leading|expert\w*|deep|extensive|advanced)\b/i.test(text) ? ', at a lead or expert level' : ''), bridge: partly[3] || '' };
   if (y && !lacking) return +y[1] <= YOUR_YEARS
     ? { status: 'Met', label: `You have ${YOUR_YEARS}+ years${+(y[2] || y[1]) < YOUR_YEARS - 2 ? ', above what they ask' : ''}`, bridge: '' }
     : { status: 'Partial', label: `Asks for ${y[1]}+ years`, bridge: '' };
   const hit = PROFILE.find(([, , re]) => re.test(text));
   const STRONG = /^(E-commerce|Conversion|Figma)/;   // what your profile shows at an expert level
-  if (/\b(lead\w*|expert\w*|advanced|deep|master\w*)\b/i.test(text)) {
+  if (/\b(lead|leads|leading|expert\w*|advanced|deep|master\w*)\b/i.test(text)) {
     // a list splits at commas, semicolons and a final "and"; an "or" joins only the two items beside it
     const parts = text.replace(/^[^:]*:\s*/, '').replace(/\.$/, '').split(/\s*[,;]\s*(?:and\s+)?|\s+and\s+(?=[^,]*$)/).map(x => x.trim()).filter(x => x.length > 2);
     const skillish = x => PROFILE.some(([, , re]) => re.test(x)) || /\b(testing|research|mapping|analytics|sorting|interviews?|prototyp\w*|figma|journey|workshops?|surveys?)\b/i.test(x);
@@ -176,15 +181,16 @@ function rateCore(text) {
       return { status: deep / parts.length > 0.5 ? 'Met' : 'Partial', label, bridge: '' };
     }
   }
-  if (hit && hit[0] === 'Met' && /\b(lead\w*|expert\w*)\b/i.test(text) && !STRONG.test(hit[1])) return { status: 'Partial', label: hit[1] + ', at a lead or expert level', bridge: '' };
-  if (!hit && /\b(lead\w*|expert\w*)\b/i.test(text)) return { status: 'Partial', label: 'Asks for a lead or expert level', bridge: '' };
-  if (hit) return { status: hit[0], label: hit[1] + (hit[0] === 'Partial' && /\b(lead\w*|expert\w*|advanced|deep)\b/i.test(text) ? ', at a lead or expert level' : '') + why(hit[2], text), bridge: hit[3] || '' };
-  return GENERIC.test(text) ? { status: 'Met', label: 'Core product design work' + why(GENERIC, text), bridge: '' } : { status: 'Partial', label: 'Closest match is your general design experience', bridge: '' };
+  if (hit && hit[0] === 'Met' && /\b(lead|leads|leading|expert\w*)\b/i.test(text) && !STRONG.test(hit[1])) return { status: 'Partial', label: hit[1] + ', at a lead or expert level', bridge: '' };
+  if (!hit && /\b(lead|leads|leading|expert\w*)\b/i.test(text)) return { status: 'Partial', label: 'Asks for a lead or expert level', bridge: '' };
+  if (hit) return { status: hit[0], label: hit[1] + (hit[0] === 'Partial' && /\b(lead|leads|leading|expert\w*|advanced|deep)\b/i.test(text) ? ', at a lead or expert level' : '') + why(hit[2], text), bridge: hit[3] || '' };
+  const gist = text.replace(/^[^:]{2,50}:\s+/, '').replace(/^[•\-*–·]\s*/, '').split(/\s+/).slice(0, 7).join(' ');
+  return GENERIC.test(text) ? { status: 'Met', label: 'Core product design work' + why(GENERIC, text), bridge: '' } : { status: 'Partial', label: `Not clearly in your profile · "${gist}${text.split(/\s+/).length > 7 ? '…' : ''}"`, bridge: '' };
 }
 function checkRequirements(s) {
   const items = [];
   // duties asking for more ownership in a discipline you cover: Partial or Missing and named as gaps, never a cap
-  const OWN = /\b(lead\w*|own\w*|run\w*|conduct\w*|plan\w*|establish\w*|build\w*|driv\w*|set(ting)? up|define\w*|champion\w*|facilitat\w*|moderat\w*)\b/i;
+  const OWN = /\b(lead|leads|leading|own|owns|owning|ownership of|run\w*|conduct\w*|plan\w*|establish\w*|build\w*|driv\w*|set(ting)? up|define\w*|champion\w*|facilitat\w*|moderat\w*)\b/i;
   const asReq = new Set(s.reqFromDuties ? s.req : []);
   for (const text of s.duty) { if (asReq.has(text)) continue;
     const r = rate(text); const hit = r && r.status !== 'Met' && r.status !== 'Unclear' ? [r.status, r.label, null, r.bridge] : null;
@@ -300,7 +306,7 @@ export function gradeJob(job) {
   const p2note = tests && !testsCentral ? 'Mentioned once in passing, not central to the role' : tests ? (scale ? 'Experimentation at a larger scale than yours' : 'A/B testing and conversion, matches your record') : data ? 'Not a factor: analytics comfort, no testing asked for' : 'Not a factor: the posting never mentions testing';
 
   // Pillar 3: design systems and craft
-  const capOn = id => CAPS.find(c => c.id === id).test(s);
+  const capOn = id => CAPS.find(c => c.id === id).test({ ...s, req: s.req.filter(l => { const r = rate(l); return !r || r.status === 'Missing' || r.status === 'Unclear'; }), duty: [], other: [] });   // only from unmet qualifications
   let p3 = 7; const p3notes = [];
   if (capOn('system')) { p3 = 5; p3notes.push('Asks you to own or build a system, tokens or libraries'); }
   if (capOn('motion')) { p3 = Math.min(p3, 4.5); p3notes.push('Motion, video or brand craft required'); }
