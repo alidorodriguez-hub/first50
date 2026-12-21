@@ -24,7 +24,11 @@ function sections(text) {
   const out = { req: [], pref: [], duty: [], other: [] };
   let cur = 'other';
   // a paragraph of labeled sub-items ("Portfolio Excellence: ... Advanced Figma Expertise: ...") becomes one item per label
-  const split = String(text || '').split('\n').flatMap(l => l.split(/(?<=[.;!])\s+(?=[A-Z][\w&/'’-]*(?:\s+[A-Z&][\w&/'’-]*){0,4}:\s)/));
+  // a section header in the middle of a line ("Remote, US Key Responsibilities: ...") starts its own line
+  const HEADS_INLINE = /\s*\b(Key Responsibilities|Responsibilities|What You'?ll Do|What You Will Do|What You'?ll Bring|What You Will Bring|What We'?re Looking For|Minimum Qualifications|Preferred Qualifications|Basic Qualifications|Qualifications|Requirements|About You|Nice to Have|Bonus Points|Benefits|Perks|Why You'?ll Love[^:\n]{0,30})\s*:\s*/g;
+  const src = String(text || '').replace(HEADS_INLINE, (m, h) => `\n${h}:\n`);
+  // run-on items split at each label: "Master Journey Mapping: ... Workshop Facilitation: ..."
+  const split = src.split('\n').flatMap(l => l.split(/(?<=[a-z0-9)]\.)\s+(?=[A-Z0-9])/)).flatMap(l => l.split(/(?<=[.;!])\s+(?=[A-Z][\w&/'’-]*(?:\s+[A-Z&][\w&/'’-]*){0,4}:\s)|\s+(?=[A-Z][a-z&/'’-]+(?:\s+[A-Z&][\w&/'’-]*){1,4}:\s)/));
   for (const raw of split) {
     const line = raw.trim(); if (!line) continue;
     // a heading is short: a bullet, or a line of more than 6 words ("Proficiency in Figma ... (required)"), is content
@@ -42,7 +46,7 @@ function sections(text) {
   else if (!out.req.length && out.duty.length) { out.req = out.duty.slice(0, Math.ceil(out.duty.length / 2)); out.reqFromDuties = true; }   // no Qualifications: the first half of the duties stand in
   // "X and/or Y" (or "X or Y"): when one option is something you have, the line is met, so it can't cap or add a gap
   const HAVE = /\b(e-?commerce|dtc|direct[- ]to[- ]consumer|consumer|retail|web(sites?)?|landing pages?|marketing sites?|growth|conversion|cro|a\/b|experiment\w*|figma|responsive|digital)\b/i;
-  for (const k of ['req', 'duty']) { const met = out[k].filter(l => /\band\/or\b|\bor\b/i.test(l) && HAVE.test(l)); out.met = (out.met || []).concat(met); out[k] = out[k].filter(l => !met.includes(l)); }
+  for (const k of ['req']) { const met = out[k].filter(l => /\band\/or\b|\bor\b/i.test(l) && HAVE.test(l)); out.met = (out.met || []).concat(met); out[k] = out[k].filter(l => !met.includes(l)); }
   // a hard requirement with a "preferably / ideally / preferred / a plus" clause: the hard part stays Required, the rest is Preferred
   const SOFT_CLAUSE = /(\s*[,;]\s*|\s+\(|\s+)(?=(preferably|ideally|bonus if|nice to have|with [^,.()]{0,60}(preferred|a (strong |big )?plus))\b)|\s*\((?=[^)]*\b(a (strong |big )?plus|preferred|preferably|ideally)\b)/i;
   for (const k of ['req']) out[k] = out[k].flatMap(l => {
@@ -109,12 +113,15 @@ function rate(text) {
     : { status: 'Partial', label: `Asks for ${y[1]}+ years`, bridge: '' };
   const hit = PROFILE.find(([, , re]) => re.test(text));
   const STRONG = /^(E-commerce|Conversion|Figma)/;   // what your profile shows at an expert level
-  if (/\b(lead\w*|expert\w*|advanced|deep)\b/i.test(text)) {
-    const parts = text.replace(/^[^:]*:\s*/, '').split(/,|;|\band\b|\bor\b|\//).map(x => x.trim()).filter(x => x.length > 2);
-    if (parts.length >= 3) {
-      const deep = parts.filter(x => { const h = PROFILE.find(([, , re]) => re.test(x)); return h && h[0] === 'Met' && STRONG.test(h[1]); }).length;
-      return deep / parts.length > 0.5 ? { status: 'Met', label: `Expert level across a list: you cover ${deep} of ${parts.length} with real depth`, bridge: '' }
-        : { status: 'Partial', label: `Expert level across a list: you cover ${deep} of ${parts.length} with real depth`, bridge: '' };
+  if (/\b(lead\w*|expert\w*|advanced|deep|master\w*)\b/i.test(text)) {
+    // a list splits at commas, semicolons and a final "and"; an "or" joins only the two items beside it
+    const parts = text.replace(/^[^:]*:\s*/, '').replace(/\.$/, '').split(/\s*[,;]\s*(?:and\s+)?|\s+and\s+(?=[^,]*$)/).map(x => x.trim()).filter(x => x.length > 2);
+    const skillish = x => PROFILE.some(([, , re]) => re.test(x)) || /\b(testing|research|mapping|analytics|sorting|interviews?|prototyp\w*|figma|journey|workshops?|surveys?)\b/i.test(x);
+    if (parts.length >= 2 && parts.filter(skillish).length >= 2) {
+      const deep = parts.filter(x => x.split(/\s+or\s+/i).some(alt => { const h = PROFILE.find(([, , re]) => re.test(alt)); return h && h[0] === 'Met' && STRONG.test(h[1]); })).length;
+      const partly = parts.filter(x => x.split(/\s+or\s+/i).some(alt => { const h = PROFILE.find(([, , re]) => re.test(alt)); return h && (h[0] === 'Partial' || (h[0] === 'Met' && !STRONG.test(h[1]))); })).length;
+      const label = `Expert level across a list of ${parts.length}: ${deep} in depth${partly ? `, ${partly} partly` : ''}`;
+      return { status: deep / parts.length > 0.5 ? 'Met' : 'Partial', label, bridge: '' };
     }
   }
   if (hit && hit[0] === 'Met' && /\b(lead\w*|expert\w*)\b/i.test(text) && !STRONG.test(hit[1])) return { status: 'Partial', label: hit[1] + ', at a lead or expert level', bridge: '' };
@@ -128,8 +135,8 @@ function checkRequirements(s) {
   const OWN = /\b(lead\w*|own\w*|run\w*|conduct\w*|plan\w*|establish\w*|build\w*|driv\w*|set(ting)? up|define\w*|champion\w*|facilitat\w*|moderat\w*)\b/i;
   const asReq = new Set(s.reqFromDuties ? s.req : []);
   for (const text of s.duty) { if (asReq.has(text)) continue;
-    const hit = PROFILE.find(([st, , re]) => st !== 'Met' && re.test(text));
-    if (hit) { const own = OWN.test(text); items.push({ text, kind: 'Duty', own, status: hit[0], label: hit[1] + (own && hit[0] === 'Partial' ? ', with more ownership than you have had' : ''), bridge: hit[3] || '' }); } }
+    const r = rate(text); const hit = r && r.status !== 'Met' && r.status !== 'Unclear' ? [r.status, r.label, null, r.bridge] : null;
+    if (hit) { const own = OWN.test(text); items.push({ text, kind: 'Duty', own, status: hit[0], label: hit[1] + (own && hit[0] === 'Partial' && !/^Expert level/.test(hit[1]) ? ', with more ownership than you have had' : ''), bridge: hit[3] || '' }); } }
   for (const text of s.req) { const r = rate(text); if (r) items.push({ text, kind: /\(required\)/i.test(text) ? 'Required' : 'Required', ...r }); }
   for (const text of s.met || []) items.push({ text, kind: 'Required', status: 'Met', label: 'One of the options is yours', bridge: '' });
   for (const text of s.pref || []) { const r = rate(text); if (r) items.push({ text, kind: /\bplus|bonus\b/i.test(text) ? 'Plus' : 'Preferred', ...r }); }
