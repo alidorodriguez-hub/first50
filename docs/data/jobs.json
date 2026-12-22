@@ -1,47 +1,10 @@
 {
- "updated": "2026-12-22T10:49:17.473Z",
+ "updated": "2026-12-22T17:51:11.235Z",
  "boards": 101,
  "failures": [
-  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
-  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429",
-  "workable/raydar: 429",
-  "Workday detail wd:uslbm:R15125: 429"
+  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429"
  ],
  "jobs": [
-  {
-   "key": "hm:https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer",
-   "ats": "Himalayas",
-   "company": "Silicon Valley Insight",
-   "title": "Product Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer",
-   "postedAt": "2026-10-24T15:12:01.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "At Silicon Valley Insight (SVI) we invest heavily in our people and provide them with the flexibility required in this day and age. We empower every team member to reach their fullest potential, which helps us propel our company forward together. We're not just here to implement solutions and bill clients. Instead, we are here to help our clients build their future. If you are looking for meaningful work, SVI is the place for you!\nWe are looking for a Product Designer to join our rapidly growing and fully remote team. As a Product Designer at SVI, you will be laying the foundation for world-class solutions. You will have the opportunity to collaborate with a team, including solution architects, designers, and developers, to bring about solutions that delight our clients.\nTo learn more about our culture and what you can expect at Silicon Valley Insight, check out our Careers page.\nWhat You Will Be Doing\n\n• As part of a team, you will be shaping the right solution for the client with the right technology, at the right price point, and with the appropriate risk profile.\n\n• Interview customers to understand their needs and synthesize that data into actionable recommendations.\n\n• Help define the vision for user experience, collaborating with our Product teams to turn that vision into reality.\n\n• Lead design projects through the product development lifecycle, working closely with Business Analysts, Developers and Architects to understand problems and iterate through the solution\n\n• Plan and execute user research, deploying all the tools to understand user motivations, habits, and workflows\n\n• Produce highly engaging and functional sketches, wireframes, user flows, user journeys, prototypes, and hi-fidelity user interface designs\n\n• Designing for multiple platforms (i.e., responsive web, iOS, Android)\n\n• Champion user experience and advocate for design and user research best practices across the organization, helping to build our design culture and systems\n\n• Contribute to the company's design system that will be shared across the entire Design team\n\n• Apply human-centered design methods to understand and visualize information\n\nWhat We Look For\nThe best candidate for this role will have the proven ability to work at both a UX and a UI level to create amazing software for our clients\n\n• Three plus years of software design experience is required UX/UI\n\n• Experience working for a consulting or services firm is preferred\n\n• Ability to travel as required; Approximately 15%\n\n• BS degree in Human-Computer Interaction, Interaction Design, or other related areas is required, MS preferred.\n\n• An understanding of visual design principles and a familiarity with common design tools (i.e. Figma, InVision)\n\n• Strong analytical, problem-solving, communication, and presentation skills\n\n• Up to date on current design trends\n\n• A willingness to learn from feedback and grow from new experiences\n\n• The ability to work both independently and as part of a team\n\n• Experience with Agile software development and human centered design\n\nBenefits We Offer\n\n• A fully remote work environment\n\n• Limited travel\n\n• Flexible scheduling and work options\n\n• Five weeks PTO\n\n• Competitive salary and cash bonuses\n\n• Dedicated learning and development budget to invest in you\n\n• Health and retirement benefits\n\n• Unique wellbeing support and initiatives, from Calm App subscription to paid gym memberships\n\n• Paid 30 and 60 day sabbatical\n\n• Generous annual technology allowance\n\n• Full day off for your birthday\n\nMore perks and benefits will be disclosed during the interview process.\nAbout Silicon Valley Insight (SVI)\nWe are a technology consulting team of experienced professionals in architecture, product design, full-stack development, and business strategy. We provide end-to-end solutions for clients in multiple industries, from semiconductors to commercial real estate services. Founded in 2014, SVI began as a team of computer science students at Stanford pushing the limits of the latest technologies, including being early adopters of the React Native UI software framework at a time when few people understood the potential of either Android or cross-platform mobile development. Our passion and commitment were the same then as they are now; we want to remain at the forefront of technology and know what is possible, so once we understand a clients business, we are able to discover ways of creating meaningful, transformational change. Eight years later, we have grown to over 25 employees and have delivered amazing results for clients including HP, Airtable, and Snoop Dogg.\nTo learn more, please check out our website (siliconvalleyinsight.com) and subscribe to our social channels (@builtbySVI).\nSVI is committed to hiring and retaining a diverse workforce. We are an Equal Opportunity Employer and do not discriminate on the basis of race, color, religion, gender, sexual orientation, gender identity, national origin, age, veteran status, disability, or any other protected status.\nYou must be authorized to work in the United States.\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer?utm_source=api",
-   "firstSeen": "2026-12-21T00:23:35.099Z",
-   "track": "product",
-   "score": 77,
-   "reasons": [
-    "Remote",
-    "Design systems",
-    "Prototyping"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
   {
    "key": "hm:https://himalayas.app/companies/sufs/jobs/senior-designer-ui-ux",
    "ats": "Himalayas",
@@ -165,6 +128,42 @@
     "Growth / CRO",
     "Consumer",
     "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "wk:raydar:9C297F2FB7",
+   "ats": "Workable",
+   "company": "Raydar",
+   "title": "Founding Product Designer",
+   "location": "New York, New York, United States",
+   "url": "https://apply.workable.com/raydar/j/9C297F2FB7/",
+   "postedAt": "2026-12-18T00:00:00.000Z",
+   "setup": {
+    "type": "On-site",
+    "days": 5,
+    "fixedDays": [],
+    "summary": "On-site",
+    "guessed": false
+   },
+   "description": "About the company\nOur client is a healthcare technology company.\nThe role\nRaydar is recruiting for this role on behalf of our client. Take end-to-end ownership of designing a new customer-facing portal and a redesign of an existing professional-facing application, creating a consistent design system that works for both audiences. The role suits a designer who enjoys building from nothing and shaping the early design direction of a small team.\nWhat you'll do\n- Own the design of a new customer-facing portal from first concept through to a live product.\n- Design a simple, polished experience for users managing intake, scheduling, messaging and payments.\n- Redesign a professional-facing application so it feels fast, intuitive and pleasant to use.\n- Interview end users and internal staff to understand their workflows, frustrations and unmet needs.\n- Prototype and test user flows quickly, then refine them based on real usage and feedback.\n- Define product requirements, set priorities and ship work quickly alongside engineers.\n- Use AI tools to speed up design and prototyping work.\n- Build scalable design systems, onboarding flows and operational tooling rather than one-off features.\n- Work with operations, clinical and growth colleagues to improve start-of-care timing, retention and utilization.\n\nWhat we're looking for\n- Experience designing external user interfaces from zero to one.\n- Hands-on design work for a young company whose product was still being shaped, lasting at least a year.\n- Past work shaping browser-based software for either business or consumer users.\n- Comfort producing structured reference material that lets language-model tools generate on-brand interface work.\n- Proficiency with Figma and Claude Design.\nBonus points\n- A technical background as a product design engineer.\n- Experience designing healthcare products or marketplaces.\n- Prior time as an early designer at a newly launched venture, or as a company co-founder.\n- A top undergraduate university background.\n\nCompensation and benefits\n- Base salary: USD 160,000 to 200,000 per year\n- Equity\nLocation and work model\n- New York, NY, United States\n- On-site, five days a week\n- Full-time",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://apply.workable.com/raydar/j/9C297F2FB7/",
+   "firstSeen": "2026-12-18T05:44:57.593Z",
+   "track": "product",
+   "score": 60,
+   "reasons": [
+    "NYC area",
+    "5 days in office",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "Consumer"
    ],
    "repostOf": null,
    "baseline": false
@@ -295,6 +294,64 @@
    "baseline": false
   },
   {
+   "key": "ab:geniusai:06052494-fd01-4d4a-b44a-1b1bac5f6db3",
+   "ats": "Ashby",
+   "company": "Geniusai",
+   "title": "Senior Designer, Growth Marketing",
+   "location": "NYC",
+   "url": "https://jobs.ashbyhq.com/geniusai/06052494-fd01-4d4a-b44a-1b1bac5f6db3",
+   "postedAt": "2026-12-15T20:15:21.195+00:00",
+   "setup": {
+    "type": "Hybrid",
+    "days": 4,
+    "fixedDays": [
+     "Tue",
+     "Thu"
+    ],
+    "summary": "Hybrid · 4 days in office (Tue, Thu)",
+    "guessed": false
+   },
+   "description": "About Genius AI\nGenius AI is building technology to help local businesses run themselves. Genius AI products do the admin work that keeps practitioners from the work they love and the people they serve. From GlossGenius to Reception, its products work 24/7 on busywork like booking, marketing, client management, finances, staff and inventory management, and more.\nGenius AI technology has saved businesses 106M in admin hours, earned them $2.0B in additional revenue, and facilitated more than 624M client touch points.\nAbout the Role\nYou’ll own the creative for our paid channels, with a focus on Meta, partnering closely with our creative team and GTM partners to generate ideas, get them into market, and improve and iterate based on what we learn.\nAs we scale our paid media, we need to ship creative without sacrificing quality. You’ll be the creative expert for the channel—developing new concepts, understanding what’s working, and turning performance insights into the next round of ideas. You’ll have a lot of ownership and a short path from idea to execution, with work moving from conversation to live in-market quickly.You will report to the Creative Director.\nYou must be commutable to our NYC headquarters and will operate in a hybrid environment. We default to being in-office 3-4 days per week with required attendance on Tuesdays and Thursdays.\nWhat You’ll Do\n\n• Own creative for our paid performance channels end to end, from concept through shipped asset, with paid Meta as the primary focus\n\n• Drive creative diversity by maintaining a pipeline of genuinely distinct concepts, formats, and angles rather than endless variations on one winner\n\n• Design the full conversion path, from the ad through the landing page, so the whole funnel holds together\n\n• Ship consistently: read the performance data, kill what is not working, and push harder on what is\n\n• Build AI-powered production workflows that let one designer generate the creative volume a whole team used to, then reinvest that time in sharper concepts\n\n• Partner directly with growth marketing to take a rough idea to live variants in days, from scaling a top performer for a new audience to reinterpreting something you saw work elsewhere\n\n• Partner with growth marketing to review ad performance KPIs and ideate new concepts based on results\n\nWhat We’re Looking For \n\n• 5+ years of growth, performance, or digital design experience, with direct ownership of creative that ran in paid channels and numbers you can speak to\n\n• Scaled your own production process around AI\n\n• Default to action: you would rather put five concepts in market this week and learn from them than perfect one over a month\n\n• Expert in paid Meta and fluent in direct response fundamentals, with a real point of view\n\n• Range across static and motion\n\n• Expert in Figma, AI tooling, and a bonus if you have After effects or Jitter capabilities\n\n• Exceptional eye for typography, color, layout, motion and overall craft, holding up across all ad dimensions\n\n• Work inside our design system for branded concepts and flex tastefully outside it for channel-specific ones, with the communication skills to make that case to stakeholders\n\n• Experience working with agency partners\n\n• Fluent in current ad trends, creator formats, and internet culture, with the judgment to separate a trend worth borrowing from noise\n\n• Experience analyzing ad performance KPIs and producing new concepts based on performance data\n\nBenefits & Perks\n\n• Competitive health & dental insurance options, effective on your first day of employment\n\n• Flexible PTO\n\n• In-office lunch twice per week for NYC and SF employees, plus late night dinner stipends\n\n• Access to Wellhub, a corporate wellness platform with discounted gym memberships, fitness classes, and mental health resources\n\n• Annual stipend for professional development and continued learning\n\n• High performers at 5 years receive a generous stipend to use however you recharge best\n\n• 401k benefit: employees are eligible to contribute starting day 1 of employment\n\n• Dependent Care FSA\n\n• Paid parental leave\n\n• Fertility and adoption benefits via Carrot and Kindbody\n\n \nAt Genius AI, we celebrate our differences and are committed to creating a workplace where all employees feel supported and empowered to do their best work. We believe this benefits not only our employees but our product, customers, and community as well. Genius AI is proud to be an Equal Opportunity and Affirmative Action Employer.\nPersonal Information: Notice at Collection for Employees and Applicants\nAgency Submissions\nIf a resume or applicant is submitted to Genius AI by a third party without a signed search agreement in place, it will become the property of Genius AI and no fee will be paid, irrespective of whether the candidate is hired.\nGenius AI may use automated tools, including artificial intelligence and machine learning systems (AI Tools), to assist in evaluating applicants’ qualifications and fitness for the position. These AI Tools may be used alongside human review during one or more stages of the recruiting process, including application screening, skills assessments, and interviewing. No final hiring decision will be made solely by AI Tools without human oversight.",
+   "pay": {
+    "summary": "$130K–$145K",
+    "ranges": [
+     {
+      "min": 130000,
+      "max": 145000,
+      "label": "",
+      "hourly": false,
+      "period": "year",
+      "text": "$130K–$145K",
+      "annualMin": 130000,
+      "annualMax": 145000
+     }
+    ],
+    "picked": {
+     "min": 130000,
+     "max": 145000,
+     "label": "",
+     "hourly": false,
+     "period": "year",
+     "text": "$130K–$145K",
+     "annualMin": 130000,
+     "annualMax": 145000
+    }
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/geniusai/06052494-fd01-4d4a-b44a-1b1bac5f6db3/application",
+   "firstSeen": "2026-12-16T05:35:16.426Z",
+   "track": "digital",
+   "score": 49,
+   "reasons": [
+    "NYC area",
+    "4 days in office",
+    "Growth / CRO",
+    "Design systems",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "hm:https://himalayas.app/companies/fmg/jobs/client-experience-visual-designer-ar",
    "ats": "Himalayas",
    "company": "FMG",
@@ -402,6 +459,59 @@
     "Consumer"
    ],
    "repostOf": "2026-12-12T05:09:55.754Z",
+   "baseline": false
+  },
+  {
+   "key": "wk:raydar:FBFF43C1E6",
+   "ats": "Workable",
+   "company": "Raydar",
+   "title": "Senior Brand Designer",
+   "location": "United States (Remote)",
+   "url": "https://apply.workable.com/raydar/j/FBFF43C1E6/",
+   "postedAt": "2026-09-02T00:00:00.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "About the company\n\nOur client is a profitable, rapidly scaling voice AI company building intelligent agents for enterprise sales, support, and logistics calls. Its platform is used by thousands of businesses, including major global brands, and the company grew annual recurring revenue from roughly $5M to $80M in one year with a team of about 50 people. The business is backed by leading venture investors and is defining a new category in customer experience software.\n\nThe role and why it matters\n\nThis is the company's first senior brand design hire. Reporting directly to the Chief Product Officer, the Senior Brand Designer will define the visual language of voice AI and own how the company appears across every customer touchpoint. The work is highly visible, hands-on, and central to turning fast technical innovation into a clear and memorable category brand.\n\nWhat you'll do\n\n• Own the visual identity across the website, launch campaigns, social media, blog content, sales collateral, events, signage, one-pagers, and merchandise.\n• Translate complex voice AI concepts into diagrams, illustrations, and product marketing graphics that customers immediately understand.\n• Extend the brand system across typography, color, illustration, templates, and reusable standards.\n• Build assets from minimal briefs, move quickly, and maintain high craft across digital, print, and experiential work.\n• Partner closely with product, marketing, and executive leaders to keep every public touchpoint consistent and distinctive.\n• Create systems that help teams produce on-brand work without design support for every asset.\n\nWhat we're looking for\n\n• Three to twelve years of brand or marketing design experience, ideally four to eight years.\n• At least 1.5 years of experience at a venture-backed startup.\n• Strong brand or marketing design work at a scaling B2B SaaS company or another well-known technology brand.\n• A portfolio demonstrating range across web, social, print, events, and campaigns, with excellent typography, layout, color, and composition.\n• Fluency in Figma and Adobe Creative Suite.\n• A computer science, computer engineering, or electrical engineering degree from a top-tier university.\n• A hands-on individual contributor mindset, strong ownership, and comfort executing end to end with limited direction.\n\nBonus points\n\n• Motion design, illustration, 3D, or web implementation skills.\n• Experience building a brand system for an early or high-growth company.\n• Work that makes complex technical products feel accessible and compelling.\n\nCompensation and benefits\n\n• $190K-$240K base salary.\n• Significant equity with a four-year vesting schedule and one-year cliff.\n• Fully covered medical, dental, and vision insurance.\n• Daily meal credit plus wellness and commuter benefits.\n• Visa sponsorship and transfers may be available, including H-1B, TN, L-1, E-3, and F-1 OPT or CPT.\n\nLocation and work model\n\nThis is a full-time remote role for candidates based in the United States or Canada. Bay Area candidates or candidates open to relocating to Redwood City are preferred. The company operates on a demanding six-day schedule, Monday through Friday plus Sunday, with Sunday work generally lighter but still expected.",
+   "pay": {
+    "summary": "$190K–$240K",
+    "ranges": [
+     {
+      "min": 190000,
+      "max": 240000,
+      "label": "",
+      "hourly": false,
+      "period": "year",
+      "text": "$190K–$240K",
+      "annualMin": 190000,
+      "annualMax": 240000
+     }
+    ],
+    "picked": {
+     "min": 190000,
+     "max": 240000,
+     "label": "",
+     "hourly": false,
+     "period": "year",
+     "text": "$190K–$240K",
+     "annualMin": 190000,
+     "annualMax": 240000
+    }
+   },
+   "applyUrl": "https://apply.workable.com/raydar/j/FBFF43C1E6/",
+   "firstSeen": "2026-12-14T00:33:57.001Z",
+   "track": "digital",
+   "score": 73,
+   "reasons": [
+    "Remote",
+    "Growth / CRO",
+    "5+ yrs"
+   ],
+   "repostOf": null,
    "baseline": false
   },
   {
@@ -900,6 +1010,41 @@
    "baseline": false
   },
   {
+   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "ats": "Ashby",
+   "company": "Reacher",
+   "title": "Product Designer",
+   "location": "Los Angeles / Remote",
+   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "postedAt": "2026-12-03T06:35:00.077+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Location: Los Angeles (HQ), or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. The Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles (HQ), Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "product",
+   "score": 86,
+   "reasons": [
+    "Remote",
+    "E-commerce",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
    "ats": "Ashby",
    "company": "Lunar Solar Group",
@@ -949,41 +1094,6 @@
     "E-commerce",
     "Growth / CRO",
     "Design systems",
-    "Prototyping",
-    "Consumer",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "ats": "Ashby",
-   "company": "Reacher",
-   "title": "Product Designer",
-   "location": "Los Angeles / Remote",
-   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "postedAt": "2026-12-03T06:35:00.077+00:00",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Location: Los Angeles (HQ), or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. The Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles (HQ), Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "product",
-   "score": 86,
-   "reasons": [
-    "Remote",
-    "E-commerce",
     "Prototyping",
     "Consumer",
     "5+ yrs"
@@ -1152,6 +1262,66 @@
    "baseline": false
   },
   {
+   "key": "ab:geniusai:a0732d0d-73e0-4cfc-9593-41b8865b6324",
+   "ats": "Ashby",
+   "company": "Geniusai",
+   "title": "Product Designer - All Levels",
+   "location": "NYC / San Francisco",
+   "url": "https://jobs.ashbyhq.com/geniusai/a0732d0d-73e0-4cfc-9593-41b8865b6324",
+   "postedAt": "2026-11-30T02:12:34.044+00:00",
+   "setup": {
+    "type": "Hybrid",
+    "days": 4,
+    "fixedDays": [
+     "Tue",
+     "Thu"
+    ],
+    "summary": "Hybrid · 4 days in office (Tue, Thu)",
+    "guessed": false
+   },
+   "description": "About Genius AI\nGenius AI is building technology to help local businesses run themselves. Genius AI products do the admin work that keeps practitioners from the work they love and the people they serve. From GlossGenius to Reception, its products work 24/7 on busywork like booking, marketing, client management, finances, staff and inventory management, and more.\nGenius AI technology has saved businesses 106M in admin hours, earned them $2.0B in additional revenue, and facilitated more than 624M client touch points.\nAbout the Role\nAs a Product Designer, you'll play a defining role in shaping the future of our Core product experience, the scheduling, client management, team management, and payments infrastructure that powers businesses every day.\nThis is an opportunity to rethink how business software works in an AI-native world. You'll lead product strategy and design execution alongside Product and Engineering, transforming complex operational workflows into intelligent, intuitive experiences that feel effortless.\nYou'll help define how AI agents interact with our Core platform, how people collaborate with intelligent systems, and how we evolve from tools that businesses operate to products that actively run their businesses.\nYou must be commutable to our NYC headquarters or San Francisco office and will operate in a hybrid environment. We default to being in-office 3-4 days per week with required attendance on Tuesdays and Thursdays.\nWhat You’ll Do\n\n• Own the entire design process, from strategy to execution, of your product area\n\n• Design the Core experiences across web and mobile, from scheduling and client and team management to checkout and payments\n\n• Design how AI agents and business owners work together, including approvals, handoffs, transparency, and control\n\n• Own the end-to-end process for solving UX/UI design problems: ideate, conceptualize, test, and refine\n\n• Construct user flows, wireframes, and prototypes that effectively communicate design concepts, using AI tools to prototype and test faster\n\n• Lead user interviews with owners and their teams to understand how they run their days and inform product design strategy\n\n• Collaborate with product managers, software and QA engineers, customer success managers, and marketers, and partner with the teams building our AI agents and GlossDS, our design system\n\n• Deliver products that are recognized as the best in the industry by understanding Genius AI's strategic and competitive position\n\n• Take initiative in thinking of new ways our users can work with Genius AI\n\nWhat We’re Looking For \n\n• 5+ years of experience in a Product Design role. Prior experience designing booking platforms, scheduling tools, team management, or financial/payment products is a strong plus\n\n• You’re an AI first designer. You understand different AI models, workflows and are constantly curious to learn and develop the next best way of working.\n\n• Passion for empowering service business owners to be successful; a high level of empathy for our customers and a strong desire to deeply understand their needs\n\n• Experience navigating ambiguous high-growth, fast-paced product-driven environments\n\nBenefits & Perks\n\n• Flexible PTO\n\n• Competitive health & dental insurance options, with premiums partially covered by GG\n\n• Fertility and adoption benefits via Carrot and Kindbody\n\n• Generous, fully-paid parental leave policy\n\n• 401k benefit - employees are eligible to contribute starting day 1 of employment\n\n• Professional Development - employees receive a yearly stipend for approved learning and educational-related expenses\n\n• Pre-tax commuter benefits\n\n• Dependent Care FSA\n\n• Team Bonding: As a distributed team, being able to build meaningful bonds both virtually and in person is incredibly important to us! We are constantly evaluating how we accomplish this and currently, teams are given opportunities to gather in person throughout the year\n\nAt Genius AI, we celebrate our differences and are committed to creating a workplace where all employees feel supported and empowered to do their best work. We believe this benefits not only our employees but our product, customers, and community as well. Genius AI is proud to be an Equal Opportunity and Affirmative Action Employer.\nPersonal Information: Notice at Collection for Employees and Applicants\nAgency Submissions\nIf a resume or applicant is submitted to Genius AI by a third party without a signed search agreement in place, it will become the property of Genius AI and no fee will be paid, irrespective of whether the candidate is hired.\nGenius AI may use automated tools, including artificial intelligence and machine learning systems (AI Tools), to assist in evaluating applicants’ qualifications and fitness for the position. These AI Tools may be used alongside human review during one or more stages of the recruiting process, including application screening, skills assessments, and interviewing. No final hiring decision will be made solely by AI Tools without human oversight.",
+   "pay": {
+    "summary": "$215K–$258K",
+    "ranges": [
+     {
+      "min": 215000,
+      "max": 258000,
+      "label": "",
+      "hourly": false,
+      "period": "year",
+      "text": "$215K–$258K",
+      "annualMin": 215000,
+      "annualMax": 258000
+     }
+    ],
+    "picked": {
+     "min": 215000,
+     "max": 258000,
+     "label": "",
+     "hourly": false,
+     "period": "year",
+     "text": "$215K–$258K",
+     "annualMin": 215000,
+     "annualMax": 258000
+    }
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/geniusai/a0732d0d-73e0-4cfc-9593-41b8865b6324/application",
+   "firstSeen": "2026-12-08T17:35:56.025Z",
+   "track": "product",
+   "score": 67,
+   "reasons": [
+    "NYC area",
+    "4 days in office",
+    "E-commerce",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "hm:https://himalayas.app/companies/dfbooking-recruitment-services/jobs/senior-ux-designer-ecommerce-experience",
    "ats": "Himalayas",
    "company": "Dfbooking Recruitment Services",
@@ -1206,6 +1376,37 @@
    ],
    "repostOf": null,
    "baseline": true
+  },
+  {
+   "key": "wd:uslbm:R15125",
+   "ats": "Workday",
+   "company": "US LBM",
+   "title": "Designer",
+   "location": "Jacksonville, FL",
+   "url": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Jacksonville-FL/Designer_R15125-1",
+   "postedAt": "2026-12-21T17:51:11.235Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Since 1979, Manning Building Supplies has been in the business of supplying Florida’s builders with the materials and support they need to get the job done. Now based in Jacksonville, we’ve grown from a single shop in Ocala to become the leading provider of high-quality building supplies and expert job support services throughout Eastern and Central Florida. With locations in Jacksonville, Ocala, Orlando, St. Augustine, Ft. Pierce, Lakeland, and Palm Beach, Manning Building Supplies has the staff and facilities to provide our customers with the best products and the highest level of service available.\n.\n\nA Brief Overview\n\nThe Designer Hourly uses computer or technical tools to prepare detailed presentation of building material requirements and or systems for assigned project or related segment. This position may design and complete layouts of residential roof and floor systems for pricing and manufacturing.\n\nWhat you will do\n\n• Designs residential roof and floor systems and produces layouts.\n• Discusses changes and corrections with engineers, architects and contractors prior to and during construction.\n• Presents, sells and follows-up on new jobs.\n• Prepares roof truss and truss joist floor layouts.\n• Performs job site inspections.\n• Produces materials list.\n• Determines special notes to append contracts.\n• Resolves architectural and design discrepancies.\n• Assists in the shipping department.\n• Read and understand blueprints and detailed technical drawings.\n• Use computer or other technical equipment to provide a technically accurate layout (takeoff) of customer order.\n• Adhere to local building codes and material constraints when developing material list and design layout.\n• Produce final copies for contractor use for bathrooms, kitchens, decks, patios and others as assigned.\n• Assist customers as required, providing accurate, timely and thorough customer service.\n• Measure and scale projects on-site.\n• Invoice project, schedule installation and delivery of products and materials.\n\nRequired For All Jobs\n\n• Perform other duties as assigned.\n• Comply with all policies and standards.\n• Adhere to Company’s commitment to workplace safety.\n• Participate in and complete assigned trainings.\n\nEducation Qualifications\n\n• High School or GED required.\n• Associate's Degree in civil, architectural or design related field may be required.\n• Bachelor's Degree preferred.\n• Applicable work experience may be substituted for education requirement.\n\nExperience Qualifications\n\n• 1 year of drafting experience in a construction or building materials-related industry required.\n\nSkills and Abilities\n\n• Special skills required—Proficient technical writing skills. Excellent salesmanship and communication skills. Proprietary software, AUTOCAD, computer literate, ability to read technical drawings.\n• Special knowledge required—Reading and interpreting blueprints in an architectural related industry.\n• Other—PC Literate with Microsoft Office products, AUTO CAD, and other design programs that facilitate learning in-house program with ease.\n\n.\n\nClick Here for Information Regarding Our Benefits\n\nManning Building Supplies, a Division of US LBM Holdings, LLC is an equal opportunity employer. We do not discriminate on the basis of race, color, religion, creed, national origin or ancestry, sex, age, physical or mental disability, veteran or military status, genetic information, sexual orientation, gender identity, marital status, military status, order of protection status, or any other legally recognized protected basis under federal, state, or local law.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Jacksonville-FL/Designer_R15125-1",
+   "firstSeen": "2026-12-07T17:35:56.025Z",
+   "track": "digital",
+   "score": 65,
+   "reasons": [
+    "Remote"
+   ],
+   "repostOf": null,
+   "baseline": false
   },
   {
    "key": "hm:https://himalayas.app/companies/reflex-media-inc/jobs/ui-ux-designer",
@@ -1760,309 +1961,6 @@
     "Growth / CRO",
     "Design systems",
     "3+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/praxent/jobs/product-designer-s-ux-ui",
-   "ats": "Himalayas",
-   "company": "Praxent",
-   "title": "Product Designer(s) (UX/UI)",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/praxent/jobs/product-designer-s-ux-ui?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/praxent/jobs/product-designer-s-ux-ui",
-   "postedAt": "2026-12-01T17:01:18.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "NOTE: This is an evergreen position. This means that it is not currently open, but we anticipate hiring for it in 2026 and will keep applicants updated as the timeline becomes more defined. Please apply and we can get the process started. As part of our hiring process, the first step will be a introductory conversation with an AI-powered recruiter. This helps us ensure an efficient, fair, and consistent experience for all candidates before moving forward to human-led interviews.\nOur roles are categorized as a Remote positions. “Remote” employees do not have a permanent corporate office workplace and, instead, work from a physical location of their choice which must be identified to the Company. Employees may live in the following locations: Texas, Colorado, Florida, Georgia, Massachusetts, Maryland, Minnesota, Nebraska, North Carolina, Oregon, Pennsylvania, Tennessee, South Carolina, Washington.\nApplicants for this position must be currently and legally authorized to work in the United States without the need for current or future sponsorship (e.g., H-1B, J-1, F-1, CPT, OPT, etc.).\nPraxent will not offer immigration sponsorship or assume sponsorship of an employment visa for this position.\nInternational relocation or remote work arrangements outside of the U.S. will not be considered.\nHere are the roles we hire for in our US based Design Department:\n\n•\nAssociate Product Designer: Designs user experiences for well-defined projects with guidance. Participates in sprints, creates wireframes, visual designs, and prototypes, and collaborates with the team to follow best practices.\n\n•\nProduct Designer: Owns design deliverables for complex projects with minimal oversight. Develops UI/UX solutions, conducts user research, iterates based on feedback, and mentors junior designers.\n\n•\nSenior Product Designer: Delivers “case-study worthy” experiences. Elicits and communicates business value, anticipates risks, improves team processes, and coaches other designers.\n\n•\nPrincipal Product Designer: Leads design engagements end-to-end. Facilitates workshops, resolves complex design challenges, ensures quality deliverables, and drives innovation across projects.\n\n•\nAssociate Design Director: Oversees multiple design engagements. Ensures consistent quality, guides teams, identifies training opportunities, and supports portfolio-level design delivery.\n\nWe'd Love To Hear From You If You Have:\n\n•\nEducation / Experience: Bachelor’s degree or equivalent experience in product design, UX/UI, human-centered design, or a related field. Experience in Agile or software delivery environments preferred.\n\n•\nDesign Skills: Proficiency in UX/UI design principles, visual design, interaction design, and prototyping tools (e.g., Figma, Sketch, Adobe Creative Suite).\n\n•\nUser-Centered Thinking: Ability to translate business goals and user needs into intuitive, functional, and visually compelling designs. Able to identify user pain points, propose innovative solutions, and iterate based on feedback.\n\n•\nClient Facing Skills: Strong verbal and written communication skills for working with cross-functional teams, clients, and stakeholders. Able to present design rationale clearly and persuasively.\n\n•\nProcess & Organization: Comfortable managing multiple projects, iterations, and deadlines in a fast-paced environment. Experience participating in or facilitating Agile rituals is a plus.\n\n•\nTechnology Awareness: Familiarity with front-end frameworks or design handoff to engineering teams is a plus.\n\n• Must be authorized to work in the United States\n\nWhat You’ll Love About Us:\n\n•\nStability. We've been in business for over 25 years.\n\n•\nWork stays at work. We promote a healthy work/life balance to help ensure you have the time that you need. We encourage no more than a 40 hour work week.\n\n•\nGreat company culture. We’ve been recognized by Texas Monthly, Clutch, Comparably, and more for the quality of our workplace. Feel free to check out our rating on Glassdoor.\n\n•\nWe’re here to empower you. It’s your work and your career. Our management team is here to help you become who you want to be. Not to micromanage you.\n\n•\nStay healthy. We offer medical, dental, and vision coverage as well as wellness days. We also provide disability insurance and we even have a wellness program.\n\n•\nPlan for the future. We don’t want you to work here forever. Save for retirement with an IRA and we’ll match up to 3% every year.\n\n•\nWe value your ideas. At Praxent, our doors are always open. Need help? Come on in. Have a vision for the future of the company? We’d love to hear it.\n\n•\nRest and relaxation. Employees enjoy 15 days of PTO, 9 US holidays, 5 wellness days, and a closed office the last week of the year. Employees earn more PTO each year.\n\n•\nYou’re more than an employee, you’re a person. Every co-worker you’ll meet is committed to treating you with respect and kindness. You won’t hear stuff like, “It’s just business.”\n\n•\nFamily values. Praxent provides paid parental leave.\n\nThe US base salary range for our full-time roles range based on skills and experience. Our salary ranges are determined by role, level, and location. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all US locations. Within the range, individual pay is determined by work location and additional factors, including job-related skills, experience, and relevant education or training.\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/praxent/jobs/product-designer-s-ux-ui?utm_source=api",
-   "firstSeen": "2026-12-01T17:01:18.000Z",
-   "track": "product",
-   "score": 73,
-   "reasons": [
-    "Remote",
-    "Prototyping"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/perspire-tv/jobs/ui-ux-designer",
-   "ats": "Himalayas",
-   "company": "Perspire.tv",
-   "title": "UI/UX Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/perspire-tv/jobs/ui-ux-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/perspire-tv/jobs/ui-ux-designer",
-   "postedAt": "2026-12-01T16:58:53.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Category: Design\n\nLocation:\n\nWe are looking for a talented UI/UX Designer to join our team at Perspire.tv. The UI/UX Designer will be responsible for creating intuitive and visually appealing user interfaces, enhancing the overall user experience of our platform.\nResponsibilities:\n\n• Design and prototype user interfaces for web and mobile platforms.\n\n• Conduct user research and gather feedback to inform design decisions.\n\n• Collaborate with developers to implement and refine designs.\n\n• Ensure consistency in design and brand guidelines across the platform.\n\n• Stay updated with the latest UI/UX trends and best practices.\n\nRequirements\n\n• Proven experience as a UI/UX Designer or similar role.\n\n• Strong portfolio showcasing design and prototyping skills.\n\n• Proficiency in design tools (Sketch, Figma, Adobe XD).\n\n• Excellent understanding of user-centered design principles.\n\n• Strong communication and collaboration skills.\n\nBenefits\n\n• Stock options\n\n• Competitive salary with performance bonuses\n\n• Retirement plans (401(k))\n\n• Comprehensive health insurance (medical, dental, vision)\n\n• Flexible working hours\n\n• Remote work options\n\n• Paid time off (vacation days, sick leave, personal days)\n\n• Paid parental leave\n\n• Free access to Perspire.tv’s platform and premium features\n\nDetailsOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/perspire-tv/jobs/ui-ux-designer?utm_source=api",
-   "firstSeen": "2026-12-01T16:58:53.000Z",
-   "track": "product",
-   "score": 73,
-   "reasons": [
-    "Remote",
-    "Prototyping"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/autopilot-is/jobs/product-designer",
-   "ats": "Himalayas",
-   "company": "Autopilot",
-   "title": "Product Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/autopilot-is/jobs/product-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/autopilot-is/jobs/product-designer",
-   "postedAt": "2026-12-01T16:57:29.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Shape the Future on Autopilot\n\nAt Autopilot, you won’t just design screens – you’ll design how fintech works. As a Product Designer, you’ll own product experiences end-to-end and help redefine what great UX means in a complex, data-driven industry.\nWe’re building a high-performance, AI-native Fintech Operating System designed to optimize cost and revenue for digital businesses. Join us on a multi-year mission to build smarter infrastructure for commerce.\nWhy Join Us?\nYou’ll help build an ambitious product from the ground up, with a team that values speed, craft, and autonomy. If you’re ready to make an outsized impact in fintech, we’d love to meet you.\nAbout the Role\nYou'll join a fast-moving team building modern, data-intensive web applications that help digital businesses operate more intelligently. This is a founding design role with strong emphasis on product logic, systems thinking, and end-to-end collaboration with engineers.\n🛠️ What You'll Do\n\n• Translate complex financial logic and backend systems into intuitive user flows\n\n• Design dashboards, workflows, and visual systems for payments, orchestration, and automation\n\n• Build and maintain our scalable design system in Figma (aligned with React components)\n\n• Collaborate with engineers on real-world UX states — success, failure, pending, retry\n\n• Prototype and validate features with real data and user context\n\n• Participate in product discussions, shaping user journeys before pixels are drawn\n\n• Uphold usability and domain accuracy as the standard for design quality\n\n🎯 What We're Looking For\n\n• 5+ years of experience designing digital products with complex logic (fintech, B2B SaaS, or data-heavy systems preferred)\n\n• Strong product and systems thinking — you design for states and workflows, not just screens\n\n• Deep Figma expertise (Auto Layout, Variants, Tokens, Components)\n\n• Ability to translate backend logic, APIs, and data models into coherent user experiences\n\n• Excellent communication and documentation skills (Linear, Figma, Slack)\n\n• Comfortable working directly with engineers and iterating quickly without handoffs\n\n🌟 Bonus Points\n\n• Experience in fintech, payments, or compliance-related products\n\n• Exposure to analytics or developer tooling\n\n• Understanding of design-to-code workflows (React component parity, tokens)\n\n• Strong interaction or motion design craft (Framer, ProtoPie, etc.)\n\nOur Hiring Process\nWe focus on real-world collaboration, not design showreels. Here’s what to expect:\n\n•\nApply with LinkedIn Profile And Resume\n\nWe’ll review based on the requirements above. If shortlisted, you’ll receive an email to schedule a 90-minute live design collaboration session once you’re comfortable with our pre-interview brief.\n\n•\n90-Minute Live Design Collaboration\n\nYou’ll work with our product and engineering team on a small feature challenge — from user problem to Figma prototype.\n\nWe’ll look at:\n\n• How you think through logic and flows\n\n• How you translate constraints into UX decisions\n\n• Your interaction, hierarchy, and state management\n\n• How you communicate trade-offs and rationale\n\nThe session mirrors our actual workflow:\n\n• accessible\n\n• pragmatic\n\n• collaborative\n\n•\nDesign Review & Feedback\n\nAfter the session, we’ll walk through your design decisions together. You’ll get feedback from our CTO and team, and discuss potential improvements or extensions to your solution.\n\n•\nCulture & Alignment Chat\n\nA final call with CEO to discuss your long-term goals, how you work best, and whether Autopilot is the right fit for both sides.\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "$60K–$100K",
-    "ranges": [
-     {
-      "min": 60000,
-      "max": 100000,
-      "label": "",
-      "hourly": false,
-      "period": "year",
-      "text": "$60K–$100K",
-      "annualMin": 60000,
-      "annualMax": 100000
-     }
-    ],
-    "picked": {
-     "min": 60000,
-     "max": 100000,
-     "label": "",
-     "hourly": false,
-     "period": "year",
-     "text": "$60K–$100K",
-     "annualMin": 60000,
-     "annualMax": 100000
-    }
-   },
-   "applyUrl": "https://himalayas.app/companies/autopilot-is/jobs/product-designer?utm_source=api",
-   "firstSeen": "2026-12-01T16:57:29.000Z",
-   "track": "product",
-   "score": 77,
-   "reasons": [
-    "Remote",
-    "Design systems",
-    "Prototyping",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/gather-ai/jobs/ux-designer",
-   "ats": "Himalayas",
-   "company": "Gather AI",
-   "title": "UX Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/gather-ai/jobs/ux-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/gather-ai/jobs/ux-designer",
-   "postedAt": "2026-12-01T16:54:45.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "About Us\nAre you ready to build the future of supply chain? At Gather AI, we’re not just creating software; we’re pioneering a new era of warehouse intelligence. We’ve developed a groundbreaking, vision-powered platform that uses autonomous drones and existing equipment to capture real-time data, completely digitizing workflows that have historically been manual and error-prone. This means facilities operate smarter, safer, and more efficiently, ultimately redefining “on-time, in full” delivery.\nIf you’re looking for an opportunity to contribute to truly transformative technology and make a significant impact in a vital industry, Gather AI is the place for you. We’re leading the charge in the rapidly evolving robotics industry, and we invite you to join us in reshaping the global supply chain, one intelligent warehouse at a time.\nAbout the Team\nProduct at Gather AI sits at an unusual intersection: we’re a software company whose users work on warehouse floors, not at desks. The people using our products are forklift operators checking inventory on a tablet, site managers reading AI-generated insights on a dashboard, and field technicians running drone workflows mid-shift. Design here isn’t about pixels. It’s about understanding how people work under pressure and making sure the software gets out of their way.\nAbout the Role\nMost UX roles ask you to improve something that already exists. This one asks you to define what good looks like for an entirely new category of product.\nAs our UX Designer, you’ll design the software that warehouse associates interact with every day: operator apps for our drone and MHE Vision systems, tablet interfaces built for people who are on their feet and can’t afford confusion, and Sage, our emerging AI-powered inventory intelligence platform. You won’t design from assumptions. You’ll go to the warehouses in Houston, Dallas, and Pittsburgh, stand next to the people using our software, and let what you see drive what you build.\nThis is Gather AI’s first dedicated UX hire. The person who takes this role owns the design vision for the entire product surface, and the path to Director of UX is already visible from day one.\nWhat You’ll Do\n\n• Own UX design for the MHEV operator app: ramp fast, ship a v2 concept by month 3, and take full design ownership of the product line from there\n\n• Design for real operational conditions: tablet interfaces used by warehouse associates mid-shift, in noisy environments and under time pressure, where clarity isn’t a nice-to-have, it’s the whole job\n\n• Travel to customer sites to observe how people actually use our products in the field, and bring that context back into every design decision you make\n\n• Take on the Sage dashboard, our AI-driven insights layer, as your second product surface, shaping a product that’s still early enough that your decisions will define its direction\n\n• Work directly in Figma with engineering and product, prototyping quickly and handing off designs that remove ambiguity rather than create it\n\n• Use Claude and other AI tools to move from concept to functioning prototype, not just static mockups, on a team that moves fast and expects its designers to as well\n\nWhat You’ll Need\n\n• A portfolio showing UX work for products with real users in real workflows, where we can see the thinking behind the screens, not just the screens\n\n• Comfort using Claude or other AI tools to produce functioning prototypes, not just static Figma designs\n\n• Figma fluency, or deep experience with a comparable collaborative design and prototyping tool\n\n• Experience designing through user research: you’ve talked to users, watched them work, and let that change what you built\n\n• The ability to work without a lot of structure: identify what needs designing before you’re asked, move fast, and ask good questions when you’re stuck\n\n• Genuine willingness to travel roughly 20% of the time to customer warehouses and our Pittsburgh office, which is core to how the role works\n\nNice to Have\n\n• Experience designing 0-to-1 at a startup, where you’ve made consequential decisions with incomplete information\n\n• Background working in warehouse, logistics, fulfillment, or any industrial environment\n\n• Experience with other generative UI design tools\n\n• 5 to 10 years of UX experience, though strong candidates with deep logistics or operations domain knowledge are encouraged to apply even if their UX tenure is shorter\n\n• Software development background\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/gather-ai/jobs/ux-designer?utm_source=api",
-   "firstSeen": "2026-12-01T16:54:45.000Z",
-   "track": "product",
-   "score": 73,
-   "reasons": [
-    "Remote",
-    "Prototyping",
-    "10+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/euler/jobs/product-designer",
-   "ats": "Himalayas",
-   "company": "EULER",
-   "title": "Product Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/euler/jobs/product-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/euler/jobs/product-designer",
-   "postedAt": "2026-12-01T16:52:26.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Product Designer\n\nLocation: Remote (Must accommodate US East Coast working hours)\n\nABOUT US\n\nPartnerships drive 30–50% of company revenue, yet most partner teams still run them on spreadsheets, email chains, and CRMs that were never built for partnerships at scale.\n\nEULER is the AI-native PRM for modern partnership teams, built to replace manual work, remove partner friction, and turn partner activity into repeatable revenue and measurable ROI. Our mission: make partner revenue scalable and predictable.\n\nWe grew 600% YoY in 2025 and serve industry leaders, consistently winning against legacy solutions. We move fast, build intentionally, and focus on delivering real value.\n\nROLE OVERVIEW\n\nAs a Product Designer at EULER, you will design the core product experience for two very different users. Partnership managers use EULER to run their programs. Channel partners use it to register deals, access content, complete training, and get paid.\n\nA growing part of that experience is AI. That includes our in-platform agent (PAM), our Slack-accessible agent (POPS), and workflows where AI drafts, recommends, or acts on the user's behalf. You will help define what good AI UX looks like in B2B software: when the agent should act, when it should ask, and how users stay in control.\n\nYou will work day to day with Product Managers and Engineers. This is a hands-on IC role. You own features from problem framing through shipped UI.\n\nKEY RESPONSIBILITIES\n\n• Own end-to-end design for product areas across the partner portal and the admin experience. That covers discovery, flows, wireframes, high-fidelity UI, and engineering-ready specs.\n\n• Design AI-driven experiences, including agent interactions, suggested actions, generated content, and the states around them (loading, uncertainty, errors, human review).\n\n• Simplify complex B2B workflows such as deal registration, referrals, incentives and payouts, onboarding flows, and partner analytics.\n\n• Contribute to and use EULER's Figma design system, including components, tokens, and variables that keep the product consistent as we ship.\n\n• Run lightweight research and usability tests with customers and partners, and turn findings into concrete design changes.\n\n• Prototype quickly in Figma and Claude Design to test ideas with users before they reach engineering.\n\n• Work closely with engineers during build and review implemented UI against spec.\n\n• Track how your work performs after launch, including adoption, task completion, and drop-off, and iterate based on what you learn.\n\nWHAT WE'RE LOOKING FOR\n\n• 4+ years of product design experience in B2B SaaS.\n\n• A portfolio showing end-to-end product work on complex workflows, not only visual polish. A portfolio is required to be considered.\n\n• Experience designing for more than one user type, with different goals and mental models.\n\n• Strong Figma skills: auto layout, components, variants, variables, and prototyping.\n\n• Comfortable using AI design tools such as Claude Design to explore and prototype faster without lowering quality.\n\n• Hands-on experience designing AI features, or a clear, well-argued point of view on how AI should show up in product UX.\n\n• Comfortable running research and usability tests yourself.\n\n• Clear written communication. You can explain a design decision in a short async message.\n\n• Strong written and spoken English.\n\n• Comfortable with ambiguity, shifting priorities, and decisions made with incomplete information.\n\nNICE TO HAVE\n\n• Experience with PRM, CRM, marketplaces, or other multi-sided platforms.\n\n• Familiarity with low-code builders such as Bubble.io, or an understanding of how design constraints change in them.\n\n• Experience with conversational interfaces or Slack app design.\n\n• Front-end literacy (HTML/CSS, React) or experience prototyping with AI coding tools.\n\nWHAT WILL NOT WORK HERE\n\n• Waiting for a perfect brief or complete requirements before starting.\n\n• Handing off designs and disappearing before they ship.\n\n• Prioritizing visual polish over clarity and usability.\n\n• Treating AI as a chat box added to the corner of the screen.\n\n• Making design decisions without talking to users.\n\nWHY JOIN US\n\n• Design a product with real complexity: two user types, deep workflows, and AI at the core.\n\n• Help shape how AI agents work inside B2B software, in a category that is still being defined.\n\n• Join the design team early and help shape how it works as it grows.\n\n• See your work in customers' hands quickly. We ship constantly.\n\n• Real traction: 600% YoY growth and enterprise customers.\n\n• Competitive salary and benefits.\n\nWe'd love to meet you.\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/euler/jobs/product-designer?utm_source=api",
-   "firstSeen": "2026-12-01T16:52:26.000Z",
-   "track": "product",
-   "score": 85,
-   "reasons": [
-    "Remote",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "4+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/cricut/jobs/senior-ux-designer",
-   "ats": "Himalayas",
-   "company": "Cricut",
-   "title": "Senior UX Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/cricut/jobs/senior-ux-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/cricut/jobs/senior-ux-designer",
-   "postedAt": "2026-12-01T16:52:10.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "The UX team at Cricut is responsible for user research, interaction design and visual design of software applications across desktop and mobile platforms. We design intuitive, easy-to-use software that inspires our customers, and helps them design and make unique, personalized projects.\nThe team is uniquely positioned – with direct connections to the executive team and CEO - and we collaborate across the organization to ensure hardware, content, materials, and software all work together to deliver awesome experiences. Our UX team members come from varied backgrounds and experience; all of us were drawn to the mission of empowering every person to be creative.\nIf you are interested in helping people realize their creativity and enjoy working on consumer-facing software, Cricut may have the dream job for you!\nWe are looking for top-notch, seasoned UX designers who are passionate, curious, and enjoy deep problem solving.\nAs a senior UX designer within the UX team at Cricut, you’ll create thoughtful and compelling user experiences for our desktop and mobile software products. You’ll bring a user-centered approach to your work, incorporating user input throughout the design process. Your work will happen in a highly collaborative environment, where you will partner with visual designers, product managers, software developers, industrial designers and colleagues from the Marketing and Creative teams.\nResponsibilities\n\n• Design clear flows and behaviors for native applications on both desktop and mobile devices.\n\n• Ensure systems thinking is brought to bear to create cohesive and delightful experiences that span hardware, software and content.\n\n• Reinforce a learning mindset: Participate in user research and A/B testing, advocate for our users at every step of the way, and leverage findings and data artfully to continuously improve designs.\n\n• Bring a keen understanding of our users’ motivations, goals and needs to help define new features, functions and products.\n\n• Influence, challenge, extend and evolve our UX design language to craft elegant and consistent design experiences.\n\n• Foster successful collaboration with software product managers, software developers, and other colleagues including hardware product managers, materials product managers, content creators, hardware engineers and business stakeholders as needed, to drive solutions through to completion.\n\n• Help evolve our design processes and deliverables to best meet the needs of a growing organization, as well as increase efficiency within the UX group.\n\n• Capture ideas and solutions in varying levels of fidelity, as the situation warrants – from whiteboard sketches to flow charts to interactive prototypes.\n\n• Manage multiple projects simultaneously, meet deadlines and bring clear priorities to bear through deep empathy with our users. \n\n• Bachelor’s degree in Human Computer Interaction (HCI), interaction design, graphic design, industrial design, information science, computer science or a related field. Graduate degree is a plus.\n\n• 5+ years of work experience designing web and mobile applications and applying user-centered techniques. Thoughtful and well-presented portfolio of UX design solutions and processes.\n\n• Demonstrated experience bringing clarity and simplicity to consumers-facing applications.\n\n• Proven track record of successful product releases in which you applied user-centered product design processes.\n\n• Ability to grasp product requirements and scope design work accordingly, with careful attention to detail.\n\n• Strong ability to collaborate with teams across varying disciplines (hardware engineering, software development, marketing, etc.) to create a holistic product experience.\n\n• Passion for innovation and a “can do” attitude.\n\n• Keen attention to detail and systems thinking.\n\n• Ability to interpret and act on design feedback from both collaborators and stakeholders.\n\n• Excellent presentation and written communication skills, including the ability to clearly and concisely articulate solutions, design rationale and process to colleagues and stakeholders in varying disciplines.\n\n• Ability to discuss high level concepts and detailed design with equal fluency.\n\n• Well-versed in applying quantitative data and qualitative user insights to drive design directions, prototypes and decision making.\n\n• A strong grasp of current UI/UX trends, platforms and guidelines (e.g., iOS and Material Design guidelines).\n\n• Hands-on experience with design software including Figma. Experience using design systems is a plus.\n\n• Experience designing for combined hardware and software interaction, design applications, and / or community features are a plus.\n\n• Interest or experience in DIY or crafting domains is a plus.\n\nWe’ve got you covered\nAt Cricut, we take care of our people. Enjoy competitive Medical, Dental, and Vision coverage, a 401(k) match, generous PTO, and a yearly lifestyle stipend to support your wellness and passions. You'll also get exclusive employee discounts—and best of all, you’ll be surrounded by some of the most talented and creative individuals out there.\nA Quick Note Before You Apply…\n\nCricut is in a powerful chapter of transformation. We’re evolving fast—refining our strategy, growing our teams, and raising the bar across the board. This is an incredible opportunity for the right kind of person—but it’s not for everyone.\n\nWe’re looking for A-players—people who don’t just meet expectations, but consistently exceed them. If you thrive in dynamic environments and find joy in turning challenges into momentum, keep reading.\n\nHere’s what makes someone a great fit for this role (and for this moment at Cricut):\n\nYou have a bias for urgency.\nYou don’t wait for perfect clarity to take action—you start, learn, and adjust. You believe that speed matters, especially when paired with thoughtfulness. You ask: “What can move forward today?” and push past inertia.\n\nYou set high standards—especially for yourself.\nYou’re proud of your work and protective of your reputation. You take ownership, deliver quality, and don’t cut corners. You hold yourself accountable without waiting to be asked.\n\nYou stay focused when things are moving fast.\nYou can identify what really matters and don’t get distracted by noise. You prioritize well, and manage your time wisely.\n\nYou collaborate like a pro.\nYou elevate the people around you, communicate clearly, and give thoughtful feedback. You’re low ego, high output—and your team loves working with you.\nLet’s make something amazing—together.\nRelocation Statement:\n\n• This position is eligible for relocation assistance.\nCricut® makes smart cutting machines that work with an easy-to-use app, an ever-growing collection of materials, and crafting essentials to help you design and personalize almost anything — custom cards, unique apparel, everyday items, and so much more.\nWe believe everyone is born creative. We’re a diverse tapestry of thinkers, dreamers, givers, DIYers, handi-workers, artisans, and forever and always architects of things.\nAt Cricut, we place the power of handmade into the hands of all. We give you beautiful, easy-to-master tools so you can make something unique, remarkable, perfect. We surround you with ideas, community, inspiration, and encouragement to take your creativity further than you ever imagined. And as a community, we celebrate the exhilarating act of making every single day.\nSo, make that handcrafted card that feels like a hug. Design a shirt for fun, for family, or for a full-blown business. Craft with a passion or for a purpose. Make something big and bold, itsy-bitsy, amazingly ambitious, or just plain silly. Whatever you make, just make your heart out. Because here’s the remarkable truth: When we all make together, we make all things possible.\nLet’s make.\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "$115K–$195K",
-    "ranges": [
-     {
-      "min": 115000,
-      "max": 195000,
-      "label": "",
-      "hourly": false,
-      "period": "year",
-      "text": "$115K–$195K",
-      "annualMin": 115000,
-      "annualMax": 195000
-     }
-    ],
-    "picked": {
-     "min": 115000,
-     "max": 195000,
-     "label": "",
-     "hourly": false,
-     "period": "year",
-     "text": "$115K–$195K",
-     "annualMin": 115000,
-     "annualMax": 195000
-    }
-   },
-   "applyUrl": "https://himalayas.app/companies/cricut/jobs/senior-ux-designer?utm_source=api",
-   "firstSeen": "2026-12-01T16:52:10.000Z",
-   "track": "stretch",
-   "score": 73,
-   "reasons": [
-    "Remote",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "Consumer",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/fuelerate/jobs/cro-focused-web-designer",
-   "ats": "Himalayas",
-   "company": "Fuelerate",
-   "title": "CRO-Focused Web Designer",
-   "location": "Remote",
-   "url": "https://himalayas.app/companies/fuelerate/jobs/cro-focused-web-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/fuelerate/jobs/cro-focused-web-designer",
-   "postedAt": "2026-12-01T13:00:57.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Do you care more about what converts than what looks fancy?\n\nAt Fuelerate, this role exists for one reason:\n\nto design high-converting landing pages and A/B tests for eCommerce brands.\n\nIf you enjoy turning CRO insights into clean, effective designs that drive revenue, not just “pretty pages” you’ll love this role.\n\nThis is not illustration work.\n\nThis is design that sells.\n\nWe’re Fuelerate, a growth partner for Shopify brands.\n\nWe help eCommerce companies grow using CRO, testing, and performance-driven design.\n\nWe value ownership, speed, clarity, and high standards.\n\nWe don’t micromanage, but we expect you to be proactive and responsible for your work.\n\nIf you work slowly, wait for instructions, or avoid accountability, this role is not for you.\n\nIf you like shipping high-quality work fast and seeing real results, you’ll fit right in.\n\nWhat you’ll do\n\nYou’ll design CRO-focused pages and experiments across multiple eCommerce brands:\n\n• design full Shopify redesigns focused on conversion\n\n• design A/B test variants quickly and cleanly\n\n• design landing pages for paid traffic\n\n• translate CRO strategy into clear, usable designs\n\n• collaborate closely with CRO specialists, PMs, developers, copywriters, and media buyers\n\nYou won’t work alone, a CRO strategist will guide the strategy, but you’re expected to understand CRO principles and design with intent.\n\nYou’re a great fit if you have\n\n• strong Figma skills\n\n• experience designing for eCommerce stores\n\n• understanding of CRO and UX principles\n\n• agency experience (required)\n\n• a portfolio that shows conversion-focused work, not just visuals\n\n• speed and attention to quality\n\n• a proactive, ownership mindset\n\nNot a fit if you…\n\n• work slowly or need constant feedback to move forward\n\n• design without thinking about conversion\n\n• avoid responsibility\n\nWhy Fuelerate\n\nWe’re not a slow agency.\n\n• fully remote\n\n• no pointless meetings\n\n• real ownership\n\n• strong CRO culture\n\n• exposure to high-traffic eCommerce brands\n\n• clear growth path as the company scales\n\nDetails\n\n• Type: Full-time\n\n• Trial: 3 months\n\n• Reports to: Design Lead\n\n• Compensation: $1,800–$2,300/month, based on experience and performance.\n\nReady to Apply?\n\nSubmit your application through the official link only.\n\nApplications sent via DM or email will not be considered.\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "$1,800–$2,300/month",
-    "ranges": [
-     {
-      "min": 1800,
-      "max": 2300,
-      "label": "",
-      "hourly": false,
-      "period": "month",
-      "text": "$1,800–$2,300/month",
-      "annualMin": 21600,
-      "annualMax": 27600
-     }
-    ],
-    "picked": {
-     "min": 1800,
-     "max": 2300,
-     "label": "",
-     "hourly": false,
-     "period": "month",
-     "text": "$1,800–$2,300/month",
-     "annualMin": 21600,
-     "annualMax": 27600
-    }
-   },
-   "applyUrl": "https://himalayas.app/companies/fuelerate/jobs/cro-focused-web-designer?utm_source=api",
-   "firstSeen": "2026-12-01T13:00:57.000Z",
-   "track": "digital",
-   "score": 53,
-   "reasons": [
-    "Remote",
-    "E-commerce",
-    "Growth / CRO",
-    "Pay under your floor"
    ],
    "repostOf": null,
    "baseline": true
