@@ -1,13 +1,11 @@
 {
- "updated": "2026-12-22T03:31:23.681Z",
+ "updated": "2026-12-22T10:49:17.473Z",
  "boards": 101,
  "failures": [
   "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
-  "workday/horizonmedia|wd1|CareerOpportunities|Horizon Media: 429",
-  "workday/iheartmedia|wd5|External_iHM|iHeartMedia: 429",
   "workday/td|wd3|TD_Bank_Careers|TD Bank: 429",
-  "workday/autonation|wd5|careers|AutoNation: 429",
-  "workday/uslbm|wd1|uslbm|US LBM: 429"
+  "workable/raydar: 429",
+  "Workday detail wd:uslbm:R15125: 429"
  ],
  "jobs": [
   {
@@ -137,39 +135,6 @@
    "baseline": false
   },
   {
-   "key": "hm:https://himalayas.app/companies/prointegrate/jobs/digital-designer",
-   "ats": "Himalayas",
-   "company": "Prointegrate",
-   "title": "Digital Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/prointegrate/jobs/digital-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/prointegrate/jobs/digital-designer",
-   "postedAt": "2026-12-19T22:49:16.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Role Title: Digital Artist\nRole Type: Contractor\nLocation: Remote - US only\nmicro1 is engaging Digital Artists to contribute their creative and technical expertise to a unique project focused on evaluating and enhancing AI-generated images. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters. This opportunity is ideal for those who excel in visual analysis, detailed critique, and clear communication, leveraging both original creations and digital photography skills to advance the state of AI image modeling.\nScope of Work\n\n• Upload your own original digital images or photographs in line with provided project specifications.\n\n• Conduct side-by-side evaluations of your artwork against AI-generated counterparts, documenting every visible difference and deviation.\n\n• Identify and articulate issues related to anatomy, color, lighting, perspective, texture, and fine detail.\n\n• Detect and describe common AI artifacts, including warped anatomy, smeared or broken textures, inconsistent shadows, and irregular reflections or text.\n\n• Compose concise, visually precise written feedback using industry-standard terminology to describe each flaw, referencing specific locations within images.\n\n• Deliver thorough, methodical reviews, prioritizing accuracy and visual detail over speed to maintain consistent quality across all assignments.\n\n• Collaborate with project coordinators and other contributors to ensure comprehensive image assessment and feedback alignment.\n\nPreferred Qualifications\n\n• Located in the United States, with valid authorization to contract within the country.\n\n• Minimum of 2 years’ experience in digital art, retouching, compositing, 3D rendering, graphic design, color grading, or photography, with a portfolio of original works.\n\n• Proficiency in image editing and creation tools such as Photoshop, Lightroom, Procreate, Blender, or similar platforms.\n\n• Exceptional written and verbal communication skills, with emphasis on descriptive and technical visual vocabulary.\n\n• Demonstrated ability to detect subtle differences and accurately identify artifacts unique to AI-generated images.\n\n• Basic understanding of AI image generation processes and knowledge of typical failure points (e.g., Midjourney, Stable Diffusion, Firefly, Flux experience is a plus).\n\n• Experience in image evaluation, data annotation, or quality assurance in creative or technical projects is advantageous.\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/prointegrate/jobs/digital-designer?utm_source=api",
-   "firstSeen": "2026-12-20T01:18:59.115Z",
-   "track": "digital",
-   "score": 55,
-   "reasons": [
-    "Remote",
-    "2+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
    "key": "hm:https://himalayas.app/companies/toybox/jobs/product-designer-remote",
    "ats": "Himalayas",
    "company": "Toybox",
@@ -200,42 +165,6 @@
     "Growth / CRO",
     "Consumer",
     "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "wk:raydar:9C297F2FB7",
-   "ats": "Workable",
-   "company": "Raydar",
-   "title": "Founding Product Designer",
-   "location": "New York, New York, United States",
-   "url": "https://apply.workable.com/raydar/j/9C297F2FB7/",
-   "postedAt": "2026-12-18T00:00:00.000Z",
-   "setup": {
-    "type": "On-site",
-    "days": 5,
-    "fixedDays": [],
-    "summary": "On-site",
-    "guessed": false
-   },
-   "description": "About the company\nOur client is a healthcare technology company.\nThe role\nRaydar is recruiting for this role on behalf of our client. Take end-to-end ownership of designing a new customer-facing portal and a redesign of an existing professional-facing application, creating a consistent design system that works for both audiences. The role suits a designer who enjoys building from nothing and shaping the early design direction of a small team.\nWhat you'll do\n- Own the design of a new customer-facing portal from first concept through to a live product.\n- Design a simple, polished experience for users managing intake, scheduling, messaging and payments.\n- Redesign a professional-facing application so it feels fast, intuitive and pleasant to use.\n- Interview end users and internal staff to understand their workflows, frustrations and unmet needs.\n- Prototype and test user flows quickly, then refine them based on real usage and feedback.\n- Define product requirements, set priorities and ship work quickly alongside engineers.\n- Use AI tools to speed up design and prototyping work.\n- Build scalable design systems, onboarding flows and operational tooling rather than one-off features.\n- Work with operations, clinical and growth colleagues to improve start-of-care timing, retention and utilization.\n\nWhat we're looking for\n- Experience designing external user interfaces from zero to one.\n- Hands-on design work for a young company whose product was still being shaped, lasting at least a year.\n- Past work shaping browser-based software for either business or consumer users.\n- Comfort producing structured reference material that lets language-model tools generate on-brand interface work.\n- Proficiency with Figma and Claude Design.\nBonus points\n- A technical background as a product design engineer.\n- Experience designing healthcare products or marketplaces.\n- Prior time as an early designer at a newly launched venture, or as a company co-founder.\n- A top undergraduate university background.\n\nCompensation and benefits\n- Base salary: USD 160,000 to 200,000 per year\n- Equity\nLocation and work model\n- New York, NY, United States\n- On-site, five days a week\n- Full-time",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://apply.workable.com/raydar/j/9C297F2FB7/",
-   "firstSeen": "2026-12-18T05:44:57.593Z",
-   "track": "product",
-   "score": 60,
-   "reasons": [
-    "NYC area",
-    "5 days in office",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "Consumer"
    ],
    "repostOf": null,
    "baseline": false
@@ -473,59 +402,6 @@
     "Consumer"
    ],
    "repostOf": "2026-12-12T05:09:55.754Z",
-   "baseline": false
-  },
-  {
-   "key": "wk:raydar:FBFF43C1E6",
-   "ats": "Workable",
-   "company": "Raydar",
-   "title": "Senior Brand Designer",
-   "location": "United States (Remote)",
-   "url": "https://apply.workable.com/raydar/j/FBFF43C1E6/",
-   "postedAt": "2026-09-02T00:00:00.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "About the company\n\nOur client is a profitable, rapidly scaling voice AI company building intelligent agents for enterprise sales, support, and logistics calls. Its platform is used by thousands of businesses, including major global brands, and the company grew annual recurring revenue from roughly $5M to $80M in one year with a team of about 50 people. The business is backed by leading venture investors and is defining a new category in customer experience software.\n\nThe role and why it matters\n\nThis is the company's first senior brand design hire. Reporting directly to the Chief Product Officer, the Senior Brand Designer will define the visual language of voice AI and own how the company appears across every customer touchpoint. The work is highly visible, hands-on, and central to turning fast technical innovation into a clear and memorable category brand.\n\nWhat you'll do\n\n• Own the visual identity across the website, launch campaigns, social media, blog content, sales collateral, events, signage, one-pagers, and merchandise.\n• Translate complex voice AI concepts into diagrams, illustrations, and product marketing graphics that customers immediately understand.\n• Extend the brand system across typography, color, illustration, templates, and reusable standards.\n• Build assets from minimal briefs, move quickly, and maintain high craft across digital, print, and experiential work.\n• Partner closely with product, marketing, and executive leaders to keep every public touchpoint consistent and distinctive.\n• Create systems that help teams produce on-brand work without design support for every asset.\n\nWhat we're looking for\n\n• Three to twelve years of brand or marketing design experience, ideally four to eight years.\n• At least 1.5 years of experience at a venture-backed startup.\n• Strong brand or marketing design work at a scaling B2B SaaS company or another well-known technology brand.\n• A portfolio demonstrating range across web, social, print, events, and campaigns, with excellent typography, layout, color, and composition.\n• Fluency in Figma and Adobe Creative Suite.\n• A computer science, computer engineering, or electrical engineering degree from a top-tier university.\n• A hands-on individual contributor mindset, strong ownership, and comfort executing end to end with limited direction.\n\nBonus points\n\n• Motion design, illustration, 3D, or web implementation skills.\n• Experience building a brand system for an early or high-growth company.\n• Work that makes complex technical products feel accessible and compelling.\n\nCompensation and benefits\n\n• $190K-$240K base salary.\n• Significant equity with a four-year vesting schedule and one-year cliff.\n• Fully covered medical, dental, and vision insurance.\n• Daily meal credit plus wellness and commuter benefits.\n• Visa sponsorship and transfers may be available, including H-1B, TN, L-1, E-3, and F-1 OPT or CPT.\n\nLocation and work model\n\nThis is a full-time remote role for candidates based in the United States or Canada. Bay Area candidates or candidates open to relocating to Redwood City are preferred. The company operates on a demanding six-day schedule, Monday through Friday plus Sunday, with Sunday work generally lighter but still expected.",
-   "pay": {
-    "summary": "$190K–$240K",
-    "ranges": [
-     {
-      "min": 190000,
-      "max": 240000,
-      "label": "",
-      "hourly": false,
-      "period": "year",
-      "text": "$190K–$240K",
-      "annualMin": 190000,
-      "annualMax": 240000
-     }
-    ],
-    "picked": {
-     "min": 190000,
-     "max": 240000,
-     "label": "",
-     "hourly": false,
-     "period": "year",
-     "text": "$190K–$240K",
-     "annualMin": 190000,
-     "annualMax": 240000
-    }
-   },
-   "applyUrl": "https://apply.workable.com/raydar/j/FBFF43C1E6/",
-   "firstSeen": "2026-12-14T00:33:57.001Z",
-   "track": "digital",
-   "score": 73,
-   "reasons": [
-    "Remote",
-    "Growth / CRO",
-    "5+ yrs"
-   ],
-   "repostOf": null,
    "baseline": false
   },
   {
@@ -1024,41 +900,6 @@
    "baseline": false
   },
   {
-   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "ats": "Ashby",
-   "company": "Reacher",
-   "title": "Product Designer",
-   "location": "Los Angeles / Remote",
-   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "postedAt": "2026-12-03T06:35:00.077+00:00",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Location: Los Angeles (HQ), or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. The Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles (HQ), Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "product",
-   "score": 86,
-   "reasons": [
-    "Remote",
-    "E-commerce",
-    "Prototyping",
-    "Consumer",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
    "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
    "ats": "Ashby",
    "company": "Lunar Solar Group",
@@ -1108,6 +949,41 @@
     "E-commerce",
     "Growth / CRO",
     "Design systems",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "ats": "Ashby",
+   "company": "Reacher",
+   "title": "Product Designer",
+   "location": "Los Angeles / Remote",
+   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "postedAt": "2026-12-03T06:35:00.077+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Location: Los Angeles (HQ), or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. The Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles (HQ), Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "product",
+   "score": 86,
+   "reasons": [
+    "Remote",
+    "E-commerce",
     "Prototyping",
     "Consumer",
     "5+ yrs"
