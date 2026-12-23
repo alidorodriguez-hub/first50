@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T03:05:55.874Z",
+ "updated": "2026-12-23T09:58:08.061Z",
  "boards": 101,
  "failures": [
-  "workday/tiaa|wd1|Search|TIAA: 429",
-  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
-  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429",
   "workday/autonation|wd5|careers|AutoNation: 429",
   "workday/cvshealth|wd1|cvs_health_careers|CVS Health: 429",
-  "workday/uslbm|wd1|uslbm|US LBM: 429"
+  "workday/uslbm|wd1|uslbm|US LBM: 429",
+  "Workday detail wd:dentsuaegis:R1128045: 429",
+  "Workday detail wd:dentsuaegis:R1132736: 429",
+  "Workday detail wd:dentsuaegis:R1139193: 429"
  ],
  "jobs": [
   {
@@ -838,6 +838,123 @@
    "baseline": false
   },
   {
+   "key": "wd:dentsuaegis:R1136814",
+   "ats": "Workday",
+   "company": "Dentsu",
+   "title": "Designer, Presentation Deck/Information Design",
+   "location": "USA-Office-Illinois-Chicago-515 North State Street / USA-Office-New York-New York-150 E 42nd St",
+   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/USA-Office-Illinois-Chicago-515-North-State-Street/Designer--Brand-Identity_R1136814",
+   "postedAt": "2026-12-16T09:58:08.061Z",
+   "setup": {
+    "type": "Hybrid",
+    "days": 3,
+    "fixedDays": [],
+    "summary": "Hybrid · 3 days in office",
+    "guessed": false
+   },
+   "description": "Job Description:\nhybrid with 3 days per week onsite in our offices required**\n\nDesigner, Presentation Deck/Information Design\n \nDentsu Creative is seeking a Chicago or New York based Designer to join our creative team, working on presentation decks and information design as well as design and art direction for shopper marketing and retail deliverables for a global spirits brand. You will concept and execute a variety of deliverables including print, retail and shopper marketing, retail media and commerce assets, in-store experiences, personalization programs, and AI-enabled creative production. You will report to a Group Creative Director. You have a background in branding and visual design and have 5+ years of experience in an agency environment.\n \nRole Overview:\nAs a Designer specializing in presentation deck design/information design and print deliverables for shopper marketing, retail and brand identity, you will play a key role with Design Directors and Strategy leads to elevate the design standards of our agency's output. Your primary objective is to concept and execute distinctive ideas and designs, ensuring the creative strategic development and overall concept development of our client's brand.\nResponsibilities:\n·       Hands on visual/graphic and branding design including concepting and executing branding and design ideas\n·       Presentation deck and information deck design\n·       Revise and edit designs, ensuring alignment with client expectations and project goals.\n·       You will develop on-brand creative activations rooted in strategy that serve as a framework for bringing art and messaging to life for specific audiences, across channels.\n·       You will partner with our teams to create concepts that enhance response strategies and achieve client goals.\n·       You understand unique audiences and creating content that is relevant to each.\n·       You will stay current with the latest trends and technologies\n·       You will present work internally.\n·       You have a love for what’s happening in culture, and across various industries\nQualifications and Skills:\n·       3+ years of experience in hands on brand and visual design and art direction\n·       Bachelor’s degree in advertising, design or related field\n·       Experience in an agency setting\n·       Experience designing all deliverables for shopper marketing, retail/print and experiential\n·       Experience developing design systems, brand identity and brand guidelines experience\n·       Portfolio showcasing successful brand identity projects, print design and strong typography\n·       Knowledge of design trends, tools, and technologies\n·       Adept at designing in PowerPoint, Keynote, Google Slides, Figma and the Adobe Creative Suite\n·       AI image generation experience a plus\n\nAdditional Information \nAt dentsu, we believe great work happens when we’re connected. Our hybrid way of working combines remote flexibility with regular in-person collaboration to spark ideas and strengthen our teams. Many of our employees who live within commuting distance (90 minutes) from one of our Headquarter or Hub Offices (New York, Chicago, Detroit, Los Angeles) are required to work in the office 2-3 days per week including one Team Day. The minimum number of days may vary by office and role. Dentsu may designate other HQ or Hub offices at any time. Those who do not live near an office may be designated as a remote employee, depending on the role and business needs. Regardless of your work location, we expect you to be flexible to meet the needs of our Company and clients, which may include attendance in an office from time to time.\n\nThe anticipated base salary range for this position is $55,000 – $83,500. Placement within the salary range is based on a variety of factors, including relevant experience, knowledge, skills, and other factors permitted by law. \nBenefits available with this position include: \n·       Medical, vision, and dental insurance, \n·       Life insurance, \n·       Short-term and long-term disability insurance, \n·       401k, \n·       Flexible paid time off, \n·       At least 15 paid holidays per year, \n·       Paid sick and safe leave, and \n·       Paid parental leave. \n\nDentsu also complies with applicable state and local laws regarding employee leave benefits, including, but not limited to providing time off pursuant to the Colorado Healthy Families and Workplaces Act, in accordance with its plans and policies. For further details regarding Dentsu benefits, please visit www.dentsubenefitsplus.com. \n\nTo begin the application process, please click on the “Apply” button at the top of this job posting. Applications will be reviewed on an ongoing basis, and qualified candidates will be contacted for next steps.  #LI-RB1 #LI-Hybrid\n\nLocation:\nUSA-Office-Illinois-Chicago-515 North State Street\nBrand:\nDentsu Creative\nTime Type:\nFull time\nContract Type:\nPermanent\nDentsu is committed to providing equal employment opportunities to all applicants and employees. We do this without regard to race, color, national origin, sex , sexual orientation, gender identity, age, pregnancy, childbirth or related medical conditions, ancestry, physical or mental disability, marital status, political affiliation, religious practices and observances, citizenship status, genetic information, veteran status, or any other basis protected under applicable federal, state, or local law. \n\n  \n\nDentsu is committed to providing reasonable accommodation to, among others, individuals with disabilities and disabled veterans. If you need an accommodation because of a disability to search and apply for a career opportunity with us, please send an e-mail to ApplicantAccommodations@dentsu.com by clicking on the link to let us  know the nature of your accommodation request and your contact information. We are here to support you.",
+   "pay": {
+    "summary": "$55K–$84K",
+    "ranges": [
+     {
+      "min": 55000,
+      "max": 83500,
+      "label": "",
+      "hourly": false,
+      "period": "year",
+      "text": "$55K–$84K",
+      "annualMin": 55000,
+      "annualMax": 83500
+     }
+    ],
+    "picked": {
+     "min": 55000,
+     "max": 83500,
+     "label": "",
+     "hourly": false,
+     "period": "year",
+     "text": "$55K–$84K",
+     "annualMin": 55000,
+     "annualMax": 83500
+    }
+   },
+   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/USA-Office-Illinois-Chicago-515-North-State-Street/Designer--Brand-Identity_R1136814",
+   "firstSeen": "2026-12-10T06:11:19.145Z",
+   "track": "digital",
+   "score": 41,
+   "reasons": [
+    "NYC area",
+    "E-commerce",
+    "Design systems",
+    "Pay under your floor",
+    "3+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "wd:dentsuaegis:R1128045",
+   "ats": "Workday",
+   "company": "Dentsu",
+   "title": "Senior Designer, Growth",
+   "location": "New York",
+   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
+   "postedAt": "2026-12-03T09:58:08.061Z",
+   "setup": {
+    "type": "On-site",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Setup not stated, likely office-based",
+    "guessed": true
+   },
+   "description": "",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
+   "firstSeen": "2026-12-10T06:11:19.145Z",
+   "track": "digital",
+   "score": 57,
+   "reasons": [
+    "NYC area"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "wd:dentsuaegis:R1132736",
+   "ats": "Workday",
+   "company": "Dentsu",
+   "title": "Senior UI / UX Designer",
+   "location": "USA-Remote-Maryland",
+   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/USA-Remote-Maryland/Senior-UI---UX-Designer_R1132736",
+   "postedAt": "2026-11-23T09:58:08.061Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/USA-Remote-Maryland/Senior-UI---UX-Designer_R1132736",
+   "firstSeen": "2026-12-10T06:11:19.145Z",
+   "track": "stretch",
+   "score": 55,
+   "reasons": [
+    "Remote"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "hm:https://himalayas.app/companies/noctyra/jobs/web-designer",
    "ats": "Himalayas",
    "company": "Noctyra",
@@ -1015,41 +1132,6 @@
    "baseline": false
   },
   {
-   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "ats": "Ashby",
-   "company": "Reacher",
-   "title": "Product Designer",
-   "location": "Los Angeles / Remote",
-   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "postedAt": "2026-12-03T06:35:00.077+00:00",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Location: Los Angeles (HQ), or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. The Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles (HQ), Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "product",
-   "score": 86,
-   "reasons": [
-    "Remote",
-    "E-commerce",
-    "Prototyping",
-    "Consumer",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
    "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
    "ats": "Ashby",
    "company": "Lunar Solar Group",
@@ -1102,6 +1184,96 @@
     "Prototyping",
     "Consumer",
     "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "ats": "Ashby",
+   "company": "Reacher",
+   "title": "Product Designer",
+   "location": "Los Angeles / Remote",
+   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "postedAt": "2026-12-03T06:35:00.077+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Location: Los Angeles (HQ), or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. The Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles (HQ), Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "product",
+   "score": 86,
+   "reasons": [
+    "Remote",
+    "E-commerce",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "rp:skipify-jobs:6d93031a-9046-41a9-87af-71aea3c69bbe",
+   "ats": "Rippling",
+   "company": "Skipify Jobs",
+   "title": "Product Designer",
+   "location": "New York, NY",
+   "url": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
+   "setup": {
+    "type": "Hybrid",
+    "days": 3,
+    "fixedDays": [],
+    "summary": "Hybrid · 3 days in office",
+    "guessed": false
+   },
+   "description": "About Skipify\nSkipify is a fintech company based in San Francisco, California whose mission is to connect people to the merchants and financial products they trust and love through innovative, reliable, and secure digital experiences that feel more like magic than software. Built in partnership with the world's largest financial institutions, acquirers and card networks, Skipify's Commerce Identity Cloud helps merchants significantly boost approval and conversion rates by minimizing friction and abandonment at checkout.\n\nSkipify has been recognized as a Fast Company Best Workplace for Innovators, Top 100 Financial Technology Company, \"The Future of Payment Infrastructure\" by Money20/20, and a CB Insights Retail Tech 100 honoree. Skipify is backed by some of the world's leading fintech and commerce enablement investors, including Samsung NEXT, Amex Ventures, Synchrony Ventures, Point72, Flourish Ventures, and Worldpay to name a few.\n\nAbout the role\nThis role will have cross functional impact, shaping the story we share with customers and influencing product development through the user experience. As a core member of our team, you will report to our EVP of Product and Go to Market, while working closely with the CEO to shape high-stakes slide decks that win over partners and customers. Beyond the product, you own the company’s \"narrative assets\"—from the corporate website to product mockups and demos, having a direct impact on Skipify’s success.\n\nKey Responsibilities\nStrategic Narrative & Sales Enablement\n\n• Product Storytelling: Create compelling, visual slide decks that articulate the product’s value proposition for executive-level meetings, partners, and customers.\n• Functional Demos: Build and maintain high-fidelity demos that showcase \"the future of the product\" to external stakeholders and early adopters.\n• Executive Collaboration: Support the CEO and Executive Team in visualizing new features and business opportunities before they hit the development queue.\nBrand & Digital Presence\n\n• Website Ownership: Manage the company website, ensuring it is geared toward our target audience and remains updated with our latest product evolution.\n• Cohesive Brand Identity: Maintain visual and messaging consistency across the product interface, the marketing site, and all external partner-facing collateral.\nUX Design & Engineering Partnership\n\n• Experience Architecture: Work closely with the Product Lead to map out user journeys, wireframes, and high-level UX flows that align with our strategic goals.\n• Technical Collaboration: Partner with the Lead Engineer to design functionality that is technically feasible, scalable, and high-performing.\n• Figma Prototyping: Own the Figma workspace, creating pixel-perfect mockups and interactive demos that serve as the \"blueprints\" for the engineering team.\n• Design-to-Dev Handoff: Ensure a seamless transition from design to code by providing clear specifications, assets, and real-time support during the build phase.\n\nWho You Are\n\n• The Bridge: You can speak \"Business\" with the CEO, \"Strategy\" with the Product Lead, and \"Technical Specs\" with the Lead Engineer.\n• Visual Communicator: You believe a great slide deck or a clean mockup is a powerful sales tool, not just a design task.\n• Startup-Minded: You thrive in ambiguity and are comfortable pivoting from a high-level UX workshop to updating a landing page in the same afternoon.\n• Master of Figma: You don't just make things look pretty; you build organized, scalable component libraries and prototypes that feel like real software.\n• 5-8 years experience in design, ideally working on fintech products and digital platforms with deep knowledge of the payments industry, including competitive landscape, market trends, and evolving merchant needs\n\n• Exceptional communication skills, with a demonstrated ability to influence internal and external stakeholders.\n• Ability to work from our New York office 2-3 days per week\n\nNon-Negotiables\n\n• You exemplify Skipify values - you have a positive mindset, embrace feedback, and are accountable for what you do.\n• You take pride in what you do and who you do it with.\n• You go the extra mile and get things done the right way, with a collaborative spirit that brings others along with you to win together.\n• You bring your A-game - striving to do your best work; the kind that raises the bar and up-levels those around you.\n\nBenefits\n\n• Competitive Salary, with a target range of $140,000-$180,000, depending on candidate experience.\n• 4 weeks accrued time off, plus additional time off for illness, bereavement, natural-disaster, and jury duty.\n• 90% coverage of health, dental, vision for Employees and dependents\n• Wellness reimbursement USD 125 / month\n• 401k platform\n• USD 500 home office set up reimbursement\n• Parental leave policy [within first year of welcoming a child]\n• Flexible WFH policy",
+   "pay": {
+    "summary": "$140K–$180K",
+    "ranges": [
+     {
+      "min": 140000,
+      "max": 180000,
+      "label": "",
+      "hourly": false,
+      "period": "year",
+      "text": "$140K–$180K",
+      "annualMin": 140000,
+      "annualMax": 180000
+     }
+    ],
+    "picked": {
+     "min": 140000,
+     "max": 180000,
+     "label": "",
+     "hourly": false,
+     "period": "year",
+     "text": "$140K–$180K",
+     "annualMin": 140000,
+     "annualMax": 180000
+    }
+   },
+   "applyUrl": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "product",
+   "score": 87,
+   "reasons": [
+    "NYC area",
+    "E-commerce",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "8+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -1209,61 +1381,6 @@
     "5+ yrs"
    ],
    "repostOf": "2026-12-05T15:26:10.000Z",
-   "baseline": false
-  },
-  {
-   "key": "rp:skipify-jobs:6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "ats": "Rippling",
-   "company": "Skipify Jobs",
-   "title": "Product Designer",
-   "location": "New York, NY",
-   "url": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "setup": {
-    "type": "Hybrid",
-    "days": 3,
-    "fixedDays": [],
-    "summary": "Hybrid · 3 days in office",
-    "guessed": false
-   },
-   "description": "About Skipify\nSkipify is a fintech company based in San Francisco, California whose mission is to connect people to the merchants and financial products they trust and love through innovative, reliable, and secure digital experiences that feel more like magic than software. Built in partnership with the world's largest financial institutions, acquirers and card networks, Skipify's Commerce Identity Cloud helps merchants significantly boost approval and conversion rates by minimizing friction and abandonment at checkout.\n\nSkipify has been recognized as a Fast Company Best Workplace for Innovators, Top 100 Financial Technology Company, \"The Future of Payment Infrastructure\" by Money20/20, and a CB Insights Retail Tech 100 honoree. Skipify is backed by some of the world's leading fintech and commerce enablement investors, including Samsung NEXT, Amex Ventures, Synchrony Ventures, Point72, Flourish Ventures, and Worldpay to name a few.\n\nAbout the role\nThis role will have cross functional impact, shaping the story we share with customers and influencing product development through the user experience. As a core member of our team, you will report to our EVP of Product and Go to Market, while working closely with the CEO to shape high-stakes slide decks that win over partners and customers. Beyond the product, you own the company’s \"narrative assets\"—from the corporate website to product mockups and demos, having a direct impact on Skipify’s success.\n\nKey Responsibilities\nStrategic Narrative & Sales Enablement\n\n• Product Storytelling: Create compelling, visual slide decks that articulate the product’s value proposition for executive-level meetings, partners, and customers.\n• Functional Demos: Build and maintain high-fidelity demos that showcase \"the future of the product\" to external stakeholders and early adopters.\n• Executive Collaboration: Support the CEO and Executive Team in visualizing new features and business opportunities before they hit the development queue.\nBrand & Digital Presence\n\n• Website Ownership: Manage the company website, ensuring it is geared toward our target audience and remains updated with our latest product evolution.\n• Cohesive Brand Identity: Maintain visual and messaging consistency across the product interface, the marketing site, and all external partner-facing collateral.\nUX Design & Engineering Partnership\n\n• Experience Architecture: Work closely with the Product Lead to map out user journeys, wireframes, and high-level UX flows that align with our strategic goals.\n• Technical Collaboration: Partner with the Lead Engineer to design functionality that is technically feasible, scalable, and high-performing.\n• Figma Prototyping: Own the Figma workspace, creating pixel-perfect mockups and interactive demos that serve as the \"blueprints\" for the engineering team.\n• Design-to-Dev Handoff: Ensure a seamless transition from design to code by providing clear specifications, assets, and real-time support during the build phase.\n\nWho You Are\n\n• The Bridge: You can speak \"Business\" with the CEO, \"Strategy\" with the Product Lead, and \"Technical Specs\" with the Lead Engineer.\n• Visual Communicator: You believe a great slide deck or a clean mockup is a powerful sales tool, not just a design task.\n• Startup-Minded: You thrive in ambiguity and are comfortable pivoting from a high-level UX workshop to updating a landing page in the same afternoon.\n• Master of Figma: You don't just make things look pretty; you build organized, scalable component libraries and prototypes that feel like real software.\n• 5-8 years experience in design, ideally working on fintech products and digital platforms with deep knowledge of the payments industry, including competitive landscape, market trends, and evolving merchant needs\n\n• Exceptional communication skills, with a demonstrated ability to influence internal and external stakeholders.\n• Ability to work from our New York office 2-3 days per week\n\nNon-Negotiables\n\n• You exemplify Skipify values - you have a positive mindset, embrace feedback, and are accountable for what you do.\n• You take pride in what you do and who you do it with.\n• You go the extra mile and get things done the right way, with a collaborative spirit that brings others along with you to win together.\n• You bring your A-game - striving to do your best work; the kind that raises the bar and up-levels those around you.\n\nBenefits\n\n• Competitive Salary, with a target range of $140,000-$180,000, depending on candidate experience.\n• 4 weeks accrued time off, plus additional time off for illness, bereavement, natural-disaster, and jury duty.\n• 90% coverage of health, dental, vision for Employees and dependents\n• Wellness reimbursement USD 125 / month\n• 401k platform\n• USD 500 home office set up reimbursement\n• Parental leave policy [within first year of welcoming a child]\n• Flexible WFH policy",
-   "pay": {
-    "summary": "$140K–$180K",
-    "ranges": [
-     {
-      "min": 140000,
-      "max": 180000,
-      "label": "",
-      "hourly": false,
-      "period": "year",
-      "text": "$140K–$180K",
-      "annualMin": 140000,
-      "annualMax": 180000
-     }
-    ],
-    "picked": {
-     "min": 140000,
-     "max": 180000,
-     "label": "",
-     "hourly": false,
-     "period": "year",
-     "text": "$140K–$180K",
-     "annualMin": 140000,
-     "annualMax": 180000
-    }
-   },
-   "applyUrl": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "product",
-   "score": 87,
-   "reasons": [
-    "NYC area",
-    "E-commerce",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "8+ yrs"
-   ],
-   "repostOf": null,
    "baseline": false
   },
   {
