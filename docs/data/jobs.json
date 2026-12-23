@@ -1,13 +1,8 @@
 {
- "updated": "2026-12-23T09:58:08.061Z",
+ "updated": "2026-12-23T17:09:00.530Z",
  "boards": 101,
  "failures": [
-  "workday/autonation|wd5|careers|AutoNation: 429",
-  "workday/cvshealth|wd1|cvs_health_careers|CVS Health: 429",
-  "workday/uslbm|wd1|uslbm|US LBM: 429",
-  "Workday detail wd:dentsuaegis:R1128045: 429",
-  "Workday detail wd:dentsuaegis:R1132736: 429",
-  "Workday detail wd:dentsuaegis:R1139193: 429"
+  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429"
  ],
  "jobs": [
   {
@@ -318,28 +313,28 @@
    },
    "description": "About Genius AI\nGenius AI is building technology to help local businesses run themselves. Genius AI products do the admin work that keeps practitioners from the work they love and the people they serve. From GlossGenius to Reception, its products work 24/7 on busywork like booking, marketing, client management, finances, staff and inventory management, and more.\nGenius AI technology has saved businesses 106M in admin hours, earned them $2.0B in additional revenue, and facilitated more than 624M client touch points.\nAbout the Role\nYou’ll own the creative for our paid channels, with a focus on Meta, partnering closely with our creative team and GTM partners to generate ideas, get them into market, and improve and iterate based on what we learn.\nAs we scale our paid media, we need to ship creative without sacrificing quality. You’ll be the creative expert for the channel—developing new concepts, understanding what’s working, and turning performance insights into the next round of ideas. You’ll have a lot of ownership and a short path from idea to execution, with work moving from conversation to live in-market quickly.You will report to the Creative Director.\nYou must be commutable to our NYC headquarters and will operate in a hybrid environment. We default to being in-office 3-4 days per week with required attendance on Tuesdays and Thursdays.\nWhat You’ll Do\n\n• Own creative for our paid performance channels end to end, from concept through shipped asset, with paid Meta as the primary focus\n\n• Drive creative diversity by maintaining a pipeline of genuinely distinct concepts, formats, and angles rather than endless variations on one winner\n\n• Design the full conversion path, from the ad through the landing page, so the whole funnel holds together\n\n• Ship consistently: read the performance data, kill what is not working, and push harder on what is\n\n• Build AI-powered production workflows that let one designer generate the creative volume a whole team used to, then reinvest that time in sharper concepts\n\n• Partner directly with growth marketing to take a rough idea to live variants in days, from scaling a top performer for a new audience to reinterpreting something you saw work elsewhere\n\n• Partner with growth marketing to review ad performance KPIs and ideate new concepts based on results\n\nWhat We’re Looking For \n\n• 5+ years of growth, performance, or digital design experience, with direct ownership of creative that ran in paid channels and numbers you can speak to\n\n• Scaled your own production process around AI\n\n• Default to action: you would rather put five concepts in market this week and learn from them than perfect one over a month\n\n• Expert in paid Meta and fluent in direct response fundamentals, with a real point of view\n\n• Range across static and motion\n\n• Expert in Figma, AI tooling, and a bonus if you have After effects or Jitter capabilities\n\n• Exceptional eye for typography, color, layout, motion and overall craft, holding up across all ad dimensions\n\n• Work inside our design system for branded concepts and flex tastefully outside it for channel-specific ones, with the communication skills to make that case to stakeholders\n\n• Experience working with agency partners\n\n• Fluent in current ad trends, creator formats, and internet culture, with the judgment to separate a trend worth borrowing from noise\n\n• Experience analyzing ad performance KPIs and producing new concepts based on performance data\n\nBenefits & Perks\n\n• Competitive health & dental insurance options, effective on your first day of employment\n\n• Flexible PTO\n\n• In-office lunch twice per week for NYC and SF employees, plus late night dinner stipends\n\n• Access to Wellhub, a corporate wellness platform with discounted gym memberships, fitness classes, and mental health resources\n\n• Annual stipend for professional development and continued learning\n\n• High performers at 5 years receive a generous stipend to use however you recharge best\n\n• 401k benefit: employees are eligible to contribute starting day 1 of employment\n\n• Dependent Care FSA\n\n• Paid parental leave\n\n• Fertility and adoption benefits via Carrot and Kindbody\n\n \nAt Genius AI, we celebrate our differences and are committed to creating a workplace where all employees feel supported and empowered to do their best work. We believe this benefits not only our employees but our product, customers, and community as well. Genius AI is proud to be an Equal Opportunity and Affirmative Action Employer.\nPersonal Information: Notice at Collection for Employees and Applicants\nAgency Submissions\nIf a resume or applicant is submitted to Genius AI by a third party without a signed search agreement in place, it will become the property of Genius AI and no fee will be paid, irrespective of whether the candidate is hired.\nGenius AI may use automated tools, including artificial intelligence and machine learning systems (AI Tools), to assist in evaluating applicants’ qualifications and fitness for the position. These AI Tools may be used alongside human review during one or more stages of the recruiting process, including application screening, skills assessments, and interviewing. No final hiring decision will be made solely by AI Tools without human oversight.",
    "pay": {
-    "summary": "$130K–$145K",
+    "summary": "$150K–$180K",
     "ranges": [
      {
-      "min": 130000,
-      "max": 145000,
+      "min": 150000,
+      "max": 180000,
       "label": "",
       "hourly": false,
       "period": "year",
-      "text": "$130K–$145K",
-      "annualMin": 130000,
-      "annualMax": 145000
+      "text": "$150K–$180K",
+      "annualMin": 150000,
+      "annualMax": 180000
      }
     ],
     "picked": {
-     "min": 130000,
-     "max": 145000,
+     "min": 150000,
+     "max": 180000,
      "label": "",
      "hourly": false,
      "period": "year",
-     "text": "$130K–$145K",
-     "annualMin": 130000,
-     "annualMax": 145000
+     "text": "$150K–$180K",
+     "annualMin": 150000,
+     "annualMax": 180000
     }
    },
    "applyUrl": "https://jobs.ashbyhq.com/geniusai/06052494-fd01-4d4a-b44a-1b1bac5f6db3/application",
@@ -838,13 +833,13 @@
    "baseline": false
   },
   {
-   "key": "wd:dentsuaegis:R1136814",
+   "key": "wd:dentsuaegis:R1128045",
    "ats": "Workday",
    "company": "Dentsu",
-   "title": "Designer, Presentation Deck/Information Design",
-   "location": "USA-Office-Illinois-Chicago-515 North State Street / USA-Office-New York-New York-150 E 42nd St",
-   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/USA-Office-Illinois-Chicago-515-North-State-Street/Designer--Brand-Identity_R1136814",
-   "postedAt": "2026-12-16T09:58:08.061Z",
+   "title": "Senior Designer, Growth",
+   "location": "New York",
+   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
+   "postedAt": "2026-12-03T17:09:00.530Z",
    "setup": {
     "type": "Hybrid",
     "days": 3,
@@ -852,104 +847,40 @@
     "summary": "Hybrid · 3 days in office",
     "guessed": false
    },
-   "description": "Job Description:\nhybrid with 3 days per week onsite in our offices required**\n\nDesigner, Presentation Deck/Information Design\n \nDentsu Creative is seeking a Chicago or New York based Designer to join our creative team, working on presentation decks and information design as well as design and art direction for shopper marketing and retail deliverables for a global spirits brand. You will concept and execute a variety of deliverables including print, retail and shopper marketing, retail media and commerce assets, in-store experiences, personalization programs, and AI-enabled creative production. You will report to a Group Creative Director. You have a background in branding and visual design and have 5+ years of experience in an agency environment.\n \nRole Overview:\nAs a Designer specializing in presentation deck design/information design and print deliverables for shopper marketing, retail and brand identity, you will play a key role with Design Directors and Strategy leads to elevate the design standards of our agency's output. Your primary objective is to concept and execute distinctive ideas and designs, ensuring the creative strategic development and overall concept development of our client's brand.\nResponsibilities:\n·       Hands on visual/graphic and branding design including concepting and executing branding and design ideas\n·       Presentation deck and information deck design\n·       Revise and edit designs, ensuring alignment with client expectations and project goals.\n·       You will develop on-brand creative activations rooted in strategy that serve as a framework for bringing art and messaging to life for specific audiences, across channels.\n·       You will partner with our teams to create concepts that enhance response strategies and achieve client goals.\n·       You understand unique audiences and creating content that is relevant to each.\n·       You will stay current with the latest trends and technologies\n·       You will present work internally.\n·       You have a love for what’s happening in culture, and across various industries\nQualifications and Skills:\n·       3+ years of experience in hands on brand and visual design and art direction\n·       Bachelor’s degree in advertising, design or related field\n·       Experience in an agency setting\n·       Experience designing all deliverables for shopper marketing, retail/print and experiential\n·       Experience developing design systems, brand identity and brand guidelines experience\n·       Portfolio showcasing successful brand identity projects, print design and strong typography\n·       Knowledge of design trends, tools, and technologies\n·       Adept at designing in PowerPoint, Keynote, Google Slides, Figma and the Adobe Creative Suite\n·       AI image generation experience a plus\n\nAdditional Information \nAt dentsu, we believe great work happens when we’re connected. Our hybrid way of working combines remote flexibility with regular in-person collaboration to spark ideas and strengthen our teams. Many of our employees who live within commuting distance (90 minutes) from one of our Headquarter or Hub Offices (New York, Chicago, Detroit, Los Angeles) are required to work in the office 2-3 days per week including one Team Day. The minimum number of days may vary by office and role. Dentsu may designate other HQ or Hub offices at any time. Those who do not live near an office may be designated as a remote employee, depending on the role and business needs. Regardless of your work location, we expect you to be flexible to meet the needs of our Company and clients, which may include attendance in an office from time to time.\n\nThe anticipated base salary range for this position is $55,000 – $83,500. Placement within the salary range is based on a variety of factors, including relevant experience, knowledge, skills, and other factors permitted by law. \nBenefits available with this position include: \n·       Medical, vision, and dental insurance, \n·       Life insurance, \n·       Short-term and long-term disability insurance, \n·       401k, \n·       Flexible paid time off, \n·       At least 15 paid holidays per year, \n·       Paid sick and safe leave, and \n·       Paid parental leave. \n\nDentsu also complies with applicable state and local laws regarding employee leave benefits, including, but not limited to providing time off pursuant to the Colorado Healthy Families and Workplaces Act, in accordance with its plans and policies. For further details regarding Dentsu benefits, please visit www.dentsubenefitsplus.com. \n\nTo begin the application process, please click on the “Apply” button at the top of this job posting. Applications will be reviewed on an ongoing basis, and qualified candidates will be contacted for next steps.  #LI-RB1 #LI-Hybrid\n\nLocation:\nUSA-Office-Illinois-Chicago-515 North State Street\nBrand:\nDentsu Creative\nTime Type:\nFull time\nContract Type:\nPermanent\nDentsu is committed to providing equal employment opportunities to all applicants and employees. We do this without regard to race, color, national origin, sex , sexual orientation, gender identity, age, pregnancy, childbirth or related medical conditions, ancestry, physical or mental disability, marital status, political affiliation, religious practices and observances, citizenship status, genetic information, veteran status, or any other basis protected under applicable federal, state, or local law. \n\n  \n\nDentsu is committed to providing reasonable accommodation to, among others, individuals with disabilities and disabled veterans. If you need an accommodation because of a disability to search and apply for a career opportunity with us, please send an e-mail to ApplicantAccommodations@dentsu.com by clicking on the link to let us  know the nature of your accommodation request and your contact information. We are here to support you.",
+   "description": "Job Description:\nSenior Designer/Design Manager, Growth\nHands-on Presentation Design & Visual Storytelling\n \nRole Overview\nThe Growth/New Business team is seeking a highly skilled Senior Designer/Design Manager to help bring our new business efforts to life through exceptional visual storytelling, presentation design, and creative problem-solving. This is a hands-on design role focused on creating high-impact pitch decks, RFP responses, capabilities materials, and business development communications.\n \nWhat You'll Do\n·                Support the design and development of high-impact pitch decks, RFP responses, and business development presentations.\n·                Transform complex business, strategy, and data-driven content into compelling visual narratives.\n·                Partner closely with Growth, Pursuit, Marketing, Strategy, and subject matter experts.\n·                Create presentation systems, visual frameworks, templates, infographics, and data visualizations.\n·                Design capabilities materials, thought leadership assets, case studies, microsites, and digital communications.\n·                Work with the senior design leads and support on pitch deliverables\n·                Present work internally and incorporate stakeholder feedback.\nQualifications\n·                4-6+ years of experience in presentation design, visual design, information design, or brand design.\n·                Expert proficiency in PowerPoint, Keynote, Figma, and Adobe Creative Suite.\n·                Strong portfolio showcasing pitch decks, presentation design, and visual storytelling.\n·                Expertise in typography, layout, information hierarchy, and data visualization.\n·                Experience developing visual systems and adapting to multiple brands.\n·                Agency and business development experience preferred.\n·                Experience with motion design, AI design tools, and multimedia content is a plus.\nWhat Makes You Successful\n·                Exceptional attention to detail and design craft.\n·                Comfortable working under tight deadlines and changing priorities.\n·                Strong collaboration and communication skills.\n·                Ability to balance strategic thinking with hands-on execution.\n·                Passion for visual storytelling and helping teams win new business.\n \nAdditional Information \nAt dentsu, we believe great work happens when we’re connected. Our hybrid way of working combines remote flexibility with regular in-person collaboration to spark ideas and strengthen our teams. Many of our employees who live within commuting distance (90 minutes) from one of our Headquarter or Hub Offices (New York, Chicago, Detroit, Los Angeles) are required to work in the office 2-3 days per week including one Team Day. The minimum number of days may vary by office and role. Dentsu may designate other HQ or Hub offices at any time. Those who do not live near an office may be designated as a remote employee, depending on the role and business needs. Regardless of your work location, we expect you to be flexible to meet the needs of our Company and clients, which may include attendance in an office from time to time.\nThe anticipated base salary range for this position is $82,800 – $100,000. Placement within the salary range is based on a variety of factors, including relevant experience, knowledge, skills, and other factors permitted by law. \nBenefits available with this position include: \n·       Medical, vision, and dental insurance, \n·       Life insurance, \n·       Short-term and long-term disability insurance, \n·       401k, \n·       Flexible paid time off, \n·       At least 15 paid holidays per year, \n·       Paid sick and safe leave, and \n·       Paid parental leave. \nDentsu also complies with applicable state and local laws regarding employee leave benefits, including, but not limited to providing time off pursuant to the Colorado Healthy Families and Workplaces Act, in accordance with its plans and policies. For further details regarding Dentsu benefits, please visit www.dentsubenefitsplus.com. \nTo begin the application process, please click on the “Apply” button at the top of this job posting. Applications will be reviewed on an ongoing basis, and qualified candidates will be contacted for next steps.  #LI-RB1 #LI-Hybrid\n\nLocation:\nNew York\nBrand:\nDentsu Solutions\nTime Type:\nFull time\nContract Type:\nPermanent\nDentsu is committed to providing equal employment opportunities to all applicants and employees. We do this without regard to race, color, national origin, sex , sexual orientation, gender identity, age, pregnancy, childbirth or related medical conditions, ancestry, physical or mental disability, marital status, political affiliation, religious practices and observances, citizenship status, genetic information, veteran status, or any other basis protected under applicable federal, state, or local law. \n\n  \n\nDentsu is committed to providing reasonable accommodation to, among others, individuals with disabilities and disabled veterans. If you need an accommodation because of a disability to search and apply for a career opportunity with us, please send an e-mail to ApplicantAccommodations@dentsu.com by clicking on the link to let us  know the nature of your accommodation request and your contact information. We are here to support you.",
    "pay": {
-    "summary": "$55K–$84K",
+    "summary": "$83K–$100K",
     "ranges": [
      {
-      "min": 55000,
-      "max": 83500,
+      "min": 82800,
+      "max": 100000,
       "label": "",
       "hourly": false,
       "period": "year",
-      "text": "$55K–$84K",
-      "annualMin": 55000,
-      "annualMax": 83500
+      "text": "$83K–$100K",
+      "annualMin": 82800,
+      "annualMax": 100000
      }
     ],
     "picked": {
-     "min": 55000,
-     "max": 83500,
+     "min": 82800,
+     "max": 100000,
      "label": "",
      "hourly": false,
      "period": "year",
-     "text": "$55K–$84K",
-     "annualMin": 55000,
-     "annualMax": 83500
+     "text": "$83K–$100K",
+     "annualMin": 82800,
+     "annualMax": 100000
     }
-   },
-   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/USA-Office-Illinois-Chicago-515-North-State-Street/Designer--Brand-Identity_R1136814",
-   "firstSeen": "2026-12-10T06:11:19.145Z",
-   "track": "digital",
-   "score": 41,
-   "reasons": [
-    "NYC area",
-    "E-commerce",
-    "Design systems",
-    "Pay under your floor",
-    "3+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "wd:dentsuaegis:R1128045",
-   "ats": "Workday",
-   "company": "Dentsu",
-   "title": "Senior Designer, Growth",
-   "location": "New York",
-   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
-   "postedAt": "2026-12-03T09:58:08.061Z",
-   "setup": {
-    "type": "On-site",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Setup not stated, likely office-based",
-    "guessed": true
-   },
-   "description": "",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
    },
    "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
    "firstSeen": "2026-12-10T06:11:19.145Z",
    "track": "digital",
-   "score": 57,
+   "score": 65,
    "reasons": [
-    "NYC area"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "wd:dentsuaegis:R1132736",
-   "ats": "Workday",
-   "company": "Dentsu",
-   "title": "Senior UI / UX Designer",
-   "location": "USA-Remote-Maryland",
-   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/USA-Remote-Maryland/Senior-UI---UX-Designer_R1132736",
-   "postedAt": "2026-11-23T09:58:08.061Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/USA-Remote-Maryland/Senior-UI---UX-Designer_R1132736",
-   "firstSeen": "2026-12-10T06:11:19.145Z",
-   "track": "stretch",
-   "score": 55,
-   "reasons": [
-    "Remote"
+    "NYC area",
+    "Growth / CRO",
+    "6+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -1057,6 +988,63 @@
    "baseline": false
   },
   {
+   "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
+   "ats": "Ashby",
+   "company": "Lunar Solar Group",
+   "title": "Senior UX/UI Designer (CRO)",
+   "location": "United States",
+   "url": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31",
+   "postedAt": "2026-10-12T21:30:38.384+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "About Lunar Solar Group:\nLunar Solar Group is a high-impact advertising agency that collaborates with consumer-focused brands to identify growth opportunities and implement disruptive marketing strategies. We combine digital marketing expertise and a suite of creative services to help brands scale. As a globally recognized growth consultancy, technology studio, and full-service digital marketing agency, we solve complex growth challenges and build brands through proprietary technology, innovative strategy, channel expertise, and flawless execution. Lunar has built a track record of excellence across various verticals, including durable goods, consumer packaged goods, and SaaS. While highlighting potential growth opportunities for clients, Lunar itself continues to expand rapidly.\n\nOur Culture\nWe’re a fast-moving, highly collaborative team of senior strategists, creatives, and technologists who push the boundaries of what performance creative can achieve. We value ownership, rigor, curiosity, and the confidence to challenge assumptions—with data.\nWorking at Lunar means operating at a high bar. We celebrate wins, learn quickly from failures, and invest deeply in our people. Whether remote or hybrid, our team shows up as thoughtful partners to one another and trusted advisors to our clients.\n\nAbout the role\nLunar is hiring a Senior UX/UI Designer to help lead website and landing page design across our Shopify client roster. You'll own projects end to end: strategy, wireframes, high-fidelity UI, interactive prototypes and dev handoff.\nDesign at Lunar sits at the center of three areas of work:\n\n• Onsite design: full-site redesigns, homepages, PDPs, PLPs and carts for DTC brands on Shopify.\n\n• Landing pages: paid media landing pages and post-click funnels built in our no-code page builder.\n\n• CRO test design: A/B test variants and experiments, built from hypotheses with our CRO lead and shipped on a steady testing cadence.\n\nThis is a hands-on senior role with a strong CRO lens. You'll work closely with our CRO lead, turning test hypotheses into designs and test results into better-converting experiences.\nYou'll partner with strategy, paid media, creative, development and project management to tie every design decision to client growth goals.\n\nWhat you'll own.\n\n• Site design: Lead UX/UI for full-site redesigns, homepages, PDPs, PLPs and carts, from discovery and IA through final UI.\n\n• Landing pages: Design landing pages and post-click funnels for paid traffic, from ad click to checkout.\n\n• CRO partnership: Partner with the CRO lead on site audits, hypotheses and test roadmaps. Design A/B test variants and help analyze results.\n\n• Prototyping and handoff: Build interactive prototypes in Figma or HTML/CSS that double as client presentations and developer handoff.\n\n• Shopify execution: Design responsive, mobile-first experiences that hold up in real builds, including sections, blocks, apps and theme constraints.\n\n• Design systems: Contribute to component libraries and page-builder section systems used across clients.\n\n• Content hierarchy: Shape page narrative and provide general copy direction for headlines, offers and buy box messaging.\n\n• Client presentation: Present concepts, share rationale behind design decisions, and fold in feedback without losing the lens of best practices.\n\n• Dev collaboration: Work with developers on feasibility, handoff, and QA.\n\n• Process: Improve design SOPs, file organization and workflows, including AI-assisted design and prototyping.\n\nRequirements\n\n• 5+ years of UX/UI design experience, focused on ecommerce websites and landing pages\n\n• Hands-on CRO experience: you've designed tests, read the results and can point to conversion impact\n\n• Shopify knowledge, including themes, sections, metafields/objects, common apps and how designs get built\n\n• Advanced Figma skills: auto layout, variants, components, tokens and prototyping\n\n• Agency or multi-client experience\n\n• A portfolio showing process and shipped ecommerce work, ideally with results\n\n• DTC or CPG brand experience (supplements, beverage, beauty, wellness) preferred\n\n• Working knowledge of HTML, CSS and JavaScript preferred\n\n• Familiarity with GA4, heatmaps, session recordings and A/B testing tools such as Intelligems, Hotjar or Microsoft Clarity\n\n• Experience with landing page builders and direct-response page structure\n\n• AI proficiency a plus: experience using AI tools for design, prototyping or front-end code (e.g. Claude, Codex, Figma AI)\n\nWho you are\n\n• A designer who measures good design by how it performs\n\n• Opinionated, and able to defend a point of view with rationale and data\n\n• Comfortable presenting to clients and senior stakeholders\n\n• Fast, organized and able to run several projects at once\n\n• Detail-obsessed through QA and launch\n\n• A clear communicator with developers, strategists and copywriters\n\n• Generous with feedback and interested in mentoring other designers\n\n• Curious about new tools and quick to put them to work\n\nTop Reasons You’ll Love It Here:\n\n• Accelerated career growth and leadership opportunities.\n\n• Direct mentorship and collaboration with senior leaders across departments.\n\n• A talented, supportive, and passionate team that loves what we do.\n\n• Competitive benefits including 100% paid Medical, Dental, Vision, STD, LTD, and Life insurance.\n\n• 401K with company match.\n\n• Generous PTO and holidays, plus a day off during your birthday week!",
+   "pay": {
+    "summary": "$90K–$110K",
+    "ranges": [
+     {
+      "min": 90000,
+      "max": 110000,
+      "label": "",
+      "hourly": false,
+      "period": "year",
+      "text": "$90K–$110K",
+      "annualMin": 90000,
+      "annualMax": 110000
+     }
+    ],
+    "picked": {
+     "min": 90000,
+     "max": 110000,
+     "label": "",
+     "hourly": false,
+     "period": "year",
+     "text": "$90K–$110K",
+     "annualMin": 90000,
+     "annualMax": 110000
+    }
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "stretch",
+   "score": 83,
+   "reasons": [
+    "Remote",
+    "E-commerce",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "ab:quo:53c8fc5d-e301-435a-a760-fbe431e17e62",
    "ats": "Ashby",
    "company": "Quo",
@@ -1127,63 +1115,6 @@
     "Design systems",
     "Prototyping",
     "4+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
-   "ats": "Ashby",
-   "company": "Lunar Solar Group",
-   "title": "Senior UX/UI Designer (CRO)",
-   "location": "United States",
-   "url": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31",
-   "postedAt": "2026-10-12T21:30:38.384+00:00",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "About Lunar Solar Group:\nLunar Solar Group is a high-impact advertising agency that collaborates with consumer-focused brands to identify growth opportunities and implement disruptive marketing strategies. We combine digital marketing expertise and a suite of creative services to help brands scale. As a globally recognized growth consultancy, technology studio, and full-service digital marketing agency, we solve complex growth challenges and build brands through proprietary technology, innovative strategy, channel expertise, and flawless execution. Lunar has built a track record of excellence across various verticals, including durable goods, consumer packaged goods, and SaaS. While highlighting potential growth opportunities for clients, Lunar itself continues to expand rapidly.\n\nOur Culture\nWe’re a fast-moving, highly collaborative team of senior strategists, creatives, and technologists who push the boundaries of what performance creative can achieve. We value ownership, rigor, curiosity, and the confidence to challenge assumptions—with data.\nWorking at Lunar means operating at a high bar. We celebrate wins, learn quickly from failures, and invest deeply in our people. Whether remote or hybrid, our team shows up as thoughtful partners to one another and trusted advisors to our clients.\n\nAbout the role\nLunar is hiring a Senior UX/UI Designer to help lead website and landing page design across our Shopify client roster. You'll own projects end to end: strategy, wireframes, high-fidelity UI, interactive prototypes and dev handoff.\nDesign at Lunar sits at the center of three areas of work:\n\n• Onsite design: full-site redesigns, homepages, PDPs, PLPs and carts for DTC brands on Shopify.\n\n• Landing pages: paid media landing pages and post-click funnels built in our no-code page builder.\n\n• CRO test design: A/B test variants and experiments, built from hypotheses with our CRO lead and shipped on a steady testing cadence.\n\nThis is a hands-on senior role with a strong CRO lens. You'll work closely with our CRO lead, turning test hypotheses into designs and test results into better-converting experiences.\nYou'll partner with strategy, paid media, creative, development and project management to tie every design decision to client growth goals.\n\nWhat you'll own.\n\n• Site design: Lead UX/UI for full-site redesigns, homepages, PDPs, PLPs and carts, from discovery and IA through final UI.\n\n• Landing pages: Design landing pages and post-click funnels for paid traffic, from ad click to checkout.\n\n• CRO partnership: Partner with the CRO lead on site audits, hypotheses and test roadmaps. Design A/B test variants and help analyze results.\n\n• Prototyping and handoff: Build interactive prototypes in Figma or HTML/CSS that double as client presentations and developer handoff.\n\n• Shopify execution: Design responsive, mobile-first experiences that hold up in real builds, including sections, blocks, apps and theme constraints.\n\n• Design systems: Contribute to component libraries and page-builder section systems used across clients.\n\n• Content hierarchy: Shape page narrative and provide general copy direction for headlines, offers and buy box messaging.\n\n• Client presentation: Present concepts, share rationale behind design decisions, and fold in feedback without losing the lens of best practices.\n\n• Dev collaboration: Work with developers on feasibility, handoff, and QA.\n\n• Process: Improve design SOPs, file organization and workflows, including AI-assisted design and prototyping.\n\nRequirements\n\n• 5+ years of UX/UI design experience, focused on ecommerce websites and landing pages\n\n• Hands-on CRO experience: you've designed tests, read the results and can point to conversion impact\n\n• Shopify knowledge, including themes, sections, metafields/objects, common apps and how designs get built\n\n• Advanced Figma skills: auto layout, variants, components, tokens and prototyping\n\n• Agency or multi-client experience\n\n• A portfolio showing process and shipped ecommerce work, ideally with results\n\n• DTC or CPG brand experience (supplements, beverage, beauty, wellness) preferred\n\n• Working knowledge of HTML, CSS and JavaScript preferred\n\n• Familiarity with GA4, heatmaps, session recordings and A/B testing tools such as Intelligems, Hotjar or Microsoft Clarity\n\n• Experience with landing page builders and direct-response page structure\n\n• AI proficiency a plus: experience using AI tools for design, prototyping or front-end code (e.g. Claude, Codex, Figma AI)\n\nWho you are\n\n• A designer who measures good design by how it performs\n\n• Opinionated, and able to defend a point of view with rationale and data\n\n• Comfortable presenting to clients and senior stakeholders\n\n• Fast, organized and able to run several projects at once\n\n• Detail-obsessed through QA and launch\n\n• A clear communicator with developers, strategists and copywriters\n\n• Generous with feedback and interested in mentoring other designers\n\n• Curious about new tools and quick to put them to work\n\nTop Reasons You’ll Love It Here:\n\n• Accelerated career growth and leadership opportunities.\n\n• Direct mentorship and collaboration with senior leaders across departments.\n\n• A talented, supportive, and passionate team that loves what we do.\n\n• Competitive benefits including 100% paid Medical, Dental, Vision, STD, LTD, and Life insurance.\n\n• 401K with company match.\n\n• Generous PTO and holidays, plus a day off during your birthday week!",
-   "pay": {
-    "summary": "$90K–$110K",
-    "ranges": [
-     {
-      "min": 90000,
-      "max": 110000,
-      "label": "",
-      "hourly": false,
-      "period": "year",
-      "text": "$90K–$110K",
-      "annualMin": 90000,
-      "annualMax": 110000
-     }
-    ],
-    "picked": {
-     "min": 90000,
-     "max": 110000,
-     "label": "",
-     "hourly": false,
-     "period": "year",
-     "text": "$90K–$110K",
-     "annualMin": 90000,
-     "annualMax": 110000
-    }
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31/application",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "stretch",
-   "score": 83,
-   "reasons": [
-    "Remote",
-    "E-commerce",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "Consumer",
-    "5+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -1498,6 +1429,37 @@
    ],
    "repostOf": null,
    "baseline": true
+  },
+  {
+   "key": "wd:uslbm:R15125",
+   "ats": "Workday",
+   "company": "US LBM",
+   "title": "Designer",
+   "location": "Jacksonville, FL",
+   "url": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Jacksonville-FL/Designer_R15125-1",
+   "postedAt": "2026-12-21T17:09:00.530Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Since 1979, Manning Building Supplies has been in the business of supplying Florida’s builders with the materials and support they need to get the job done. Now based in Jacksonville, we’ve grown from a single shop in Ocala to become the leading provider of high-quality building supplies and expert job support services throughout Eastern and Central Florida. With locations in Jacksonville, Ocala, Orlando, St. Augustine, Ft. Pierce, Lakeland, and Palm Beach, Manning Building Supplies has the staff and facilities to provide our customers with the best products and the highest level of service available.\n.\n\nA Brief Overview\n\nThe Designer Hourly uses computer or technical tools to prepare detailed presentation of building material requirements and or systems for assigned project or related segment. This position may design and complete layouts of residential roof and floor systems for pricing and manufacturing.\n\nWhat you will do\n\n• Designs residential roof and floor systems and produces layouts.\n• Discusses changes and corrections with engineers, architects and contractors prior to and during construction.\n• Presents, sells and follows-up on new jobs.\n• Prepares roof truss and truss joist floor layouts.\n• Performs job site inspections.\n• Produces materials list.\n• Determines special notes to append contracts.\n• Resolves architectural and design discrepancies.\n• Assists in the shipping department.\n• Read and understand blueprints and detailed technical drawings.\n• Use computer or other technical equipment to provide a technically accurate layout (takeoff) of customer order.\n• Adhere to local building codes and material constraints when developing material list and design layout.\n• Produce final copies for contractor use for bathrooms, kitchens, decks, patios and others as assigned.\n• Assist customers as required, providing accurate, timely and thorough customer service.\n• Measure and scale projects on-site.\n• Invoice project, schedule installation and delivery of products and materials.\n\nRequired For All Jobs\n\n• Perform other duties as assigned.\n• Comply with all policies and standards.\n• Adhere to Company’s commitment to workplace safety.\n• Participate in and complete assigned trainings.\n\nEducation Qualifications\n\n• High School or GED required.\n• Associate's Degree in civil, architectural or design related field may be required.\n• Bachelor's Degree preferred.\n• Applicable work experience may be substituted for education requirement.\n\nExperience Qualifications\n\n• 1 year of drafting experience in a construction or building materials-related industry required.\n\nSkills and Abilities\n\n• Special skills required—Proficient technical writing skills. Excellent salesmanship and communication skills. Proprietary software, AUTOCAD, computer literate, ability to read technical drawings.\n• Special knowledge required—Reading and interpreting blueprints in an architectural related industry.\n• Other—PC Literate with Microsoft Office products, AUTO CAD, and other design programs that facilitate learning in-house program with ease.\n\n.\n\nClick Here for Information Regarding Our Benefits\n\nManning Building Supplies, a Division of US LBM Holdings, LLC is an equal opportunity employer. We do not discriminate on the basis of race, color, religion, creed, national origin or ancestry, sex, age, physical or mental disability, veteran or military status, genetic information, sexual orientation, gender identity, marital status, military status, order of protection status, or any other legally recognized protected basis under federal, state, or local law.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Jacksonville-FL/Designer_R15125-1",
+   "firstSeen": "2026-12-07T17:35:56.025Z",
+   "track": "digital",
+   "score": 65,
+   "reasons": [
+    "Remote"
+   ],
+   "repostOf": null,
+   "baseline": false
   },
   {
    "key": "hm:https://himalayas.app/companies/reflex-media-inc/jobs/ui-ux-designer",
@@ -1963,95 +1925,6 @@
    "reasons": [
     "Remote",
     "Growth / CRO"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/xperteez-technology/jobs/ui-ux-designer-remote-contract",
-   "ats": "Himalayas",
-   "company": "Xperteez Technology",
-   "title": "🇺🇸 UI/UX Designer - Remote, Contract",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/ui-ux-designer-remote-contract?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/xperteez-technology/jobs/ui-ux-designer-remote-contract",
-   "postedAt": "2026-12-02T16:51:43.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Role Title: UI/UX Designer\nRole Type: Contract\nLocation: Remote (US Based)\nRequired Skills\n\n• Graphic Design\n\n• UI/UX Design\n\n• Typography\n\n• Figma\n\nIn this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.\nScope of Work\n\n• Design visually compelling graphics, layouts, and interfaces that align with project objectives and user needs.\n\n• Create and refine UI/UX wireframes, prototypes, and design systems using Figma.\n\n• Apply advanced typography principles to enhance readability and brand consistency.\n\n• Review, analyze, and provide feedback on design iterations with precision and clarity.\n\n• Document design processes and articulate design decisions in both written and verbal formats.\n\n• Contribute authentic, real-world insights on user interaction and usability best practices.\n\n• Collaborate efficiently in a remote environment, submitting deliverables according to project milestones.\n\nPreferred Qualifications\n\n• 5+ years of professional experience in Graphic or UI/UX Design, with a strong portfolio demonstrating impact.\n\n• Expert-level proficiency in Figma and contemporary design tools.\n\n• Deep understanding of typography, color theory, and layout design for digital products.\n\n• Excellent written and verbal communication skills, with a focus on clarity and detail.\n\n• Demonstrated ability to deliver constructive feedback and iterate on complex design challenges.\n\n• Self-motivated contributor who thrives in autonomous, remote project settings.\n\n• Familiarity with accessibility standards and inclusive design principles is a plus.\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/ui-ux-designer-remote-contract?utm_source=api",
-   "firstSeen": "2026-12-02T16:51:43.000Z",
-   "track": "product",
-   "score": 77,
-   "reasons": [
-    "Remote",
-    "Design systems",
-    "Prototyping",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "lv:analyticpartners:fe056813-7e5c-44c4-8620-6d33c7b88f12",
-   "ats": "Lever",
-   "company": "Analyticpartners",
-   "title": "Product Designer",
-   "location": "New York, New York, United States",
-   "url": "https://jobs.lever.co/analyticpartners/fe056813-7e5c-44c4-8620-6d33c7b88f12",
-   "postedAt": "2026-12-02T15:18:14.362Z",
-   "setup": {
-    "type": "Hybrid",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Hybrid · days not stated",
-    "guessed": false
-   },
-   "description": "Analytic Partners is a global leader in commercial measurement and optimization, turning data into expertise for the world’s largest brands for almost 25 years.\n \nOur holistic approach to decisioning is powered by our industry-leading platform and team of experts, who help leaders make better decisions, faster – unlocking business growth and creating powerful customer connections.\n \nWith clients in 50+ countries and global offices across New York City, Miami, Dallas, Dublin, London, Paris, Singapore, Shanghai, Munich, Poznan, Sydney, Melbourne, Charlottesville and Denver, we’re growing fast. And we’re looking for top talent to join us in shaping the future of analytics.\n \nTo learn more about what we do, visit analyticpartners.com – and see why we’re recognized as a Leader in the industry by independent research firms Forrester and Gartner.\n\n\nAbout The Role:\nThe Product Designer will help AP’s vision of turning data into expertise. At the core, the Product Design team is responsible for the visual interface design of Analytic Partner’s products. This includes optimizing how users interact with our products, how users process information, and ultimately how Analytic Partner’s engagement products both “look” and “feel”. The Product Designer helps Product Managers translate business concepts into wireframes that fit Analytic Partners’ branding, is consistent with the entire product suite and are actionable by the engineering team. This exciting opportunity will put you at the forefront of cutting-edge technologies as we continue to expand our solutions over time. This role will be an integral part of shaping the development suite for our next-generation analytic solutions designed and built for our global clients. We work within an agile environment.\n\nWhat You'll Be Doing:\n•\nWork cross-functionally with Product Designers, Software Engineers, Product Managers and other stakeholders to translate business requirements into high fidelity designs\n\n•\nDrive a consistent and intuitive user experience across Analytic Partners’ entire product suite\n\n•\nBuild and maintain the design system\n\n•\nContinuously improve the existing look and feel of the platform\n\n•\nGuide Product Managers and Engineers toward design best practices\n\nWhat We Look for in You:\nRequired:\n\n•\nAdvanced skills in Figma\n\n•\n3+ years of formal professional experience creating visual designs for the digital space\n\n•\nSolid understanding of designing intuitive site/application functionality & user interactions\n\n•\nExperience working with engineers to develop/iterate on interactive software experiences\n\n•\nRobust organization and prioritization skills to navigate tight timeline\n\n•\nA focus and dedication on how products “look” and “feel”\n\n•\nStrong conceptual thinking, self-motivated, and driven\n\n•\nAn exceptional design velocity with the ability to quickly produce multiple concepts\n\n•\nA strong understanding of the tools and technologies used in designing and building robust interactive software experiences\n\n•\nExperience adapting in an agile environment to shifting priorities\n\n•\nA multitasker with excellent time management skills who can handle tight deadlines\n\n•\nExcellent written and verbal communication skills\n\nNice to Have:\n\n•\nFamiliarity with CSS, HTML and Javascript\n\n•\nFamiliarity with design systems\n\nOur differentiator is – Our People!  We hire the brightest talent and develop them into leaders. We foster a culture of PEOPLE, PASSION and GROWTH.  \nPeople: We value our people, customers, and partners\nPassion: We love what we do\nGrowth: Unlimited growth means unlimited potential\n \nAP is a customer-focused, team-oriented organization where innovation and results are rewarded, and individuals can chart the course of their own careers.\n \nAs a woman founded and led company, this has meant supporting a meritocracy where everyone has opportunities to achieve their best and ensure we foster an environment of diversity, equity, and inclusion. In practice this means we will not only work to recruit a diverse workforce, but also maximize the full potential of all of our people. You can read more about our commitment to DEI Here \n",
-   "pay": {
-    "summary": "$115K–$120K",
-    "ranges": [
-     {
-      "min": 115000,
-      "max": 120000,
-      "label": "",
-      "hourly": false,
-      "period": "year",
-      "text": "$115K–$120K",
-      "annualMin": 115000,
-      "annualMax": 120000
-     }
-    ],
-    "picked": {
-     "min": 115000,
-     "max": 120000,
-     "label": "",
-     "hourly": false,
-     "period": "year",
-     "text": "$115K–$120K",
-     "annualMin": 115000,
-     "annualMax": 120000
-    }
-   },
-   "applyUrl": "https://jobs.lever.co/analyticpartners/fe056813-7e5c-44c4-8620-6d33c7b88f12/apply",
-   "firstSeen": "2026-12-02T15:18:14.362Z",
-   "track": "product",
-   "score": 74,
-   "reasons": [
-    "NYC area",
-    "Growth / CRO",
-    "Design systems",
-    "3+ yrs"
    ],
    "repostOf": null,
    "baseline": true
