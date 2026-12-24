@@ -1,10 +1,84 @@
 {
- "updated": "2026-12-24T09:09:08.503Z",
+ "updated": "2026-12-24T16:30:00.583Z",
  "boards": 101,
  "failures": [
-  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429"
+  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
+  "workday/iheartmedia|wd5|External_iHM|iHeartMedia: 429",
+  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429",
+  "Workday detail wd:cvshealth:R1132346: 429",
+  "Workday detail wd:cvshealth:R1135567: 429",
+  "Workday detail wd:uslbm:R14965: 429"
  ],
  "jobs": [
+  {
+   "key": "hm:https://himalayas.app/companies/tenna/jobs/ui-ux-designer",
+   "ats": "Himalayas",
+   "company": "Tenna",
+   "title": "UI/UX Designer",
+   "location": "Remote · United States",
+   "url": "https://himalayas.app/companies/tenna/jobs/ui-ux-designer?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/tenna/jobs/ui-ux-designer",
+   "postedAt": "2026-12-19T19:41:11.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Position Description\nTenna is searching for a product focused UI/UX Designer with a strong passion and capability in the design and development of highly engaging user experiences. As a UI/UX Designer, you will be responsible for creating an exciting variety of features for our web and mobile applications. You will join a highly collaborative product development process, influence and create awesome experiences for our end users, and use your knowledge of strategic design to further our product’s competitive edge.\nIf you are a creative problem solver, obsessed with capturing the voice of customers, and enjoy rolling up your sleeves to get the job done, this might be the role for you.\nWhy Tenna?\nAt Tenna, we believe the best is right in front of all of us, and that each day holds more potential than the one before. We believe that every new discovery can lead to something better than we thought possible. When we boil it down, the top five qualities that define the Tenna Team are quality-obsessed, gritty, continuous learners, collaborative problem solvers, and just plain awesome.\nSound like you? Join us as we empower our customers to control their mixed assets anytime, anywhere, on one comprehensive platform. Apply now!\nYour Responsibilities\n\n• Designs and develops highly engaging user experiences - both new and redesign of UI/UX within our mobile and web applications.\n• Creates end user and product centric designs based on current market research and trends, customer feedback, and input from the team.\n• Creates mockups, wireframes, and layouts that promote ease of use and optimizes how customers interact with all new products and features.\n• Prepares prototypes for new product applications and features.\n• Designs full solutions that align and strongly connect with our audience.\n• Promotes design guidelines, best practices, and standards.\n• Maintains attention to detail while working in a fast-paced environment by collaborating with product management and engineering to define and implement solutions.\n• Manages multiple design projects concurrently.\n• Actively participates in daily stand-up meetings, sprint planning meetings, and sprint retrospectives as needed.\n• Shares ideas with the Product Team for the continuous improvement of the Tenna platform and UX.\n• Assists teams cross functionally with problem-solving and troubleshooting.\n• Works closely with Product Management to deliver completed designs, user flows, and UI/UX requirements on time.\n• Takes input from and collaborates with the Engineering Team to arrive at optimal solutions for new features and enhancements.\n• Stays up to date with the latest UI trends, techniques, and technologies.\nQualifications\n\n• 4+ years of product specific design experience, including designing web and mobile applications.\n• Bachelor’s degree in Computer Art, Computer Design, or Interaction Design is required or equivalent experience.\n• Prior experience in a B2B SaaS product-based company.\n• Exceptional design skills, production value and attention to detail.\n• Experience creating wireframes, storyboards, user flows, process flows and site maps using visual design and wire-framing tools.\n• Experience with UI/UX design patterns and creating user-centered designs.\n• Strong knowledge with UI/UX, HTML/HTML5, CSS.\n• Expertise in any of the following: Sketch, Zeplin, Figma, and Adobe Creative Suite.\n• Experience with custom Design Systems required\n• Strong UAT experience.\n• Knowledge of Jira and Confluence.\n• Strong conceptualization ability, and strong visual communication ability.\n• Ability to solve problems creatively and effectively.\n• Ability to perform market research, customer feedback sessions, and internal design reviews to deliver optimal designs.\nBenefits, Perks, & Additional Information:\n\n• Full-time opportunity.\n• Opportunity is remote - nationwide.\n• Competitive compensation package.\n• Travel is required, 8-10%.\n• Robust, low-cost benefit packages.\n• Benefit coverage begins on the first day of employment.\n• Dependent Care offered.\n• 401k match.\n• Employee referral bonuses.\nAs an Equal Opportunity Employer, Tenna is committed to building a diverse team. We welcome different perspectives and opinions to foster innovation, authenticity, and excellence across all parts of our company, and are committed to providing employees with a work environment free of discrimination and harassment.\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://himalayas.app/companies/tenna/jobs/ui-ux-designer?utm_source=api",
+   "firstSeen": "2026-12-24T16:30:00.583Z",
+   "track": "product",
+   "score": 77,
+   "reasons": [
+    "Remote",
+    "Design systems",
+    "Prototyping",
+    "4+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "hm:https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer",
+   "ats": "Himalayas",
+   "company": "Silicon Valley Insight",
+   "title": "Product Designer",
+   "location": "Remote · United States",
+   "url": "https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer",
+   "postedAt": "2026-12-23T19:33:14.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "At Silicon Valley Insight (SVI) we invest heavily in our people and provide them with the flexibility required in this day and age. We empower every team member to reach their fullest potential, which helps us propel our company forward together. We're not just here to implement solutions and bill clients. Instead, we are here to help our clients build their future. If you are looking for meaningful work, SVI is the place for you!\nWe are looking for a Product Designer to join our rapidly growing and fully remote team. As a Product Designer at SVI, you will be laying the foundation for world-class solutions. You will have the opportunity to collaborate with a team, including solution architects, designers, and developers, to bring about solutions that delight our clients.\nTo learn more about our culture and what you can expect at Silicon Valley Insight, check out our Careers page.\nWhat You Will Be Doing\n\n• As part of a team, you will be shaping the right solution for the client with the right technology, at the right price point, and with the appropriate risk profile.\n\n• Interview customers to understand their needs and synthesize that data into actionable recommendations.\n\n• Help define the vision for user experience, collaborating with our Product teams to turn that vision into reality.\n\n• Lead design projects through the product development lifecycle, working closely with Business Analysts, Developers and Architects to understand problems and iterate through the solution\n\n• Plan and execute user research, deploying all the tools to understand user motivations, habits, and workflows\n\n• Produce highly engaging and functional sketches, wireframes, user flows, user journeys, prototypes, and hi-fidelity user interface designs\n\n• Designing for multiple platforms (i.e., responsive web, iOS, Android)\n\n• Champion user experience and advocate for design and user research best practices across the organization, helping to build our design culture and systems\n\n• Contribute to the company's design system that will be shared across the entire Design team\n\n• Apply human-centered design methods to understand and visualize information\n\nWhat We Look For\nThe best candidate for this role will have the proven ability to work at both a UX and a UI level to create amazing software for our clients\n\n• Three plus years of software design experience is required UX/UI\n\n• Experience working for a consulting or services firm is preferred\n\n• Ability to travel as required; Approximately 15%\n\n• BS degree in Human-Computer Interaction, Interaction Design, or other related areas is required, MS preferred.\n\n• An understanding of visual design principles and a familiarity with common design tools (i.e. Figma, InVision)\n\n• Strong analytical, problem-solving, communication, and presentation skills\n\n• Up to date on current design trends\n\n• A willingness to learn from feedback and grow from new experiences\n\n• The ability to work both independently and as part of a team\n\n• Experience with Agile software development and human centered design\n\nBenefits We Offer\n\n• A fully remote work environment\n\n• Limited travel\n\n• Flexible scheduling and work options\n\n• Five weeks PTO\n\n• Competitive salary and cash bonuses\n\n• Dedicated learning and development budget to invest in you\n\n• Health and retirement benefits\n\n• Unique wellbeing support and initiatives, from Calm App subscription to paid gym memberships\n\n• Paid 30 and 60 day sabbatical\n\n• Generous annual technology allowance\n\n• Full day off for your birthday\n\nMore perks and benefits will be disclosed during the interview process.\nAbout Silicon Valley Insight (SVI)\nWe are a technology consulting team of experienced professionals in architecture, product design, full-stack development, and business strategy. We provide end-to-end solutions for clients in multiple industries, from semiconductors to commercial real estate services. Founded in 2014, SVI began as a team of computer science students at Stanford pushing the limits of the latest technologies, including being early adopters of the React Native UI software framework at a time when few people understood the potential of either Android or cross-platform mobile development. Our passion and commitment were the same then as they are now; we want to remain at the forefront of technology and know what is possible, so once we understand a clients business, we are able to discover ways of creating meaningful, transformational change. Eight years later, we have grown to over 25 employees and have delivered amazing results for clients including HP, Airtable, and Snoop Dogg.\nTo learn more, please check out our website (siliconvalleyinsight.com) and subscribe to our social channels (@builtbySVI).\nSVI is committed to hiring and retaining a diverse workforce. We are an Equal Opportunity Employer and do not discriminate on the basis of race, color, religion, gender, sexual orientation, gender identity, national origin, age, veteran status, disability, or any other protected status.\nYou must be authorized to work in the United States.\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer?utm_source=api",
+   "firstSeen": "2026-12-21T00:23:35.099Z",
+   "track": "product",
+   "score": 77,
+   "reasons": [
+    "Remote",
+    "Design systems",
+    "Prototyping"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
   {
    "key": "hm:https://himalayas.app/companies/sufs/jobs/senior-designer-ui-ux",
    "ats": "Himalayas",
@@ -164,6 +238,42 @@
     "Design systems",
     "Prototyping",
     "Consumer"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "hm:https://himalayas.app/companies/sourcing-unicorns/jobs/senior-ui-designer",
+   "ats": "Himalayas",
+   "company": "Sourcing Unicorns",
+   "title": "Senior UI Designer",
+   "location": "Remote · Spain, United States",
+   "url": "https://himalayas.app/companies/sourcing-unicorns/jobs/senior-ui-designer?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/sourcing-unicorns/jobs/senior-ui-designer",
+   "postedAt": "2026-12-17T04:59:21.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "About Us!\nAt Sourcing Unicorns, we recruit globally across the creative and experiential industry, always on the lookout for exceptional talent to bring bold ideas to life. For this opportunity, we’re proud to collaborate with the team at Fivestone Studios to find the unicorn, the one who will truly make a difference. Together, we ensure a smooth and human-centered hiring experience that reflects the studio’s vision.\nAbout Fivestone Studios!\nFivestone Studios is a Nashville-based creative media agency that an international clientele trust as their creative secret weapon. Our MO is taking on giants and make heroes of our clients through an impressive arsenal of strategy, design, digital media production & interactive technology capabilities.\nOur primary goal at Fivestone Studios is to make a space for creative warriors to grow, thrive and take on their own giants. We use our Five Stones as our lens for success and our foundation for a healthy culture: honor, bravery, vision, generosity and excellence. If you have a passion for teamwork, are willing to leave your ego at the door, and have a strong drive for creative excellence, we would love to talk.\nYour Mission\nWe’re looking for a Senior UI Designer to own the visual quality and consistency of our digital products. You’ll turn complex workflows into clear, intuitive interfaces and evolve the design system that supports them across multiple applications.\nYou’ll partner with UX Designers who lead research and user flows, bringing those flows to life through thoughtful typography, color, spacing, layout, and interaction. You’ll carry your designs from concept through developer handoff and work with engineers to make sure the details hold up in production.\nKey Responsibilities\nVisual Design\n\n• Design polished, pixel-accurate interfaces across multiple applications, from early concepts through developer handoff.\n\n• Use typography, color, spacing, and layout to make complex workflows easier to navigate.\n\nDesign Systems\n\n• Own the architecture of the Figma component library and build, maintain, and scale it across products.\n\n• Define and document design tokens, variables, component variants, and Auto Layout patterns so product squads can build consistent interfaces.\n\nPrototyping & Motion\n\n• Create interactive prototypes to communicate how interfaces should look and behave.\n\n• Define subtle micro-interactions and transitions that make the product feel responsive and refined.\n\nCollaboration & Mentorship\n\n• Work closely with UX Designers, Product Managers, and Front-End Engineers to develop feasible designs and support faithful implementation.\n\n• Participate in design reviews, give actionable feedback, and help teammates improve the visual quality of their work.\n\nRequirements\nJob Requirements\n\n•\nUI and visual product design experience. At least 5 years of experience specializing in UI or visual product design for digital products such as SaaS, consumer apps, or complex web platforms.\n\n•\nPortfolio. A live portfolio link is required with your application. Your work should demonstrate strong visual craft, clear typographic hierarchy, deliberate spacing, and a strong eye for contemporary UI design.\n\n•\nAdvanced Figma skills. Deep fluency in Auto Layout, Variables and design tokens, complex component variants, and developer handoff specifications.\n\n•\nDesign systems experience. A track record of contributing to or maintaining a scalable design system used across multiple products.\n\nNice to Have\n\n• Experience with motion design or advanced interactive prototyping in tools such as Rive or Figma.\nEngagement Opportunity\nThe collaboration will begin on a freelance basis and is a remote position.\nThank you for applying. We’re committed to an inclusive process and we welcome talent from all walks of life. We aim to review every application. Roles in experiential can be ultra-specialized; if it’s not a fit for this one, we may still flag your profile for future opportunities. Thanks for helping grow the Sourcing Unicorns talent ecosystem.\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://himalayas.app/companies/sourcing-unicorns/jobs/senior-ui-designer?utm_source=api",
+   "firstSeen": "2026-12-17T10:18:51.838Z",
+   "track": "digital",
+   "score": 75,
+   "reasons": [
+    "Remote",
+    "Design systems",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -719,6 +829,38 @@
     "4 days in office",
     "Design systems",
     "Prototyping"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "hm:https://himalayas.app/companies/noctyra/jobs/brand-designer",
+   "ats": "Himalayas",
+   "company": "Noctyra",
+   "title": "Brand Designer",
+   "location": "Remote · Canada, United States",
+   "url": "https://himalayas.app/companies/noctyra/jobs/brand-designer?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/noctyra/jobs/brand-designer",
+   "postedAt": "2026-12-10T17:41:02.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "This role designs the visual system that carries a client's name, voice, and product. The work covers the mark, the typography, the color, and the rules for using them. The system has to hold on a website, in a commercial document, and inside a product interface, so the organization does not look like a different company on each surface.\nThe system is finished when people who were not in the room can apply it. You work with the writer and with product and web design so the name, the words, and the visual system describe one company.\nResponsibilities\n\n• Design the mark, or revise one the client will keep, and write the rules for clear space, scale, color, and misuse.\n\n• Set the typography and the color, including how they behave in a long document and on a small screen.\n\n• Specify the system for a marketing site, a commercial document, and a product interface.\n\n• Produce the files and the written rules the client's team will keep.\n\n• Review applications of the system during the engagement and correct the ones that break it.\n\n• Coordinate with the writer and the product and web designers so the verbal and visual systems agree.\n\n• Hand over a system that survives after the engagement, without a standing dependency on the firm.\n\nQualifications\n\n• A visual identity an organization kept using across more than one surface, with the system and the rules available to show.\n\n• A mark, typography, and color specified together, not a single campaign image.\n\n• Usage rules that someone else applied correctly.\n\n• Work designed for a product interface as well as for print and for the web.\n\n• The judgment to cut a treatment that looks strong and cannot be used at the sizes the client needs.\n\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://himalayas.app/companies/noctyra/jobs/brand-designer?utm_source=api",
+   "firstSeen": "2026-12-11T11:55:04.121Z",
+   "track": "digital",
+   "score": 65,
+   "reasons": [
+    "Remote"
    ],
    "repostOf": null,
    "baseline": false
@@ -1431,37 +1573,6 @@
    ],
    "repostOf": null,
    "baseline": true
-  },
-  {
-   "key": "wd:uslbm:R15125",
-   "ats": "Workday",
-   "company": "US LBM",
-   "title": "Designer",
-   "location": "Jacksonville, FL",
-   "url": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Jacksonville-FL/Designer_R15125-1",
-   "postedAt": "2026-12-21T09:09:08.503Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Since 1979, Manning Building Supplies has been in the business of supplying Florida’s builders with the materials and support they need to get the job done. Now based in Jacksonville, we’ve grown from a single shop in Ocala to become the leading provider of high-quality building supplies and expert job support services throughout Eastern and Central Florida. With locations in Jacksonville, Ocala, Orlando, St. Augustine, Ft. Pierce, Lakeland, and Palm Beach, Manning Building Supplies has the staff and facilities to provide our customers with the best products and the highest level of service available.\n.\n\nA Brief Overview\n\nThe Designer Hourly uses computer or technical tools to prepare detailed presentation of building material requirements and or systems for assigned project or related segment. This position may design and complete layouts of residential roof and floor systems for pricing and manufacturing.\n\nWhat you will do\n\n• Designs residential roof and floor systems and produces layouts.\n• Discusses changes and corrections with engineers, architects and contractors prior to and during construction.\n• Presents, sells and follows-up on new jobs.\n• Prepares roof truss and truss joist floor layouts.\n• Performs job site inspections.\n• Produces materials list.\n• Determines special notes to append contracts.\n• Resolves architectural and design discrepancies.\n• Assists in the shipping department.\n• Read and understand blueprints and detailed technical drawings.\n• Use computer or other technical equipment to provide a technically accurate layout (takeoff) of customer order.\n• Adhere to local building codes and material constraints when developing material list and design layout.\n• Produce final copies for contractor use for bathrooms, kitchens, decks, patios and others as assigned.\n• Assist customers as required, providing accurate, timely and thorough customer service.\n• Measure and scale projects on-site.\n• Invoice project, schedule installation and delivery of products and materials.\n\nRequired For All Jobs\n\n• Perform other duties as assigned.\n• Comply with all policies and standards.\n• Adhere to Company’s commitment to workplace safety.\n• Participate in and complete assigned trainings.\n\nEducation Qualifications\n\n• High School or GED required.\n• Associate's Degree in civil, architectural or design related field may be required.\n• Bachelor's Degree preferred.\n• Applicable work experience may be substituted for education requirement.\n\nExperience Qualifications\n\n• 1 year of drafting experience in a construction or building materials-related industry required.\n\nSkills and Abilities\n\n• Special skills required—Proficient technical writing skills. Excellent salesmanship and communication skills. Proprietary software, AUTOCAD, computer literate, ability to read technical drawings.\n• Special knowledge required—Reading and interpreting blueprints in an architectural related industry.\n• Other—PC Literate with Microsoft Office products, AUTO CAD, and other design programs that facilitate learning in-house program with ease.\n\n.\n\nClick Here for Information Regarding Our Benefits\n\nManning Building Supplies, a Division of US LBM Holdings, LLC is an equal opportunity employer. We do not discriminate on the basis of race, color, religion, creed, national origin or ancestry, sex, age, physical or mental disability, veteran or military status, genetic information, sexual orientation, gender identity, marital status, military status, order of protection status, or any other legally recognized protected basis under federal, state, or local law.",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Jacksonville-FL/Designer_R15125-1",
-   "firstSeen": "2026-12-07T17:35:56.025Z",
-   "track": "digital",
-   "score": 65,
-   "reasons": [
-    "Remote"
-   ],
-   "repostOf": null,
-   "baseline": false
   },
   {
    "key": "hm:https://himalayas.app/companies/reflex-media-inc/jobs/ui-ux-designer",
