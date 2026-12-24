@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-23T21:56:05.956Z",
+ "updated": "2026-12-24T02:17:25.431Z",
  "boards": 101,
  "failures": [
-  "workday/tiaa|wd1|Search|TIAA: 429",
-  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
+  "workday/horizonmedia|wd1|CareerOpportunities|Horizon Media: 429",
+  "workday/iheartmedia|wd5|External_iHM|iHeartMedia: 429",
   "workday/td|wd3|TD_Bank_Careers|TD Bank: 429",
-  "workday/uslbm|wd1|uslbm|US LBM: 429"
+  "Workday detail wd:dentsuaegis:R1136814: 429",
+  "Workday detail wd:dentsuaegis:R1107197: 429",
+  "Workday detail wd:dentsuaegis:R1139195: 429",
+  "Workday detail wd:dentsuaegis:R1123096: 429",
+  "Workday detail wd:dentsuaegis:R1139193: 429",
+  "Workday detail wd:uslbm:R15125: 429",
+  "Workday detail wd:uslbm:R15100: 429"
  ],
  "jobs": [
   {
@@ -836,6 +842,59 @@
    "baseline": false
   },
   {
+   "key": "wd:dentsuaegis:R1128045",
+   "ats": "Workday",
+   "company": "Dentsu",
+   "title": "Senior Designer, Growth",
+   "location": "New York",
+   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
+   "postedAt": "2026-12-04T02:17:25.431Z",
+   "setup": {
+    "type": "Hybrid",
+    "days": 3,
+    "fixedDays": [],
+    "summary": "Hybrid · 3 days in office",
+    "guessed": false
+   },
+   "description": "Job Description:\nSenior Designer/Design Manager, Growth\nHands-on Presentation Design & Visual Storytelling\n \nRole Overview\nThe Growth/New Business team is seeking a highly skilled Senior Designer/Design Manager to help bring our new business efforts to life through exceptional visual storytelling, presentation design, and creative problem-solving. This is a hands-on design role focused on creating high-impact pitch decks, RFP responses, capabilities materials, and business development communications.\n \nWhat You'll Do\n·                Support the design and development of high-impact pitch decks, RFP responses, and business development presentations.\n·                Transform complex business, strategy, and data-driven content into compelling visual narratives.\n·                Partner closely with Growth, Pursuit, Marketing, Strategy, and subject matter experts.\n·                Create presentation systems, visual frameworks, templates, infographics, and data visualizations.\n·                Design capabilities materials, thought leadership assets, case studies, microsites, and digital communications.\n·                Work with the senior design leads and support on pitch deliverables\n·                Present work internally and incorporate stakeholder feedback.\nQualifications\n·                4-6+ years of experience in presentation design, visual design, information design, or brand design.\n·                Expert proficiency in PowerPoint, Keynote, Figma, and Adobe Creative Suite.\n·                Strong portfolio showcasing pitch decks, presentation design, and visual storytelling.\n·                Expertise in typography, layout, information hierarchy, and data visualization.\n·                Experience developing visual systems and adapting to multiple brands.\n·                Agency and business development experience preferred.\n·                Experience with motion design, AI design tools, and multimedia content is a plus.\nWhat Makes You Successful\n·                Exceptional attention to detail and design craft.\n·                Comfortable working under tight deadlines and changing priorities.\n·                Strong collaboration and communication skills.\n·                Ability to balance strategic thinking with hands-on execution.\n·                Passion for visual storytelling and helping teams win new business.\n \nAdditional Information \nAt dentsu, we believe great work happens when we’re connected. Our hybrid way of working combines remote flexibility with regular in-person collaboration to spark ideas and strengthen our teams. Many of our employees who live within commuting distance (90 minutes) from one of our Headquarter or Hub Offices (New York, Chicago, Detroit, Los Angeles) are required to work in the office 2-3 days per week including one Team Day. The minimum number of days may vary by office and role. Dentsu may designate other HQ or Hub offices at any time. Those who do not live near an office may be designated as a remote employee, depending on the role and business needs. Regardless of your work location, we expect you to be flexible to meet the needs of our Company and clients, which may include attendance in an office from time to time.\nThe anticipated base salary range for this position is $82,800 – $100,000. Placement within the salary range is based on a variety of factors, including relevant experience, knowledge, skills, and other factors permitted by law. \nBenefits available with this position include: \n·       Medical, vision, and dental insurance, \n·       Life insurance, \n·       Short-term and long-term disability insurance, \n·       401k, \n·       Flexible paid time off, \n·       At least 15 paid holidays per year, \n·       Paid sick and safe leave, and \n·       Paid parental leave. \nDentsu also complies with applicable state and local laws regarding employee leave benefits, including, but not limited to providing time off pursuant to the Colorado Healthy Families and Workplaces Act, in accordance with its plans and policies. For further details regarding Dentsu benefits, please visit www.dentsubenefitsplus.com. \nTo begin the application process, please click on the “Apply” button at the top of this job posting. Applications will be reviewed on an ongoing basis, and qualified candidates will be contacted for next steps.  #LI-RB1 #LI-Hybrid\n\nLocation:\nNew York\nBrand:\nDentsu Solutions\nTime Type:\nFull time\nContract Type:\nPermanent\nDentsu is committed to providing equal employment opportunities to all applicants and employees. We do this without regard to race, color, national origin, sex , sexual orientation, gender identity, age, pregnancy, childbirth or related medical conditions, ancestry, physical or mental disability, marital status, political affiliation, religious practices and observances, citizenship status, genetic information, veteran status, or any other basis protected under applicable federal, state, or local law. \n\n  \n\nDentsu is committed to providing reasonable accommodation to, among others, individuals with disabilities and disabled veterans. If you need an accommodation because of a disability to search and apply for a career opportunity with us, please send an e-mail to ApplicantAccommodations@dentsu.com by clicking on the link to let us  know the nature of your accommodation request and your contact information. We are here to support you.",
+   "pay": {
+    "summary": "$83K–$100K",
+    "ranges": [
+     {
+      "min": 82800,
+      "max": 100000,
+      "label": "",
+      "hourly": false,
+      "period": "year",
+      "text": "$83K–$100K",
+      "annualMin": 82800,
+      "annualMax": 100000
+     }
+    ],
+    "picked": {
+     "min": 82800,
+     "max": 100000,
+     "label": "",
+     "hourly": false,
+     "period": "year",
+     "text": "$83K–$100K",
+     "annualMin": 82800,
+     "annualMax": 100000
+    }
+   },
+   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
+   "firstSeen": "2026-12-10T06:11:19.145Z",
+   "track": "digital",
+   "score": 65,
+   "reasons": [
+    "NYC area",
+    "Growth / CRO",
+    "6+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "hm:https://himalayas.app/companies/noctyra/jobs/web-designer",
    "ats": "Himalayas",
    "company": "Noctyra",
@@ -1013,41 +1072,6 @@
    "baseline": false
   },
   {
-   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "ats": "Ashby",
-   "company": "Reacher",
-   "title": "Product Designer",
-   "location": "Los Angeles / Remote",
-   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "postedAt": "2026-12-03T06:35:00.077+00:00",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Location: Los Angeles (HQ), or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. The Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles (HQ), Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "product",
-   "score": 86,
-   "reasons": [
-    "Remote",
-    "E-commerce",
-    "Prototyping",
-    "Consumer",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
    "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
    "ats": "Ashby",
    "company": "Lunar Solar Group",
@@ -1097,6 +1121,41 @@
     "E-commerce",
     "Growth / CRO",
     "Design systems",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "ats": "Ashby",
+   "company": "Reacher",
+   "title": "Product Designer",
+   "location": "Los Angeles / Remote",
+   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "postedAt": "2026-12-03T06:35:00.077+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Location: Los Angeles (HQ), or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. The Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles (HQ), Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "product",
+   "score": 86,
+   "reasons": [
+    "Remote",
+    "E-commerce",
     "Prototyping",
     "Consumer",
     "5+ yrs"
