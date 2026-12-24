@@ -1,140 +1,12 @@
 {
- "updated": "2026-12-24T16:30:00.583Z",
+ "updated": "2026-12-24T21:26:15.550Z",
  "boards": 101,
  "failures": [
-  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
   "workday/iheartmedia|wd5|External_iHM|iHeartMedia: 429",
   "workday/td|wd3|TD_Bank_Careers|TD Bank: 429",
-  "Workday detail wd:cvshealth:R1132346: 429",
-  "Workday detail wd:cvshealth:R1135567: 429",
-  "Workday detail wd:uslbm:R14965: 429"
+  "Workday detail wd:dentsuaegis:R1136814: 429"
  ],
  "jobs": [
-  {
-   "key": "hm:https://himalayas.app/companies/tenna/jobs/ui-ux-designer",
-   "ats": "Himalayas",
-   "company": "Tenna",
-   "title": "UI/UX Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/tenna/jobs/ui-ux-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/tenna/jobs/ui-ux-designer",
-   "postedAt": "2026-12-19T19:41:11.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Position Description\nTenna is searching for a product focused UI/UX Designer with a strong passion and capability in the design and development of highly engaging user experiences. As a UI/UX Designer, you will be responsible for creating an exciting variety of features for our web and mobile applications. You will join a highly collaborative product development process, influence and create awesome experiences for our end users, and use your knowledge of strategic design to further our product’s competitive edge.\nIf you are a creative problem solver, obsessed with capturing the voice of customers, and enjoy rolling up your sleeves to get the job done, this might be the role for you.\nWhy Tenna?\nAt Tenna, we believe the best is right in front of all of us, and that each day holds more potential than the one before. We believe that every new discovery can lead to something better than we thought possible. When we boil it down, the top five qualities that define the Tenna Team are quality-obsessed, gritty, continuous learners, collaborative problem solvers, and just plain awesome.\nSound like you? Join us as we empower our customers to control their mixed assets anytime, anywhere, on one comprehensive platform. Apply now!\nYour Responsibilities\n\n• Designs and develops highly engaging user experiences - both new and redesign of UI/UX within our mobile and web applications.\n• Creates end user and product centric designs based on current market research and trends, customer feedback, and input from the team.\n• Creates mockups, wireframes, and layouts that promote ease of use and optimizes how customers interact with all new products and features.\n• Prepares prototypes for new product applications and features.\n• Designs full solutions that align and strongly connect with our audience.\n• Promotes design guidelines, best practices, and standards.\n• Maintains attention to detail while working in a fast-paced environment by collaborating with product management and engineering to define and implement solutions.\n• Manages multiple design projects concurrently.\n• Actively participates in daily stand-up meetings, sprint planning meetings, and sprint retrospectives as needed.\n• Shares ideas with the Product Team for the continuous improvement of the Tenna platform and UX.\n• Assists teams cross functionally with problem-solving and troubleshooting.\n• Works closely with Product Management to deliver completed designs, user flows, and UI/UX requirements on time.\n• Takes input from and collaborates with the Engineering Team to arrive at optimal solutions for new features and enhancements.\n• Stays up to date with the latest UI trends, techniques, and technologies.\nQualifications\n\n• 4+ years of product specific design experience, including designing web and mobile applications.\n• Bachelor’s degree in Computer Art, Computer Design, or Interaction Design is required or equivalent experience.\n• Prior experience in a B2B SaaS product-based company.\n• Exceptional design skills, production value and attention to detail.\n• Experience creating wireframes, storyboards, user flows, process flows and site maps using visual design and wire-framing tools.\n• Experience with UI/UX design patterns and creating user-centered designs.\n• Strong knowledge with UI/UX, HTML/HTML5, CSS.\n• Expertise in any of the following: Sketch, Zeplin, Figma, and Adobe Creative Suite.\n• Experience with custom Design Systems required\n• Strong UAT experience.\n• Knowledge of Jira and Confluence.\n• Strong conceptualization ability, and strong visual communication ability.\n• Ability to solve problems creatively and effectively.\n• Ability to perform market research, customer feedback sessions, and internal design reviews to deliver optimal designs.\nBenefits, Perks, & Additional Information:\n\n• Full-time opportunity.\n• Opportunity is remote - nationwide.\n• Competitive compensation package.\n• Travel is required, 8-10%.\n• Robust, low-cost benefit packages.\n• Benefit coverage begins on the first day of employment.\n• Dependent Care offered.\n• 401k match.\n• Employee referral bonuses.\nAs an Equal Opportunity Employer, Tenna is committed to building a diverse team. We welcome different perspectives and opinions to foster innovation, authenticity, and excellence across all parts of our company, and are committed to providing employees with a work environment free of discrimination and harassment.\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/tenna/jobs/ui-ux-designer?utm_source=api",
-   "firstSeen": "2026-12-24T16:30:00.583Z",
-   "track": "product",
-   "score": 77,
-   "reasons": [
-    "Remote",
-    "Design systems",
-    "Prototyping",
-    "4+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer",
-   "ats": "Himalayas",
-   "company": "Silicon Valley Insight",
-   "title": "Product Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer",
-   "postedAt": "2026-12-23T19:33:14.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "At Silicon Valley Insight (SVI) we invest heavily in our people and provide them with the flexibility required in this day and age. We empower every team member to reach their fullest potential, which helps us propel our company forward together. We're not just here to implement solutions and bill clients. Instead, we are here to help our clients build their future. If you are looking for meaningful work, SVI is the place for you!\nWe are looking for a Product Designer to join our rapidly growing and fully remote team. As a Product Designer at SVI, you will be laying the foundation for world-class solutions. You will have the opportunity to collaborate with a team, including solution architects, designers, and developers, to bring about solutions that delight our clients.\nTo learn more about our culture and what you can expect at Silicon Valley Insight, check out our Careers page.\nWhat You Will Be Doing\n\n• As part of a team, you will be shaping the right solution for the client with the right technology, at the right price point, and with the appropriate risk profile.\n\n• Interview customers to understand their needs and synthesize that data into actionable recommendations.\n\n• Help define the vision for user experience, collaborating with our Product teams to turn that vision into reality.\n\n• Lead design projects through the product development lifecycle, working closely with Business Analysts, Developers and Architects to understand problems and iterate through the solution\n\n• Plan and execute user research, deploying all the tools to understand user motivations, habits, and workflows\n\n• Produce highly engaging and functional sketches, wireframes, user flows, user journeys, prototypes, and hi-fidelity user interface designs\n\n• Designing for multiple platforms (i.e., responsive web, iOS, Android)\n\n• Champion user experience and advocate for design and user research best practices across the organization, helping to build our design culture and systems\n\n• Contribute to the company's design system that will be shared across the entire Design team\n\n• Apply human-centered design methods to understand and visualize information\n\nWhat We Look For\nThe best candidate for this role will have the proven ability to work at both a UX and a UI level to create amazing software for our clients\n\n• Three plus years of software design experience is required UX/UI\n\n• Experience working for a consulting or services firm is preferred\n\n• Ability to travel as required; Approximately 15%\n\n• BS degree in Human-Computer Interaction, Interaction Design, or other related areas is required, MS preferred.\n\n• An understanding of visual design principles and a familiarity with common design tools (i.e. Figma, InVision)\n\n• Strong analytical, problem-solving, communication, and presentation skills\n\n• Up to date on current design trends\n\n• A willingness to learn from feedback and grow from new experiences\n\n• The ability to work both independently and as part of a team\n\n• Experience with Agile software development and human centered design\n\nBenefits We Offer\n\n• A fully remote work environment\n\n• Limited travel\n\n• Flexible scheduling and work options\n\n• Five weeks PTO\n\n• Competitive salary and cash bonuses\n\n• Dedicated learning and development budget to invest in you\n\n• Health and retirement benefits\n\n• Unique wellbeing support and initiatives, from Calm App subscription to paid gym memberships\n\n• Paid 30 and 60 day sabbatical\n\n• Generous annual technology allowance\n\n• Full day off for your birthday\n\nMore perks and benefits will be disclosed during the interview process.\nAbout Silicon Valley Insight (SVI)\nWe are a technology consulting team of experienced professionals in architecture, product design, full-stack development, and business strategy. We provide end-to-end solutions for clients in multiple industries, from semiconductors to commercial real estate services. Founded in 2014, SVI began as a team of computer science students at Stanford pushing the limits of the latest technologies, including being early adopters of the React Native UI software framework at a time when few people understood the potential of either Android or cross-platform mobile development. Our passion and commitment were the same then as they are now; we want to remain at the forefront of technology and know what is possible, so once we understand a clients business, we are able to discover ways of creating meaningful, transformational change. Eight years later, we have grown to over 25 employees and have delivered amazing results for clients including HP, Airtable, and Snoop Dogg.\nTo learn more, please check out our website (siliconvalleyinsight.com) and subscribe to our social channels (@builtbySVI).\nSVI is committed to hiring and retaining a diverse workforce. We are an Equal Opportunity Employer and do not discriminate on the basis of race, color, religion, gender, sexual orientation, gender identity, national origin, age, veteran status, disability, or any other protected status.\nYou must be authorized to work in the United States.\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer?utm_source=api",
-   "firstSeen": "2026-12-21T00:23:35.099Z",
-   "track": "product",
-   "score": 77,
-   "reasons": [
-    "Remote",
-    "Design systems",
-    "Prototyping"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/sufs/jobs/senior-designer-ui-ux",
-   "ats": "Himalayas",
-   "company": "Step Up For Students",
-   "title": "Senior Designer, UI/UX",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/sufs/jobs/senior-designer-ui-ux?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/sufs/jobs/senior-designer-ui-ux",
-   "postedAt": "2026-12-20T07:31:30.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "At Step Up For Students, we're on a mission to empower families with education options that help their children thrive. Through scholarship programs and community partnerships, we help students access learning environments and resources that best fit their needs and unlock their potential.\nOur culture is built on two guiding principles:\nEveryone is an Asset Every Event is an Improvement Opportunity\nThese values shape how we collaborate, innovate, and support one another every day. The Senior UI/UX Designer serves as a strategic leader in creating and optimizing the overall user experience for our product ecosystem. This role goes beyond execution, requiring a visionary approach to design that balances complex business requirements with intuitive, user-centered solutions. The Senior Designer will lead major initiatives, mentor junior team members, and partner closely with stakeholders to ensure our products not only meet UI/UX best practices but also drive organizational innovation. Location: Remote (U.S.) Key Responsibilities:\nLead complex user research initiatives to uncover deep-seated user needs, behaviors, and systemic pain points. Synthesize high-level data: Translate advanced user analytics and research findings into long term product roadmaps and strategic design plans. Master Journey Mapping: Architect comprehensive user journey maps and personas that account for multi-channel interactions and complex user lifecycles. Optimization: Design and oversee sophisticated usability testing programs to iteratively validate high-stakes product features. Evangelism: Act as the primary voice for the user in executive-level discussions, ensuring business goals align with user ease-of-use. End-to-End Design: Lead the creation of high-fidelity prototypes and interactive wireframes for complex, web-based enterprise software. Design System Governance: Spearhead the evolution and maintenance of a scalable, accessible design system that serves as the \"single source of truth\" for the organization. Cross-Functional Integration: Partner as a peer with Lead Engineers and Architects to ensure technical feasibility without compromising the integrity of the user experience. Accessibility Champion: Ensure 100% compliance with WCAG and accessibility standards, setting the benchmark for inclusive design across all platforms. Direct Mentorship: Provide guidance, feedback, and professional development support to junior or mid-level designers. Workshop Facilitation: Design and lead high-impact Design Thinking workshops for cross functional teams to foster a culture of empathy and creative problem-solving. Process Refinement: Identify and implement improvements to the design-to-development handoff process to increase team velocity and quality. Stakeholder Management: Confidently present design rationale to internal and external stakeholders, navigating conflicting feedback with professional diplomacy.\nWhat You'll Bring\nStrategic Problem-Solving: Ability to see the \"big picture\" and understand how individual design decisions impact the entire product ecosystem. Influential Communication: Exceptional ability to articulate the \"why\" behind design choices to non-design stakeholders. Autonomy & Initiative: Proactive in identifying design debt or UX gaps without being prompted by management. Systems Thinking: The ability to design not just screens, but scalable systems and repeatable patterns.\nQualifications:\n8+ years of UX design experience, preferably in SaaS or enterprise software. Portfolio Excellence: A robust portfolio demonstrating experience in solving large-scale UX challenges and delivering high-impact UI. Advanced Figma Expertise: Mastery of Figma (including advanced components, auto-layout, and prototyping) and familiarity with the broader design tech stack. Research Mastery: Expert-level understanding of research methodologies (A/B testing, ethnographic research, card sorting) and tools like Google Analytics or FullStory. Agile Leadership: Extensive experience operating within and leading design efforts in Agile/Scrum environments. Certification: Senior-level UI/UX certifications (e.g., NN/g, HFI) are highly preferred.\nInterview Process:\nVeriff Identity Verification\nRecruiter Video Prescreen\nInterview with Senior Director, Product Operations Panel Interview\nWhy you’ll love working here:\nAward-Winning Culture: We’ve been named one of the Best Companies to Work For four years in a row by Florida Trend and Workforce Research Group and honored as one of the Healthiest Companies by Florida’s First Coast Worksite Wellness Council. Fast Company recognized us as one of the Best Workplaces for Innovators—proof that we foster an environment where big ideas and bold thinking are encouraged.\nComprehensive Benefits: Enjoy medical, dental, and vision coverage, plus HSA, FSA, and Lifestyle Spending Accounts. We also offer a competitive 401(k) with company match to help you plan for the future.\nFlexibility & Work-Life Harmony: Remote work options and unique time-off programs—including 14 paid holidays, Care and Parental Leave, and our Flexible Leave policy.\nGrowth & Development: From mentorship programs to management training and professional development opportunities, we invest in your career journey every step of the way.\nSupportive Professional Environment: Our dedicated coaching team is here to help you succeed, and employee-led committees give you a voice in shaping our workplace. Collaboration isn’t just encouraged, it’s how we work.\nWorking Conditions and Equipment Use:\nWork is performed indoors in a typical office environment - not substantially exposed to adverse environmental conditions.\nValid driver’s license and proof of insurance may be required, depending on role responsibilities.\nFrequent use of office machines to include telephone, computer, and printer.\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "$110K–$115K",
-    "ranges": [
-     {
-      "min": 110000,
-      "max": 115000,
-      "label": "",
-      "hourly": false,
-      "period": "year",
-      "text": "$110K–$115K",
-      "annualMin": 110000,
-      "annualMax": 115000
-     }
-    ],
-    "picked": {
-     "min": 110000,
-     "max": 115000,
-     "label": "",
-     "hourly": false,
-     "period": "year",
-     "text": "$110K–$115K",
-     "annualMin": 110000,
-     "annualMax": 115000
-    }
-   },
-   "applyUrl": "https://himalayas.app/companies/sufs/jobs/senior-designer-ui-ux?utm_source=api",
-   "firstSeen": "2026-12-20T13:02:59.486Z",
-   "track": "digital",
-   "score": 80,
-   "reasons": [
-    "Remote",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "8+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
   {
    "key": "hm:https://himalayas.app/companies/sennos/jobs/digital-product-designer-contract-role",
    "ats": "Himalayas",
@@ -1030,6 +902,59 @@
    "baseline": false
   },
   {
+   "key": "wd:dentsuaegis:R1128045",
+   "ats": "Workday",
+   "company": "Dentsu",
+   "title": "Senior Designer, Growth",
+   "location": "New York",
+   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
+   "postedAt": "2026-12-03T21:26:15.550Z",
+   "setup": {
+    "type": "Hybrid",
+    "days": 3,
+    "fixedDays": [],
+    "summary": "Hybrid · 3 days in office",
+    "guessed": false
+   },
+   "description": "Job Description:\nSenior Designer/Design Manager, Growth\nHands-on Presentation Design & Visual Storytelling\n \nRole Overview\nThe Growth/New Business team is seeking a highly skilled Senior Designer/Design Manager to help bring our new business efforts to life through exceptional visual storytelling, presentation design, and creative problem-solving. This is a hands-on design role focused on creating high-impact pitch decks, RFP responses, capabilities materials, and business development communications.\n \nWhat You'll Do\n·                Support the design and development of high-impact pitch decks, RFP responses, and business development presentations.\n·                Transform complex business, strategy, and data-driven content into compelling visual narratives.\n·                Partner closely with Growth, Pursuit, Marketing, Strategy, and subject matter experts.\n·                Create presentation systems, visual frameworks, templates, infographics, and data visualizations.\n·                Design capabilities materials, thought leadership assets, case studies, microsites, and digital communications.\n·                Work with the senior design leads and support on pitch deliverables\n·                Present work internally and incorporate stakeholder feedback.\nQualifications\n·                4-6+ years of experience in presentation design, visual design, information design, or brand design.\n·                Expert proficiency in PowerPoint, Keynote, Figma, and Adobe Creative Suite.\n·                Strong portfolio showcasing pitch decks, presentation design, and visual storytelling.\n·                Expertise in typography, layout, information hierarchy, and data visualization.\n·                Experience developing visual systems and adapting to multiple brands.\n·                Agency and business development experience preferred.\n·                Experience with motion design, AI design tools, and multimedia content is a plus.\nWhat Makes You Successful\n·                Exceptional attention to detail and design craft.\n·                Comfortable working under tight deadlines and changing priorities.\n·                Strong collaboration and communication skills.\n·                Ability to balance strategic thinking with hands-on execution.\n·                Passion for visual storytelling and helping teams win new business.\n \nAdditional Information \nAt dentsu, we believe great work happens when we’re connected. Our hybrid way of working combines remote flexibility with regular in-person collaboration to spark ideas and strengthen our teams. Many of our employees who live within commuting distance (90 minutes) from one of our Headquarter or Hub Offices (New York, Chicago, Detroit, Los Angeles) are required to work in the office 2-3 days per week including one Team Day. The minimum number of days may vary by office and role. Dentsu may designate other HQ or Hub offices at any time. Those who do not live near an office may be designated as a remote employee, depending on the role and business needs. Regardless of your work location, we expect you to be flexible to meet the needs of our Company and clients, which may include attendance in an office from time to time.\nThe anticipated base salary range for this position is $82,800 – $100,000. Placement within the salary range is based on a variety of factors, including relevant experience, knowledge, skills, and other factors permitted by law. \nBenefits available with this position include: \n·       Medical, vision, and dental insurance, \n·       Life insurance, \n·       Short-term and long-term disability insurance, \n·       401k, \n·       Flexible paid time off, \n·       At least 15 paid holidays per year, \n·       Paid sick and safe leave, and \n·       Paid parental leave. \nDentsu also complies with applicable state and local laws regarding employee leave benefits, including, but not limited to providing time off pursuant to the Colorado Healthy Families and Workplaces Act, in accordance with its plans and policies. For further details regarding Dentsu benefits, please visit www.dentsubenefitsplus.com. \nTo begin the application process, please click on the “Apply” button at the top of this job posting. Applications will be reviewed on an ongoing basis, and qualified candidates will be contacted for next steps.  #LI-RB1 #LI-Hybrid\n\nLocation:\nNew York\nBrand:\nDentsu Solutions\nTime Type:\nFull time\nContract Type:\nPermanent\nDentsu is committed to providing equal employment opportunities to all applicants and employees. We do this without regard to race, color, national origin, sex , sexual orientation, gender identity, age, pregnancy, childbirth or related medical conditions, ancestry, physical or mental disability, marital status, political affiliation, religious practices and observances, citizenship status, genetic information, veteran status, or any other basis protected under applicable federal, state, or local law. \n\n  \n\nDentsu is committed to providing reasonable accommodation to, among others, individuals with disabilities and disabled veterans. If you need an accommodation because of a disability to search and apply for a career opportunity with us, please send an e-mail to ApplicantAccommodations@dentsu.com by clicking on the link to let us  know the nature of your accommodation request and your contact information. We are here to support you.",
+   "pay": {
+    "summary": "$83K–$100K",
+    "ranges": [
+     {
+      "min": 82800,
+      "max": 100000,
+      "label": "",
+      "hourly": false,
+      "period": "year",
+      "text": "$83K–$100K",
+      "annualMin": 82800,
+      "annualMax": 100000
+     }
+    ],
+    "picked": {
+     "min": 82800,
+     "max": 100000,
+     "label": "",
+     "hourly": false,
+     "period": "year",
+     "text": "$83K–$100K",
+     "annualMin": 82800,
+     "annualMax": 100000
+    }
+   },
+   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
+   "firstSeen": "2026-12-10T06:11:19.145Z",
+   "track": "digital",
+   "score": 65,
+   "reasons": [
+    "NYC area",
+    "Growth / CRO",
+    "6+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "hm:https://himalayas.app/companies/noctyra/jobs/web-designer",
    "ats": "Himalayas",
    "company": "Noctyra",
@@ -1299,61 +1224,6 @@
    "baseline": false
   },
   {
-   "key": "rp:skipify-jobs:6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "ats": "Rippling",
-   "company": "Skipify Jobs",
-   "title": "Product Designer",
-   "location": "New York, NY",
-   "url": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "setup": {
-    "type": "Hybrid",
-    "days": 3,
-    "fixedDays": [],
-    "summary": "Hybrid · 3 days in office",
-    "guessed": false
-   },
-   "description": "About Skipify\nSkipify is a fintech company based in San Francisco, California whose mission is to connect people to the merchants and financial products they trust and love through innovative, reliable, and secure digital experiences that feel more like magic than software. Built in partnership with the world's largest financial institutions, acquirers and card networks, Skipify's Commerce Identity Cloud helps merchants significantly boost approval and conversion rates by minimizing friction and abandonment at checkout.\n\nSkipify has been recognized as a Fast Company Best Workplace for Innovators, Top 100 Financial Technology Company, \"The Future of Payment Infrastructure\" by Money20/20, and a CB Insights Retail Tech 100 honoree. Skipify is backed by some of the world's leading fintech and commerce enablement investors, including Samsung NEXT, Amex Ventures, Synchrony Ventures, Point72, Flourish Ventures, and Worldpay to name a few.\n\nAbout the role\nThis role will have cross functional impact, shaping the story we share with customers and influencing product development through the user experience. As a core member of our team, you will report to our EVP of Product and Go to Market, while working closely with the CEO to shape high-stakes slide decks that win over partners and customers. Beyond the product, you own the company’s \"narrative assets\"—from the corporate website to product mockups and demos, having a direct impact on Skipify’s success.\n\nKey Responsibilities\nStrategic Narrative & Sales Enablement\n\n• Product Storytelling: Create compelling, visual slide decks that articulate the product’s value proposition for executive-level meetings, partners, and customers.\n• Functional Demos: Build and maintain high-fidelity demos that showcase \"the future of the product\" to external stakeholders and early adopters.\n• Executive Collaboration: Support the CEO and Executive Team in visualizing new features and business opportunities before they hit the development queue.\nBrand & Digital Presence\n\n• Website Ownership: Manage the company website, ensuring it is geared toward our target audience and remains updated with our latest product evolution.\n• Cohesive Brand Identity: Maintain visual and messaging consistency across the product interface, the marketing site, and all external partner-facing collateral.\nUX Design & Engineering Partnership\n\n• Experience Architecture: Work closely with the Product Lead to map out user journeys, wireframes, and high-level UX flows that align with our strategic goals.\n• Technical Collaboration: Partner with the Lead Engineer to design functionality that is technically feasible, scalable, and high-performing.\n• Figma Prototyping: Own the Figma workspace, creating pixel-perfect mockups and interactive demos that serve as the \"blueprints\" for the engineering team.\n• Design-to-Dev Handoff: Ensure a seamless transition from design to code by providing clear specifications, assets, and real-time support during the build phase.\n\nWho You Are\n\n• The Bridge: You can speak \"Business\" with the CEO, \"Strategy\" with the Product Lead, and \"Technical Specs\" with the Lead Engineer.\n• Visual Communicator: You believe a great slide deck or a clean mockup is a powerful sales tool, not just a design task.\n• Startup-Minded: You thrive in ambiguity and are comfortable pivoting from a high-level UX workshop to updating a landing page in the same afternoon.\n• Master of Figma: You don't just make things look pretty; you build organized, scalable component libraries and prototypes that feel like real software.\n• 5-8 years experience in design, ideally working on fintech products and digital platforms with deep knowledge of the payments industry, including competitive landscape, market trends, and evolving merchant needs\n\n• Exceptional communication skills, with a demonstrated ability to influence internal and external stakeholders.\n• Ability to work from our New York office 2-3 days per week\n\nNon-Negotiables\n\n• You exemplify Skipify values - you have a positive mindset, embrace feedback, and are accountable for what you do.\n• You take pride in what you do and who you do it with.\n• You go the extra mile and get things done the right way, with a collaborative spirit that brings others along with you to win together.\n• You bring your A-game - striving to do your best work; the kind that raises the bar and up-levels those around you.\n\nBenefits\n\n• Competitive Salary, with a target range of $140,000-$180,000, depending on candidate experience.\n• 4 weeks accrued time off, plus additional time off for illness, bereavement, natural-disaster, and jury duty.\n• 90% coverage of health, dental, vision for Employees and dependents\n• Wellness reimbursement USD 125 / month\n• 401k platform\n• USD 500 home office set up reimbursement\n• Parental leave policy [within first year of welcoming a child]\n• Flexible WFH policy",
-   "pay": {
-    "summary": "$140K–$180K",
-    "ranges": [
-     {
-      "min": 140000,
-      "max": 180000,
-      "label": "",
-      "hourly": false,
-      "period": "year",
-      "text": "$140K–$180K",
-      "annualMin": 140000,
-      "annualMax": 180000
-     }
-    ],
-    "picked": {
-     "min": 140000,
-     "max": 180000,
-     "label": "",
-     "hourly": false,
-     "period": "year",
-     "text": "$140K–$180K",
-     "annualMin": 140000,
-     "annualMax": 180000
-    }
-   },
-   "applyUrl": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "product",
-   "score": 87,
-   "reasons": [
-    "NYC area",
-    "E-commerce",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "8+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
    "key": "rp:multiplayer-studio:1e832e8e-47b9-4bb4-bbc8-00a12f1dad5a",
    "ats": "Rippling",
    "company": "Multiplayer Studio",
@@ -1456,6 +1326,61 @@
     "5+ yrs"
    ],
    "repostOf": "2026-12-05T15:26:10.000Z",
+   "baseline": false
+  },
+  {
+   "key": "rp:skipify-jobs:6d93031a-9046-41a9-87af-71aea3c69bbe",
+   "ats": "Rippling",
+   "company": "Skipify Jobs",
+   "title": "Product Designer",
+   "location": "New York, NY",
+   "url": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
+   "setup": {
+    "type": "Hybrid",
+    "days": 3,
+    "fixedDays": [],
+    "summary": "Hybrid · 3 days in office",
+    "guessed": false
+   },
+   "description": "About Skipify\nSkipify is a fintech company based in San Francisco, California whose mission is to connect people to the merchants and financial products they trust and love through innovative, reliable, and secure digital experiences that feel more like magic than software. Built in partnership with the world's largest financial institutions, acquirers and card networks, Skipify's Commerce Identity Cloud helps merchants significantly boost approval and conversion rates by minimizing friction and abandonment at checkout.\n\nSkipify has been recognized as a Fast Company Best Workplace for Innovators, Top 100 Financial Technology Company, \"The Future of Payment Infrastructure\" by Money20/20, and a CB Insights Retail Tech 100 honoree. Skipify is backed by some of the world's leading fintech and commerce enablement investors, including Samsung NEXT, Amex Ventures, Synchrony Ventures, Point72, Flourish Ventures, and Worldpay to name a few.\n\nAbout the role\nThis role will have cross functional impact, shaping the story we share with customers and influencing product development through the user experience. As a core member of our team, you will report to our EVP of Product and Go to Market, while working closely with the CEO to shape high-stakes slide decks that win over partners and customers. Beyond the product, you own the company’s \"narrative assets\"—from the corporate website to product mockups and demos, having a direct impact on Skipify’s success.\n\nKey Responsibilities\nStrategic Narrative & Sales Enablement\n\n• Product Storytelling: Create compelling, visual slide decks that articulate the product’s value proposition for executive-level meetings, partners, and customers.\n• Functional Demos: Build and maintain high-fidelity demos that showcase \"the future of the product\" to external stakeholders and early adopters.\n• Executive Collaboration: Support the CEO and Executive Team in visualizing new features and business opportunities before they hit the development queue.\nBrand & Digital Presence\n\n• Website Ownership: Manage the company website, ensuring it is geared toward our target audience and remains updated with our latest product evolution.\n• Cohesive Brand Identity: Maintain visual and messaging consistency across the product interface, the marketing site, and all external partner-facing collateral.\nUX Design & Engineering Partnership\n\n• Experience Architecture: Work closely with the Product Lead to map out user journeys, wireframes, and high-level UX flows that align with our strategic goals.\n• Technical Collaboration: Partner with the Lead Engineer to design functionality that is technically feasible, scalable, and high-performing.\n• Figma Prototyping: Own the Figma workspace, creating pixel-perfect mockups and interactive demos that serve as the \"blueprints\" for the engineering team.\n• Design-to-Dev Handoff: Ensure a seamless transition from design to code by providing clear specifications, assets, and real-time support during the build phase.\n\nWho You Are\n\n• The Bridge: You can speak \"Business\" with the CEO, \"Strategy\" with the Product Lead, and \"Technical Specs\" with the Lead Engineer.\n• Visual Communicator: You believe a great slide deck or a clean mockup is a powerful sales tool, not just a design task.\n• Startup-Minded: You thrive in ambiguity and are comfortable pivoting from a high-level UX workshop to updating a landing page in the same afternoon.\n• Master of Figma: You don't just make things look pretty; you build organized, scalable component libraries and prototypes that feel like real software.\n• 5-8 years experience in design, ideally working on fintech products and digital platforms with deep knowledge of the payments industry, including competitive landscape, market trends, and evolving merchant needs\n\n• Exceptional communication skills, with a demonstrated ability to influence internal and external stakeholders.\n• Ability to work from our New York office 2-3 days per week\n\nNon-Negotiables\n\n• You exemplify Skipify values - you have a positive mindset, embrace feedback, and are accountable for what you do.\n• You take pride in what you do and who you do it with.\n• You go the extra mile and get things done the right way, with a collaborative spirit that brings others along with you to win together.\n• You bring your A-game - striving to do your best work; the kind that raises the bar and up-levels those around you.\n\nBenefits\n\n• Competitive Salary, with a target range of $140,000-$180,000, depending on candidate experience.\n• 4 weeks accrued time off, plus additional time off for illness, bereavement, natural-disaster, and jury duty.\n• 90% coverage of health, dental, vision for Employees and dependents\n• Wellness reimbursement USD 125 / month\n• 401k platform\n• USD 500 home office set up reimbursement\n• Parental leave policy [within first year of welcoming a child]\n• Flexible WFH policy",
+   "pay": {
+    "summary": "$140K–$180K",
+    "ranges": [
+     {
+      "min": 140000,
+      "max": 180000,
+      "label": "",
+      "hourly": false,
+      "period": "year",
+      "text": "$140K–$180K",
+      "annualMin": 140000,
+      "annualMax": 180000
+     }
+    ],
+    "picked": {
+     "min": 140000,
+     "max": 180000,
+     "label": "",
+     "hourly": false,
+     "period": "year",
+     "text": "$140K–$180K",
+     "annualMin": 140000,
+     "annualMax": 180000
+    }
+   },
+   "applyUrl": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "product",
+   "score": 87,
+   "reasons": [
+    "NYC area",
+    "E-commerce",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "8+ yrs"
+   ],
+   "repostOf": null,
    "baseline": false
   },
   {
@@ -1573,6 +1498,37 @@
    ],
    "repostOf": null,
    "baseline": true
+  },
+  {
+   "key": "wd:uslbm:R15125",
+   "ats": "Workday",
+   "company": "US LBM",
+   "title": "Designer",
+   "location": "Jacksonville, FL",
+   "url": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Jacksonville-FL/Designer_R15125-1",
+   "postedAt": "2026-12-21T21:26:15.550Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Since 1979, Manning Building Supplies has been in the business of supplying Florida’s builders with the materials and support they need to get the job done. Now based in Jacksonville, we’ve grown from a single shop in Ocala to become the leading provider of high-quality building supplies and expert job support services throughout Eastern and Central Florida. With locations in Jacksonville, Ocala, Orlando, St. Augustine, Ft. Pierce, Lakeland, and Palm Beach, Manning Building Supplies has the staff and facilities to provide our customers with the best products and the highest level of service available.\n.\n\nA Brief Overview\n\nThe Designer Hourly uses computer or technical tools to prepare detailed presentation of building material requirements and or systems for assigned project or related segment. This position may design and complete layouts of residential roof and floor systems for pricing and manufacturing.\n\nWhat you will do\n\n• Designs residential roof and floor systems and produces layouts.\n• Discusses changes and corrections with engineers, architects and contractors prior to and during construction.\n• Presents, sells and follows-up on new jobs.\n• Prepares roof truss and truss joist floor layouts.\n• Performs job site inspections.\n• Produces materials list.\n• Determines special notes to append contracts.\n• Resolves architectural and design discrepancies.\n• Assists in the shipping department.\n• Read and understand blueprints and detailed technical drawings.\n• Use computer or other technical equipment to provide a technically accurate layout (takeoff) of customer order.\n• Adhere to local building codes and material constraints when developing material list and design layout.\n• Produce final copies for contractor use for bathrooms, kitchens, decks, patios and others as assigned.\n• Assist customers as required, providing accurate, timely and thorough customer service.\n• Measure and scale projects on-site.\n• Invoice project, schedule installation and delivery of products and materials.\n\nRequired For All Jobs\n\n• Perform other duties as assigned.\n• Comply with all policies and standards.\n• Adhere to Company’s commitment to workplace safety.\n• Participate in and complete assigned trainings.\n\nEducation Qualifications\n\n• High School or GED required.\n• Associate's Degree in civil, architectural or design related field may be required.\n• Bachelor's Degree preferred.\n• Applicable work experience may be substituted for education requirement.\n\nExperience Qualifications\n\n• 1 year of drafting experience in a construction or building materials-related industry required.\n\nSkills and Abilities\n\n• Special skills required—Proficient technical writing skills. Excellent salesmanship and communication skills. Proprietary software, AUTOCAD, computer literate, ability to read technical drawings.\n• Special knowledge required—Reading and interpreting blueprints in an architectural related industry.\n• Other—PC Literate with Microsoft Office products, AUTO CAD, and other design programs that facilitate learning in-house program with ease.\n\n.\n\nClick Here for Information Regarding Our Benefits\n\nManning Building Supplies, a Division of US LBM Holdings, LLC is an equal opportunity employer. We do not discriminate on the basis of race, color, religion, creed, national origin or ancestry, sex, age, physical or mental disability, veteran or military status, genetic information, sexual orientation, gender identity, marital status, military status, order of protection status, or any other legally recognized protected basis under federal, state, or local law.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://uslbm.wd1.myworkdayjobs.com/en-US/uslbm/job/Jacksonville-FL/Designer_R15125-1",
+   "firstSeen": "2026-12-07T17:35:56.025Z",
+   "track": "digital",
+   "score": 65,
+   "reasons": [
+    "Remote"
+   ],
+   "repostOf": null,
+   "baseline": false
   },
   {
    "key": "hm:https://himalayas.app/companies/reflex-media-inc/jobs/ui-ux-designer",
