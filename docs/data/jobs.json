@@ -1,15 +1,76 @@
 {
- "updated": "2026-12-27T01:55:41.028Z",
+ "updated": "2026-12-27T08:17:01.238Z",
  "boards": 101,
  "failures": [
-  "workday/tiaa|wd1|Search|TIAA: 429",
-  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
   "workday/horizonmedia|wd1|CareerOpportunities|Horizon Media: 429",
+  "workday/iheartmedia|wd5|External_iHM|iHeartMedia: 429",
   "workday/td|wd3|TD_Bank_Careers|TD Bank: 429",
-  "workday/uslbm|wd1|uslbm|US LBM: 429",
-  "Workday detail wd:cvshealth:R1132346: 429"
+  "Workday detail wd:dentsuaegis:R1136814: 429",
+  "Workday detail wd:dentsuaegis:R1107197: 429",
+  "Workday detail wd:dentsuaegis:R1139195: 429",
+  "Workday detail wd:dentsuaegis:R1123096: 429",
+  "Workday detail wd:dentsuaegis:R1128045: 429",
+  "Workday detail wd:dentsuaegis:R1132736: 429",
+  "Workday detail wd:uslbm:R15125: 429",
+  "Workday detail wd:uslbm:R15100: 429"
  ],
  "jobs": [
+  {
+   "key": "hm:https://himalayas.app/companies/curinos/jobs/senior-designer-ux",
+   "ats": "Himalayas",
+   "company": "Informa Group Plc.",
+   "title": "Senior Designer (UX)",
+   "location": "Remote · Canada, United States",
+   "url": "https://himalayas.app/companies/curinos/jobs/senior-designer-ux?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/curinos/jobs/senior-designer-ux",
+   "postedAt": "2026-11-19T16:59:37.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Curinos empowers financial institutions to put customers at the center of every decision. Our AI-first platform transforms proprietary data, advanced analytics and deep financial services expertise into timely recommendations - delivered right where teams work. The result: confident decisions, stronger customer relationships, and lasting, profitable growth.\n\nCurinos operates under a hybrid modality and has office locations in New York, Chicago, Boston, Seattle, Chicago, and Toronto. This role is open to remote candidates based in the United States or Canada and able to travel as needed.\n\nJob Description\n\nCurinos is seeking a Senior Designer (UX) to join our growing UX chapter within the Product & Technology organization. This individual will play a critical role in shaping user experiences across our product portfolio by leading design e orts within cross-functional product teams. Working closely with Product Managers and Engineers, this designer will bring a strong user-centered mindset to complex, data-driven products - balancing strategic thinking with hands-on execution. Reporting to the Director of User Experience, this role emphasizes deep craft, collaboration, and influence, helping ensure that UX is a core driver of product quality and business impact.\n\nResponsibilities\n\n• Champion user-centered design\n\n• Advocate for user needs by leveraging research, data, and feedback\n\n• Plan and conduct user research and usability testing (in partnership with stakeholders where applicable)\n\n• Iterate on designs based on insights, product analytics, and experimentation\n\n• Own and deliver high-quality product design\n\n• Lead end-to-end UX design for key product areas - from discovery through delivery and iteration\n\n• Translate complex data and workflows into intuitive, effective user experiences\n\n• Produce high-quality deliverables including flows, wireframes, prototypes, and final UI designs\n\n• Collaborate within empowered product teams\n\n• Partner closely with Product Managers and Engineers to shape product direction and priorities\n\n• Contribute to product discovery, helping define problems and validate solutions early\n\n• Ensure design feasibility and support high-quality implementation\n\n• Influence product strategy\n\n• Bring strong UX perspective into roadmap discussions and product decisions\n\n• Identify opportunities to improve usability, efficiency, and overall experience quality\n\n• Balance user needs with business goals and technical constraints\n\n• Contribute to design systems and standards\n\n• Apply and evolve design systems, patterns, and UX best practices\n\n• Promote consistency, accessibility, and scalability across products\n\n• Help define and improve design workflows and team practices\n\n• Mentor and elevate design craft\n\n• Provide guidance and feedback to other designers\n\n• Share knowledge, best practices, and design thinking approaches\n\n• Contribute to a strong, collaborative UX culture\n\n• Drive continuous improvement and innovation\n\n• Stay current with UX trends, tools, and emerging technologies\n\n• Bring new ideas and approaches to improve products and processes\n\n• Advocate for quality, simplicity, and meaningful design\n\nSalary Range: $140,000 - $150,000 (plus bonus)\n\nQualifications\n\n• 6+ years of UX design experience\n\n• Strong portfolio demonstrating end-to-end product design\n\n• Experience working in cross-functional product teams\n\n• Experience with complex, data-heavy or B2B/SaaS products preferred\n\n• Strong systems thinking and interaction design skills\n\nWhy work at Curinos?\n\n• Competitive benefits, including a range of Financial, Health and Lifestyle benefits to choose from\n\n• Flexible working options, including home working, flexible hours and part time options, depending on the role requirements – please ask!\n\n• Competitive annual leave, floating holidays, volunteering days and a day off for your birthday!\n\n• Learning and development tools to assist with your career development\n\n• Work with industry leading Subject Matter Experts and specialist products\n\n• Regular social events and networking opportunities\n\n• Collaborative, supportive culture, including an active DE&I program\n\n• Employee Assistance Program which provides expert third-party advice on wellbeing, relationships, legal and financial matters, as well as access to counselling services\n\nApplying:\n\nWe know that sometimes the 'perfect candidate' doesn't exist, and that people can be put off applying for a job if they don't meet all the requirements. If you're excited about working for us and have relevant skills or experience, please go ahead and apply. You could be just what we need!\n\nIf you need any adjustments to support your application, such as information in alternative formats, special requirements to access our buildings or adjusted interview formats please contact us at and we’ll do everything we can to help.\n\nInclusivity at Curinos:\n\nWe believe strongly in the value of diversity and creating supportive, inclusive environments where our colleagues can succeed.  As such, Curinos is proud to be an Equal Opportunity Employer. We do not discriminate on the basis of race, color, ancestry, national origin, religion, or religious creed, mental or physical disability, medical condition, genetic information, sex (including pregnancy, childbirth, and related medical conditions), sexual orientation, gender identity, gender expression, age, marital status, military or veteran status, citizenship, or other protected characteristics.\n\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "$140K–$150K",
+    "ranges": [
+     {
+      "min": 140000,
+      "max": 150000,
+      "label": "",
+      "hourly": false,
+      "period": "year",
+      "text": "$140K–$150K",
+      "annualMin": 140000,
+      "annualMax": 150000
+     }
+    ],
+    "picked": {
+     "min": 140000,
+     "max": 150000,
+     "label": "",
+     "hourly": false,
+     "period": "year",
+     "text": "$140K–$150K",
+     "annualMin": 140000,
+     "annualMax": 150000
+    }
+   },
+   "applyUrl": "https://himalayas.app/companies/curinos/jobs/senior-designer-ux?utm_source=api",
+   "firstSeen": "2026-12-27T08:17:01.238Z",
+   "track": "digital",
+   "score": 80,
+   "reasons": [
+    "Remote",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "6+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
   {
    "key": "hm:https://himalayas.app/companies/safetywing/jobs/product-designer-january-2027",
    "ats": "Himalayas",
@@ -1032,6 +1093,68 @@
    "baseline": false
   },
   {
+   "key": "wd:dentsuaegis:R1128045",
+   "ats": "Workday",
+   "company": "Dentsu",
+   "title": "Senior Designer, Growth",
+   "location": "New York",
+   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
+   "postedAt": "2026-12-03T08:17:01.238Z",
+   "setup": {
+    "type": "On-site",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Setup not stated, likely office-based",
+    "guessed": true
+   },
+   "description": "",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
+   "firstSeen": "2026-12-10T06:11:19.145Z",
+   "track": "digital",
+   "score": 57,
+   "reasons": [
+    "NYC area"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "wd:dentsuaegis:R1132736",
+   "ats": "Workday",
+   "company": "Dentsu",
+   "title": "Senior UI / UX Designer",
+   "location": "USA-Remote-Maryland",
+   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/USA-Remote-Maryland/Senior-UI---UX-Designer_R1132736",
+   "postedAt": "2026-11-27T08:17:01.238Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/USA-Remote-Maryland/Senior-UI---UX-Designer_R1132736",
+   "firstSeen": "2026-12-10T06:11:19.145Z",
+   "track": "stretch",
+   "score": 55,
+   "reasons": [
+    "Remote"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "hm:https://himalayas.app/companies/noctyra/jobs/web-designer",
    "ats": "Himalayas",
    "company": "Noctyra",
@@ -1128,63 +1251,6 @@
     "Growth / CRO",
     "Design systems",
     "Prototyping",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
-   "ats": "Ashby",
-   "company": "Lunar Solar Group",
-   "title": "Senior UX/UI Designer (CRO)",
-   "location": "United States",
-   "url": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31",
-   "postedAt": "2026-10-12T21:30:38.384+00:00",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "About Lunar Solar Group:\nLunar Solar Group is a high-impact advertising agency that collaborates with consumer-focused brands to identify growth opportunities and implement disruptive marketing strategies. We combine digital marketing expertise and a suite of creative services to help brands scale. As a globally recognized growth consultancy, technology studio, and full-service digital marketing agency, we solve complex growth challenges and build brands through proprietary technology, innovative strategy, channel expertise, and flawless execution. Lunar has built a track record of excellence across various verticals, including durable goods, consumer packaged goods, and SaaS. While highlighting potential growth opportunities for clients, Lunar itself continues to expand rapidly.\n\nOur Culture\nWe’re a fast-moving, highly collaborative team of senior strategists, creatives, and technologists who push the boundaries of what performance creative can achieve. We value ownership, rigor, curiosity, and the confidence to challenge assumptions—with data.\nWorking at Lunar means operating at a high bar. We celebrate wins, learn quickly from failures, and invest deeply in our people. Whether remote or hybrid, our team shows up as thoughtful partners to one another and trusted advisors to our clients.\n\nAbout the role\nLunar is hiring a Senior UX/UI Designer to help lead website and landing page design across our Shopify client roster. You'll own projects end to end: strategy, wireframes, high-fidelity UI, interactive prototypes and dev handoff.\nDesign at Lunar sits at the center of three areas of work:\n\n• Onsite design: full-site redesigns, homepages, PDPs, PLPs and carts for DTC brands on Shopify.\n\n• Landing pages: paid media landing pages and post-click funnels built in our no-code page builder.\n\n• CRO test design: A/B test variants and experiments, built from hypotheses with our CRO lead and shipped on a steady testing cadence.\n\nThis is a hands-on senior role with a strong CRO lens. You'll work closely with our CRO lead, turning test hypotheses into designs and test results into better-converting experiences.\nYou'll partner with strategy, paid media, creative, development and project management to tie every design decision to client growth goals.\n\nWhat you'll own.\n\n• Site design: Lead UX/UI for full-site redesigns, homepages, PDPs, PLPs and carts, from discovery and IA through final UI.\n\n• Landing pages: Design landing pages and post-click funnels for paid traffic, from ad click to checkout.\n\n• CRO partnership: Partner with the CRO lead on site audits, hypotheses and test roadmaps. Design A/B test variants and help analyze results.\n\n• Prototyping and handoff: Build interactive prototypes in Figma or HTML/CSS that double as client presentations and developer handoff.\n\n• Shopify execution: Design responsive, mobile-first experiences that hold up in real builds, including sections, blocks, apps and theme constraints.\n\n• Design systems: Contribute to component libraries and page-builder section systems used across clients.\n\n• Content hierarchy: Shape page narrative and provide general copy direction for headlines, offers and buy box messaging.\n\n• Client presentation: Present concepts, share rationale behind design decisions, and fold in feedback without losing the lens of best practices.\n\n• Dev collaboration: Work with developers on feasibility, handoff, and QA.\n\n• Process: Improve design SOPs, file organization and workflows, including AI-assisted design and prototyping.\n\nRequirements\n\n• 5+ years of UX/UI design experience, focused on ecommerce websites and landing pages\n\n• Hands-on CRO experience: you've designed tests, read the results and can point to conversion impact\n\n• Shopify knowledge, including themes, sections, metafields/objects, common apps and how designs get built\n\n• Advanced Figma skills: auto layout, variants, components, tokens and prototyping\n\n• Agency or multi-client experience\n\n• A portfolio showing process and shipped ecommerce work, ideally with results\n\n• DTC or CPG brand experience (supplements, beverage, beauty, wellness) preferred\n\n• Working knowledge of HTML, CSS and JavaScript preferred\n\n• Familiarity with GA4, heatmaps, session recordings and A/B testing tools such as Intelligems, Hotjar or Microsoft Clarity\n\n• Experience with landing page builders and direct-response page structure\n\n• AI proficiency a plus: experience using AI tools for design, prototyping or front-end code (e.g. Claude, Codex, Figma AI)\n\nWho you are\n\n• A designer who measures good design by how it performs\n\n• Opinionated, and able to defend a point of view with rationale and data\n\n• Comfortable presenting to clients and senior stakeholders\n\n• Fast, organized and able to run several projects at once\n\n• Detail-obsessed through QA and launch\n\n• A clear communicator with developers, strategists and copywriters\n\n• Generous with feedback and interested in mentoring other designers\n\n• Curious about new tools and quick to put them to work\n\nTop Reasons You’ll Love It Here:\n\n• Accelerated career growth and leadership opportunities.\n\n• Direct mentorship and collaboration with senior leaders across departments.\n\n• A talented, supportive, and passionate team that loves what we do.\n\n• Competitive benefits including 100% paid Medical, Dental, Vision, STD, LTD, and Life insurance.\n\n• 401K with company match.\n\n• Generous PTO and holidays, plus a day off during your birthday week!",
-   "pay": {
-    "summary": "$90K–$110K",
-    "ranges": [
-     {
-      "min": 90000,
-      "max": 110000,
-      "label": "",
-      "hourly": false,
-      "period": "year",
-      "text": "$90K–$110K",
-      "annualMin": 90000,
-      "annualMax": 110000
-     }
-    ],
-    "picked": {
-     "min": 90000,
-     "max": 110000,
-     "label": "",
-     "hourly": false,
-     "period": "year",
-     "text": "$90K–$110K",
-     "annualMin": 90000,
-     "annualMax": 110000
-    }
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31/application",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "stretch",
-   "score": 83,
-   "reasons": [
-    "Remote",
-    "E-commerce",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "Consumer",
     "5+ yrs"
    ],
    "repostOf": null,
@@ -1293,6 +1359,63 @@
    "reasons": [
     "Remote",
     "E-commerce",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
+   "ats": "Ashby",
+   "company": "Lunar Solar Group",
+   "title": "Senior UX/UI Designer (CRO)",
+   "location": "United States",
+   "url": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31",
+   "postedAt": "2026-10-12T21:30:38.384+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "About Lunar Solar Group:\nLunar Solar Group is a high-impact advertising agency that collaborates with consumer-focused brands to identify growth opportunities and implement disruptive marketing strategies. We combine digital marketing expertise and a suite of creative services to help brands scale. As a globally recognized growth consultancy, technology studio, and full-service digital marketing agency, we solve complex growth challenges and build brands through proprietary technology, innovative strategy, channel expertise, and flawless execution. Lunar has built a track record of excellence across various verticals, including durable goods, consumer packaged goods, and SaaS. While highlighting potential growth opportunities for clients, Lunar itself continues to expand rapidly.\n\nOur Culture\nWe’re a fast-moving, highly collaborative team of senior strategists, creatives, and technologists who push the boundaries of what performance creative can achieve. We value ownership, rigor, curiosity, and the confidence to challenge assumptions—with data.\nWorking at Lunar means operating at a high bar. We celebrate wins, learn quickly from failures, and invest deeply in our people. Whether remote or hybrid, our team shows up as thoughtful partners to one another and trusted advisors to our clients.\n\nAbout the role\nLunar is hiring a Senior UX/UI Designer to help lead website and landing page design across our Shopify client roster. You'll own projects end to end: strategy, wireframes, high-fidelity UI, interactive prototypes and dev handoff.\nDesign at Lunar sits at the center of three areas of work:\n\n• Onsite design: full-site redesigns, homepages, PDPs, PLPs and carts for DTC brands on Shopify.\n\n• Landing pages: paid media landing pages and post-click funnels built in our no-code page builder.\n\n• CRO test design: A/B test variants and experiments, built from hypotheses with our CRO lead and shipped on a steady testing cadence.\n\nThis is a hands-on senior role with a strong CRO lens. You'll work closely with our CRO lead, turning test hypotheses into designs and test results into better-converting experiences.\nYou'll partner with strategy, paid media, creative, development and project management to tie every design decision to client growth goals.\n\nWhat you'll own.\n\n• Site design: Lead UX/UI for full-site redesigns, homepages, PDPs, PLPs and carts, from discovery and IA through final UI.\n\n• Landing pages: Design landing pages and post-click funnels for paid traffic, from ad click to checkout.\n\n• CRO partnership: Partner with the CRO lead on site audits, hypotheses and test roadmaps. Design A/B test variants and help analyze results.\n\n• Prototyping and handoff: Build interactive prototypes in Figma or HTML/CSS that double as client presentations and developer handoff.\n\n• Shopify execution: Design responsive, mobile-first experiences that hold up in real builds, including sections, blocks, apps and theme constraints.\n\n• Design systems: Contribute to component libraries and page-builder section systems used across clients.\n\n• Content hierarchy: Shape page narrative and provide general copy direction for headlines, offers and buy box messaging.\n\n• Client presentation: Present concepts, share rationale behind design decisions, and fold in feedback without losing the lens of best practices.\n\n• Dev collaboration: Work with developers on feasibility, handoff, and QA.\n\n• Process: Improve design SOPs, file organization and workflows, including AI-assisted design and prototyping.\n\nRequirements\n\n• 5+ years of UX/UI design experience, focused on ecommerce websites and landing pages\n\n• Hands-on CRO experience: you've designed tests, read the results and can point to conversion impact\n\n• Shopify knowledge, including themes, sections, metafields/objects, common apps and how designs get built\n\n• Advanced Figma skills: auto layout, variants, components, tokens and prototyping\n\n• Agency or multi-client experience\n\n• A portfolio showing process and shipped ecommerce work, ideally with results\n\n• DTC or CPG brand experience (supplements, beverage, beauty, wellness) preferred\n\n• Working knowledge of HTML, CSS and JavaScript preferred\n\n• Familiarity with GA4, heatmaps, session recordings and A/B testing tools such as Intelligems, Hotjar or Microsoft Clarity\n\n• Experience with landing page builders and direct-response page structure\n\n• AI proficiency a plus: experience using AI tools for design, prototyping or front-end code (e.g. Claude, Codex, Figma AI)\n\nWho you are\n\n• A designer who measures good design by how it performs\n\n• Opinionated, and able to defend a point of view with rationale and data\n\n• Comfortable presenting to clients and senior stakeholders\n\n• Fast, organized and able to run several projects at once\n\n• Detail-obsessed through QA and launch\n\n• A clear communicator with developers, strategists and copywriters\n\n• Generous with feedback and interested in mentoring other designers\n\n• Curious about new tools and quick to put them to work\n\nTop Reasons You’ll Love It Here:\n\n• Accelerated career growth and leadership opportunities.\n\n• Direct mentorship and collaboration with senior leaders across departments.\n\n• A talented, supportive, and passionate team that loves what we do.\n\n• Competitive benefits including 100% paid Medical, Dental, Vision, STD, LTD, and Life insurance.\n\n• 401K with company match.\n\n• Generous PTO and holidays, plus a day off during your birthday week!",
+   "pay": {
+    "summary": "$90K–$110K",
+    "ranges": [
+     {
+      "min": 90000,
+      "max": 110000,
+      "label": "",
+      "hourly": false,
+      "period": "year",
+      "text": "$90K–$110K",
+      "annualMin": 90000,
+      "annualMax": 110000
+     }
+    ],
+    "picked": {
+     "min": 90000,
+     "max": 110000,
+     "label": "",
+     "hourly": false,
+     "period": "year",
+     "text": "$90K–$110K",
+     "annualMin": 90000,
+     "annualMax": 110000
+    }
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "stretch",
+   "score": 83,
+   "reasons": [
+    "Remote",
+    "E-commerce",
+    "Growth / CRO",
+    "Design systems",
     "Prototyping",
     "Consumer",
     "5+ yrs"
@@ -1680,114 +1803,6 @@
    "reasons": [
     "NYC area",
     "Growth / CRO"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "wwr:https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
-   "ats": "We Work Remotely",
-   "company": "Tailscale",
-   "title": "Product Designer, Docs & Learning",
-   "location": "Remote · Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
-   "sourceUrl": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
-   "postedAt": "2026-12-06T06:02:14.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Headquarters: Remote (United States)\n\nThank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic!\n\nAbout Tailscale\n\nTailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. We're building a future for the Internet that's easy, sensible, and safe, like it used to be. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital.\n\nAbout the Role\n\nWe're looking for a Product Designer with experience designing for technical documentation to join the Tailscale product design team. You will work as a designer dedicated to the Docs team focusing on information architecture of the site, presentation of content, and educational support materials.\n\nAt Tailscale, we don’t see Documentation as an afterthought; it’s how users learn, deploy, troubleshoot, and fall in love with Tailscale. It’s both a discovery surface and a place where users look to find answers in stressful situations.\n\nThis designer will work closely with dedicated engineers on the Docs site to ensure the quality and delivery of content meets the needs of all users. They will collaborate with technical writers, product designers, engineers, PMs, and customer-facing colleagues to ensure documentation is intuitive, visually compelling, and deeply user centric.\n\nKey Responsibilities\n\nSome examples of projects we anticipate in the near term:\n\n• Support a transition from our current docs platform to a new one, including appropriate IA changes for a large docs corpus.\n\n• Establish a brand-appropriate style guide for the new docs site that optimizes for readability.\n\n• Draft and maintain a library of diagrams to be used as assets within the docs site and educational content.\n\n• Enable experimentation on docs surfaces through collaboration with the growth team and test-related tooling.\n\n• Design educational content for LMS materials with attention to classroom usability.\n\nWhat We Are Looking For\n\n• 5+ years of product design experience, including complex work you've owned end-to-end (portfolio required)\n\n• Experience with technically sophisticated B2B or infrastructure applications\n\n• A portfolio that shows how you've made technical content clear, usable, and visually engaging\n\n• Experience adapting brand guidelines to documentation and educational content\n\n• Proven success working in a distributed, async environment\n\nMindset and Approach\n\n• You think of documentation as a product, not a deliverable: you ask what users need, test your assumptions, and iterate\n\n• You're comfortable with technical subject matter—networking, infrastructure, security. You don't need to be an expert, but you're curious and willing to learn\n\n• You communicate complex ideas clearly through layout, diagram, example, and plain language\n\n• You're collaborative and low-ego, working directly with engineers and technical writers who bring their own approaches\n\n• You use data and feedback to guide decisions, and you hold strong opinions about what makes documentation work\n\n• You run your own workload, shift between projects as priorities change, and don't need someone else to tell you what matters\n\n• You have a confident point of view on users and product quality—and the initiative to act on it\n\nNice to Have\n\n• Front-end literacy (HTML/CSS) to collaborate effectively on implementation\n\n• Experience with static site generators (we use a custom Markdown setup)\n\n• Familiarity with networking or infrastructure concepts (VPNs, DNS, firewalls, routing)\n\n• Experience with AI-assisted design or content tools\n\n• Experience designing developer-facing documentation (technical guides, reference material, troubleshooting, tutorials)\n\nAs a company, we strive to maintain fair and equitable compensation practices within our team across all roles and all levels. Tailscale's compensation package includes base salary, equity, and comprehensive benefits. The salary range displayed on each job posting represents the target range for a new hire's base salary. Individual offers may vary based on experience and skill set.\nUS Pay Range\n$146,000—$183,000 USD\n\nWhat We Offer\n\n• An inclusive, flexible environment where you can be your authentic self. We recognize the impact of diverse voices and backgrounds on the growth of our people, product, and company. And that flexibility in how and when you work empowers our team to integrate work and life.\n\n• A competitive total compensation package. This includes a base salary, an equity incentive plan and variable commission (for quota-based roles).\n\n• Comprehensive group benefits with no waiting period. Take advantage of coverage for health, vision, dental, and more for you and your family!\n\n• Remote first company—most of our teams work fully remotely. Enjoy a change of scenery wherever you can get wifi, participate in virtual and in-person social events, and leverage our corporate co-working program to visit WeWork (or other similar spaces near you). Some roles require in-office collaboration depending on team needs, which will be clearly noted in the job description.\n\n• Employer-funded retirement contributions. Tailscale will match your retirement contributions dollar-for-dollar, up to a maximum annual employer contribution equal to 0.75% of your eligible compensation.\n\n• Connect with other Tailscalars IRL. Attend our annual company retreat, participate in team off-sites, and collaborate in person with teammates across Canada, the United States, the United Kingdom, and Singapore. We support intentional in-person connection through team travel and distributed collaboration.\n\n• Support for your personal and professional development. Grow your career thoughtfully with $1500 USD annually for professional development, or take advantage of mentorship, coaching, and internal promotion opportunities.\n\n• Paid time off and a healthy work-life integration. Our flexible, paid time off program supports you for any situation life throws your way, whether moving homes or travelling the world!\n\n• A build-your-own home office setup. You choose your own company-owned laptop (Mac or PC), receive a monthly home internet reimbursement, and $500 USD to customize your workstation to make it your own.\n\n• Paid parental leave program. We care about your life outside of work and encourage new parents to take advantage of parental leave top-ups (20 weeks for birthing parents, 16 weeks for non-birthing parents).\n\nTailscale is committed to providing an accessible and inclusive hiring process. If you require an accommodation at any stage of the recruitment process or related to any aspect of this role, please contact your recruiter.\n\nOur hiring process uses AI-assisted tools to help screen and assess candidates. All hiring decisions are made by people.\n\nPlease be aware that legitimate emails from Tailscale's talent team will only originate from @tailscale.com, @greenhouse.io, and @interviews.modernloop.io email addresses. For more information about protecting yourself from impersonators and scams, please visit https://tailscale.com/scam-awareness.\n\nTo apply: https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "pay": {
-    "summary": "$146K–$183K",
-    "ranges": [
-     {
-      "min": 146000,
-      "max": 183000,
-      "label": "",
-      "hourly": false,
-      "period": "year",
-      "text": "$146K–$183K",
-      "annualMin": 146000,
-      "annualMax": 183000
-     }
-    ],
-    "picked": {
-     "min": 146000,
-     "max": 183000,
-     "label": "",
-     "hourly": false,
-     "period": "year",
-     "text": "$146K–$183K",
-     "annualMin": 146000,
-     "annualMax": 183000
-    }
-   },
-   "applyUrl": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
-   "firstSeen": "2026-12-06T06:02:14.000Z",
-   "track": "product",
-   "score": 78,
-   "reasons": [
-    "Remote",
-    "Growth / CRO",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": true
-  },
-  {
-   "key": "wwr:https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
-   "ats": "We Work Remotely",
-   "company": "Tailscale",
-   "title": "Product Designer, Docs & Learning",
-   "location": "Remote · Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
-   "sourceUrl": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
-   "postedAt": "2026-12-06T06:02:11.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Headquarters: Remote (Canada)\n\nThank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic!\n\nAbout Tailscale\n\nTailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. We're building a future for the Internet that's easy, sensible, and safe, like it used to be. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital.\n\nAbout the Role\n\nWe're looking for a Product Designer with experience designing for technical documentation to join the Tailscale product design team. You will work as a designer dedicated to the Docs team focusing on information architecture of the site, presentation of content, and educational support materials.\n\nAt Tailscale, we don’t see Documentation as an afterthought; it’s how users learn, deploy, troubleshoot, and fall in love with Tailscale. It’s both a discovery surface and a place where users look to find answers in stressful situations.\n\nThis designer will work closely with dedicated engineers on the Docs site to ensure the quality and delivery of content meets the needs of all users. They will collaborate with technical writers, product designers, engineers, PMs, and customer-facing colleagues to ensure documentation is intuitive, visually compelling, and deeply user centric.\n\nKey Responsibilities\n\nSome examples of projects we anticipate in the near term:\n\n• Support a transition from our current docs platform to a new one, including appropriate IA changes for a large docs corpus.\n\n• Establish a brand-appropriate style guide for the new docs site that optimizes for readability.\n\n• Draft and maintain a library of diagrams to be used as assets within the docs site and educational content.\n\n• Enable experimentation on docs surfaces through collaboration with the growth team and test-related tooling.\n\n• Design educational content for LMS materials with attention to classroom usability.\n\nWhat We Are Looking For\n\n• 5+ years of product design experience, including complex work you've owned end-to-end (portfolio required)\n\n• Experience with technically sophisticated B2B or infrastructure applications\n\n• A portfolio that shows how you've made technical content clear, usable, and visually engaging\n\n• Experience adapting brand guidelines to documentation and educational content\n\n• Proven success working in a distributed, async environment\n\nMindset and Approach\n\n• You think of documentation as a product, not a deliverable: you ask what users need, test your assumptions, and iterate\n\n• You're comfortable with technical subject matter—networking, infrastructure, security. You don't need to be an expert, but you're curious and willing to learn\n\n• You communicate complex ideas clearly through layout, diagram, example, and plain language\n\n• You're collaborative and low-ego, working directly with engineers and technical writers who bring their own approaches\n\n• You use data and feedback to guide decisions, and you hold strong opinions about what makes documentation work\n\n• You run your own workload, shift between projects as priorities change, and don't need someone else to tell you what matters\n\n• You have a confident point of view on users and product quality—and the initiative to act on it\n\nNice to Have\n\n• Front-end literacy (HTML/CSS) to collaborate effectively on implementation\n\n• Experience with static site generators (we use a custom Markdown setup)\n\n• Familiarity with networking or infrastructure concepts (VPNs, DNS, firewalls, routing)\n\n• Experience with AI-assisted design or content tools\n\n• Experience designing developer-facing documentation (technical guides, reference material, troubleshooting, tutorials)\n\nAs a company, we strive to maintain fair and equitable compensation practices within our team across all roles and all levels. Tailscale's compensation package includes base salary, equity, and comprehensive benefits. The salary range displayed on each job posting represents the target range for a new hire's base salary. Individual offers may vary based on experience and skill set.\nCAN Pay Range\n$195,640—$245,220 CAD\n\nWhat We Offer\n\n• An inclusive, flexible environment where you can be your authentic self. We recognize the impact of diverse voices and backgrounds on the growth of our people, product, and company. And that flexibility in how and when you work empowers our team to integrate work and life.\n\n• A competitive total compensation package. This includes a base salary, an equity incentive plan and variable commission (for quota-based roles).\n\n• Comprehensive group benefits with no waiting period. Take advantage of coverage for health, vision, dental, and more for you and your family!\n\n• Remote first company—most of our teams work fully remotely. Enjoy a change of scenery wherever you can get wifi, participate in virtual and in-person social events, and leverage our corporate co-working program to visit WeWork (or other similar spaces near you). Some roles require in-office collaboration depending on team needs, which will be clearly noted in the job description.\n\n• Employer-funded retirement contributions. Tailscale will match your retirement contributions dollar-for-dollar, up to a maximum annual employer contribution equal to 0.75% of your eligible compensation.\n\n• Connect with other Tailscalars IRL. Attend our annual company retreat, participate in team off-sites, and collaborate in person with teammates across Canada, the United States, the United Kingdom, and Singapore. We support intentional in-person connection through team travel and distributed collaboration.\n\n• Support for your personal and professional development. Grow your career thoughtfully with $1500 USD annually for professional development, or take advantage of mentorship, coaching, and internal promotion opportunities.\n\n• Paid time off and a healthy work-life integration. Our flexible, paid time off program supports you for any situation life throws your way, whether moving homes or travelling the world!\n\n• A build-your-own home office setup. You choose your own company-owned laptop (Mac or PC), receive a monthly home internet reimbursement, and $500 USD to customize your workstation to make it your own.\n\n• Paid parental leave program. We care about your life outside of work and encourage new parents to take advantage of parental leave top-ups (20 weeks for birthing parents, 16 weeks for non-birthing parents).\n\nTailscale is committed to providing an accessible and inclusive hiring process. If you require an accommodation at any stage of the recruitment process or related to any aspect of this role, please contact your recruiter.\n\nOur hiring process uses AI-assisted tools to help screen and assess candidates. All hiring decisions are made by people.\n\nPlease be aware that legitimate emails from Tailscale's talent team will only originate from @tailscale.com, @greenhouse.io, and @interviews.modernloop.io email addresses. For more information about protecting yourself from impersonators and scams, please visit https://tailscale.com/scam-awareness.\n\nTo apply: https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "pay": {
-    "summary": "$196K–$245K",
-    "ranges": [
-     {
-      "min": 195640,
-      "max": 245220,
-      "label": "",
-      "hourly": false,
-      "period": "year",
-      "text": "$196K–$245K",
-      "annualMin": 195640,
-      "annualMax": 245220
-     }
-    ],
-    "picked": {
-     "min": 195640,
-     "max": 245220,
-     "label": "",
-     "hourly": false,
-     "period": "year",
-     "text": "$196K–$245K",
-     "annualMin": 195640,
-     "annualMax": 245220
-    }
-   },
-   "applyUrl": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-design-jobs",
-   "firstSeen": "2026-12-06T06:02:11.000Z",
-   "track": "product",
-   "score": 78,
-   "reasons": [
-    "Remote",
-    "Growth / CRO",
-    "5+ yrs"
    ],
    "repostOf": null,
    "baseline": true
