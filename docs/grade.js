@@ -70,6 +70,9 @@ export function sections(text) {
     const inline = ['pref', 'req'].find(k => new RegExp('^(' + HEAD[k].source + ')\\s*[:\\-]', 'i').test(line));
     out[inline || cur].push(line);
   }
+  // short trait bullets (self-starter, innovator, customer obsessed...) are shown as information, never scored
+  const TRAIT = /\b(self[- ]starter|innovat\w+|fast[- ]paced|customer[- ]obsess\w*|category builder|growth mindset|scrappy|bias (for|to) action|team player|passionate|hungry|resilient|entrepreneurial|go-getter|hustle|humble|gritty|owner'?s mindset|builder)\b/i;
+  out.traits = out.req.filter(l => l.split(/\s+/).length <= 9 && TRAIT.test(l)); out.req = out.req.filter(l => !out.traits.includes(l));
   if (out.stack.length) out.req.push(out.stack.join(', '));   // the whole stack is one item
   out.req.push(...out.pref.filter(l => /\(required\)/i.test(l))); out.pref = out.pref.filter(l => !/\(required\)/i.test(l));   // "(required)" wins, even in a "great fit if" list
   if (sawReqHead && !out.req.length) out.incomplete = true;   // a requirements header with nothing read under it
@@ -78,7 +81,8 @@ export function sections(text) {
   else if (!out.req.length && out.duty.length) { out.req = out.duty.slice(0, Math.ceil(out.duty.length / 2)); out.reqFromDuties = true; }   // no Qualifications: the first half of the duties stand in
   // "X and/or Y" (or "X or Y"): when one option is something you have, the line is met, so it can't cap or add a gap
   const HAVE = /\b(e-?commerce|dtc|direct[- ]to[- ]consumer|consumer|retail|web(sites?)?|landing pages?|marketing sites?|growth|conversion|cro|a\/b|experiment\w*|figma|responsive|digital)\b/i;
-  for (const k of ['req']) { const met = out[k].filter(l => /\band\/or\b|\bor\b/i.test(l) && HAVE.test(l)); out.met = (out.met || []).concat(met); out[k] = out[k].filter(l => !met.includes(l)); }
+  const besideOr = l => [...l.matchAll(/([\w/+-]+(?:\s+[\w/+-]+){0,2})\s+(?:and\/)?or\s+([\w/+-]+(?:\s+[\w/+-]+){0,2})/gi)].some(m => HAVE.test(m[1]) || HAVE.test(m[2]));
+  for (const k of ['req']) { const met = out[k].filter(l => /\band\/or\b|\bor\b/i.test(l) && besideOr(l.replace(/[,;]?\s*\b(preferably|ideally)\b.*$/i, '')) && !DOMAIN_RE.test(l)); out.met = (out.met || []).concat(met); out[k] = out[k].filter(l => !met.includes(l)); }
   // a hard requirement with a "preferably / ideally / preferred / a plus" clause: the hard part stays Required, the rest is Preferred
   const SOFT_CLAUSE = /(\s*[,;]\s*|\s+\(|\s+)(?=(preferably|ideally|bonus if|nice to have|with [^,.()]{0,60}(preferred|a (strong |big )?plus))\b)|\s*\((?=[^)]*\b(a (strong |big )?plus|preferred|preferably|ideally)\b)/i;
   for (const k of ['req']) out[k] = out[k].flatMap(l => {
@@ -96,7 +100,11 @@ const inAny = (re, ...parts) => parts.flat().some(l => re.test(l));
 
 /* Step 1 of grading: each required line marked Met, Partial or Missing against your profile.
    Checked in order, so a line that also names something you lack is Missing, not Met. */
+// physical-product disciplines you have never worked in; their domain words never count as your design work
+const DOMAIN_RE = /\b(apparel|fashion|garments?|textiles?|fabrics?|footwear|shoes?|jewel(ry|lery)|industrial design|interior design|pattern ?making|patterns? makers?|physical products?|denim|knitwear|wovens?|wash(es)? development|washes|tech packs?|cad flats|flats|trims|sewing|silhouettes?|mills|laundries|fit (sessions|reviews)|garment construction|soft goods|hardgoods|accessories design)\b/i;
+const domainWords = t => [...new Set((t.match(new RegExp(DOMAIN_RE.source, 'gi')) || []).map(w => w.toLowerCase()))].slice(0, 3).join(', ');
 const PROFILE = [
+  ['Missing', 'Domain not in your profile', DOMAIN_RE, 'None; your design work is digital, not physical product'],
   ['Missing', 'Technical documentation or docs', /\b(documentation|docs\b|technical writ\w+|technical content|knowledge bases?|developer docs|api reference)\b/i, 'None direct; your clearest-writing example, like a Lab case study'],
   ['Missing', 'Infrastructure, developer or technical products', /\b(infrastructure|developer (tools?|experience|products?|platforms?)|devtools|apis?\b|networking|vpn|cloud|security products?|technically (sophisticated|complex)|technical (audiences?|products?|users|applications?))\b/i, 'None direct; consumer e-commerce at scale'],
   ['Missing', 'B2B, SaaS or enterprise products', /\b(b2b|business[- ]to[- ]business|enterprise|saas)\b/i, 'Consumer e-commerce at scale; name any internal tools you designed'],
@@ -121,7 +129,7 @@ const PROFILE = [
   ['Partial', 'Mentoring designers', /\bmentor\w*\b/i, 'Informal guidance; no formal mentoring'],
   ['Partial', 'Coding or code prototypes', /\b(html|css|javascript|coding|code)\b/i, 'Prototyping support with Claude'],
   ['Met', 'E-commerce, consumer or web work', /\b(e-?commerce|dtc|direct[- ]to[- ]consumer|b2c|consumer|retail|shopify|checkout|transactional|purchase flows?|landing pages?|marketing sites?|websites?|web)\b/i],
-  ['Met', 'Conversion and growth', /\b(conversion|cro|growth|funnels?|onboarding)\b/i],
+  ['Met', 'Conversion and growth', /\b(conversion|cro|(?<!high-)growth(?!\s*(brands?|compan\w+|stage|mindset|startups?))|funnels?|onboarding)\b/i],
   ['Met', 'Figma, prototyping and visual craft', /\b(figma|sketch|prototyp\w+|visual design|visual concepts?|composition|ui design|interaction design|wireframes?|typography|layout|visual hierarchy|design systems?|components?|craft)\b/i],
   ['Met', 'Portfolio of shipped work', /\bportfolio\b/i],
   ['Met', 'Understanding software products', /\bunderstanding of (software|digital|tech(nology)?|saas) products?\b/i],
@@ -143,6 +151,8 @@ const GENERIC = /\b(design(ing|ed|s)?\b(?! (agency|requests?))|systems thinking|
 const why = (re, text) => { const m = text.match(re); return m ? ` · "${m[0].trim().slice(0, 40)}"` : ''; };
 function rate(text) {
   const body = text.replace(/^[^:]{2,50}:\s+/, '');   // a label like "Research Mastery:" is not part of the ask
+  // a physical-product domain beats every other match: its tools, research and expertise are that discipline
+  if (DOMAIN_RE.test(body) && !(/\b\d{1,2}\+?\s*(years|yrs)\b/i.test(body))) return { status: 'Missing', label: `Domain not in your profile: ${domainWords(body)}`, bridge: 'None; your design work is digital, not physical product' };
   if (/\b(est|edt|et|eastern)\b[^.]{0,20}\b(hours|time|zone)\b|\b(hours|time ?zone)\b[^.]{0,20}\b(est|edt|eastern)\b/i.test(body)) return { status: 'Met', label: 'You work on Eastern time · "' + (body.match(/\b(est|edt|eastern)\b/i) || [''])[0] + '"', bridge: '' };
   // AI: using it in your workflow is yours; designing AI experiences is not; responsible-AI judgment is partial
   if (/\b(responsible ai|ethical ai|ai ethics|ai (safety|governance|risks?)|bias in ai)\b/i.test(body)) return { status: 'Partial', label: 'Responsible-AI judgment' + why(/responsible ai|ethical ai|ai ethics|ai (safety|governance|risks?)|bias in ai/i, body), bridge: '' };
@@ -161,7 +171,7 @@ function rate(text) {
   }
   // "such as / including / for example / e.g.": the list is examples, covering one earns it
   const ex = body.match(/^(.*?)\b(such as|including|for example|e\.g\.?|like)\b[,:]?\s*(.+)$/i);
-  if (ex) {
+  if (ex && !DOMAIN_RE.test(ex[1])) {
     const items = ex[3].replace(/^[.\s:,]+/, '').replace(/[).]+$/, '').split(/\s*[,;]\s*(?:and\s+|or\s+)?|\s+(?:and|or)\s+/).filter(x => x.length > 1);
     const hits = items.map(x => { const h = PROFILE.find(([, , re]) => re.test(x)); const t = (x.match(TOOLS) || [])[0] || (x.match(/\b(contentsquare|crazy ?egg|mouseflow|quantum metric|heap|lucky orange|adobe analytics|linear|trello|clickup)\b/i) || [])[0]; return t ? [MY_TOOLS.test(t) || kinOfMine(t) ? 'Met' : 'Unclear', x] : h ? [h[0], x] : null; }).filter(Boolean);
     const met = hits.find(h => h[0] === 'Met'), part = hits.find(h => h[0] === 'Partial');
@@ -176,7 +186,7 @@ function rate(text) {
     if (part) return { status: 'Partial', label: `Closest example: ${part[1].slice(0, 40)}`, bridge: '' };
   }
   // "X or Y": covering either side satisfies it
-  if (/\s+or\s+/i.test(body) && !/\b(ability|able) to\b/i.test(body)) {
+  if (/\s+or\s+/i.test(body) && !/\b(ability|able) to\b/i.test(body) && !DOMAIN_RE.test(body)) {
     const alts = body.split(/\s+or\s+/i);
     const met = alts.map(a => PROFILE.find(([st, , re]) => st === 'Met' && re.test(a))).find(Boolean);
     const missing = PROFILE.find(([st, , re]) => st === 'Missing' && re.test(body));
@@ -198,7 +208,7 @@ function rateCore(text) {
   const y = text.match(/\b(\d{1,2})(?:\s*(?:-|–|to)\s*(\d{1,2}))?\+?\s*(?:years|yrs)\b/i);
   const lacking = PROFILE.find(([st, , re]) => st === 'Missing' && re.test(text));
   const partly = PROFILE.find(([st, , re]) => st === 'Partial' && re.test(text));
-  if (y && lacking) return { status: 'Missing', label: lacking[1] + why(lacking[2], text), bridge: lacking[3] || '' };
+  if (y && lacking) return { status: 'Missing', label: lacking[1] === 'Domain not in your profile' ? `Different discipline: ${y[0]} of ${domainWords(text)}` : lacking[1] + why(lacking[2], text), bridge: lacking[3] || '' };
   if (y && partly) return { status: 'Partial', label: partly[1] + (/\b(lead|leads|leading|expert\w*|deep|extensive|advanced)\b/i.test(text) ? ', at a lead or expert level' : ''), bridge: partly[3] || '' };
   if (y && !lacking) return +y[1] <= YOUR_YEARS
     ? { status: 'Met', label: `You have ${YOUR_YEARS}+ years${+(y[2] || y[1]) < YOUR_YEARS - 2 ? ', above what they ask' : ''}`, bridge: '' }
@@ -218,6 +228,7 @@ function rateCore(text) {
   }
   if (hit && hit[0] === 'Met' && /\b(lead|leads|leading|expert\w*)\b/i.test(text) && !STRONG.test(hit[1])) return { status: 'Partial', label: hit[1] + ', at a lead or expert level', bridge: '' };
   if (!hit && /\b(lead|leads|leading|expert\w*)\b/i.test(text)) return { status: 'Partial', label: 'Asks for a lead or expert level', bridge: '' };
+  if (hit && hit[1] === 'Domain not in your profile') return { status: 'Missing', label: `Domain not in your profile: ${domainWords(text)}`, bridge: hit[3] };
   if (hit) return { status: hit[0], label: hit[1] + (hit[0] === 'Partial' && /\b(lead|leads|leading|expert\w*|advanced|deep)\b/i.test(text) ? ', at a lead or expert level' : '') + why(hit[2], text), bridge: hit[3] || '' };
   const gist = text.replace(/^[^:]{2,50}:\s+/, '').replace(/^[•\-*–·]\s*/, '').split(/\s+/).slice(0, 7).join(' ');
   return GENERIC.test(text) ? { status: 'Met', label: 'Core product design work' + why(GENERIC, text), bridge: '' } : { status: 'Partial', label: `Not clearly in your profile · "${gist}${text.split(/\s+/).length > 7 ? '…' : ''}"`, bridge: '' };
@@ -329,7 +340,8 @@ export function gradeJob(job) {
   }
   // marketplace, reservation or licensing workflows are designed product flows, not your conversion funnels
   if (countIn(/\b(workflows?|reservations?|licens\w+|marketplaces?|bookings?|admin\w*)\b/i, s.duty, s.req) >= 2) { p1 = Math.min(p1, 5.8); p1note = `${/\b(buyers?|sellers?|two-sided|merchants? and (shoppers|customers))\b/i.test(text) && /\b(sellers?|vendors?|merchants?|hosts?|makers?|creators?)\b/i.test(text) ? 'Marketplace' : 'Transaction'} and workflow design, flows you have in part; not conversion funnels`; }
-  if (!/\b(funnels?|conversion|checkout|e-?commerce|marketplaces?|reservations?|bookings?|transactions?|workflows?|onboarding|activation|user journeys?|user flows?|a\/b|experiment\w*|growth)\b/i.test(text)) { p1 = 5; p1note = 'Not a factor: the posting never mentions funnels, flows or conversion'; }
+  if (!inAny(/\b(web|websites?|e-?commerce|online store|landing pages?|checkout|conversion|funnels?|digital|apps?|ui|ux|product pages?|email|onboarding|user flows?)\b/i, s.duty, s.req, [title])) { p1 = Math.min(p1, 3); p1note = 'Not web, e-commerce or conversion work'; }
+  else if (!/\b(funnels?|conversion|checkout|e-?commerce|marketplaces?|reservations?|bookings?|transactions?|workflows?|onboarding|activation|user journeys?|user flows?|a\/b|experiment\w*|growth)\b/i.test(text)) { p1 = 5; p1note = 'Not a factor: the posting never mentions funnels, flows or conversion'; }
 
   // Pillar 2: experimentation and CRO
   const tests = inAny(/\b(a\/b|experiment\w*|split test\w*|hypothes\w+|cro|conversion rate)\b/i, s.duty, s.req, [title]);
@@ -380,6 +392,7 @@ export function gradeJob(job) {
   else if (seniorProduct) { lv = 5.5; lvnote = `${titleCore}: above the regular Product Designer level you target`; }
   else if (otherDiscipline && /\b(senior|sr\.?)\b/i.test(title)) { lv = 6.5; lvnote = `${titleCore}: ${otherDiscipline}, not product design`; }
   // a broad list ("product design, UX/UI, digital...") counts your web and UX years
+  else if (req && DOMAIN_RE.test(yearsLine || '')) { lv = 2.5; lvnote = `Different discipline: "${yearsLine.slice(0, 80)}"`; }
   // years are compared by scope, not title: you have 10+ years of design work
   else if (req) { const hi = +(req.txt.match(/to (\d+)/) || [])[1] || req.n;
     lv = req.n > YOUR_YEARS ? 6.5 : 8;
@@ -462,6 +475,12 @@ export function gradeJob(job) {
   // the role's core discipline is one you lack: what the title names, or what most of the duties belong to
   const CORE = /^(Technical documentation|Infrastructure|Native iOS|3D, game, motion|Writing production)/;
   const coreHit = PROFILE.filter(([st, label]) => st === 'Missing' && CORE.test(label)).find(([, , re]) => re.test(title) || (s.duty.length >= 2 && countIn(re, s.duty) > s.duty.length / 2));
+  const domTitle = DOMAIN_RE.test(title), domYears = s.req.find(l => /\b\d{1,2}\+?\s*(years|yrs)\b/i.test(l) && DOMAIN_RE.test(l));
+  if (domTitle || domYears) {
+    const name = domainWords(title + ' ' + (domYears || '')) || 'physical product design';
+    const toolsToo = s.req.some(l => DOMAIN_RE.test(l) && /\b(portfolio|illustrator|photoshop|cad|clo ?3d|browzwear|gerber|optitex|lectra|tech packs?)\b/i.test(l));
+    capsHit.push({ cap: toolsToo ? 'F' : 'D', why: `Different discipline: ${name}`, noStack: true });
+  }
   if (coreHit) capsHit.push({ cap: 'D+', why: `The core of the role is ${coreHit[1].replace(/^([A-Z])(?=[a-z])/, c => c.toLowerCase())}, which you don't have${q(coreHit[2].test(title) ? title : s.duty.find(l => coreHit[2].test(l)))}`, noStack: true });
   if (missing.length >= 2) capsHit.push({ cap: 'C-', why: `${missing.length} required items missing${q(missing[0].text.replace(/^[•\-*–·]\s*/, ''))}`, noStack: true });
   if (coreHit && !gaps.some(g => coreHit[2].test(g.gap))) gaps.unshift({ gap: coreHit[1] + ' as the core of the role', bridge: coreHit[3] || '' });
@@ -502,6 +521,9 @@ export function gradeJob(job) {
   const avg = l => { const v = l.map(x => x.v).filter(v => v != null); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
   const lifeAvg = avg(lifeCrit);
 
+  // domain gaps read as one line naming the domains
+  const dom = gaps.filter(g => /^(Domain not in your profile|Different discipline)/.test(g.gap));
+  if (dom.length > 1) { const words = [...new Set(dom.flatMap(g => g.gap.replace(/^[^:]*:\s*/, '').replace(/^\d+\+? years of /, '').split(/,\s*/)))].slice(0, 5); const at = gaps.indexOf(dom[0]); for (const g of dom) gaps.splice(gaps.indexOf(g), 1); gaps.splice(at, 0, { gap: `Domain not in your profile: ${words.join(', ')}`, bridge: dom[0].bridge }); }
   // a requirement you meet can't be a gap
   const metText = reqs.filter(x => x.status === 'Met').map(x => x.text.toLowerCase()).join('\n');
   for (let i = gaps.length - 1; i >= 0; i--) { const words = gaps[i].gap.toLowerCase().match(/[a-z]{5,}/g) || []; if (words.length && words.filter(w => metText.includes(w)).length / words.length > 0.6) gaps.splice(i, 1); }
@@ -537,9 +559,11 @@ export function gradeJob(job) {
   salary = salary ? String(salary) : '';
 
   return {
-    overall: letter, verdict, why, capLine, reqs, screens: s.screen || [], dutyCount: s.duty.length - (s.reqFromDuties ? s.req.length : 0),
+    overall: letter, verdict, why, capLine, traits: s.traits || [], reqs, screens: s.screen || [], dutyCount: s.duty.length - (s.reqFromDuties ? s.req.length : 0),
     roleGrade: toLetter(avg(roleCrit)), lifeGrade: lifeAvg == null ? '?' : toLetter(lifeAvg),
-    role: roleCrit, life: lifeCrit, gaps, flags: [...new Set(flags)], resume, outreach, salary,
+    // a different-discipline skip shows no resume, outreach or salary
+    ...(capsHit.some(c => /^Different discipline/.test(c.why)) ? { resume: '', outreach: '', salary: '' } : { resume, outreach, salary }),
+    role: roleCrit, life: lifeCrit, gaps, flags: [...new Set(flags)],
     weighted: Math.round(weighted * 10) / 10,
   };
 }
