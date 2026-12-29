@@ -1,11 +1,68 @@
 {
- "updated": "2026-12-29T13:26:20.701Z",
+ "updated": "2026-12-29T20:55:16.972Z",
  "boards": 101,
  "failures": [
   "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
   "workday/td|wd3|TD_Bank_Careers|TD Bank: 429"
  ],
  "jobs": [
+  {
+   "key": "hm:https://himalayas.app/companies/walmart-com/jobs/usa-senior-ux-designer",
+   "ats": "Himalayas",
+   "company": "Walmart - Internal",
+   "title": "(USA) Senior UX Designer",
+   "location": "Remote · United States",
+   "url": "https://himalayas.app/companies/walmart-com/jobs/usa-senior-ux-designer?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/walmart-com/jobs/usa-senior-ux-designer",
+   "postedAt": "2026-11-19T16:43:10.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Position Summary...\nRole summary: As a Senior UX Designer for Walmart Connect, you will design measurement and reporting experiences for our omnichannel ad platforms. Our users range from small businesses to the world's largest multinational brands, and you will turn dense data and complex workflows into clear insights for all of them. You will translate strategy into a cohesive UX vision and partner with research, product, and engineering. You will create prototypes, manage usability testing, and deliver actionable insights to inform design decisions. You will balance business goals with user needs while defining the future of advertiser reporting. About the team: Join our award-winning design team dedicated to shaping the future of retail through design excellence. We create compelling experiences that enhance the daily lives of millions of customers, whether at home, in stores, or on the go. Walmart Connect is the closed-loop media business of the largest omnichannel retailer in the US, helping advertisers of every size accelerate shared growth by reaching their desired customers no matter where, how, or when they shop. Our team values user-centered design, cross-functional collaboration, and innovative solutions that deliver impact.What you'll do...\nWhat you'll do:\n\n• Design measurement and reporting experiences, including dashboards and data visualization, that help advertisers act on insights.\n\n• Partner with design research to uncover needs of advertisers, from small businesses to global brands.\n\n• Translate strategy into a cohesive UX vision and shippable designs for your area of ownership.\n\n• Bring AI into the product and use it to work in new ways.\n\n• Prototype, test, and iterate rapidly based on real advertiser feedback.\n\n• Lead a program of work and mentor fellow designers.\n\n• Contribute to design systems and patterns that scale.\n\n• Balance business goals with user needs and advocate for accessible design.\n\nWhat you'll bring:\n\n• 5+ years of UX or product design with a portfolio showing tangible impact on real users.\n\n• Experience designing data-rich products such as dashboards, reporting, and analytics.\n\n• Experience designing for users of varied sophistication, from small businesses to large enterprises.\n\n• Hands-on experience with AI-supported design, prototyping tools, and applying AI in products.\n\n• Excellent interaction, visual, and prototyping skills.\n\n• Ability to synthesize input from multiple stakeholders into clear design direction.\n\n• Strong communication and storytelling, articulating design rationale.\n\n• Comfort with ambiguity and a record of shipping with cross-functional partners.\n\n• Design systems experience and knowledge of WCAG 2.2 AA accessibility.\n\nAt Walmart, we offer competitive pay as well as performance-based bonus awards and other great benefits for a happier mind, body, and wallet. Health benefits include medical, vision and dental coverage. Financial benefits include 401(k), stock purchase and company-paid life insurance. Paid time off benefits include PTO (including sick leave), parental leave, family care leave, bereavement, jury duty, and voting. Other benefits include short-term and long-term disability, company discounts, Military Leave Pay, adoption and surrogacy expense reimbursement, and more. You will also receive PTO and/or PPTO that can be used for vacation, sick leave, holidays, or other purposes. The amount you receive depends on your job classification and length of employment. It will meet or exceed the requirements of paid sick leave laws, where applicable. For information about PTO, see . Live Better U is a Walmart-paid education benefit program for full-time and part-time associates in Walmart and Sam's Club facilities. Programs range from high school completion to bachelor's degrees, including English Language Learning and short-form certificates. Tuition, books, and fees are completely paid for by Walmart.\nEligibility requirements apply to some benefits and may depend on your job classification and length of employment. Benefits are subject to change and may be subject to a specific plan or program terms.\nFor information about benefits and eligibility, see One.Walmart.\nThe annual salary range for this position is $117,000.00 - $234,000.00 Additional compensation includes annual or quarterly performance bonuses. Additional compensation for certain positions may also include :\n- Stockㅤ\nㅤ\nㅤ\nㅤ\n‎\nMinimum Qualifications...\nOutlined below are the required minimum qualifications for this position. If none are listed, there are no minimum qualifications.\nOption 1: Bachelor's degree in UI/UX design, graphic design, visual communication, product design, computer science, information technology, or related area and 3 years’ experience in UI/UX, interactive and visual design, electronics art, multimedia design, or related area. Option 2: 5 years’ experience in UI/UX, interactive and visual design, electronics art, multimedia design, or related area.Preferred Qualifications...\nOutlined below are the optional preferred qualifications for this position. If none are listed, there are no preferred qualifications.\nDesign certification (for example, IDEOU - Foundations in Design Thinking Certificate), Driving product development in a user experience area, Master's degree in UI/UX Design, Interactive and Visual Design, Product Design, or related area, Related industry experience (for example, retail, supply chain, eCommerce, healthcare), UI/UX, Interactive and Visual Design, Electronics Art, Multimedia Design, or related area, We value candidates with a background in creating inclusive digital experiences, demonstrating knowledge in implementing Web Content Accessibility Guidelines (WCAG) 2.2 AA standards, assistive technologies, and integrating digital accessibility seamlessly. The ideal candidate would have knowledge of accessibility best practices and join us as we continue to create accessible products and services following Walmart’s accessibility standards and guidelines for supporting an inclusive culture.Primary Location...\n850 Cherry Ave, San Bruno, CA 94066-3031, United States of AmericaWalmart and its subsidiaries are committed to maintaining a drug-free workplace and has a no tolerance policy regarding the use of illegal drugs and alcohol on the job. This policy applies to all employees and aims to create a safe and productive work environment.Originally posted on Himalayas",
+   "pay": {
+    "summary": "$117K–$234K",
+    "ranges": [
+     {
+      "min": 117000,
+      "max": 234000,
+      "label": "",
+      "hourly": false,
+      "period": "year",
+      "text": "$117K–$234K",
+      "annualMin": 117000,
+      "annualMax": 234000
+     }
+    ],
+    "picked": {
+     "min": 117000,
+     "max": 234000,
+     "label": "",
+     "hourly": false,
+     "period": "year",
+     "text": "$117K–$234K",
+     "annualMin": 117000,
+     "annualMax": 234000
+    }
+   },
+   "applyUrl": "https://himalayas.app/companies/walmart-com/jobs/usa-senior-ux-designer?utm_source=api",
+   "firstSeen": "2026-12-29T20:55:16.972Z",
+   "track": "stretch",
+   "score": 80,
+   "reasons": [
+    "Remote",
+    "E-commerce",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "3+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
   {
    "key": "hm:https://himalayas.app/companies/frontera-health/jobs/product-designer-ui-ux-contract",
    "ats": "Himalayas",
@@ -1270,6 +1327,98 @@
    "baseline": false
   },
   {
+   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "ats": "Ashby",
+   "company": "Reacher",
+   "title": "Product Designer",
+   "location": "Los Angeles / Remote",
+   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+   "postedAt": "2026-12-03T06:35:00.077+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Location: Los Angeles (HQ), or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. The Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles (HQ), Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "product",
+   "score": 86,
+   "reasons": [
+    "Remote",
+    "E-commerce",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
+   "ats": "Ashby",
+   "company": "Lunar Solar Group",
+   "title": "Senior UX/UI Designer (CRO)",
+   "location": "United States",
+   "url": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31",
+   "postedAt": "2026-10-12T21:30:38.384+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "About Lunar Solar Group:\nLunar Solar Group is a high-impact advertising agency that collaborates with consumer-focused brands to identify growth opportunities and implement disruptive marketing strategies. We combine digital marketing expertise and a suite of creative services to help brands scale. As a globally recognized growth consultancy, technology studio, and full-service digital marketing agency, we solve complex growth challenges and build brands through proprietary technology, innovative strategy, channel expertise, and flawless execution. Lunar has built a track record of excellence across various verticals, including durable goods, consumer packaged goods, and SaaS. While highlighting potential growth opportunities for clients, Lunar itself continues to expand rapidly.\n\nOur Culture\nWe’re a fast-moving, highly collaborative team of senior strategists, creatives, and technologists who push the boundaries of what performance creative can achieve. We value ownership, rigor, curiosity, and the confidence to challenge assumptions—with data.\nWorking at Lunar means operating at a high bar. We celebrate wins, learn quickly from failures, and invest deeply in our people. Whether remote or hybrid, our team shows up as thoughtful partners to one another and trusted advisors to our clients.\n\nAbout the role\nLunar is hiring a Senior UX/UI Designer to help lead website and landing page design across our Shopify client roster. You'll own projects end to end: strategy, wireframes, high-fidelity UI, interactive prototypes and dev handoff.\nDesign at Lunar sits at the center of three areas of work:\n\n• Onsite design: full-site redesigns, homepages, PDPs, PLPs and carts for DTC brands on Shopify.\n\n• Landing pages: paid media landing pages and post-click funnels built in our no-code page builder.\n\n• CRO test design: A/B test variants and experiments, built from hypotheses with our CRO lead and shipped on a steady testing cadence.\n\nThis is a hands-on senior role with a strong CRO lens. You'll work closely with our CRO lead, turning test hypotheses into designs and test results into better-converting experiences.\nYou'll partner with strategy, paid media, creative, development and project management to tie every design decision to client growth goals.\n\nWhat you'll own.\n\n• Site design: Lead UX/UI for full-site redesigns, homepages, PDPs, PLPs and carts, from discovery and IA through final UI.\n\n• Landing pages: Design landing pages and post-click funnels for paid traffic, from ad click to checkout.\n\n• CRO partnership: Partner with the CRO lead on site audits, hypotheses and test roadmaps. Design A/B test variants and help analyze results.\n\n• Prototyping and handoff: Build interactive prototypes in Figma or HTML/CSS that double as client presentations and developer handoff.\n\n• Shopify execution: Design responsive, mobile-first experiences that hold up in real builds, including sections, blocks, apps and theme constraints.\n\n• Design systems: Contribute to component libraries and page-builder section systems used across clients.\n\n• Content hierarchy: Shape page narrative and provide general copy direction for headlines, offers and buy box messaging.\n\n• Client presentation: Present concepts, share rationale behind design decisions, and fold in feedback without losing the lens of best practices.\n\n• Dev collaboration: Work with developers on feasibility, handoff, and QA.\n\n• Process: Improve design SOPs, file organization and workflows, including AI-assisted design and prototyping.\n\nRequirements\n\n• 5+ years of UX/UI design experience, focused on ecommerce websites and landing pages\n\n• Hands-on CRO experience: you've designed tests, read the results and can point to conversion impact\n\n• Shopify knowledge, including themes, sections, metafields/objects, common apps and how designs get built\n\n• Advanced Figma skills: auto layout, variants, components, tokens and prototyping\n\n• Agency or multi-client experience\n\n• A portfolio showing process and shipped ecommerce work, ideally with results\n\n• DTC or CPG brand experience (supplements, beverage, beauty, wellness) preferred\n\n• Working knowledge of HTML, CSS and JavaScript preferred\n\n• Familiarity with GA4, heatmaps, session recordings and A/B testing tools such as Intelligems, Hotjar or Microsoft Clarity\n\n• Experience with landing page builders and direct-response page structure\n\n• AI proficiency a plus: experience using AI tools for design, prototyping or front-end code (e.g. Claude, Codex, Figma AI)\n\nWho you are\n\n• A designer who measures good design by how it performs\n\n• Opinionated, and able to defend a point of view with rationale and data\n\n• Comfortable presenting to clients and senior stakeholders\n\n• Fast, organized and able to run several projects at once\n\n• Detail-obsessed through QA and launch\n\n• A clear communicator with developers, strategists and copywriters\n\n• Generous with feedback and interested in mentoring other designers\n\n• Curious about new tools and quick to put them to work\n\nTop Reasons You’ll Love It Here:\n\n• Accelerated career growth and leadership opportunities.\n\n• Direct mentorship and collaboration with senior leaders across departments.\n\n• A talented, supportive, and passionate team that loves what we do.\n\n• Competitive benefits including 100% paid Medical, Dental, Vision, STD, LTD, and Life insurance.\n\n• 401K with company match.\n\n• Generous PTO and holidays, plus a day off during your birthday week!",
+   "pay": {
+    "summary": "$90K–$110K",
+    "ranges": [
+     {
+      "min": 90000,
+      "max": 110000,
+      "label": "",
+      "hourly": false,
+      "period": "year",
+      "text": "$90K–$110K",
+      "annualMin": 90000,
+      "annualMax": 110000
+     }
+    ],
+    "picked": {
+     "min": 90000,
+     "max": 110000,
+     "label": "",
+     "hourly": false,
+     "period": "year",
+     "text": "$90K–$110K",
+     "annualMin": 90000,
+     "annualMax": 110000
+    }
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "stretch",
+   "score": 83,
+   "reasons": [
+    "Remote",
+    "E-commerce",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "ab:quo:53c8fc5d-e301-435a-a760-fbe431e17e62",
    "ats": "Ashby",
    "company": "Quo",
@@ -1345,93 +1494,56 @@
    "baseline": false
   },
   {
-   "key": "ab:lunar-solar-group:d1c10e11-84c7-4512-ade1-3ec8c0955d31",
-   "ats": "Ashby",
-   "company": "Lunar Solar Group",
-   "title": "Senior UX/UI Designer (CRO)",
-   "location": "United States",
-   "url": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31",
-   "postedAt": "2026-10-12T21:30:38.384+00:00",
+   "key": "rp:skipify-jobs:6d93031a-9046-41a9-87af-71aea3c69bbe",
+   "ats": "Rippling",
+   "company": "Skipify Jobs",
+   "title": "Product Designer",
+   "location": "New York, NY",
+   "url": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
    "setup": {
-    "type": "Remote",
-    "days": null,
+    "type": "Hybrid",
+    "days": 3,
     "fixedDays": [],
-    "summary": "Remote",
+    "summary": "Hybrid · 3 days in office",
     "guessed": false
    },
-   "description": "About Lunar Solar Group:\nLunar Solar Group is a high-impact advertising agency that collaborates with consumer-focused brands to identify growth opportunities and implement disruptive marketing strategies. We combine digital marketing expertise and a suite of creative services to help brands scale. As a globally recognized growth consultancy, technology studio, and full-service digital marketing agency, we solve complex growth challenges and build brands through proprietary technology, innovative strategy, channel expertise, and flawless execution. Lunar has built a track record of excellence across various verticals, including durable goods, consumer packaged goods, and SaaS. While highlighting potential growth opportunities for clients, Lunar itself continues to expand rapidly.\n\nOur Culture\nWe’re a fast-moving, highly collaborative team of senior strategists, creatives, and technologists who push the boundaries of what performance creative can achieve. We value ownership, rigor, curiosity, and the confidence to challenge assumptions—with data.\nWorking at Lunar means operating at a high bar. We celebrate wins, learn quickly from failures, and invest deeply in our people. Whether remote or hybrid, our team shows up as thoughtful partners to one another and trusted advisors to our clients.\n\nAbout the role\nLunar is hiring a Senior UX/UI Designer to help lead website and landing page design across our Shopify client roster. You'll own projects end to end: strategy, wireframes, high-fidelity UI, interactive prototypes and dev handoff.\nDesign at Lunar sits at the center of three areas of work:\n\n• Onsite design: full-site redesigns, homepages, PDPs, PLPs and carts for DTC brands on Shopify.\n\n• Landing pages: paid media landing pages and post-click funnels built in our no-code page builder.\n\n• CRO test design: A/B test variants and experiments, built from hypotheses with our CRO lead and shipped on a steady testing cadence.\n\nThis is a hands-on senior role with a strong CRO lens. You'll work closely with our CRO lead, turning test hypotheses into designs and test results into better-converting experiences.\nYou'll partner with strategy, paid media, creative, development and project management to tie every design decision to client growth goals.\n\nWhat you'll own.\n\n• Site design: Lead UX/UI for full-site redesigns, homepages, PDPs, PLPs and carts, from discovery and IA through final UI.\n\n• Landing pages: Design landing pages and post-click funnels for paid traffic, from ad click to checkout.\n\n• CRO partnership: Partner with the CRO lead on site audits, hypotheses and test roadmaps. Design A/B test variants and help analyze results.\n\n• Prototyping and handoff: Build interactive prototypes in Figma or HTML/CSS that double as client presentations and developer handoff.\n\n• Shopify execution: Design responsive, mobile-first experiences that hold up in real builds, including sections, blocks, apps and theme constraints.\n\n• Design systems: Contribute to component libraries and page-builder section systems used across clients.\n\n• Content hierarchy: Shape page narrative and provide general copy direction for headlines, offers and buy box messaging.\n\n• Client presentation: Present concepts, share rationale behind design decisions, and fold in feedback without losing the lens of best practices.\n\n• Dev collaboration: Work with developers on feasibility, handoff, and QA.\n\n• Process: Improve design SOPs, file organization and workflows, including AI-assisted design and prototyping.\n\nRequirements\n\n• 5+ years of UX/UI design experience, focused on ecommerce websites and landing pages\n\n• Hands-on CRO experience: you've designed tests, read the results and can point to conversion impact\n\n• Shopify knowledge, including themes, sections, metafields/objects, common apps and how designs get built\n\n• Advanced Figma skills: auto layout, variants, components, tokens and prototyping\n\n• Agency or multi-client experience\n\n• A portfolio showing process and shipped ecommerce work, ideally with results\n\n• DTC or CPG brand experience (supplements, beverage, beauty, wellness) preferred\n\n• Working knowledge of HTML, CSS and JavaScript preferred\n\n• Familiarity with GA4, heatmaps, session recordings and A/B testing tools such as Intelligems, Hotjar or Microsoft Clarity\n\n• Experience with landing page builders and direct-response page structure\n\n• AI proficiency a plus: experience using AI tools for design, prototyping or front-end code (e.g. Claude, Codex, Figma AI)\n\nWho you are\n\n• A designer who measures good design by how it performs\n\n• Opinionated, and able to defend a point of view with rationale and data\n\n• Comfortable presenting to clients and senior stakeholders\n\n• Fast, organized and able to run several projects at once\n\n• Detail-obsessed through QA and launch\n\n• A clear communicator with developers, strategists and copywriters\n\n• Generous with feedback and interested in mentoring other designers\n\n• Curious about new tools and quick to put them to work\n\nTop Reasons You’ll Love It Here:\n\n• Accelerated career growth and leadership opportunities.\n\n• Direct mentorship and collaboration with senior leaders across departments.\n\n• A talented, supportive, and passionate team that loves what we do.\n\n• Competitive benefits including 100% paid Medical, Dental, Vision, STD, LTD, and Life insurance.\n\n• 401K with company match.\n\n• Generous PTO and holidays, plus a day off during your birthday week!",
+   "description": "About Skipify\nSkipify is a fintech company based in San Francisco, California whose mission is to connect people to the merchants and financial products they trust and love through innovative, reliable, and secure digital experiences that feel more like magic than software. Built in partnership with the world's largest financial institutions, acquirers and card networks, Skipify's Commerce Identity Cloud helps merchants significantly boost approval and conversion rates by minimizing friction and abandonment at checkout.\n\nSkipify has been recognized as a Fast Company Best Workplace for Innovators, Top 100 Financial Technology Company, \"The Future of Payment Infrastructure\" by Money20/20, and a CB Insights Retail Tech 100 honoree. Skipify is backed by some of the world's leading fintech and commerce enablement investors, including Samsung NEXT, Amex Ventures, Synchrony Ventures, Point72, Flourish Ventures, and Worldpay to name a few.\n\nAbout the role\nThis role will have cross functional impact, shaping the story we share with customers and influencing product development through the user experience. As a core member of our team, you will report to our EVP of Product and Go to Market, while working closely with the CEO to shape high-stakes slide decks that win over partners and customers. Beyond the product, you own the company’s \"narrative assets\"—from the corporate website to product mockups and demos, having a direct impact on Skipify’s success.\n\nKey Responsibilities\nStrategic Narrative & Sales Enablement\n\n• Product Storytelling: Create compelling, visual slide decks that articulate the product’s value proposition for executive-level meetings, partners, and customers.\n• Functional Demos: Build and maintain high-fidelity demos that showcase \"the future of the product\" to external stakeholders and early adopters.\n• Executive Collaboration: Support the CEO and Executive Team in visualizing new features and business opportunities before they hit the development queue.\nBrand & Digital Presence\n\n• Website Ownership: Manage the company website, ensuring it is geared toward our target audience and remains updated with our latest product evolution.\n• Cohesive Brand Identity: Maintain visual and messaging consistency across the product interface, the marketing site, and all external partner-facing collateral.\nUX Design & Engineering Partnership\n\n• Experience Architecture: Work closely with the Product Lead to map out user journeys, wireframes, and high-level UX flows that align with our strategic goals.\n• Technical Collaboration: Partner with the Lead Engineer to design functionality that is technically feasible, scalable, and high-performing.\n• Figma Prototyping: Own the Figma workspace, creating pixel-perfect mockups and interactive demos that serve as the \"blueprints\" for the engineering team.\n• Design-to-Dev Handoff: Ensure a seamless transition from design to code by providing clear specifications, assets, and real-time support during the build phase.\n\nWho You Are\n\n• The Bridge: You can speak \"Business\" with the CEO, \"Strategy\" with the Product Lead, and \"Technical Specs\" with the Lead Engineer.\n• Visual Communicator: You believe a great slide deck or a clean mockup is a powerful sales tool, not just a design task.\n• Startup-Minded: You thrive in ambiguity and are comfortable pivoting from a high-level UX workshop to updating a landing page in the same afternoon.\n• Master of Figma: You don't just make things look pretty; you build organized, scalable component libraries and prototypes that feel like real software.\n• 5-8 years experience in design, ideally working on fintech products and digital platforms with deep knowledge of the payments industry, including competitive landscape, market trends, and evolving merchant needs\n\n• Exceptional communication skills, with a demonstrated ability to influence internal and external stakeholders.\n• Ability to work from our New York office 2-3 days per week\n\nNon-Negotiables\n\n• You exemplify Skipify values - you have a positive mindset, embrace feedback, and are accountable for what you do.\n• You take pride in what you do and who you do it with.\n• You go the extra mile and get things done the right way, with a collaborative spirit that brings others along with you to win together.\n• You bring your A-game - striving to do your best work; the kind that raises the bar and up-levels those around you.\n\nBenefits\n\n• Competitive Salary, with a target range of $140,000-$180,000, depending on candidate experience.\n• 4 weeks accrued time off, plus additional time off for illness, bereavement, natural-disaster, and jury duty.\n• 90% coverage of health, dental, vision for Employees and dependents\n• Wellness reimbursement USD 125 / month\n• 401k platform\n• USD 500 home office set up reimbursement\n• Parental leave policy [within first year of welcoming a child]\n• Flexible WFH policy",
    "pay": {
-    "summary": "$90K–$110K",
+    "summary": "$140K–$180K",
     "ranges": [
      {
-      "min": 90000,
-      "max": 110000,
+      "min": 140000,
+      "max": 180000,
       "label": "",
       "hourly": false,
       "period": "year",
-      "text": "$90K–$110K",
-      "annualMin": 90000,
-      "annualMax": 110000
+      "text": "$140K–$180K",
+      "annualMin": 140000,
+      "annualMax": 180000
      }
     ],
     "picked": {
-     "min": 90000,
-     "max": 110000,
+     "min": 140000,
+     "max": 180000,
      "label": "",
      "hourly": false,
      "period": "year",
-     "text": "$90K–$110K",
-     "annualMin": 90000,
-     "annualMax": 110000
+     "text": "$140K–$180K",
+     "annualMin": 140000,
+     "annualMax": 180000
     }
    },
-   "applyUrl": "https://jobs.ashbyhq.com/lunar-solar-group/d1c10e11-84c7-4512-ade1-3ec8c0955d31/application",
+   "applyUrl": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
    "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "stretch",
-   "score": 83,
+   "track": "product",
+   "score": 87,
    "reasons": [
-    "Remote",
+    "NYC area",
     "E-commerce",
     "Growth / CRO",
     "Design systems",
     "Prototyping",
-    "Consumer",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "ats": "Ashby",
-   "company": "Reacher",
-   "title": "Product Designer",
-   "location": "Los Angeles / Remote",
-   "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
-   "postedAt": "2026-12-03T06:35:00.077+00:00",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Location: Los Angeles (HQ), or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we’re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. The Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe’re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It’s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe’re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You’ll be the second person on our team who does both product and design end to end. This is not a “hand off a Figma file and wait” role. You’ll design the experience and prototype in code to move from idea to working product in days. You’ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You’ll Do\n\n• Own the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\n• Talk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\n• Prototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\n• Open front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\n• Use Claude Code and AI native workflows to extend what one person can build and ship.\n\n• Help shape product direction and priorities alongside the founders.\n\nWhat We’re Looking For\n\n• 3-5+ years of product design experience minimum in a full-time or freelance role.\n\n• A strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you’ve built.\n\n• Excellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\n• You design and code. You’re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\n• You actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\n• You care about the data and how design drives the business goal, not just how something looks.\n\n• AI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\n• You ship fast and stay in motion. You’d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\n• Comfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\n\n• Experience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ecommerce tooling.\n\n• Experience as an early or founding designer at a startup.\n\n• A track record of building and shipping side projects or products of your own.\n\nWhy Join Us\n\n• Own a whole product surface across our brand and creator experiences, not a slice of one, with the founders in the room.\n\n• Small, fast team where design, product, and engineering work together tightly.\n\n• Work on the creator economy at a real inflection point, with paying users and momentum today.\n\n• AI native from the ground up. You’ll build with the best tools available, not fight legacy processes.\n\n• Los Angeles (HQ), Remote US or Canada.\n\nHow to Apply\nSend us your portfolio and, most importantly, links to products you’ve built or designed, in our space or outside it, that you’re proud of. Tell us what your role was and what happened as a result. We care far more about what you’ve shipped than a polished resume.",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6/application",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "product",
-   "score": 86,
-   "reasons": [
-    "Remote",
-    "E-commerce",
-    "Prototyping",
-    "Consumer",
-    "5+ yrs"
+    "8+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -1539,121 +1651,6 @@
     "5+ yrs"
    ],
    "repostOf": "2026-12-05T15:26:10.000Z",
-   "baseline": false
-  },
-  {
-   "key": "rp:skipify-jobs:6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "ats": "Rippling",
-   "company": "Skipify Jobs",
-   "title": "Product Designer",
-   "location": "New York, NY",
-   "url": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "setup": {
-    "type": "Hybrid",
-    "days": 3,
-    "fixedDays": [],
-    "summary": "Hybrid · 3 days in office",
-    "guessed": false
-   },
-   "description": "About Skipify\nSkipify is a fintech company based in San Francisco, California whose mission is to connect people to the merchants and financial products they trust and love through innovative, reliable, and secure digital experiences that feel more like magic than software. Built in partnership with the world's largest financial institutions, acquirers and card networks, Skipify's Commerce Identity Cloud helps merchants significantly boost approval and conversion rates by minimizing friction and abandonment at checkout.\n\nSkipify has been recognized as a Fast Company Best Workplace for Innovators, Top 100 Financial Technology Company, \"The Future of Payment Infrastructure\" by Money20/20, and a CB Insights Retail Tech 100 honoree. Skipify is backed by some of the world's leading fintech and commerce enablement investors, including Samsung NEXT, Amex Ventures, Synchrony Ventures, Point72, Flourish Ventures, and Worldpay to name a few.\n\nAbout the role\nThis role will have cross functional impact, shaping the story we share with customers and influencing product development through the user experience. As a core member of our team, you will report to our EVP of Product and Go to Market, while working closely with the CEO to shape high-stakes slide decks that win over partners and customers. Beyond the product, you own the company’s \"narrative assets\"—from the corporate website to product mockups and demos, having a direct impact on Skipify’s success.\n\nKey Responsibilities\nStrategic Narrative & Sales Enablement\n\n• Product Storytelling: Create compelling, visual slide decks that articulate the product’s value proposition for executive-level meetings, partners, and customers.\n• Functional Demos: Build and maintain high-fidelity demos that showcase \"the future of the product\" to external stakeholders and early adopters.\n• Executive Collaboration: Support the CEO and Executive Team in visualizing new features and business opportunities before they hit the development queue.\nBrand & Digital Presence\n\n• Website Ownership: Manage the company website, ensuring it is geared toward our target audience and remains updated with our latest product evolution.\n• Cohesive Brand Identity: Maintain visual and messaging consistency across the product interface, the marketing site, and all external partner-facing collateral.\nUX Design & Engineering Partnership\n\n• Experience Architecture: Work closely with the Product Lead to map out user journeys, wireframes, and high-level UX flows that align with our strategic goals.\n• Technical Collaboration: Partner with the Lead Engineer to design functionality that is technically feasible, scalable, and high-performing.\n• Figma Prototyping: Own the Figma workspace, creating pixel-perfect mockups and interactive demos that serve as the \"blueprints\" for the engineering team.\n• Design-to-Dev Handoff: Ensure a seamless transition from design to code by providing clear specifications, assets, and real-time support during the build phase.\n\nWho You Are\n\n• The Bridge: You can speak \"Business\" with the CEO, \"Strategy\" with the Product Lead, and \"Technical Specs\" with the Lead Engineer.\n• Visual Communicator: You believe a great slide deck or a clean mockup is a powerful sales tool, not just a design task.\n• Startup-Minded: You thrive in ambiguity and are comfortable pivoting from a high-level UX workshop to updating a landing page in the same afternoon.\n• Master of Figma: You don't just make things look pretty; you build organized, scalable component libraries and prototypes that feel like real software.\n• 5-8 years experience in design, ideally working on fintech products and digital platforms with deep knowledge of the payments industry, including competitive landscape, market trends, and evolving merchant needs\n\n• Exceptional communication skills, with a demonstrated ability to influence internal and external stakeholders.\n• Ability to work from our New York office 2-3 days per week\n\nNon-Negotiables\n\n• You exemplify Skipify values - you have a positive mindset, embrace feedback, and are accountable for what you do.\n• You take pride in what you do and who you do it with.\n• You go the extra mile and get things done the right way, with a collaborative spirit that brings others along with you to win together.\n• You bring your A-game - striving to do your best work; the kind that raises the bar and up-levels those around you.\n\nBenefits\n\n• Competitive Salary, with a target range of $140,000-$180,000, depending on candidate experience.\n• 4 weeks accrued time off, plus additional time off for illness, bereavement, natural-disaster, and jury duty.\n• 90% coverage of health, dental, vision for Employees and dependents\n• Wellness reimbursement USD 125 / month\n• 401k platform\n• USD 500 home office set up reimbursement\n• Parental leave policy [within first year of welcoming a child]\n• Flexible WFH policy",
-   "pay": {
-    "summary": "$140K–$180K",
-    "ranges": [
-     {
-      "min": 140000,
-      "max": 180000,
-      "label": "",
-      "hourly": false,
-      "period": "year",
-      "text": "$140K–$180K",
-      "annualMin": 140000,
-      "annualMax": 180000
-     }
-    ],
-    "picked": {
-     "min": 140000,
-     "max": 180000,
-     "label": "",
-     "hourly": false,
-     "period": "year",
-     "text": "$140K–$180K",
-     "annualMin": 140000,
-     "annualMax": 180000
-    }
-   },
-   "applyUrl": "https://ats.rippling.com/skipify-jobs/jobs/6d93031a-9046-41a9-87af-71aea3c69bbe",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "product",
-   "score": 87,
-   "reasons": [
-    "NYC area",
-    "E-commerce",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "8+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "ab:geniusai:a0732d0d-73e0-4cfc-9593-41b8865b6324",
-   "ats": "Ashby",
-   "company": "Geniusai",
-   "title": "Product Designer - All Levels",
-   "location": "NYC / San Francisco",
-   "url": "https://jobs.ashbyhq.com/geniusai/a0732d0d-73e0-4cfc-9593-41b8865b6324",
-   "postedAt": "2026-11-30T02:12:34.044+00:00",
-   "setup": {
-    "type": "Hybrid",
-    "days": 4,
-    "fixedDays": [
-     "Tue",
-     "Thu"
-    ],
-    "summary": "Hybrid · 4 days in office (Tue, Thu)",
-    "guessed": false
-   },
-   "description": "About Genius AI\nGenius AI is building technology to help local businesses run themselves. Genius AI products do the admin work that keeps practitioners from the work they love and the people they serve. From GlossGenius to Reception, its products work 24/7 on busywork like booking, marketing, client management, finances, staff and inventory management, and more.\nGenius AI technology has saved businesses 106M in admin hours, earned them $2.0B in additional revenue, and facilitated more than 624M client touch points.\nAbout the Role\nAs a Product Designer, you'll play a defining role in shaping the future of our Core product experience, the scheduling, client management, team management, and payments infrastructure that powers businesses every day.\nThis is an opportunity to rethink how business software works in an AI-native world. You'll lead product strategy and design execution alongside Product and Engineering, transforming complex operational workflows into intelligent, intuitive experiences that feel effortless.\nYou'll help define how AI agents interact with our Core platform, how people collaborate with intelligent systems, and how we evolve from tools that businesses operate to products that actively run their businesses.\nYou must be commutable to our NYC headquarters or San Francisco office and will operate in a hybrid environment. We default to being in-office 3-4 days per week with required attendance on Tuesdays and Thursdays.\nWhat You’ll Do\n\n• Own the entire design process, from strategy to execution, of your product area\n\n• Design the Core experiences across web and mobile, from scheduling and client and team management to checkout and payments\n\n• Design how AI agents and business owners work together, including approvals, handoffs, transparency, and control\n\n• Own the end-to-end process for solving UX/UI design problems: ideate, conceptualize, test, and refine\n\n• Construct user flows, wireframes, and prototypes that effectively communicate design concepts, using AI tools to prototype and test faster\n\n• Lead user interviews with owners and their teams to understand how they run their days and inform product design strategy\n\n• Collaborate with product managers, software and QA engineers, customer success managers, and marketers, and partner with the teams building our AI agents and GlossDS, our design system\n\n• Deliver products that are recognized as the best in the industry by understanding Genius AI's strategic and competitive position\n\n• Take initiative in thinking of new ways our users can work with Genius AI\n\nWhat We’re Looking For \n\n• 5+ years of experience in a Product Design role. Prior experience designing booking platforms, scheduling tools, team management, or financial/payment products is a strong plus\n\n• You’re an AI first designer. You understand different AI models, workflows and are constantly curious to learn and develop the next best way of working.\n\n• Passion for empowering service business owners to be successful; a high level of empathy for our customers and a strong desire to deeply understand their needs\n\n• Experience navigating ambiguous high-growth, fast-paced product-driven environments\n\nBenefits & Perks\n\n• Flexible PTO\n\n• Competitive health & dental insurance options, with premiums partially covered by GG\n\n• Fertility and adoption benefits via Carrot and Kindbody\n\n• Generous, fully-paid parental leave policy\n\n• 401k benefit - employees are eligible to contribute starting day 1 of employment\n\n• Professional Development - employees receive a yearly stipend for approved learning and educational-related expenses\n\n• Pre-tax commuter benefits\n\n• Dependent Care FSA\n\n• Team Bonding: As a distributed team, being able to build meaningful bonds both virtually and in person is incredibly important to us! We are constantly evaluating how we accomplish this and currently, teams are given opportunities to gather in person throughout the year\n\nAt Genius AI, we celebrate our differences and are committed to creating a workplace where all employees feel supported and empowered to do their best work. We believe this benefits not only our employees but our product, customers, and community as well. Genius AI is proud to be an Equal Opportunity and Affirmative Action Employer.\nPersonal Information: Notice at Collection for Employees and Applicants\nAgency Submissions\nIf a resume or applicant is submitted to Genius AI by a third party without a signed search agreement in place, it will become the property of Genius AI and no fee will be paid, irrespective of whether the candidate is hired.\nGenius AI may use automated tools, including artificial intelligence and machine learning systems (AI Tools), to assist in evaluating applicants’ qualifications and fitness for the position. These AI Tools may be used alongside human review during one or more stages of the recruiting process, including application screening, skills assessments, and interviewing. No final hiring decision will be made solely by AI Tools without human oversight.",
-   "pay": {
-    "summary": "$150K–$280K",
-    "ranges": [
-     {
-      "min": 150000,
-      "max": 280000,
-      "label": "",
-      "hourly": false,
-      "period": "year",
-      "text": "$150K–$280K",
-      "annualMin": 150000,
-      "annualMax": 280000
-     }
-    ],
-    "picked": {
-     "min": 150000,
-     "max": 280000,
-     "label": "",
-     "hourly": false,
-     "period": "year",
-     "text": "$150K–$280K",
-     "annualMin": 150000,
-     "annualMax": 280000
-    }
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/geniusai/a0732d0d-73e0-4cfc-9593-41b8865b6324/application",
-   "firstSeen": "2026-12-08T17:35:56.025Z",
-   "track": "product",
-   "score": 67,
-   "reasons": [
-    "NYC area",
-    "4 days in office",
-    "E-commerce",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "5+ yrs"
-   ],
-   "repostOf": null,
    "baseline": false
   }
  ]
