@@ -1,11 +1,78 @@
 {
- "updated": "2026-12-28T23:40:36.557Z",
+ "updated": "2026-12-29T04:58:42.867Z",
  "boards": 101,
  "failures": [
-  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
-  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429"
+  "workday/tiaa|wd1|Search|TIAA: 429",
+  "workday/horizonmedia|wd1|CareerOpportunities|Horizon Media: 429",
+  "workday/iheartmedia|wd5|External_iHM|iHeartMedia: 429",
+  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429",
+  "workday/autonation|wd5|careers|AutoNation: 429",
+  "workday/cvshealth|wd1|cvs_health_careers|CVS Health: 429",
+  "workday/uslbm|wd1|uslbm|US LBM: 429",
+  "Workday detail wd:dentsuaegis:R1136814: 429",
+  "Workday detail wd:dentsuaegis:R1107197: 429",
+  "Workday detail wd:dentsuaegis:R1123096: 429",
+  "Workday detail wd:dentsuaegis:R1128045: 429",
+  "Workday detail wd:dentsuaegis:R1132736: 429",
+  "Workday detail wd:dentsuaegis:R1139193: 429"
  ],
  "jobs": [
+  {
+   "key": "hm:https://himalayas.app/companies/curinos/jobs/senior-designer-ux",
+   "ats": "Himalayas",
+   "company": "Informa Group Plc.",
+   "title": "Senior Designer (UX)",
+   "location": "Remote · Canada, United States",
+   "url": "https://himalayas.app/companies/curinos/jobs/senior-designer-ux?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/curinos/jobs/senior-designer-ux",
+   "postedAt": "2026-11-19T16:59:37.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Curinos empowers financial institutions to put customers at the center of every decision. Our AI-first platform transforms proprietary data, advanced analytics and deep financial services expertise into timely recommendations - delivered right where teams work. The result: confident decisions, stronger customer relationships, and lasting, profitable growth.\n\nCurinos operates under a hybrid modality and has office locations in New York, Chicago, Boston, Seattle, Chicago, and Toronto. This role is open to remote candidates based in the United States or Canada and able to travel as needed.\n\nJob Description\n\nCurinos is seeking a Senior Designer (UX) to join our growing UX chapter within the Product & Technology organization. This individual will play a critical role in shaping user experiences across our product portfolio by leading design e orts within cross-functional product teams. Working closely with Product Managers and Engineers, this designer will bring a strong user-centered mindset to complex, data-driven products - balancing strategic thinking with hands-on execution. Reporting to the Director of User Experience, this role emphasizes deep craft, collaboration, and influence, helping ensure that UX is a core driver of product quality and business impact.\n\nResponsibilities\n\n• Champion user-centered design\n\n• Advocate for user needs by leveraging research, data, and feedback\n\n• Plan and conduct user research and usability testing (in partnership with stakeholders where applicable)\n\n• Iterate on designs based on insights, product analytics, and experimentation\n\n• Own and deliver high-quality product design\n\n• Lead end-to-end UX design for key product areas - from discovery through delivery and iteration\n\n• Translate complex data and workflows into intuitive, effective user experiences\n\n• Produce high-quality deliverables including flows, wireframes, prototypes, and final UI designs\n\n• Collaborate within empowered product teams\n\n• Partner closely with Product Managers and Engineers to shape product direction and priorities\n\n• Contribute to product discovery, helping define problems and validate solutions early\n\n• Ensure design feasibility and support high-quality implementation\n\n• Influence product strategy\n\n• Bring strong UX perspective into roadmap discussions and product decisions\n\n• Identify opportunities to improve usability, efficiency, and overall experience quality\n\n• Balance user needs with business goals and technical constraints\n\n• Contribute to design systems and standards\n\n• Apply and evolve design systems, patterns, and UX best practices\n\n• Promote consistency, accessibility, and scalability across products\n\n• Help define and improve design workflows and team practices\n\n• Mentor and elevate design craft\n\n• Provide guidance and feedback to other designers\n\n• Share knowledge, best practices, and design thinking approaches\n\n• Contribute to a strong, collaborative UX culture\n\n• Drive continuous improvement and innovation\n\n• Stay current with UX trends, tools, and emerging technologies\n\n• Bring new ideas and approaches to improve products and processes\n\n• Advocate for quality, simplicity, and meaningful design\n\nSalary Range: $140,000 - $150,000 (plus bonus)\n\nQualifications\n\n• 6+ years of UX design experience\n\n• Strong portfolio demonstrating end-to-end product design\n\n• Experience working in cross-functional product teams\n\n• Experience with complex, data-heavy or B2B/SaaS products preferred\n\n• Strong systems thinking and interaction design skills\n\nWhy work at Curinos?\n\n• Competitive benefits, including a range of Financial, Health and Lifestyle benefits to choose from\n\n• Flexible working options, including home working, flexible hours and part time options, depending on the role requirements – please ask!\n\n• Competitive annual leave, floating holidays, volunteering days and a day off for your birthday!\n\n• Learning and development tools to assist with your career development\n\n• Work with industry leading Subject Matter Experts and specialist products\n\n• Regular social events and networking opportunities\n\n• Collaborative, supportive culture, including an active DE&I program\n\n• Employee Assistance Program which provides expert third-party advice on wellbeing, relationships, legal and financial matters, as well as access to counselling services\n\nApplying:\n\nWe know that sometimes the 'perfect candidate' doesn't exist, and that people can be put off applying for a job if they don't meet all the requirements. If you're excited about working for us and have relevant skills or experience, please go ahead and apply. You could be just what we need!\n\nIf you need any adjustments to support your application, such as information in alternative formats, special requirements to access our buildings or adjusted interview formats please contact us at and we’ll do everything we can to help.\n\nInclusivity at Curinos:\n\nWe believe strongly in the value of diversity and creating supportive, inclusive environments where our colleagues can succeed.  As such, Curinos is proud to be an Equal Opportunity Employer. We do not discriminate on the basis of race, color, ancestry, national origin, religion, or religious creed, mental or physical disability, medical condition, genetic information, sex (including pregnancy, childbirth, and related medical conditions), sexual orientation, gender identity, gender expression, age, marital status, military or veteran status, citizenship, or other protected characteristics.\n\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "$140K–$150K",
+    "ranges": [
+     {
+      "min": 140000,
+      "max": 150000,
+      "label": "",
+      "hourly": false,
+      "period": "year",
+      "text": "$140K–$150K",
+      "annualMin": 140000,
+      "annualMax": 150000
+     }
+    ],
+    "picked": {
+     "min": 140000,
+     "max": 150000,
+     "label": "",
+     "hourly": false,
+     "period": "year",
+     "text": "$140K–$150K",
+     "annualMin": 140000,
+     "annualMax": 150000
+    }
+   },
+   "applyUrl": "https://himalayas.app/companies/curinos/jobs/senior-designer-ux?utm_source=api",
+   "firstSeen": "2026-12-27T08:17:01.238Z",
+   "track": "digital",
+   "score": 80,
+   "reasons": [
+    "Remote",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "6+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
   {
    "key": "hm:https://himalayas.app/companies/safetywing/jobs/product-designer-january-2027",
    "ats": "Himalayas",
@@ -1062,6 +1129,68 @@
    "baseline": false
   },
   {
+   "key": "wd:dentsuaegis:R1128045",
+   "ats": "Workday",
+   "company": "Dentsu",
+   "title": "Senior Designer, Growth",
+   "location": "New York",
+   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
+   "postedAt": "2026-12-04T04:58:42.867Z",
+   "setup": {
+    "type": "On-site",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Setup not stated, likely office-based",
+    "guessed": true
+   },
+   "description": "",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
+   "firstSeen": "2026-12-10T06:11:19.145Z",
+   "track": "digital",
+   "score": 57,
+   "reasons": [
+    "NYC area"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "wd:dentsuaegis:R1132736",
+   "ats": "Workday",
+   "company": "Dentsu",
+   "title": "Senior UI / UX Designer",
+   "location": "USA-Remote-Maryland",
+   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/USA-Remote-Maryland/Senior-UI---UX-Designer_R1132736",
+   "postedAt": "2026-11-29T04:58:42.867Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/USA-Remote-Maryland/Senior-UI---UX-Designer_R1132736",
+   "firstSeen": "2026-12-10T06:11:19.145Z",
+   "track": "stretch",
+   "score": 55,
+   "reasons": [
+    "Remote"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "hm:https://himalayas.app/companies/noctyra/jobs/web-designer",
    "ats": "Himalayas",
    "company": "Noctyra",
@@ -1164,6 +1293,81 @@
    "baseline": false
   },
   {
+   "key": "ab:quo:53c8fc5d-e301-435a-a760-fbe431e17e62",
+   "ats": "Ashby",
+   "company": "Quo",
+   "title": "Product Designer, Growth",
+   "location": "Remote - United States & Canada",
+   "url": "https://jobs.ashbyhq.com/quo/53c8fc5d-e301-435a-a760-fbe431e17e62",
+   "postedAt": "2026-11-19T17:21:41.717+00:00",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "Small businesses represent 99.9% of all companies, yet they're still forced to choose between clunky, outdated enterprise phone systems or their personal phones. This multi-billion dollar market has been overlooked for decades, left to cobble together solutions that slow them down instead of helping them grow.\n \nQuo is changing that. We bring calls, texts, and customer information together into one easy-to-use, AI-powered platform. We're not just building a phone system. We're setting a new standard for how businesses connect with their customers.\n \nDriven by our values, we move fast, build with determination, and obsess over delivering value to the businesses that have been underserved for far too long.\n \nToday, Quo is trusted by more than 120,000 companies and rated #1 in customer satisfaction on G2. We're backed by Y Combinator, Tiger Global, Craft Ventures, Slow Ventures, and other top-tier investors. It's safe to say we're onto something big.\nAbout the role\n\nQuo is a product-led business, which means our product is the funnel. How someone signs up, what they do in their first ten minutes, and why they decide to upgrade are all design problems — and getting them right is one of the biggest levers we have.\nWe’re looking for a growth product designer to take this head on. Working in close partnership with our Growth PM, you’ll design across the entire funnel — the moments where a curious visitor becomes a paying customer, and a paying customer becomes a bigger one. This is a role for someone who thinks commercially as naturally as they think visually, who’s comfortable living in data and experiment results, and who shows up as a genuine thought partner on what to build, not just how it should look.\n\nSome of the things you’ll do:\n\n• Design Quo’s core growth surfaces end to end, from signup, onboarding, and activation to upgrade flows and in-product expansion moments\n\n• Partner closely with our Growth PM to help shape the roadmap, contributing your perspective on where the biggest opportunities sit and what’s worth testing next\n\n• Dig into funnel data and customer research to find friction, translating what you learn into impactful design solutions\n\n• Design and run experiments alongside Product and Engineering, treating each one as a way to learn rather than just a way to win\n\n• Balance commercial outcomes with customer experience, knowing that a short-term conversion lift that erodes the brand isn’t a win\n\n• Prototype concepts in code when it’s more effective than static mocks, using tools like Claude Code to validate ideas early and often\n\n• Contribute to the design system and help improve patterns that growth surfaces share with the rest of the product\n\n• Give and seek out feedback, participate in critiques, and help raise the quality and craft bar for the whole design team\n\nAbout you\n\n• 4+ years of product design experience, with a strong portfolio showing depth in growth, activation, and conversion work for PLG motions and self-serve products\n\n• Genuine commercial fluency, understanding funnels, activation metrics, retention, and pricing, and able to hold a real conversation about the business decision behind a design\n\n• Comfort working with quantitative data, from reading dashboards and analyzing funnel drop-off, to designing experiments and interpreting results honestly\n\n• Strong craft and attention to detail across user experience, interface, interaction, and visual design\n\n• Proven ability to partner closely with engineering, articulating the reasoning behind design decisions and navigating technical constraints early\n\n• Demonstrated understanding of the importance of keeping things simple, and ensuring that nothing gets in the way of the customer experience and value\n\nNice to have:\n\n• Familiarity with experimentation tooling and analytics/data platforms\n\n• UX copywriting instincts, especially for conversion-oriented microcopy\n\nCompensation\n\nThe annual base salary range for this position is as follow, plus equity and benefits:\n\n• SF Bay Area, Los Angeles, Seattle, Portland, Boston, New York, and Washington, DC Metro: $150,700 - $177,300 USD\n\n• All other US Locations: $135,700 - $159,600 USD\n\n• Canada: $140,700 - $165,500 CAD\n\nThe ranges displayed reflect the target for new hire salaries, and within each range, individual pay is determined by your skills and experience, as well as relevant education. Your recruiter can share more and answer questions about the specific salary range during the hiring process.\nSalary is just one component of Quo’s total compensation package. Your total rewards package will include equity, extensive medical coverage, a monthly lifestyle stipend, and a flexible PTO policy.\nWho we are\n \nWe're a remote-first company with a culture of trust, autonomy, and action. As we rapidly grow, we're intentionally building communities in a handful of hub cities while continuing to hire great talent wherever they happen to live. If you're looking for a place to do your best work, we'd love to hear from you.\n \nAnd remember, there's no such thing as a 'perfect' candidate. We're looking for optimists with grit and determination, who are excited to face the challenges of a growing startup. Quo is the type of company where you can grow, and we encourage you to apply for this role even if you don't think you meet all the requirements.\n \nWe are committed to creating an inclusive and diverse work environment. It is important that you are able to bring your authentic self to work every day. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status. #LI-Remote #PostLI",
+   "pay": {
+    "summary": "$151K–$177K (New York)",
+    "ranges": [
+     {
+      "min": 150700,
+      "max": 177300,
+      "label": "New York",
+      "hourly": false,
+      "period": "year",
+      "text": "$151K–$177K",
+      "annualMin": 150700,
+      "annualMax": 177300
+     },
+     {
+      "min": 135700,
+      "max": 159600,
+      "label": "All Other US Locations",
+      "hourly": false,
+      "period": "year",
+      "text": "$136K–$160K",
+      "annualMin": 135700,
+      "annualMax": 159600
+     },
+     {
+      "min": 140700,
+      "max": 165500,
+      "label": "",
+      "hourly": false,
+      "period": "year",
+      "text": "$141K–$166K",
+      "annualMin": 140700,
+      "annualMax": 165500
+     }
+    ],
+    "picked": {
+     "min": 150700,
+     "max": 177300,
+     "label": "New York",
+     "hourly": false,
+     "period": "year",
+     "text": "$151K–$177K",
+     "annualMin": 150700,
+     "annualMax": 177300
+    }
+   },
+   "applyUrl": "https://jobs.ashbyhq.com/quo/53c8fc5d-e301-435a-a760-fbe431e17e62/application",
+   "firstSeen": "2026-12-09T02:55:06.610Z",
+   "track": "product",
+   "score": 85,
+   "reasons": [
+    "Remote",
+    "Growth / CRO",
+    "Design systems",
+    "Prototyping",
+    "4+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "ab:reacher:79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
    "ats": "Ashby",
    "company": "Reacher",
@@ -1251,81 +1455,6 @@
     "Prototyping",
     "Consumer",
     "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "ab:quo:53c8fc5d-e301-435a-a760-fbe431e17e62",
-   "ats": "Ashby",
-   "company": "Quo",
-   "title": "Product Designer, Growth",
-   "location": "Remote - United States & Canada",
-   "url": "https://jobs.ashbyhq.com/quo/53c8fc5d-e301-435a-a760-fbe431e17e62",
-   "postedAt": "2026-11-19T17:21:41.717+00:00",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Small businesses represent 99.9% of all companies, yet they're still forced to choose between clunky, outdated enterprise phone systems or their personal phones. This multi-billion dollar market has been overlooked for decades, left to cobble together solutions that slow them down instead of helping them grow.\n \nQuo is changing that. We bring calls, texts, and customer information together into one easy-to-use, AI-powered platform. We're not just building a phone system. We're setting a new standard for how businesses connect with their customers.\n \nDriven by our values, we move fast, build with determination, and obsess over delivering value to the businesses that have been underserved for far too long.\n \nToday, Quo is trusted by more than 120,000 companies and rated #1 in customer satisfaction on G2. We're backed by Y Combinator, Tiger Global, Craft Ventures, Slow Ventures, and other top-tier investors. It's safe to say we're onto something big.\nAbout the role\n\nQuo is a product-led business, which means our product is the funnel. How someone signs up, what they do in their first ten minutes, and why they decide to upgrade are all design problems — and getting them right is one of the biggest levers we have.\nWe’re looking for a growth product designer to take this head on. Working in close partnership with our Growth PM, you’ll design across the entire funnel — the moments where a curious visitor becomes a paying customer, and a paying customer becomes a bigger one. This is a role for someone who thinks commercially as naturally as they think visually, who’s comfortable living in data and experiment results, and who shows up as a genuine thought partner on what to build, not just how it should look.\n\nSome of the things you’ll do:\n\n• Design Quo’s core growth surfaces end to end, from signup, onboarding, and activation to upgrade flows and in-product expansion moments\n\n• Partner closely with our Growth PM to help shape the roadmap, contributing your perspective on where the biggest opportunities sit and what’s worth testing next\n\n• Dig into funnel data and customer research to find friction, translating what you learn into impactful design solutions\n\n• Design and run experiments alongside Product and Engineering, treating each one as a way to learn rather than just a way to win\n\n• Balance commercial outcomes with customer experience, knowing that a short-term conversion lift that erodes the brand isn’t a win\n\n• Prototype concepts in code when it’s more effective than static mocks, using tools like Claude Code to validate ideas early and often\n\n• Contribute to the design system and help improve patterns that growth surfaces share with the rest of the product\n\n• Give and seek out feedback, participate in critiques, and help raise the quality and craft bar for the whole design team\n\nAbout you\n\n• 4+ years of product design experience, with a strong portfolio showing depth in growth, activation, and conversion work for PLG motions and self-serve products\n\n• Genuine commercial fluency, understanding funnels, activation metrics, retention, and pricing, and able to hold a real conversation about the business decision behind a design\n\n• Comfort working with quantitative data, from reading dashboards and analyzing funnel drop-off, to designing experiments and interpreting results honestly\n\n• Strong craft and attention to detail across user experience, interface, interaction, and visual design\n\n• Proven ability to partner closely with engineering, articulating the reasoning behind design decisions and navigating technical constraints early\n\n• Demonstrated understanding of the importance of keeping things simple, and ensuring that nothing gets in the way of the customer experience and value\n\nNice to have:\n\n• Familiarity with experimentation tooling and analytics/data platforms\n\n• UX copywriting instincts, especially for conversion-oriented microcopy\n\nCompensation\n\nThe annual base salary range for this position is as follow, plus equity and benefits:\n\n• SF Bay Area, Los Angeles, Seattle, Portland, Boston, New York, and Washington, DC Metro: $150,700 - $177,300 USD\n\n• All other US Locations: $135,700 - $159,600 USD\n\n• Canada: $140,700 - $165,500 CAD\n\nThe ranges displayed reflect the target for new hire salaries, and within each range, individual pay is determined by your skills and experience, as well as relevant education. Your recruiter can share more and answer questions about the specific salary range during the hiring process.\nSalary is just one component of Quo’s total compensation package. Your total rewards package will include equity, extensive medical coverage, a monthly lifestyle stipend, and a flexible PTO policy.\nWho we are\n \nWe're a remote-first company with a culture of trust, autonomy, and action. As we rapidly grow, we're intentionally building communities in a handful of hub cities while continuing to hire great talent wherever they happen to live. If you're looking for a place to do your best work, we'd love to hear from you.\n \nAnd remember, there's no such thing as a 'perfect' candidate. We're looking for optimists with grit and determination, who are excited to face the challenges of a growing startup. Quo is the type of company where you can grow, and we encourage you to apply for this role even if you don't think you meet all the requirements.\n \nWe are committed to creating an inclusive and diverse work environment. It is important that you are able to bring your authentic self to work every day. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status. #LI-Remote #PostLI",
-   "pay": {
-    "summary": "$151K–$177K (New York)",
-    "ranges": [
-     {
-      "min": 150700,
-      "max": 177300,
-      "label": "New York",
-      "hourly": false,
-      "period": "year",
-      "text": "$151K–$177K",
-      "annualMin": 150700,
-      "annualMax": 177300
-     },
-     {
-      "min": 135700,
-      "max": 159600,
-      "label": "All Other US Locations",
-      "hourly": false,
-      "period": "year",
-      "text": "$136K–$160K",
-      "annualMin": 135700,
-      "annualMax": 159600
-     },
-     {
-      "min": 140700,
-      "max": 165500,
-      "label": "",
-      "hourly": false,
-      "period": "year",
-      "text": "$141K–$166K",
-      "annualMin": 140700,
-      "annualMax": 165500
-     }
-    ],
-    "picked": {
-     "min": 150700,
-     "max": 177300,
-     "label": "New York",
-     "hourly": false,
-     "period": "year",
-     "text": "$151K–$177K",
-     "annualMin": 150700,
-     "annualMax": 177300
-    }
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/quo/53c8fc5d-e301-435a-a760-fbe431e17e62/application",
-   "firstSeen": "2026-12-09T02:55:06.610Z",
-   "track": "product",
-   "score": 85,
-   "reasons": [
-    "Remote",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "4+ yrs"
    ],
    "repostOf": null,
    "baseline": false
