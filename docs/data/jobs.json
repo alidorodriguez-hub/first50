@@ -1,18 +1,66 @@
 {
- "updated": "2026-12-30T08:59:44.058Z",
+ "updated": "2026-12-30T16:56:06.213Z",
  "boards": 101,
  "failures": [
-  "lever/USMobile: The operation was aborted due to timeout",
+  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
   "workday/horizonmedia|wd1|CareerOpportunities|Horizon Media: 429",
-  "workday/iheartmedia|wd5|External_iHM|iHeartMedia: 429",
-  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429",
-  "workday/autonation|wd5|careers|AutoNation: 429",
-  "workday/cvshealth|wd1|cvs_health_careers|CVS Health: 429",
-  "workday/uslbm|wd1|uslbm|US LBM: 429",
-  "Workday detail wd:dentsuaegis:R1107197: 429",
-  "Workday detail wd:dentsuaegis:R1139193: 429"
+  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429"
  ],
  "jobs": [
+  {
+   "key": "lv:USMobile:1b3564d8-9bdd-4c94-b59d-e0b4cb60c6cd",
+   "ats": "Lever",
+   "company": "USMobile",
+   "title": "Product Designer",
+   "location": "New York City",
+   "url": "https://jobs.lever.co/USMobile/1b3564d8-9bdd-4c94-b59d-e0b4cb60c6cd",
+   "postedAt": "2026-03-31T21:02:33.636Z",
+   "setup": {
+    "type": "Hybrid",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Hybrid · days not stated",
+    "guessed": false
+   },
+   "description": "US Mobile is building the future of wireless communication. The goal: one unified network open to any person and any device, worldwide. Connection without walls.\nWe’re getting there by empowering customers. All three major networks on one phone and one plan, plus home internet from Starlink. No lock-in. No commitments. Custom fit plans at every price point. 24/7 customer support with real people, empowered to help. We get real-time feedback from Reddit, surveys, and customer support informing product roadmaps and everything we do. It’s working — Consumer Reports named us the top-rated mobile carrier two years in a row.* \nAnd we’re building innovative systems that scale. A network agnostic tech stack. Agile, cross-functional teams built on trust and mutual respect. This work isn’t for everyone. If you work fast, flexibly, and collaboratively — without compromising standards — we want to hear from you.\nOur work this year is simplifying our web + mobile apps and main marketing page. We've partnered with a world-class design agency to produce Brand Guidelines as part of a significant rebrand investment. Product Design will build out new components across web, mobile, and marketing pages in support of a range of product and company initiatives.\nWe're looking for designers to maintain and advocate for consistent, high quality bar + culture; contribute to new components; lead the marketing page, web app, or ongoing core features. 3+ YOE tech startups, multiple shipped features, advocate for mindful design + efficient EPD process.\n\n\nYour work includes:\n• Experience working on consumer facing technology, fintech, or platform products.\n\n• Speciality in Visual & Interaction Design -- Creating new components and redesigned app for Mobile.\n\n• Core features: AI CS; Security; Growth; Roaming; Shop; UX improvements. Design these features with great IA & UX, working within an incomplete and undocumented design library.\n\n• New Desktop Web App (Rebranded components, UX upgrades).\n\n• New Marketing Pages (Rebranded components, IA, UX upgrades).\n\n• Contribute / Help Build New Design Library (web, mobile, marketing pages) post-rebrand.\n\n• Design Ops: Rituals and Culture to increase the velocity of the design team.\n\n• Design Culture: Rituals and Culture to increase mindful EPD collaboration.\n\nRequirements:\n• 3+ years experience as a Product Designer in a fast paced environment.\n\n• Autonomously advocate for real user needs, business strategy, and a consistent and easeful experience for users throughout the whole product lifecycle process.\n\n• Craft user-friendly, delightful experiences with a high bar for visual polish, information architecture, and cognitive load.\n\n• Explain pros / cons of ideas based on research, user data, or other reasoning. Vocal on strategy, biz acumen, and empathy for users. Estimate design time when tasked on multiple projects.\n\n• Autonomously ship features from 0 - 1 with high bar for IA, UX, UI, final visuals.\n\nBenefits and Perks:\n• Competitive Salary (NYC ONLY base $100k - 150k)\n\n• Gym reimbursement\n\n• Commute reimbursement\n\n• Flexible working hours\n\n• Subsidized health benefits (Medical, Dental, Vision)\n\n• Professional development stipend\n\n• Flexible time off\n\n• Cell phone service (up to $100/mo)\n\nThink you're a good fit? Apply here to learn more!\n",
+   "pay": {
+    "summary": "$100K–$150K",
+    "ranges": [
+     {
+      "min": 100000,
+      "max": 150000,
+      "label": "",
+      "hourly": false,
+      "period": "year",
+      "text": "$100K–$150K",
+      "annualMin": 100000,
+      "annualMax": 150000
+     }
+    ],
+    "picked": {
+     "min": 100000,
+     "max": 150000,
+     "label": "",
+     "hourly": false,
+     "period": "year",
+     "text": "$100K–$150K",
+     "annualMin": 100000,
+     "annualMax": 150000
+    }
+   },
+   "applyUrl": "https://jobs.lever.co/USMobile/1b3564d8-9bdd-4c94-b59d-e0b4cb60c6cd/apply",
+   "firstSeen": "2026-12-30T16:56:06.213Z",
+   "track": "product",
+   "score": 73,
+   "reasons": [
+    "NYC area",
+    "Growth / CRO",
+    "Consumer",
+    "3+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
   {
    "key": "hm:https://himalayas.app/companies/the-boutique-coo/jobs/brand-and-web-designer",
    "ats": "Himalayas",
@@ -381,6 +429,42 @@
     "Design systems",
     "Prototyping",
     "Consumer"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
+   "key": "hm:https://himalayas.app/companies/sourcing-unicorns/jobs/senior-ui-designer",
+   "ats": "Himalayas",
+   "company": "Sourcing Unicorns",
+   "title": "Senior UI Designer",
+   "location": "Remote · Spain, United States",
+   "url": "https://himalayas.app/companies/sourcing-unicorns/jobs/senior-ui-designer?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/sourcing-unicorns/jobs/senior-ui-designer",
+   "postedAt": "2026-12-17T04:59:21.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "About Us!\nAt Sourcing Unicorns, we recruit globally across the creative and experiential industry, always on the lookout for exceptional talent to bring bold ideas to life. For this opportunity, we’re proud to collaborate with the team at Fivestone Studios to find the unicorn, the one who will truly make a difference. Together, we ensure a smooth and human-centered hiring experience that reflects the studio’s vision.\nAbout Fivestone Studios!\nFivestone Studios is a Nashville-based creative media agency that an international clientele trust as their creative secret weapon. Our MO is taking on giants and make heroes of our clients through an impressive arsenal of strategy, design, digital media production & interactive technology capabilities.\nOur primary goal at Fivestone Studios is to make a space for creative warriors to grow, thrive and take on their own giants. We use our Five Stones as our lens for success and our foundation for a healthy culture: honor, bravery, vision, generosity and excellence. If you have a passion for teamwork, are willing to leave your ego at the door, and have a strong drive for creative excellence, we would love to talk.\nYour Mission\nWe’re looking for a Senior UI Designer to own the visual quality and consistency of our digital products. You’ll turn complex workflows into clear, intuitive interfaces and evolve the design system that supports them across multiple applications.\nYou’ll partner with UX Designers who lead research and user flows, bringing those flows to life through thoughtful typography, color, spacing, layout, and interaction. You’ll carry your designs from concept through developer handoff and work with engineers to make sure the details hold up in production.\nKey Responsibilities\nVisual Design\n\n• Design polished, pixel-accurate interfaces across multiple applications, from early concepts through developer handoff.\n\n• Use typography, color, spacing, and layout to make complex workflows easier to navigate.\n\nDesign Systems\n\n• Own the architecture of the Figma component library and build, maintain, and scale it across products.\n\n• Define and document design tokens, variables, component variants, and Auto Layout patterns so product squads can build consistent interfaces.\n\nPrototyping & Motion\n\n• Create interactive prototypes to communicate how interfaces should look and behave.\n\n• Define subtle micro-interactions and transitions that make the product feel responsive and refined.\n\nCollaboration & Mentorship\n\n• Work closely with UX Designers, Product Managers, and Front-End Engineers to develop feasible designs and support faithful implementation.\n\n• Participate in design reviews, give actionable feedback, and help teammates improve the visual quality of their work.\n\nRequirements\nJob Requirements\n\n•\nUI and visual product design experience. At least 5 years of experience specializing in UI or visual product design for digital products such as SaaS, consumer apps, or complex web platforms.\n\n•\nPortfolio. A live portfolio link is required with your application. Your work should demonstrate strong visual craft, clear typographic hierarchy, deliberate spacing, and a strong eye for contemporary UI design.\n\n•\nAdvanced Figma skills. Deep fluency in Auto Layout, Variables and design tokens, complex component variants, and developer handoff specifications.\n\n•\nDesign systems experience. A track record of contributing to or maintaining a scalable design system used across multiple products.\n\nNice to Have\n\n• Experience with motion design or advanced interactive prototyping in tools such as Rive or Figma.\nEngagement Opportunity\nThe collaboration will begin on a freelance basis and is a remote position.\nThank you for applying. We’re committed to an inclusive process and we welcome talent from all walks of life. We aim to review every application. Roles in experiential can be ultra-specialized; if it’s not a fit for this one, we may still flag your profile for future opportunities. Thanks for helping grow the Sourcing Unicorns talent ecosystem.\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://himalayas.app/companies/sourcing-unicorns/jobs/senior-ui-designer?utm_source=api",
+   "firstSeen": "2026-12-17T10:18:51.838Z",
+   "track": "digital",
+   "score": 75,
+   "reasons": [
+    "Remote",
+    "Design systems",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
    ],
    "repostOf": null,
    "baseline": false
@@ -994,62 +1078,6 @@
    "baseline": false
   },
   {
-   "key": "hm:https://himalayas.app/companies/zoominfo/jobs/web-designer-ai-native-mid-or-senior",
-   "ats": "Himalayas",
-   "company": "ZoomInfo",
-   "title": "Web Designer: AI-Native (Mid or Senior)",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/zoominfo/jobs/web-designer-ai-native-mid-or-senior?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/zoominfo/jobs/web-designer-ai-native-mid-or-senior",
-   "postedAt": "2026-12-10T16:27:38.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambition, you won’t just contribute. You’ll make things happen fast.\n\nLocation: Waltham, MA or Remote, US (EST zone preferred)\nZoomInfo's website is in the middle of a rebuild. We've shipped a new design system, a new homepage and a component library in code, and we're moving more of the site into a structured CMS so marketers can build pages without waiting on us.\nWe're hiring a senior designer who has gone all in on agentic coding and can own large parts of the site with little direction. You'll design in Figma or straight in code, then work with AI agents to ship it to production yourself, from sketch to merged pull request. You'll set the direction for the brand and the design system; build the AI workflows that let our demand gen, paid and SEO teams launch pages themselves inside guardrails you help define; and raise the bar for the rest of the web team.\nYou don't need an engineering background. Maybe you came up in Webflow or another visual builder, or you've always written a little code. What matters is that you now ship real production work with AI tools, and you know good output when you see it. Some people call this a design engineer. We care more about the work than the title. Apply even if you've never had the title.\nWhat you'll do\n\n• Own major parts of the site end to end, such as the landing page system or a content hub: set the approach, make the design calls and ship to production without sign-off on every decision.\n\n• Design and build new pages, sections and components end to end, with whatever mix of Figma, AI design tools, code or other tools gets you there best.\n\n• Run concept exploration with marketing leadership: new looks for the brand, shown as live prototypes rather than static frames.\n\n• Make the site more engaging: illustrations, data visualizations, product animations and interactive sections. You don't need to be an illustrator. You need the eye to direct AI image, motion and code tools, and the judgment to know when the result is good.\n\n• Push the design system forward: new visual directions, tokens and components, not just more of the current one. You'll work closely with our design system lead, who manages the system day to day.\n\n• Build Contentful content models and templates so non-technical teams can author at scale.\n\n• Build agent-assisted workflows: a marketer describes a page, an agent assembles it from real components, and anything missing becomes a PR for review.\n\n• Build AI skills and design workflows that take on the repetitive parts of design work, such as audits, QA and competitive research, so more of the team's time goes to the craft.\n\n• Sit with demand gen, paid search and SEO, find where they get stuck, and ship the fix. Measure your work by what they adopt.\n\n• Hold the quality bar on accessibility, performance and responsive behavior.\n\n• Work with our platform engineering team, who own hosting, forms, deploys and production release. You'll own what sits above that line.\n\n• Partner with marketing leadership on priorities, bring a point of view on what to build and why, and push back when something won't work.\n\n• Pair with and mentor the other designers on the team as they adopt agentic workflows, and help hold the system's quality bar. Turn what works into shared practices that make good design repeatable.\n\nWhat you'll bring\n\n•\n5+ years designing and shipping marketing websites, web products or design systems, including work you owned end to end rather than handed off.\n\n•\nA portfolio of live websites or design systems you designed and shipped yourself, with AI as a core part of how you built them. Show us the live work and how you got there.\n\n• Work that goes past clean layouts: visuals, motion or interactive moments people remember.\n\n• Strong visual judgment: typography, layout, spacing, motion. You can introduce a new look, not only extend an existing one.\n\n• Plenty of Figma experience. It's always available to you, but you won't be asked to design there first.\n\n•\nYou work at the leading edge of AI design and build tools (Claude Code, Claude Design, Ship Studio, Cursor, AI image and motion tools, or whatever beats them next month), and you know which one fits the job.\n\n• Enough front-end literacy to direct agents and check their work: components, layout, responsive behavior, basic state. React and Next.js familiarity helps. Deep engineering experience is not required.\n\n• Experience with a headless CMS or visual builder (Contentful, Sanity, Webflow or similar).\n\n• Comfort working inside an enterprise codebase with pull requests, code review, feature flags and shared components. We'll teach the specifics.\n\n• Clear writing. You'll explain trade-offs to marketers, engineers and leadership in the same week.\n\n• A track record of working independently: scoping your own work, making calls with incomplete information, and following through.\n\nNice to have\n\n• Experience building with agents, MCP servers or workflow automation.\n\n• B2B SaaS marketing site experience, especially landing page systems or experimentation.\n\n• Hands-on front-end skills (TypeScript, Tailwind) beyond what agents write for you.\n\n• Animation experience, built AI-first in SVG and CSS. Illustration or 3D skills are a bonus.\n\n• Experience leading or mentoring other designers.\n\n• Range beyond the web: brand, campaign, motion or video work.\n\nWhat success looks like\n\n•\nFirst 30 days: ship a real section to production and learn the design system and release process.\n\n•\nFirst 90 days: own one system end to end, such as the landing page system or a hub, with at least one marketing team building pages on it without help, and raise the team's visual bar.\n\n•\nFirst 6 months: a new visual direction in the system that you led, a measurable drop in pages that need a designer or developer to launch, and a regular voice in web planning with marketing leadership.\n\nActual compensation offered will be based on factors such as the candidate’s work location, qualifications, skills, experience and/or training. Your recruiter can share more information about the specific salary range for your desired work location during the hiring process. We want our employees and their families to thrive.\n\nIn addition to comprehensive benefits we offer holistic mind, body and lifestyle programs designed for overall well-being. Learn more about ZoomInfo benefits here.\n\nBelow is the US base salary for this position. Additional compensation such as Bonus, Commission, Equity and other benefits may also apply.\n\n$80,500—$126,500 USD\n\nAbout us:\n\nZoomInfo (NASDAQ: GTM), the all-in-one AI GTM platform, enables sales, marketing, and customer success teams to execute their go-to-market strategy with confidence. Powered by the industry's most comprehensive B2B data, including more than 100 million companies, 500 million contacts, and billions of signals, ZoomInfo delivers the intelligence, automation, and integrations that modern revenue teams need to identify, engage, and convert their best buyers.\n\nZoomInfo is committed to protecting your privacy when you apply for jobs with us. Please review our Job Applicant Privacy Notice for more details on how we handle your personal information.\n\nZoomInfo may use a software-based assessment as part of the recruitment process. More information about this tool, including the results of the most recent bias audit, is available here.\n\nZoomInfo is proud to be an equal opportunity employer, hiring based on qualifications, merit, and business needs, and does not discriminate based on protected status. We welcome all applicants and are committed to providing equal employment opportunities regardless of sex, race, age, color, national origin, sexual orientation, gender identity, marital status, disability status, religion, protected military or veteran status, medical condition, or any other characteristic protected by applicable law. We also consider qualified candidates with criminal histories in accordance with legal requirements.\n\nFor Massachusetts Applicants: It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability. ZoomInfo does not administer lie detector tests to applicants in any location.\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "$81K–$127K",
-    "ranges": [
-     {
-      "min": 80500,
-      "max": 126500,
-      "label": "",
-      "hourly": false,
-      "period": "year",
-      "text": "$81K–$127K",
-      "annualMin": 80500,
-      "annualMax": 126500
-     }
-    ],
-    "picked": {
-     "min": 80500,
-     "max": 126500,
-     "label": "",
-     "hourly": false,
-     "period": "year",
-     "text": "$81K–$127K",
-     "annualMin": 80500,
-     "annualMax": 126500
-    }
-   },
-   "applyUrl": "https://himalayas.app/companies/zoominfo/jobs/web-designer-ai-native-mid-or-senior?utm_source=api",
-   "firstSeen": "2026-12-10T22:47:34.889Z",
-   "track": "digital",
-   "score": 80,
-   "reasons": [
-    "Remote",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
-    "5+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
    "key": "hm:https://himalayas.app/companies/lumin-digital/jobs/product-designer",
    "ats": "Himalayas",
    "company": "Lumin Digital",
@@ -1105,59 +1133,6 @@
    "baseline": false
   },
   {
-   "key": "wd:dentsuaegis:R1128045",
-   "ats": "Workday",
-   "company": "Dentsu",
-   "title": "Senior Designer, Growth",
-   "location": "New York",
-   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
-   "postedAt": "2026-12-03T08:59:44.058Z",
-   "setup": {
-    "type": "Hybrid",
-    "days": 3,
-    "fixedDays": [],
-    "summary": "Hybrid · 3 days in office",
-    "guessed": false
-   },
-   "description": "Job Description:\nSenior Designer/Design Manager, Growth\nHands-on Presentation Design & Visual Storytelling\n \nRole Overview\nThe Growth/New Business team is seeking a highly skilled Senior Designer/Design Manager to help bring our new business efforts to life through exceptional visual storytelling, presentation design, and creative problem-solving. This is a hands-on design role focused on creating high-impact pitch decks, RFP responses, capabilities materials, and business development communications.\n \nWhat You'll Do\n·                Support the design and development of high-impact pitch decks, RFP responses, and business development presentations.\n·                Transform complex business, strategy, and data-driven content into compelling visual narratives.\n·                Partner closely with Growth, Pursuit, Marketing, Strategy, and subject matter experts.\n·                Create presentation systems, visual frameworks, templates, infographics, and data visualizations.\n·                Design capabilities materials, thought leadership assets, case studies, microsites, and digital communications.\n·                Work with the senior design leads and support on pitch deliverables\n·                Present work internally and incorporate stakeholder feedback.\nQualifications\n·                4-6+ years of experience in presentation design, visual design, information design, or brand design.\n·                Expert proficiency in PowerPoint, Keynote, Figma, and Adobe Creative Suite.\n·                Strong portfolio showcasing pitch decks, presentation design, and visual storytelling.\n·                Expertise in typography, layout, information hierarchy, and data visualization.\n·                Experience developing visual systems and adapting to multiple brands.\n·                Agency and business development experience preferred.\n·                Experience with motion design, AI design tools, and multimedia content is a plus.\nWhat Makes You Successful\n·                Exceptional attention to detail and design craft.\n·                Comfortable working under tight deadlines and changing priorities.\n·                Strong collaboration and communication skills.\n·                Ability to balance strategic thinking with hands-on execution.\n·                Passion for visual storytelling and helping teams win new business.\n \nAdditional Information \nAt dentsu, we believe great work happens when we’re connected. Our hybrid way of working combines remote flexibility with regular in-person collaboration to spark ideas and strengthen our teams. Many of our employees who live within commuting distance (90 minutes) from one of our Headquarter or Hub Offices (New York, Chicago, Detroit, Los Angeles) are required to work in the office 2-3 days per week including one Team Day. The minimum number of days may vary by office and role. Dentsu may designate other HQ or Hub offices at any time. Those who do not live near an office may be designated as a remote employee, depending on the role and business needs. Regardless of your work location, we expect you to be flexible to meet the needs of our Company and clients, which may include attendance in an office from time to time.\nThe anticipated base salary range for this position is $82,800 – $100,000. Placement within the salary range is based on a variety of factors, including relevant experience, knowledge, skills, and other factors permitted by law. \nBenefits available with this position include: \n·       Medical, vision, and dental insurance, \n·       Life insurance, \n·       Short-term and long-term disability insurance, \n·       401k, \n·       Flexible paid time off, \n·       At least 15 paid holidays per year, \n·       Paid sick and safe leave, and \n·       Paid parental leave. \nDentsu also complies with applicable state and local laws regarding employee leave benefits, including, but not limited to providing time off pursuant to the Colorado Healthy Families and Workplaces Act, in accordance with its plans and policies. For further details regarding Dentsu benefits, please visit www.dentsubenefitsplus.com. \nTo begin the application process, please click on the “Apply” button at the top of this job posting. Applications will be reviewed on an ongoing basis, and qualified candidates will be contacted for next steps.  #LI-RB1 #LI-Hybrid\n\nLocation:\nNew York\nBrand:\nDentsu Solutions\nTime Type:\nFull time\nContract Type:\nPermanent\nDentsu is committed to providing equal employment opportunities to all applicants and employees. We do this without regard to race, color, national origin, sex , sexual orientation, gender identity, age, pregnancy, childbirth or related medical conditions, ancestry, physical or mental disability, marital status, political affiliation, religious practices and observances, citizenship status, genetic information, veteran status, or any other basis protected under applicable federal, state, or local law. \n\n  \n\nDentsu is committed to providing reasonable accommodation to, among others, individuals with disabilities and disabled veterans. If you need an accommodation because of a disability to search and apply for a career opportunity with us, please send an e-mail to ApplicantAccommodations@dentsu.com by clicking on the link to let us  know the nature of your accommodation request and your contact information. We are here to support you.",
-   "pay": {
-    "summary": "$83K–$100K",
-    "ranges": [
-     {
-      "min": 82800,
-      "max": 100000,
-      "label": "",
-      "hourly": false,
-      "period": "year",
-      "text": "$83K–$100K",
-      "annualMin": 82800,
-      "annualMax": 100000
-     }
-    ],
-    "picked": {
-     "min": 82800,
-     "max": 100000,
-     "label": "",
-     "hourly": false,
-     "period": "year",
-     "text": "$83K–$100K",
-     "annualMin": 82800,
-     "annualMax": 100000
-    }
-   },
-   "applyUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/New-York/Senior-Designer--Growth_R1128045",
-   "firstSeen": "2026-12-10T06:11:19.145Z",
-   "track": "digital",
-   "score": 65,
-   "reasons": [
-    "NYC area",
-    "Growth / CRO",
-    "6+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
    "key": "hm:https://himalayas.app/companies/noctyra/jobs/web-designer",
    "ats": "Himalayas",
    "company": "Noctyra",
@@ -1185,41 +1160,6 @@
    "score": 65,
    "reasons": [
     "Remote"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/elsa-speak/jobs/ui-ux-designer-learning-team-853775575",
-   "ats": "Himalayas",
-   "company": "ELSA Speak",
-   "title": "UI/UX Designer, Learning Team",
-   "location": "Remote · American Samoa, Australia, Bangladesh, Bhutan, Brazil, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, India, Indonesia, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Micronesia, Federated States of, Mongolia, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Russian Federation, Samoa, Singapore, Solomon Islands, South Korea, Sri Lanka, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, United States, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna",
-   "url": "https://himalayas.app/companies/elsa-speak/jobs/ui-ux-designer-learning-team-853775575?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/elsa-speak/jobs/ui-ux-designer-learning-team-853775575",
-   "postedAt": "2026-12-07T16:49:11.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Location preferred: APAC, Brazil, or US\nAbout ELSA\nELSA is a leading innovator in English communication assessment technology, dedicated to transforming how people improve their English skills. Our flagship product, ELSA Speak, acts as a personal mobile coach, helping users enhance their communication abilities by providing real-time feedback on what they say (grammar and vocabulary) and how they say it (pronunciation and intonation). By leveraging advanced signal processing and generative AI, ELSA Speak identifies user errors and delivers precise, consistent and actionable guidance for improvement.\nAt ELSA, our vision is to be the global leader in teaching real-time, conversational English, with the aim of helping over 1.5 billion language learners worldwide. We are here to celebrate and empower every individual on the global stage to build confidence, be understood, and help share their story. Come join our very talented team of people working to make a difference using the power of AI, with our proprietary speech recognition technology!\nAbout the Role\nWe are seeking a UI/UX Designer to join the Learn Team within ELSAs AI Department a cross-functional team shaping the future of learning experiences across ELSA product ecosystem.\nYoull design intuitive, motivating, and data-informed learning interfaces, working closely with Learning Experience Designers, AI engineers, and Product Managers. The ideal candidate combines strong UX design skills with an understanding of learning design and pedagogy, creating user journeys that are not only beautiful but also educationally effective.\nKey Responsibilities\n1. Learning-Focused UX & Product Design\n\n• Design and prototype learner journeys and interfaces that make complex language learning goals feel simple, rewarding, and intuitive.\n\n• Apply learning experience principles to enhance engagement, flow, and comprehension.\n\n• Conduct user research, usability testing, and data analysis to inform design decisions and improve learning outcomes.\n\n2. Collaboration Across AI, Product, and Learning\n\n• Work closely with Learning Experience Designers to translate pedagogical goals into user-centered product features.\n\n• Partner with AI and Product teams to design experiences that integrate real-time feedback, personalization, and adaptive learning.\n\n• Create design systems and guidelines to ensure consistent, high-quality learner experiences across platforms.\n\n3. Data-Driven Design & Iteration\n\n• Use quantitative and qualitative data (engagement metrics, completion rates, UX tests) to measure and improve design effectiveness.\n\n• Collaborate with the analytics and AI teams to visualize learner progress and feedback in meaningful ways.\n\n• Iterate rapidly using tools like Figma, Figjam, Looker or Amplitude to validate design hypotheses.\n\nQualifications\n\nRequired\n\n• Bachelors degree in UI/UX Design, HCI, Interaction Design, Educational Technology, or a related field.\n\n• 46 years of experience in UI/UX, product design, or learning design, ideally in EdTech, SaaS, or mobile-first environments.\n\n• Proven ability to prototype, test, and iterate learning-focused interfaces in tools such as Figma, Sketch, or Adobe XD.\n\n• Experience designing data-informed and user-centered workflows.\n\n• Familiarity with learning psychology, instructional design principles, or digital education environments.\n\n• Excellent visual design, communication, and storytelling skills.\n\nPreferred\n\n• Experience designing AI-powered or adaptive learning systems.\n\n• Familiarity with language learning products or communication training.\n\n• Understanding of localization and accessibility in global markets.\n\n• Basic skills in motion design or micro-interaction prototyping.\n\nWhy Join ELSA\n\n• Shape the future of AI-driven English learning, reaching billions of users globally.\n\n• Collaborate with a world-class team at the intersection of AI, product, and pedagogy.\n\n• Contribute to a mission that helps people build confidence and communicate freely.\n\n• Competitive compensation and benefits package.\n\n• Flexible remote-first environment with opportunities for impact and growth.\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/elsa-speak/jobs/ui-ux-designer-learning-team-853775575?utm_source=api",
-   "firstSeen": "2026-12-09T15:57:58.113Z",
-   "track": "product",
-   "score": 85,
-   "reasons": [
-    "Remote",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping"
    ],
    "repostOf": null,
    "baseline": false
