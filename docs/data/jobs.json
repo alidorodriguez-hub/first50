@@ -1,15 +1,9 @@
 {
- "updated": "2026-12-31T03:06:22.143Z",
+ "updated": "2026-12-31T10:53:21.531Z",
  "boards": 101,
  "failures": [
   "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
-  "workday/horizonmedia|wd1|CareerOpportunities|Horizon Media: 429",
-  "workday/iheartmedia|wd5|External_iHM|iHeartMedia: 429",
-  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429",
-  "workday/autonation|wd5|careers|AutoNation: 429",
-  "workday/cvshealth|wd1|cvs_health_careers|CVS Health: 429",
-  "Workday detail wd:uslbm:R15100: 429",
-  "Workday detail wd:uslbm:R14965: 429"
+  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429"
  ],
  "jobs": [
   {
@@ -1167,38 +1161,6 @@
     "Design systems",
     "Prototyping",
     "4+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/noctyra/jobs/web-designer",
-   "ats": "Himalayas",
-   "company": "Noctyra",
-   "title": "Web Designer",
-   "location": "Remote · Canada, United States",
-   "url": "https://himalayas.app/companies/noctyra/jobs/web-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/noctyra/jobs/web-designer",
-   "postedAt": "2026-12-09T22:41:07.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "This role designs the public website and, when the engagement includes it, the product interface as one system. The client should not look like two companies. Pages are designed for the content the organization has and the engineering constraints that already exist, and they are prepared so they can be published.\nYou apply the brand's mark, type, and color, and you design the structure, the grid, and the responsive behavior. The sentences on the page are part of the layout.\nResponsibilities\n\n• Design the marketing site: structure, typography, grid, and the pages the organization will publish.\n\n• Design the signed-in product surface so it belongs to the same system, when that surface is in scope.\n\n• Apply the brand system, and flag the places the system does not yet cover.\n\n• Design for the real content, including pages that are sparse and pages that are long.\n\n• Specify responsive behavior, including navigation and type at the widths the site will be read.\n\n• Prepare the pages so engineering can implement them without a second design pass to discover the layout.\n\n• Review the implementation against the design before the client publishes.\n\nQualifications\n\n• A marketing site you designed that shipped, available to show.\n\n• A public site and a product designed to read as one organization.\n\n• Specifications for type, grid, and responsive behavior, not only a desktop composition.\n\n• Layouts in which the writing was designed, not pasted into a frame.\n\n• A review of an implementation, and the corrections that were then made.\n\nOriginally posted on Himalayas",
-   "pay": {
-    "summary": "",
-    "ranges": [],
-    "picked": null
-   },
-   "applyUrl": "https://himalayas.app/companies/noctyra/jobs/web-designer?utm_source=api",
-   "firstSeen": "2026-12-10T06:11:19.145Z",
-   "track": "digital",
-   "score": 65,
-   "reasons": [
-    "Remote"
    ],
    "repostOf": null,
    "baseline": false
