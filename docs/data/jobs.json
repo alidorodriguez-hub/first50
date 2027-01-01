@@ -1,12 +1,7 @@
 {
- "updated": "2026-12-31T23:49:41.404Z",
+ "updated": "2027-01-01T05:30:06.731Z",
  "boards": 101,
- "failures": [
-  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429",
-  "workday/autonation|wd5|careers|AutoNation: 429",
-  "workday/cvshealth|wd1|cvs_health_careers|CVS Health: 429",
-  "workday/uslbm|wd1|uslbm|US LBM: 429"
- ],
+ "failures": [],
  "jobs": [
   {
    "key": "hm:https://himalayas.app/companies/mind-computing/jobs/ui-ux-designer-remote-opportunity",
