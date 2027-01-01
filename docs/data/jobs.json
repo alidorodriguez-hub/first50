@@ -1,8 +1,48 @@
 {
- "updated": "2027-01-01T05:30:06.731Z",
+ "updated": "2027-01-01T13:54:22.925Z",
  "boards": 101,
- "failures": [],
+ "failures": [
+  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
+  "workday/horizonmedia|wd1|CareerOpportunities|Horizon Media: 429",
+  "workday/td|wd3|TD_Bank_Careers|TD Bank: 429"
+ ],
  "jobs": [
+  {
+   "key": "hm:https://himalayas.app/companies/somnio-software/jobs/ai-ux-ui-designer",
+   "ats": "Himalayas",
+   "company": "Somnio Software",
+   "title": "AI UX/UI Designer",
+   "location": "Remote · Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+   "url": "https://himalayas.app/companies/somnio-software/jobs/ai-ux-ui-designer?utm_source=api",
+   "sourceUrl": "https://himalayas.app/companies/somnio-software/jobs/ai-ux-ui-designer",
+   "postedAt": "2027-01-01T09:17:22.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "About Somnio\nSomnio is a software company born in Uruguay, recognized by Google as one of the top 10 Flutter companies in the world, and now on its way to becoming AI-first. We work remotely from different countries across Latin America, driven by one belief: dream big and build as a team.\nAbout the role\nAs a UX/UI Designer at Somnio, you’ll own the experience of a digital product end to end: understanding the problem, designing the solution and seeing it through to the final screen. You’ll join a US product team of one of our clients working directly with their leaders. AI is part of how you work at every stage.\nWhat you’ll do\nUX strategy\n\n• Connect user needs with business goals, and turn them into clear design priorities.\n\n• Bring UX best practices to the team’s product decisions.\n\nResearch and insights\n\n• Plan and run user research and usability tests.\n\n• Use AI to synthesize findings faster, and check the conclusions against the evidence.\n\nDesign and prototyping\n\n• Create user flows, wireframes, prototypes and high-fidelity designs for web and mobile.\n\n• Prototype with AI tools such as Figma Make or Claude Design, and refine the output to production quality.\n\nDesign system\n\n• Maintain and evolve the design system: tokens, components, patterns and documentation.\n\n• Structure components so that people and AI tools can both use them consistently.\n\nCollaboration\n\n• Partner with Product, Design and Engineering from discovery to delivery.\n\n• Present design decisions to US leaders, and ask for context when it’s missing.\n\nRequirements\nExperience\n\n• 5+ years designing digital products (web, mobile or SaaS).\n\n• A portfolio of end-to-end projects that explains the problem, the solution and the results, with at least one case made with AI.\n\nTechnical skills\n\n• Advanced Figma, including components, variables and prototyping.\n\n• Everyday use of AI design tools (Figma Make / Claude Design), and the judgment to know what to keep and what to correct.\n\n• Hands-on experience working with a design system.\n\n• Experience with user research and usability testing.\n\nCommunication and ways of working\n\n• Fluent English: you can hold a full interview and present your portfolio in English.\n\n• Able to explain and defend design decisions to different audiences.\n\n• Autonomy to lead a problem from start to finish with little supervision.\n\n• Critical thinking to make design decisions based on data and evidence.\n\nNice to have\n\n• Experience with consumer products.\n\n• Background in insurance, health, wellbeing or benefits industries.\n\n• Previous work with US teams.\n\n• Basic knowledge of front-end development (HTML, CSS) and agile methodologies.\n\nEngagement details\n\n• Full-time or Part-Time depending on project, on a contractor basis.\n\n• 100% remote, from anywhere in LATAM.\n\n• Working hours that overlap with a US-based team.\n\nHow to apply\nSend us your resume and portfolio in English. Include at least one case made with AI, and tell us what you did with it, what you corrected and why.\nOriginally posted on Himalayas",
+   "pay": {
+    "summary": "",
+    "ranges": [],
+    "picked": null
+   },
+   "applyUrl": "https://himalayas.app/companies/somnio-software/jobs/ai-ux-ui-designer?utm_source=api",
+   "firstSeen": "2027-01-01T13:54:22.925Z",
+   "track": "product",
+   "score": 80,
+   "reasons": [
+    "Remote",
+    "Design systems",
+    "Prototyping",
+    "Consumer",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
   {
    "key": "hm:https://himalayas.app/companies/mind-computing/jobs/ui-ux-designer-remote-opportunity",
    "ats": "Himalayas",
@@ -108,63 +148,6 @@
     "NYC area",
     "Growth / CRO",
     "Consumer",
-    "3+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "hm:https://himalayas.app/companies/walmart-com/jobs/usa-senior-ux-designer",
-   "ats": "Himalayas",
-   "company": "Walmart - Internal",
-   "title": "(USA) Senior UX Designer",
-   "location": "Remote · United States",
-   "url": "https://himalayas.app/companies/walmart-com/jobs/usa-senior-ux-designer?utm_source=api",
-   "sourceUrl": "https://himalayas.app/companies/walmart-com/jobs/usa-senior-ux-designer",
-   "postedAt": "2026-11-19T16:43:10.000Z",
-   "setup": {
-    "type": "Remote",
-    "days": null,
-    "fixedDays": [],
-    "summary": "Remote",
-    "guessed": false
-   },
-   "description": "Position Summary...\nRole summary: As a Senior UX Designer for Walmart Connect, you will design measurement and reporting experiences for our omnichannel ad platforms. Our users range from small businesses to the world's largest multinational brands, and you will turn dense data and complex workflows into clear insights for all of them. You will translate strategy into a cohesive UX vision and partner with research, product, and engineering. You will create prototypes, manage usability testing, and deliver actionable insights to inform design decisions. You will balance business goals with user needs while defining the future of advertiser reporting. About the team: Join our award-winning design team dedicated to shaping the future of retail through design excellence. We create compelling experiences that enhance the daily lives of millions of customers, whether at home, in stores, or on the go. Walmart Connect is the closed-loop media business of the largest omnichannel retailer in the US, helping advertisers of every size accelerate shared growth by reaching their desired customers no matter where, how, or when they shop. Our team values user-centered design, cross-functional collaboration, and innovative solutions that deliver impact.What you'll do...\nWhat you'll do:\n\n• Design measurement and reporting experiences, including dashboards and data visualization, that help advertisers act on insights.\n\n• Partner with design research to uncover needs of advertisers, from small businesses to global brands.\n\n• Translate strategy into a cohesive UX vision and shippable designs for your area of ownership.\n\n• Bring AI into the product and use it to work in new ways.\n\n• Prototype, test, and iterate rapidly based on real advertiser feedback.\n\n• Lead a program of work and mentor fellow designers.\n\n• Contribute to design systems and patterns that scale.\n\n• Balance business goals with user needs and advocate for accessible design.\n\nWhat you'll bring:\n\n• 5+ years of UX or product design with a portfolio showing tangible impact on real users.\n\n• Experience designing data-rich products such as dashboards, reporting, and analytics.\n\n• Experience designing for users of varied sophistication, from small businesses to large enterprises.\n\n• Hands-on experience with AI-supported design, prototyping tools, and applying AI in products.\n\n• Excellent interaction, visual, and prototyping skills.\n\n• Ability to synthesize input from multiple stakeholders into clear design direction.\n\n• Strong communication and storytelling, articulating design rationale.\n\n• Comfort with ambiguity and a record of shipping with cross-functional partners.\n\n• Design systems experience and knowledge of WCAG 2.2 AA accessibility.\n\nAt Walmart, we offer competitive pay as well as performance-based bonus awards and other great benefits for a happier mind, body, and wallet. Health benefits include medical, vision and dental coverage. Financial benefits include 401(k), stock purchase and company-paid life insurance. Paid time off benefits include PTO (including sick leave), parental leave, family care leave, bereavement, jury duty, and voting. Other benefits include short-term and long-term disability, company discounts, Military Leave Pay, adoption and surrogacy expense reimbursement, and more. You will also receive PTO and/or PPTO that can be used for vacation, sick leave, holidays, or other purposes. The amount you receive depends on your job classification and length of employment. It will meet or exceed the requirements of paid sick leave laws, where applicable. For information about PTO, see . Live Better U is a Walmart-paid education benefit program for full-time and part-time associates in Walmart and Sam's Club facilities. Programs range from high school completion to bachelor's degrees, including English Language Learning and short-form certificates. Tuition, books, and fees are completely paid for by Walmart.\nEligibility requirements apply to some benefits and may depend on your job classification and length of employment. Benefits are subject to change and may be subject to a specific plan or program terms.\nFor information about benefits and eligibility, see One.Walmart.\nThe annual salary range for this position is $117,000.00 - $234,000.00 Additional compensation includes annual or quarterly performance bonuses. Additional compensation for certain positions may also include :\n- Stockㅤ\nㅤ\nㅤ\nㅤ\n‎\nMinimum Qualifications...\nOutlined below are the required minimum qualifications for this position. If none are listed, there are no minimum qualifications.\nOption 1: Bachelor's degree in UI/UX design, graphic design, visual communication, product design, computer science, information technology, or related area and 3 years’ experience in UI/UX, interactive and visual design, electronics art, multimedia design, or related area. Option 2: 5 years’ experience in UI/UX, interactive and visual design, electronics art, multimedia design, or related area.Preferred Qualifications...\nOutlined below are the optional preferred qualifications for this position. If none are listed, there are no preferred qualifications.\nDesign certification (for example, IDEOU - Foundations in Design Thinking Certificate), Driving product development in a user experience area, Master's degree in UI/UX Design, Interactive and Visual Design, Product Design, or related area, Related industry experience (for example, retail, supply chain, eCommerce, healthcare), UI/UX, Interactive and Visual Design, Electronics Art, Multimedia Design, or related area, We value candidates with a background in creating inclusive digital experiences, demonstrating knowledge in implementing Web Content Accessibility Guidelines (WCAG) 2.2 AA standards, assistive technologies, and integrating digital accessibility seamlessly. The ideal candidate would have knowledge of accessibility best practices and join us as we continue to create accessible products and services following Walmart’s accessibility standards and guidelines for supporting an inclusive culture.Primary Location...\n850 Cherry Ave, San Bruno, CA 94066-3031, United States of AmericaWalmart and its subsidiaries are committed to maintaining a drug-free workplace and has a no tolerance policy regarding the use of illegal drugs and alcohol on the job. This policy applies to all employees and aims to create a safe and productive work environment.Originally posted on Himalayas",
-   "pay": {
-    "summary": "$117K–$234K",
-    "ranges": [
-     {
-      "min": 117000,
-      "max": 234000,
-      "label": "",
-      "hourly": false,
-      "period": "year",
-      "text": "$117K–$234K",
-      "annualMin": 117000,
-      "annualMax": 234000
-     }
-    ],
-    "picked": {
-     "min": 117000,
-     "max": 234000,
-     "label": "",
-     "hourly": false,
-     "period": "year",
-     "text": "$117K–$234K",
-     "annualMin": 117000,
-     "annualMax": 234000
-    }
-   },
-   "applyUrl": "https://himalayas.app/companies/walmart-com/jobs/usa-senior-ux-designer?utm_source=api",
-   "firstSeen": "2026-12-29T20:55:16.972Z",
-   "track": "stretch",
-   "score": 80,
-   "reasons": [
-    "Remote",
-    "E-commerce",
-    "Growth / CRO",
-    "Design systems",
-    "Prototyping",
     "3+ yrs"
    ],
    "repostOf": null,
