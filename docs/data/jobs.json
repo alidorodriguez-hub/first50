@@ -1,13 +1,11 @@
 {
- "updated": "2027-01-02T01:58:57.909Z",
+ "updated": "2027-01-02T08:59:14.811Z",
  "boards": 101,
  "failures": [
-  "workday/tiaa|wd1|Search|TIAA: 429",
-  "workday/horizonmedia|wd1|CareerOpportunities|Horizon Media: 429",
+  "workday/dentsuaegis|wd3|DAN_GLOBAL|Dentsu: 429",
   "workday/td|wd3|TD_Bank_Careers|TD Bank: 429",
-  "workday/autonation|wd5|careers|AutoNation: 429",
-  "Workday detail wd:dentsuaegis:R1136814: 429",
-  "Workday detail wd:dentsuaegis:R1128045: 429"
+  "workday/cvshealth|wd1|cvs_health_careers|CVS Health: 429",
+  "workday/uslbm|wd1|uslbm|US LBM: 429"
  ],
  "jobs": [
   {
@@ -836,6 +834,59 @@
    "baseline": false
   },
   {
+   "key": "wk:raydar:FBFF43C1E6",
+   "ats": "Workable",
+   "company": "Raydar",
+   "title": "Senior Brand Designer",
+   "location": "United States (Remote)",
+   "url": "https://apply.workable.com/raydar/j/FBFF43C1E6/",
+   "postedAt": "2026-09-02T00:00:00.000Z",
+   "setup": {
+    "type": "Remote",
+    "days": null,
+    "fixedDays": [],
+    "summary": "Remote",
+    "guessed": false
+   },
+   "description": "About the company\n\nOur client is a profitable, rapidly scaling voice AI company building intelligent agents for enterprise sales, support, and logistics calls. Its platform is used by thousands of businesses, including major global brands, and the company grew annual recurring revenue from roughly $5M to $80M in one year with a team of about 50 people. The business is backed by leading venture investors and is defining a new category in customer experience software.\n\nThe role and why it matters\n\nThis is the company's first senior brand design hire. Reporting directly to the Chief Product Officer, the Senior Brand Designer will define the visual language of voice AI and own how the company appears across every customer touchpoint. The work is highly visible, hands-on, and central to turning fast technical innovation into a clear and memorable category brand.\n\nWhat you'll do\n\n• Own the visual identity across the website, launch campaigns, social media, blog content, sales collateral, events, signage, one-pagers, and merchandise.\n• Translate complex voice AI concepts into diagrams, illustrations, and product marketing graphics that customers immediately understand.\n• Extend the brand system across typography, color, illustration, templates, and reusable standards.\n• Build assets from minimal briefs, move quickly, and maintain high craft across digital, print, and experiential work.\n• Partner closely with product, marketing, and executive leaders to keep every public touchpoint consistent and distinctive.\n• Create systems that help teams produce on-brand work without design support for every asset.\n\nWhat we're looking for\n\n• Three to twelve years of brand or marketing design experience, ideally four to eight years.\n• At least 1.5 years of experience at a venture-backed startup.\n• Strong brand or marketing design work at a scaling B2B SaaS company or another well-known technology brand.\n• A portfolio demonstrating range across web, social, print, events, and campaigns, with excellent typography, layout, color, and composition.\n• Fluency in Figma and Adobe Creative Suite.\n• A computer science, computer engineering, or electrical engineering degree from a top-tier university.\n• A hands-on individual contributor mindset, strong ownership, and comfort executing end to end with limited direction.\n\nBonus points\n\n• Motion design, illustration, 3D, or web implementation skills.\n• Experience building a brand system for an early or high-growth company.\n• Work that makes complex technical products feel accessible and compelling.\n\nCompensation and benefits\n\n• $190K-$240K base salary.\n• Significant equity with a four-year vesting schedule and one-year cliff.\n• Fully covered medical, dental, and vision insurance.\n• Daily meal credit plus wellness and commuter benefits.\n• Visa sponsorship and transfers may be available, including H-1B, TN, L-1, E-3, and F-1 OPT or CPT.\n\nLocation and work model\n\nThis is a full-time remote role for candidates based in the United States or Canada. Bay Area candidates or candidates open to relocating to Redwood City are preferred. The company operates on a demanding six-day schedule, Monday through Friday plus Sunday, with Sunday work generally lighter but still expected.",
+   "pay": {
+    "summary": "$190K–$240K",
+    "ranges": [
+     {
+      "min": 190000,
+      "max": 240000,
+      "label": "",
+      "hourly": false,
+      "period": "year",
+      "text": "$190K–$240K",
+      "annualMin": 190000,
+      "annualMax": 240000
+     }
+    ],
+    "picked": {
+     "min": 190000,
+     "max": 240000,
+     "label": "",
+     "hourly": false,
+     "period": "year",
+     "text": "$190K–$240K",
+     "annualMin": 190000,
+     "annualMax": 240000
+    }
+   },
+   "applyUrl": "https://apply.workable.com/raydar/j/FBFF43C1E6/",
+   "firstSeen": "2026-12-14T00:33:57.001Z",
+   "track": "digital",
+   "score": 73,
+   "reasons": [
+    "Remote",
+    "Growth / CRO",
+    "5+ yrs"
+   ],
+   "repostOf": null,
+   "baseline": false
+  },
+  {
    "key": "hm:https://himalayas.app/companies/livefront/jobs/product-designer",
    "ats": "Himalayas",
    "company": "Livefront",
@@ -981,65 +1032,6 @@
     "Design systems",
     "Prototyping",
     "4+ yrs"
-   ],
-   "repostOf": null,
-   "baseline": false
-  },
-  {
-   "key": "ab:granted:0f4a0416-37a8-4534-a931-0ea0e204f464",
-   "ats": "Ashby",
-   "company": "Granted",
-   "title": "Product Designer",
-   "location": "New York City",
-   "url": "https://jobs.ashbyhq.com/granted/0f4a0416-37a8-4534-a931-0ea0e204f464",
-   "postedAt": "2026-12-11T20:59:35.639+00:00",
-   "setup": {
-    "type": "Hybrid",
-    "days": 4,
-    "fixedDays": [
-     "Mon",
-     "Tue",
-     "Wed",
-     "Thu"
-    ],
-    "summary": "Hybrid · 4 days in office (Mon, Tue, Wed, Thu)",
-    "guessed": false
-   },
-   "description": "🏢 About Granted\nGranted is building an AI healthcare concierge for families, starting with lowering medical bills and navigating insurance. Our AI agents proactively monitor bills, find savings and get bills lowered, with healthcare experts overseeing complex cases.\nUnder the hood is our agentic operating system for healthcare navigation and advocacy. One of our moats is our proprietary technology, which lets members link to virtually every healthcare provider and insurer in the U.S. and brings a fragmented system together in one platform.\nAI is changing what's possible in healthcare right now, and we're building it from the ground floor. We're 30 people in New York, backed by $31M from Forerunner, RRE and SemperVirens plus founders from Hugging Face, Rocket Money and Oscar. Our founder and CEO, Julien Nakache, spent eight years as an engineering leader at Oscar Health, from pre-revenue through IPO. The team is hungry and high-trust, so your work gets seen, shipped and validated fast.\n\n🔎 The Role\nDealing with insurance is one of the most stressful things people go through, and almost nobody designs for how that feels. As our Product Designer, you'll shape the experience from the moment a confusing bill lands to the moment a family gets money back, across our mobile and web apps.\nYou'll work closely with our Head of Product, founding design engineer, product engineering and our CEO & Founder. Our design system is live, engineers ship daily, and AI keeps expanding what we can build, so good design ideas reach users fast.\n\nWhat You'll Do\n\n• Own the front end and UX for key parts of the product, from fuzzy problem to shipped and measured.\n\n• Make complex, AI-driven flows feel simple and trustworthy.\n\n• Get rough concepts, prototypes and tradeoffs in front of the team fast, and use them to drive decisions.\n\n• Hold a high bar for visual and UI craft on every surface you touch.\n\n👩‍💻 What We're Looking For\n\n• Exceptional visual and UI craft: clean hierarchy, strong typography and a real eye for polish.\n\n• Strong product thinking: you can walk us through an ambiguous problem, the options you weighed and why you chose one.\n\n• Deep user empathy: you design for how people feel, not just what they need to do.\n\n• AI-readiness: you prototype and ship fast and have a point of view on designing AI experiences.\n\n• A relentless desire to grow and learn. We care more about slope and hunger than years on a resume.\n\n✨ You'll Thrive Here If\n\n• You move with urgency and focus. You get a rough concept in front of the team in hours, and know which details matter now and which can wait.\n\n• You own the outcome, not just the mocks. You stay with a feature through build and launch, and care whether it actually worked for users.\n\n• You commit to your craft. You catch the spacing, copy or empty state nobody else flagged, and hold the bar when no one is checking.\n\n• You treat feedback as fuel. You share work early, take critique without ego, and update your view fast.\n\n• You play to win. You want to help build a category-defining company, and you care that winning means more families stop getting crushed by medical bills.\n\n🦸 Working With Us\nThis is a full-time role based in our New York office near Union Square, in office Monday to Thursday with Fridays from home.\n📩 To apply, include a link to your portfolio or recent work. Password-protected is fine, just share the password.\nYou don't need to check every box: if the work is strong and you're hungry to grow, we want to hear from you.",
-   "pay": {
-    "summary": "$160K–$210K",
-    "ranges": [
-     {
-      "min": 160000,
-      "max": 210000,
-      "label": "",
-      "hourly": false,
-      "period": "year",
-      "text": "$160K–$210K",
-      "annualMin": 160000,
-      "annualMax": 210000
-     }
-    ],
-    "picked": {
-     "min": 160000,
-     "max": 210000,
-     "label": "",
-     "hourly": false,
-     "period": "year",
-     "text": "$160K–$210K",
-     "annualMin": 160000,
-     "annualMax": 210000
-    }
-   },
-   "applyUrl": "https://jobs.ashbyhq.com/granted/0f4a0416-37a8-4534-a931-0ea0e204f464/application",
-   "firstSeen": "2026-12-12T05:09:55.754Z",
-   "track": "product",
-   "score": 49,
-   "reasons": [
-    "NYC area",
-    "4 days in office",
-    "Design systems",
-    "Prototyping"
    ],
    "repostOf": null,
    "baseline": false
